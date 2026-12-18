@@ -1,0 +1,96 @@
+{
+  "id": "physics-1-8",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "The Law of Conservation of Momentum",
+  "lang": "en",
+  "unitBook": "Lesson 1-8 — The Law of Conservation of Momentum",
+  "title": "اختبر نفسك — The Law of Conservation of Momentum",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 44–49",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Object A of 2.0 kg moving at 3.0 m/s hits object B of 1.0 kg at rest and they stick together. What is their common velocity?",
+      "options": [
+        "2.0 m/s in the original direction",
+        "3.0 m/s in the original direction",
+        "1.5 m/s in the original direction",
+        "0"
+      ],
+      "answer": 0,
+      "explain": "Momentum before = 2.0 × 3.0 = 6.0 kg·m/s, and the combined mass is 3.0 kg, so v = 6.0 / 3.0 = 2.0 m/s.",
+      "ar": "كمية الحركة قبل = ٦، والكتلة بعد ٣ كجم، فالسرعة ٢ م/ث.",
+      "src": "Exercise (a) (p. 49)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Cart A (2.0 kg, 4.5 m/s) hits cart B (5.0 kg, 0.40 m/s) in the same direction. After the collision B moves at 2.6 m/s. What happens to A?",
+      "options": [
+        "It moves at 1.0 m/s in the opposite direction",
+        "It moves at 1.0 m/s in the same direction",
+        "It stops completely",
+        "It moves at 2.6 m/s in the same direction"
+      ],
+      "answer": 0,
+      "explain": "Total momentum = 9.0 + 2.0 = 11.0 kg·m/s; after the collision B carries 13.0, so A must carry −2.0, giving −1.0 m/s.",
+      "ar": "المجموع قبل ١١، وبعد الكرة B شايلة ١٣، فـ A لازم تكون −٢ ⇒ −١ م/ث.",
+      "src": "Exercise (b) (p. 49)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 7.0 kg object at rest explodes into 4.0 kg moving left at 9.0 m/s and 3.0 kg. What is the velocity of the 3.0 kg piece?",
+      "options": [
+        "12 m/s to the right",
+        "9.0 m/s to the right",
+        "6.0 m/s to the right",
+        "12 m/s to the left"
+      ],
+      "answer": 0,
+      "explain": "The total momentum must stay zero: 4.0 × 9.0 = 36 to the left, so the 3.0 kg piece carries 36 to the right, giving 12 m/s.",
+      "ar": "الزخم الكلي صفر: ٤×٩ = ٣٦ شمالًا، فالقطعة التانية ٣٦ يمينًا ⇒ ١٢ م/ث.",
+      "src": "Exercise (c) (p. 49)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Total momentum is conserved in a collision when no external force acts on the system.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Internal forces between the bodies cancel out, so the total momentum before and after is the same.",
+      "ar": "صح — القوى الداخلية بتلغي بعضها، فالزخم الكلي ثابت.",
+      "src": "Lesson text (p. 44)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "In a perfectly inelastic collision the kinetic energy is not conserved, although momentum is.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The bodies stick together and some kinetic energy becomes heat and sound, but momentum is still conserved.",
+      "ar": "صح — الطاقة الحركية بتقل بس الزخم محفوظ.",
+      "src": "Lesson text (p. 47)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how conservation of momentum applies when an object at rest explodes into two pieces, and why the two pieces must move in opposite directions.",
+      "a": "Before the explosion the total momentum is zero because the object is at rest. If no external force acts, the total momentum after the explosion must still be zero, so the two pieces must carry equal and opposite momenta: m_A v_A = −m_B v_B. That is why the lighter piece moves faster and the two pieces always travel in opposite directions. The kinetic energy after the explosion is larger than before, because the stored (chemical or elastic) energy of the object is converted into kinetic energy."
+    }
+  ]
+}
