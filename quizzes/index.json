@@ -1977,5 +1977,27 @@
     "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
     "file": "quizzes/french-3.json",
     "count": 15
+  },
+  {
+    "id": "french-4",
+    "subject": "french",
+    "unit": "",
+    "lesson": "Au supermarché",
+    "lang": "fr",
+    "unitBook": "",
+    "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+    "file": "quizzes/french-4.json",
+    "count": 18
+  },
+  {
+    "id": "french-5",
+    "subject": "french",
+    "unit": "",
+    "lesson": "Au restaurant",
+    "lang": "fr",
+    "unitBook": "",
+    "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+    "file": "quizzes/french-5.json",
+    "count": 16
   }
 ]
