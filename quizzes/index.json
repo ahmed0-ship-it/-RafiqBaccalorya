@@ -833,5 +833,27 @@
     "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/chemistry-2-6.json",
     "count": 5
+  },
+  {
+    "id": "chemistry-2-7",
+    "subject": "chemistry",
+    "unit": "2",
+    "lesson": "Rate of Reaction",
+    "lang": "en",
+    "unitBook": "Lesson 2-7 — Rate of Reaction",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-2-7.json",
+    "count": 5
+  },
+  {
+    "id": "chemistry-2-8",
+    "subject": "chemistry",
+    "unit": "2",
+    "lesson": "Factors Affecting the Rate of Reaction",
+    "lang": "en",
+    "unitBook": "Lesson 2-8 — Factors Affecting the Rate of Reaction",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-2-8.json",
+    "count": 5
   }
 ]
