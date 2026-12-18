@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-2-8",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Factors Affecting the Rate of Reaction",
+  "lang": "en",
+  "unitBook": "Lesson 2-8 — Factors Affecting the Rate of Reaction",
+  "title": "اختبر نفسك — Factors Affecting the Rate of Reaction",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 102–108",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Powdered calcium carbonate reacts faster than large marble chips with the same acid. Why?",
+      "options": [
+        "The powder has a greater surface area.",
+        "The powder has a lower activation energy.",
+        "The powder raises the temperature.",
+        "The powder acts as a catalyst."
+      ],
+      "answer": 0,
+      "explain": "More exposed surface means more collisions between the particles and the acid per unit time, so the reaction is faster.",
+      "ar": "المساحة السطحية الأكبر = تصادمات أكتر في نفس الوقت = تفاعل أسرع.",
+      "src": "Try — Q1 (p. 108)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A reaction becomes four times faster when the temperature is raised. What is the most accurate explanation?",
+      "options": [
+        "More collisions have enough energy to react.",
+        "More particles are created.",
+        "The activation energy increases.",
+        "The reactants disappear instantly."
+      ],
+      "answer": 0,
+      "explain": "Raising the temperature increases both the number of collisions and the fraction of them with energy above the activation energy.",
+      "ar": "الحرارة بتزود عدد التصادمات ونسبة التصادمات اللي طاقتها فوق طاقة التنشيط.",
+      "src": "Try — Q2 (p. 108)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How does a catalyst increase the rate of a reaction?",
+      "options": [
+        "It provides an alternative path with a lower activation energy.",
+        "It raises the activation energy so the reaction is more selective.",
+        "It increases the concentration of the reactants.",
+        "It changes the enthalpy change of the reaction."
+      ],
+      "answer": 0,
+      "explain": "A catalyst lowers the activation energy, so a larger fraction of collisions can lead to reaction; it is not used up.",
+      "ar": "المحفز بيقلل طاقة التنشيط في طريق بديل، فتصادمات أكتر بتتفاعل.",
+      "src": "Lesson text (pp. 104–106)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Increasing the concentration of a reactant usually increases the rate because the particles collide more often.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Higher concentration means more particles in the same volume, so collisions are more frequent.",
+      "ar": "صح — تركيز أعلى = جزيئات أكتر في نفس الحجم = تصادمات أكتر.",
+      "src": "Lesson text (p. 103)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Activation energy is the minimum energy that colliding particles need in order to react.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Collisions with less energy than the activation energy do not lead to reaction.",
+      "ar": "صح — طاقة التنشيط هي أقل طاقة لازمة للتصادم عشان يتفاعل.",
+      "src": "Lesson text (p. 105)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Use collision theory to explain how temperature, concentration, surface area and a catalyst each affect the rate of a reaction.",
+      "a": "Reactions happen when particles collide with at least the activation energy. Raising the temperature makes the particles move faster, so they collide more often and a larger fraction of collisions has enough energy. Increasing the concentration puts more particles in the same volume, so collisions are more frequent. Increasing the surface area (a powder instead of large pieces) exposes more particles to the other reactant, again increasing the number of collisions. A catalyst offers a different path with a lower activation energy, so many more collisions are energetic enough to react, and the catalyst is recovered unchanged at the end."
+    }
+  ]
+}

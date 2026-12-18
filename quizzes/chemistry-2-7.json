@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-2-7",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Rate of Reaction",
+  "lang": "en",
+  "unitBook": "Lesson 2-7 — Rate of Reaction",
+  "title": "اختبر نفسك — Rate of Reaction",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 97–101",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "10.0 mL of 1.00 mol/L hydrogen peroxide falls to 0.64 mol/L after 2 minutes. What is the average rate of decomposition in mol/(L·s)?",
+      "options": [
+        "3.0 × 10⁻³",
+        "1.8 × 10⁻³",
+        "3.6 × 10⁻¹",
+        "6.0 × 10⁻³"
+      ],
+      "answer": 0,
+      "explain": "The concentration falls by 0.36 mol/L in 120 s, so the rate is 0.36 / 120 = 3.0 × 10⁻³ mol/(L·s).",
+      "ar": "التغير ٠.٣٦ مول/لتر في ١٢٠ ثانية = ٣.٠ × ١٠⁻³ مول/(لتر·ث).",
+      "src": "Try — Q1(a) (p. 101)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "For the same experiment (2H₂O₂ → 2H₂O + O₂), what is the rate of generation of oxygen in mol/s?",
+      "options": [
+        "1.5 × 10⁻⁵",
+        "3.0 × 10⁻⁵",
+        "1.5 × 10⁻³",
+        "6.0 × 10⁻⁵"
+      ],
+      "answer": 0,
+      "explain": "Oxygen forms at half the rate of the peroxide in mol/(L·s): 1.5 × 10⁻³ mol/(L·s) × 0.010 L = 1.5 × 10⁻⁵ mol/s.",
+      "ar": "الأكسجين بيتكوّن بنصف معدل فوق أكسيد الهيدروجين، وبالضرب في ٠.٠١ لتر = ١.٥ × ١٠⁻⁵ مول/ث.",
+      "src": "Try — Q1(b) (p. 101)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The rate quadruples when only [A] is doubled, and falls to one quarter when only [B] is halved. What is the rate equation?",
+      "options": [
+        "v = k[A]²[B]²",
+        "v = k[A][B]",
+        "v = k[A]²[B]",
+        "v = k[A][B]²"
+      ],
+      "answer": 0,
+      "explain": "Doubling A quadruples the rate, so the order in A is 2; halving B quarters it, so the order in B is also 2.",
+      "ar": "ترتيب التفاعل بالنسبة لـA اثنان ولـB اثنان، فالمعادلة v = k[A]²[B]².",
+      "src": "Try — Q2(a) (p. 101)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Reaction rate is the change in concentration of a reactant or product per unit time.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Rate is measured as the change in concentration divided by the time taken.",
+      "ar": "صح — المعدل = التغير في التركيز ÷ الزمن.",
+      "src": "Lesson text (p. 97)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "The rate of formation of a product is always numerically equal to the rate of disappearance of a reactant, whatever the coefficients in the equation.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. The rates are related through the stoichiometric coefficients, so they are only equal when the coefficients are the same.",
+      "ar": "غلط — المعدلات مرتبطة بمعاملات المعادلة، ومش دايمًا متساوية.",
+      "src": "Lesson text (pp. 97–99)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how the rate equation of a reaction is found from experiments, using the example where doubling A quadruples the rate and halving B quarters it.",
+      "a": "The rate equation has the form v = k[A]ᵐ[B]ⁿ, where m and n are the orders with respect to A and B. Each experiment changes one concentration at a time and the effect on the rate is measured. Doubling [A] while keeping [B] constant made the rate four times larger, and 2ᵐ = 4, so m = 2. Halving [B] while keeping [A] constant made the rate a quarter of its value, and (½)ⁿ = ¼, so n = 2. The rate equation is therefore v = k[A]²[B]², and k is found by substituting any one experiment's data."
+    }
+  ]
+}
