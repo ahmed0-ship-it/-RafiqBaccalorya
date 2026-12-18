@@ -1,0 +1,96 @@
+{
+  "id": "finance-l5-en",
+  "subject": "finance",
+  "unit": "5",
+  "lesson": "ما المنشأة؟",
+  "lang": "en",
+  "unitBook": "Lesson 5 — What Is a Business?",
+  "title": "اختبر نفسك — What Is a Business?",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 15–17",
+  "exercises": "End-of-lesson questions — p. 17",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Limited liability means that an investor's liability is limited to:",
+      "options": [
+        "the company's total debts",
+        "the extent of the investor's share in the company",
+        "the company's annual profit",
+        "the value of the company's buildings"
+      ],
+      "answer": 1,
+      "explain": "The lesson compares limited and unlimited liability from the point of view of the extent of the investor's liability: in a limited liability company the investor's liability stops at their share, while in unlimited liability it goes beyond it.",
+      "ar": "المسؤولية المحدودة: المستثمر مسؤول في حدود حصته بس، مش بكل ديونه الشخصية.",
+      "src": "End-of-lesson questions — Q1(a), p. 17"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Under ESG, companies are evaluated according to:",
+      "options": [
+        "environmental, social and governance factors",
+        "profit, tax and dividends",
+        "sales, marketing and advertising",
+        "employees, suppliers and customers"
+      ],
+      "answer": 0,
+      "explain": "ESG stands for the environmental, social and governance factors that companies are evaluated on.",
+      "ar": "ESG = بيئة + مسؤولية اجتماعية + حوكمة، ودي المعايير اللي بيتقيّم بيها.",
+      "src": "End-of-lesson questions — Q3(g), p. 17"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Compliance means that companies should follow:",
+      "options": [
+        "the laws and regulations that apply to them",
+        "the preferences of their customers only",
+        "the advice of their competitors",
+        "voluntary charity programmes only"
+      ],
+      "answer": 0,
+      "explain": "Compliance is the idea that companies should follow the laws and regulations that apply to them — it is the legal minimum, unlike CSR which is voluntary.",
+      "ar": "الامتثال: الشركة تلتزم بالقوانين واللوائح — ده الحد الأدنى القانوني، مش زي المسؤولية الاجتماعية اللي اختيارية.",
+      "src": "End-of-lesson questions — Q3(f), p. 17"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Stakeholders include the people and organizations affected by the company, not only its shareholders.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson asks students to identify stakeholders among individuals and organizations — the parties affected by the company's activity, not only its owners.",
+      "ar": "صح — أصحاب المصلحة أوسع من المساهمين: أي فرد أو جهة بيتأثر بالشركة.",
+      "src": "End-of-lesson questions — Q2(d), p. 17"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A company's CSR responsibilities are limited to what the law requires.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. Compliance is following the law; CSR is the voluntary responsibility a company takes on towards society, beyond what the law requires.",
+      "ar": "غلط — الامتثال هو القانون، أما CSR فهي مسؤولية اختيارية زيادة عن القانون.",
+      "src": "End-of-lesson questions — Q3(e)–(f), p. 17"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what kinds of people and organizations stakeholders are.",
+      "a": "Stakeholders are the individuals and organizations affected by the company's activity: owners and investors, employees, customers, suppliers, creditors, and the community and government around it. The lesson asks students to name them and to weigh who benefits and who is harmed when a company changes a supplier."
+    }
+  ]
+}
