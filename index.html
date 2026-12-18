@@ -562,8 +562,9 @@ button.row{background:transparent;border:0;font:inherit;color:inherit;text-align
 .quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
 .quiz-done{text-align:center;padding:10px 0}
 .quiz-done b{display:block;font-size:22px;color:var(--accent);margin-bottom:6px}
-/* ---------- اختبر نفسك (أسئلة الدرس) ---------- */
+/* ---------- اختبر نفسك من الكتاب ---------- */
 .bq-badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--accent);background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.38);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.bq-src{font-size:11.5px;color:var(--muted-2);margin:-8px 0 14px}
 .bq-review{margin-top:14px;display:grid;gap:12px}
 .bq-rv{display:flex;gap:8px;font-size:13px;line-height:1.65;border-bottom:1px solid var(--line-soft);padding-bottom:10px}
 .bq-rv:last-child{border-bottom:0;padding-bottom:0}
@@ -3430,15 +3431,19 @@ window.__CONTENT__ = {
     });
   }
 
+  /* قفل الدروس بالتواريخ متوقف بقرار الإدارة — كل الدروس مفتوحة على طول.
+     لو رجع تاني يوم، خلّي LESSON_LOCKS = true. */
+  var LESSON_LOCKS = false;
   /* الدرس مقفول لو ليه openAt لسه مجاش */
   function sumLocked(it) {
+    if (!LESSON_LOCKS) return false;
     var d = String((it && it.openAt) || "").trim();
     if (!d) return false;
     return d > todayISO();
   }
 
 
-  /* ================= اختبر نفسك: أسئلة الدرس =================
+  /* ================= اختبر نفسك من الكتاب الوزاري =================
      كل درس ليه ملف أسئلة JSON في مجلد quizzes، وفهرس quizzes/index.json
      بيربط (المادة + الوحدة + اسم الدرس) بملف الأسئلة.
      لو الدرس مالوش ملف، الزرار مش بيظهر — يعني مفيش أي تغيير في باقي الدروس. */
@@ -3519,7 +3524,7 @@ window.__CONTENT__ = {
     if (!box || !entry) return;
     BQ = { data: null, i: 0, picked: -1, score: 0, done: false, ans: [],
       subject: it.subject || "", lesson: sumLessonTitle(it), url: it.url || "" };
-    box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك</span>' +
+    box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك من الكتاب</span>' +
       '<button type="button" class="btn btn-ghost" id="bq-close">قفل</button></div>' +
       '<div class="empty">بنجهّز أسئلة الدرس…</div></div>';
     document.getElementById("bq-close").addEventListener("click", bookqClose);
@@ -3535,7 +3540,7 @@ window.__CONTENT__ = {
       BQ.data = d; BQ.i = 0; BQ.picked = -1; BQ.score = 0; BQ.done = false; BQ.ans = [];
       bookqDraw();
     }).catch(function () {
-      box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك</span>' +
+      box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك من الكتاب</span>' +
         '<button type="button" class="btn btn-ghost" id="bq-close">قفل</button></div>' +
         '<div class="empty">مش قادر أجيب أسئلة الدرس دلوقتي.<br><span class="small">اتأكد من النت وجرّب تاني.</span></div></div>';
       document.getElementById("bq-close").addEventListener("click", bookqClose);
@@ -3609,6 +3614,7 @@ window.__CONTENT__ = {
       '<span class="bq-badge">' + (q.type === "tf" ? "صح أم خطأ؟" : "اختيار من متعدد") + "</span>" +
       '<p class="quiz-q" dir="auto">' + esc(q.q) + "</p>" +
       (q.ar ? '<div class="bq-ar" dir="rtl">' + esc(q.ar) + "</div>" : "") +
+      (q.src ? '<div class="bq-src">' + esc(q.src) + "</div>" : "") +
       '<div class="opts">' + opts + "</div>" +
       (BQ.picked !== -1 && (q.explain || q.arExplain) ?
         '<div class="explain" dir="auto">' + esc(q.explain || "") +
@@ -3665,7 +3671,7 @@ window.__CONTENT__ = {
         (it.audio ? '<button type="button" class="btn btn-ghost" data-audio="' + esc(it.audio) + '" data-audio-title="' + esc(sumLessonTitle(it)) + '">صوت الدرس</button>' : "") +
         (reviewFor(it) ? '<button type="button" class="btn btn-ghost" data-lesson-review="' + esc(id) + '">مراجعة الحصة اللي فاتت</button>' : "") +
         '<button type="button" class="btn btn-ghost" data-sum-quiz="' + esc(id) + '">اختبر نفسك</button>' +
-        (bookqFor(it) ? '<button type="button" class="btn btn-gold" data-book-quiz="' + esc(id) + '">اختبر نفسك</button>' : "") +
+        (bookqFor(it) ? '<button type="button" class="btn btn-gold" data-book-quiz="' + esc(id) + '">اختبر نفسك من الكتاب</button>' : "") +
       "</span></div>";
   }
 
