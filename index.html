@@ -994,7 +994,6 @@ button.tch-badge{cursor:pointer}
     <a href="#team" data-route="team">الفريق</a>
     <a href="#lectures" data-route="lectures">المحاضرات</a>
     <a href="#summaries" data-route="summaries">الملخصات</a>
-    <a href="#files" data-route="files">الملفات</a>
     <a href="#questions" data-route="questions">الأسئلة</a>
     <a href="#certificate" data-route="certificate">الشهادة</a>
     <a href="#profile" data-route="profile">حسابي</a>
@@ -1015,7 +1014,7 @@ button.tch-badge{cursor:pointer}
         <p class="lead" id="hero-tagline">محاضراتك وملفاتك وأسئلتك وشهادتك في مكان واحد، من أي جهاز.</p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="#study">ابدأ جلسة مذاكرة</a>
-          <a class="btn btn-ghost" href="#files">الملفات والملخصات</a>
+          <a class="btn btn-ghost" href="#summaries">الملفات والملخصات</a>
         </div>
         <div class="stats" id="stats" aria-live="polite"></div>
       </div>
@@ -1052,11 +1051,6 @@ button.tch-badge{cursor:pointer}
         <span class="tile-icon" data-icon="lectures"></span>
         <span class="tile-title">المحاضرات</span>
         <span class="tile-sub">ملفات PDF للشرح</span>
-      </a>
-      <a class="tile" href="#files">
-        <span class="tile-icon" data-icon="files"></span>
-        <span class="tile-title">الملفات والملخصات</span>
-        <span class="tile-sub">ملخصات وبنوك أسئلة</span>
       </a>
       <a class="tile" href="#questions">
         <span class="tile-icon" data-icon="questions"></span>
@@ -1121,7 +1115,7 @@ button.tch-badge{cursor:pointer}
     <section class="block">
       <div class="block-head">
         <h2>آخر الإضافات</h2>
-        <a class="block-link" href="#files">كل الملفات</a>
+        <a class="block-link" href="#summaries">كل الملفات</a>
       </div>
       <div class="list" id="latest"></div>
     </section>
@@ -1206,21 +1200,7 @@ button.tch-badge{cursor:pointer}
     </p>
   </section>
 
-  <!-- ============ الملفات ============ -->
-  <section class="view" id="view-files" data-view="files" hidden>
-    <div class="page-head">
-      <h1>الملفات والملخصات</h1>
-      <p>ملخصات، مراجعات، وبنوك أسئلة تحمّلها وتذاكر منها.</p>
-    </div>
-    <div class="toolbar">
-      <label class="search">
-        <span data-icon="search"></span>
-        <input type="search" id="files-search" placeholder="دوّر على ملف…" autocomplete="off">
-      </label>
-      <div class="chips" id="files-chips"></div>
-    </div>
-    <div class="cards" id="files-list"></div>
-  </section>
+
 
   <!-- ============ الملخصات ============ -->
   <section class="view" id="view-summaries" data-view="summaries" hidden>
@@ -1525,7 +1505,7 @@ window.__CONTENT__ = {
 
   var CONTENT = window.__CONTENT__ || {};
   var LS = "rafiq.bacalorya.v1";
-  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "team", "leaderboard", "lectures", "lecture", "summaries", "files", "questions", "mistakes", "certificate", "profile", "admin"];
+  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "team", "leaderboard", "lectures", "lecture", "summaries", "questions", "mistakes", "certificate", "profile", "admin"];
   var SESSION_GOAL = 25 * 60; // 25 دقيقة
   var PASS_POINTS = 50;
 
@@ -1747,9 +1727,6 @@ window.__CONTENT__ = {
     var all = [];
     (CONTENT.lectures || []).forEach(function (l) {
       all.push({ icon: "lectures", title: l.title, subject: l.subject, date: l.date || "", href: "#lectures" });
-    });
-    (CONTENT.files || []).forEach(function (f) {
-      all.push({ icon: "files", title: f.title, subject: f.subject, date: f.date || "", href: "#files" });
     });
     all.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
     all = all.slice(0, 5);
@@ -2232,7 +2209,7 @@ window.__CONTENT__ = {
   function focusSubject(listId, sid) {
     var c = LISTS[listId];
     if (c) c.setSubject(sid);
-    location.hash = listId === "lectures-list" ? "#lectures" : "#files";
+    location.hash = "#summaries";
   }
 
   function setupHomeSubjects() {
@@ -2822,7 +2799,7 @@ window.__CONTENT__ = {
   /* ---------- الملخصات: مادة ← وحدة ← درس ---------- */
   var SUM = { open: null, q: "", quiz: null };
 
-  function sumList() { return CONTENT.summaries || []; }
+  function sumList() { return (CONTENT.summaries || []).filter(function (it) { return subjAllowed(it.subject || ""); }); }
   function sumId(it) { return it.id || (String(it.subject) + "|" + String(it.unit) + "|" + String(it.lesson || it.title || "")); }
   function sumIsDone(it) { return !!S.done[sumId(it)]; }
   function sumLessonTitle(it) { return it.lesson || it.title || "درس"; }
@@ -3354,7 +3331,7 @@ window.__CONTENT__ = {
       if (hay.indexOf(nq) !== -1) {
         res.push({
           icon: "files", label: it.title,
-          sub: "ملف · " + subjectName(it.subject) + (it.folder ? " · " + it.folder : ""), go: "#files"
+          sub: "ملف · " + subjectName(it.subject) + (it.folder ? " · " + it.folder : ""), go: "#summaries"
         });
       }
     });
