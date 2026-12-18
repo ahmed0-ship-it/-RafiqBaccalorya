@@ -1163,5 +1163,60 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-2-11.json",
     "count": 6
+  },
+  {
+    "id": "math-1-1",
+    "subject": "math",
+    "unit": "1",
+    "lesson": "نظرية ذات الحدين ونظرية متعددة الحدود",
+    "lang": "en",
+    "unitBook": "Lesson 1-1 — نظرية ذات الحدين ونظرية متعددة الحدود",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-1-1.json",
+    "count": 7
+  },
+  {
+    "id": "math-1-2",
+    "subject": "math",
+    "unit": "1",
+    "lesson": "قسمة كثيرات الحدود",
+    "lang": "en",
+    "unitBook": "Lesson 1-2 — قسمة كثيرات الحدود",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-1-2.json",
+    "count": 5
+  },
+  {
+    "id": "math-1-3",
+    "subject": "math",
+    "unit": "1",
+    "lesson": "المقادير النسبية",
+    "lang": "en",
+    "unitBook": "Lesson 1-3 — المقادير النسبية",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-1-3.json",
+    "count": 6
+  },
+  {
+    "id": "math-1-4",
+    "subject": "math",
+    "unit": "1",
+    "lesson": "المتطابقات والبراهين",
+    "lang": "en",
+    "unitBook": "Lesson 1-4 — المتطابقات والبراهين",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-1-4.json",
+    "count": 5
+  },
+  {
+    "id": "math-1-5",
+    "subject": "math",
+    "unit": "1",
+    "lesson": "المتباينات",
+    "lang": "en",
+    "unitBook": "Lesson 1-5 — المتباينات",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-1-5.json",
+    "count": 5
   }
 ]
