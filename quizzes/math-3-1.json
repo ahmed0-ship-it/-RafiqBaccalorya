@@ -1,0 +1,114 @@
+{
+  "id": "math-3-1",
+  "subject": "math",
+  "unit": "3",
+  "lesson": "العدد المركّب",
+  "lang": "en",
+  "unitBook": "Lesson 3-1 — العدد المركّب",
+  "title": "اختبر نفسك — العدد المركّب",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 106–114",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "State the real and imaginary parts of 2 + 5i.",
+      "options": [
+        "Real 2, imaginary 5",
+        "Real 5, imaginary 2",
+        "Real 2, imaginary 5i",
+        "Real 0, imaginary 2"
+      ],
+      "answer": 0,
+      "explain": "A complex number is written a + bi with a the real part and b the coefficient of i, so here they are 2 and 5.",
+      "ar": "الجزء الحقيقي ٢ والتخيلي ٥.",
+      "src": "Exercise 1(a) (p. 108)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the real numbers x and y such that (2x + y) + (3x − y)i = 8 + 7i.",
+      "options": [
+        "x = 3, y = 2",
+        "x = 2, y = 3",
+        "x = 5, y = −2",
+        "x = 3, y = −2"
+      ],
+      "answer": 0,
+      "explain": "Equating real and imaginary parts: 2x + y = 8 and 3x − y = 7. Adding gives 5x = 15, so x = 3 and y = 2.",
+      "ar": "٢x + y = ٨ و٣x − y = ٧، فـ x = ٣ وy = ٢.",
+      "src": "Exercise 2(a) (p. 108)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find x and y such that (x + 1) − 5i = 4 + (2y + 1)i.",
+      "options": [
+        "x = 3, y = −3",
+        "x = 3, y = 3",
+        "x = 5, y = −3",
+        "x = 3, y = −2"
+      ],
+      "answer": 0,
+      "explain": "Real parts: x + 1 = 4 so x = 3. Imaginary parts: −5 = 2y + 1 so y = −3.",
+      "ar": "x + ١ = ٤ فـ x = ٣، و−٥ = ٢y + ١ فـ y = −٣.",
+      "src": "Exercise 2(b) (p. 108)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find x and y such that (1 − i)(x + yi) = 2 + i.",
+      "options": [
+        "x = 1/2, y = 3/2",
+        "x = 3/2, y = 1/2",
+        "x = 1, y = 3",
+        "x = 2, y = 1"
+      ],
+      "answer": 0,
+      "explain": "Expanding: (x + y) + (y − x)i = 2 + i, so x + y = 2 and y − x = 1, giving y = 3/2 and x = 1/2.",
+      "ar": "x + y = ٢ وy − x = ١، فـ x = ١/٢ وy = ٣/٢.",
+      "src": "Exercise 2(e) (p. 108)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the real numbers x and y such that (3 + 2i)x + (1 − i)y = 7 + 3i.",
+      "options": [
+        "x = 2, y = 1",
+        "x = 1, y = 2",
+        "x = 2, y = 3",
+        "x = 3, y = 1"
+      ],
+      "answer": 0,
+      "explain": "Real parts: 3x + y = 7. Imaginary parts: 2x − y = 3. Adding gives 5x = 10, so x = 2 and y = 1.",
+      "ar": "٣x + y = ٧ و٢x − y = ٣، فـ x = ٢ وy = ١.",
+      "src": "Exercise 2(d) (p. 108)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The number −4 is a complex number whose imaginary part is zero.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Every real number a can be written a + 0i, so its real part is a and its imaginary part is zero.",
+      "ar": "صح — أي عدد حقيقي = a + ٠i، فجزءه التخيلي صفر.",
+      "src": "Exercise 1(e) (p. 108)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what a complex number is and how two complex numbers are equated, then find x and y such that (3 + 2i)x + (1 − i)y = 7 + 3i.",
+      "a": "A complex number has the form a + bi, where a is the real part, b the imaginary part and i² = −1. Two complex numbers are equal exactly when their real parts are equal and their imaginary parts are equal, which turns one complex equation into two real equations. Expanding the left side gives 3x + 2xi + y − yi = (3x + y) + (2x − y)i. Comparing with 7 + 3i: 3x + y = 7 and 2x − y = 3. Adding the two equations gives 5x = 10, so x = 2, and substituting back gives y = 1. Check: (3 + 2i)(2) + (1 − i)(1) = 6 + 4i + 1 − i = 7 + 3i."
+    }
+  ]
+}
