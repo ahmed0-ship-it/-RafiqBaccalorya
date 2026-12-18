@@ -723,5 +723,27 @@
     "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/chemistry-1-9.json",
     "count": 5
+  },
+  {
+    "id": "chemistry-1-10",
+    "subject": "chemistry",
+    "unit": "1",
+    "lesson": "Osmotic Pressure",
+    "lang": "en",
+    "unitBook": "Lesson 1-10 — Osmotic Pressure",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-1-10.json",
+    "count": 5
+  },
+  {
+    "id": "chemistry-1-11",
+    "subject": "chemistry",
+    "unit": "1",
+    "lesson": "Colloids",
+    "lang": "en",
+    "unitBook": "Lesson 1-11 — Colloids",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-1-11.json",
+    "count": 5
   }
 ]
