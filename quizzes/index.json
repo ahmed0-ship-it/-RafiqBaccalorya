@@ -1724,5 +1724,16 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-4-1.json",
     "count": 15
+  },
+  {
+    "id": "english-4-2",
+    "subject": "english",
+    "unit": "4.2",
+    "lesson": "Beyond the Brand",
+    "lang": "en",
+    "unitBook": "Lesson 4.2 — Beyond the Brand",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-4-2.json",
+    "count": 15
   }
 ]
