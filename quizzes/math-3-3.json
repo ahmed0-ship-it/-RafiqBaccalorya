@@ -1,0 +1,114 @@
+{
+  "id": "math-3-3",
+  "subject": "math",
+  "unit": "3",
+  "lesson": "المعادلات ذات الدرجة العليا",
+  "lang": "en",
+  "unitBook": "Lesson 3-3 — المعادلات ذات الدرجة العليا",
+  "title": "اختبر نفسك — المعادلات ذات الدرجة العليا",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 142–151",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solve x³ = 27.",
+      "options": [
+        "x = 3",
+        "x = ±3",
+        "x = 3 or x = 3i",
+        "x = 9"
+      ],
+      "answer": 0,
+      "explain": "27 = 3³, and over the reals the cube function is one-to-one, so the only real root is x = 3.",
+      "ar": "٢٧ = ٣³، فالحل الحقيقي x = ٣.",
+      "src": "Exercise (a) (p. 144)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solve 8x³ = 1.",
+      "options": [
+        "x = 1/2",
+        "x = 2",
+        "x = 1/8",
+        "x = ±1/2"
+      ],
+      "answer": 0,
+      "explain": "x³ = 1/8, so x = 1/2.",
+      "ar": "x³ = ١/٨، فـ x = ١/٢.",
+      "src": "Exercise (c) (p. 144)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solve x³ + 6x² + 11x + 6 = 0.",
+      "options": [
+        "x = −1, −2, −3",
+        "x = 1, 2, 3",
+        "x = −1, 2, 3",
+        "x = 0, −2, −3"
+      ],
+      "answer": 0,
+      "explain": "x = −1 makes the expression zero, and dividing by x + 1 leaves x² + 5x + 6 = (x + 2)(x + 3), so the roots are −1, −2, −3.",
+      "ar": "بالقسمة على (x + ١): x² + ٥x + ٦ = (x + ٢)(x + ٣)، فالجذور −١، −٢، −٣.",
+      "src": "Exercise (d) (p. 144)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solve x³ + x² − 8x − 12 = 0.",
+      "options": [
+        "x = 3 or x = −2 (repeated)",
+        "x = −3 or x = 2 (repeated)",
+        "x = 3, 2, −2",
+        "x = −3, −2, 2"
+      ],
+      "answer": 0,
+      "explain": "x = 3 gives 27 + 9 − 24 − 12 = 0, and dividing by x − 3 leaves x² + 4x + 4 = (x + 2)², so the roots are 3 and the double root −2.",
+      "ar": "x = ٣ جذر، والقسمة بتدي (x + ٢)²، فالجذور ٣ و−٢ (مكرر).",
+      "src": "Exercise (j) (p. 144)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solve x⁴ − 5x² − 36 = 0.",
+      "options": [
+        "x = ±3 or x = ±2i",
+        "x = ±3 only",
+        "x = ±6 or x = ±1",
+        "x = ±9 or x = ±4"
+      ],
+      "answer": 0,
+      "explain": "Put y = x²: y² − 5y − 36 = 0 gives y = 9 or y = −4, so x = ±3 or x = ±2i.",
+      "ar": "y = x²، فـ y = ٩ أو −٤، ومنها x = ±٣ أو ±٢i.",
+      "src": "Exercise (m) (p. 144)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "In a higher-degree equation, a value that makes the polynomial zero can be used to divide the polynomial and lower its degree.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. That is the factor theorem: if P(a) = 0 then x − a is a factor, and dividing reduces the equation to a lower degree.",
+      "ar": "صح — نظرية العامل: لو P(a) = ٠ يبقى (x − a) عامل، والقسمة بتقلل الدرجة.",
+      "src": "Lesson text (p. 142)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to solve a higher-degree equation such as x³ + x² − 8x − 12 = 0, and give all its roots.",
+      "a": "A cubic cannot be solved by the quadratic formula directly, so we look for an integer root by testing factors of the constant term. Testing x = 3 gives 27 + 9 − 24 − 12 = 0, so by the factor theorem x − 3 is a factor. Dividing x³ + x² − 8x − 12 by x − 3 gives x² + 4x + 4, which factorises as (x + 2)². So the equation is (x − 3)(x + 2)² = 0 and the roots are x = 3 and x = −2, the second repeated. The same strategy works for quartic equations that are quadratic in x², where substituting y = x² reduces them to a quadratic in y."
+    }
+  ]
+}

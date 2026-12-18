@@ -1,0 +1,114 @@
+{
+  "id": "math-4-3",
+  "subject": "math",
+  "unit": "4",
+  "lesson": "الدوائر",
+  "lang": "en",
+  "unitBook": "Lesson 4-3 — الدوائر",
+  "title": "اختبر نفسك — الدوائر",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 180–205",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the circle with centre (3, 4) and radius 6.",
+      "options": [
+        "(x − 3)² + (y − 4)² = 36",
+        "(x + 3)² + (y + 4)² = 36",
+        "(x − 3)² + (y − 4)² = 6",
+        "x² + y² = 36"
+      ],
+      "answer": 0,
+      "explain": "A circle with centre (h, k) and radius r has equation (x − h)² + (y − k)² = r², so here r² = 36.",
+      "ar": "(x − ٣)² + (y − ٤)² = ٣٦.",
+      "src": "Exercise 1(a) (p. 181)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the circle with centre the origin and radius 5.",
+      "options": [
+        "x² + y² = 25",
+        "x² + y² = 5",
+        "(x − 5)² + (y − 5)² = 25",
+        "x² + y² = 10"
+      ],
+      "answer": 0,
+      "explain": "With centre (0, 0) the equation is x² + y² = r² = 25.",
+      "ar": "x² + y² = ٢٥.",
+      "src": "Exercise 1(c) (p. 181)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the equation x² + y² − 4x + 8y + 4 = 0 represent?",
+      "options": [
+        "A circle with centre (2, −4) and radius 4",
+        "A circle with centre (−2, 4) and radius 4",
+        "A circle with centre (2, −4) and radius 16",
+        "A point at (2, −4)"
+      ],
+      "answer": 0,
+      "explain": "Completing squares: (x − 2)² − 4 + (y + 4)² − 16 + 4 = 0, so (x − 2)² + (y + 4)² = 16, centre (2, −4) and radius 4.",
+      "ar": "بإكمال المربع: (x − ٢)² + (y + ٤)² = ١٦، المركز (٢، −٤) ونصف القطر ٤.",
+      "src": "Exercise 2(a) (p. 181)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the equation x² + y² − 4x = 0 represent?",
+      "options": [
+        "A circle with centre (2, 0) and radius 2",
+        "A circle with centre (−2, 0) and radius 2",
+        "A circle with centre (4, 0) and radius 4",
+        "A straight line"
+      ],
+      "answer": 0,
+      "explain": "(x − 2)² − 4 + y² = 0 gives (x − 2)² + y² = 4, centre (2, 0) and radius 2.",
+      "ar": "(x − ٢)² + y² = ٤، المركز (٢، ٠) ونصف القطر ٢.",
+      "src": "Exercise 2(b) (p. 181)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the equation x² + y² + 2x − 4y − 20 = 0 represent?",
+      "options": [
+        "A circle with centre (−1, 2) and radius 5",
+        "A circle with centre (1, −2) and radius 5",
+        "A circle with centre (−1, 2) and radius 25",
+        "A circle with centre (1, −2) and radius √20"
+      ],
+      "answer": 0,
+      "explain": "(x + 1)² − 1 + (y − 2)² − 4 − 20 = 0 gives (x + 1)² + (y − 2)² = 25, centre (−1, 2) and radius 5.",
+      "ar": "(x + ١)² + (y − ٢)² = ٢٥، المركز (−١، ٢) ونصف القطر ٥.",
+      "src": "Exercise 2(c) (p. 181)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The general equation x² + y² + 2gx + 2fy + c = 0 represents a circle only when g² + f² − c > 0.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Completing the square gives radius² = g² + f² − c, which must be positive for a real circle; if it is zero the graph is a single point.",
+      "ar": "صح — لازم g² + f² − c > ٠ عشان نصف القطر يبقى حقيقي.",
+      "src": "Lesson text (p. 180)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to find the centre and radius of a circle from its expanded equation, and do it for x² + y² − 4x + 8y + 4 = 0.",
+      "a": "A circle with centre (h, k) and radius r satisfies (x − h)² + (y − k)² = r², so an equation written in the general form x² + y² + 2gx + 2fy + c = 0 is turned into that form by completing the square in x and in y. For x² + y² − 4x + 8y + 4 = 0: grouping, (x² − 4x) + (y² + 8y) = −4; completing each square gives (x − 2)² − 4 + (y + 4)² − 16 = −4, so (x − 2)² + (y + 4)² = 16. The centre is (2, −4) and the radius is √16 = 4. In general the centre is (−g, −f) and r = √(g² + f² − c), which shows the equation is a real circle only when g² + f² − c is positive."
+    }
+  ]
+}

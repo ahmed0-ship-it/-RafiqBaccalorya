@@ -1,0 +1,114 @@
+{
+  "id": "math-4-2",
+  "subject": "math",
+  "unit": "4",
+  "lesson": "المثلثات والمستقيمات",
+  "lang": "en",
+  "unitBook": "Lesson 4-2 — المثلثات والمستقيمات",
+  "title": "اختبر نفسك — المثلثات والمستقيمات",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 162–182",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the line passing through (−4, 5) and parallel to the x-axis.",
+      "options": [
+        "y = 5",
+        "x = −4",
+        "y = −4",
+        "x = 5"
+      ],
+      "answer": 0,
+      "explain": "A line parallel to the x-axis has the same y for every point, so through (−4, 5) it is y = 5.",
+      "ar": "خط موازي لمحور x معادلته y = ٥.",
+      "src": "Exercise 1(a) (p. 166)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the line passing through (1, −2) and perpendicular to the x-axis.",
+      "options": [
+        "x = 1",
+        "y = −2",
+        "x = −2",
+        "y = 1"
+      ],
+      "answer": 0,
+      "explain": "A line perpendicular to the x-axis is vertical, so its equation is x = the x-coordinate: x = 1.",
+      "ar": "خط عمودي على محور x معادلته x = ١.",
+      "src": "Exercise 1(d) (p. 166)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the line through the two points (4, 0) and (4, 3).",
+      "options": [
+        "x = 4",
+        "y = 4",
+        "y = 3",
+        "x = 0"
+      ],
+      "answer": 0,
+      "explain": "Both points have x = 4, so the line is vertical with equation x = 4.",
+      "ar": "النقطتين x = ٤، فالمعادلة x = ٤.",
+      "src": "Exercise 1(j) (p. 166)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the equation of the line through (−1, 2) and (−1, 6).",
+      "options": [
+        "x = −1",
+        "y = 2",
+        "y = 6",
+        "x = 2"
+      ],
+      "answer": 0,
+      "explain": "Both points share x = −1, so the line is vertical: x = −1.",
+      "ar": "المعادلة x = −١.",
+      "src": "Exercise 1(k) (p. 166)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the slope of the line through the points (2, 1) and (4, 5).",
+      "options": [
+        "2",
+        "1/2",
+        "−2",
+        "4"
+      ],
+      "answer": 0,
+      "explain": "m = (5 − 1)/(4 − 2) = 4/2 = 2.",
+      "ar": "m = (٥ − ١)/(٤ − ٢) = ٢.",
+      "src": "Lesson text (p. 162)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "Two lines are parallel exactly when they have the same slope.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Equal slopes mean the same steepness and no meeting point, while perpendicular lines have slopes whose product is −1.",
+      "ar": "صح — نفس الميل يعني توازي، والعمودي حاصل ضرب ميله = −١.",
+      "src": "Lesson text (p. 162)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to write the equation of a straight line from given information, using the lines through (−4, 5) parallel to the x-axis and through (4, 0) and (4, 3) as examples.",
+      "a": "A straight line is fixed by a point and a direction, and its slope m measures the change in y per unit change in x. With a point (x₁, y₁) and slope m the equation is y − y₁ = m(x − x₁); a horizontal line has m = 0, and a vertical line has no finite slope and is written x = constant. The line through (−4, 5) parallel to the x-axis is horizontal, so y = 5 for every x. The line through (4, 0) and (4, 3) has the same x at both points, so it is vertical: x = 4. For two points in general, m = (y₂ − y₁)/(x₂ − x₁) and the same point-slope form then gives the equation."
+    }
+  ]
+}
