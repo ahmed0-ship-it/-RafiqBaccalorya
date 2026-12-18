@@ -1,0 +1,96 @@
+{
+  "id": "finance-l16-en",
+  "subject": "finance",
+  "unit": "16",
+  "lesson": "اعمل خطة عمل",
+  "lang": "en",
+  "unitBook": "Lesson 16 — Expand: Create a Business Plan",
+  "title": "اختبر نفسك — Create a Business Plan",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 50–52",
+  "exercises": "Built from the lesson text",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Entrepreneurship refers to:",
+      "options": [
+        "the attitude and ability to discover opportunities and create new value",
+        "owning shares in a large company",
+        "working for a fixed salary in a government office",
+        "keeping savings in a bank account"
+      ],
+      "answer": 0,
+      "explain": "The lesson defines entrepreneurship as the attitude and ability to discover opportunities and create new value.",
+      "src": "Lesson text — pp. 50–52 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "ريادة الأعمال = القدرة والاتجاه لاكتشاف الفرص وخلق قيمة جديدة."
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A startup is:",
+      "options": [
+        "a company with a strong entrepreneurial mindset that aims for rapid growth using new technologies and business models",
+        "any small shop that opens in a street",
+        "a department inside a government ministry",
+        "a branch of an existing bank"
+      ],
+      "answer": 0,
+      "explain": "The lesson describes a startup by its entrepreneurial mindset, rapid growth, new technologies and new business models.",
+      "src": "Lesson text — pp. 50–52 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "الستارت أب = شركة بعقلية ريادية ونمو سريع بتكنولوجيا ونماذج أعمال جديدة."
+    },
+    {
+      "n": 3,
+      "type": "tf",
+      "lang": "en",
+      "q": "Fixed costs stay constant regardless of production or sales volume.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Fixed costs do not change with volume; variable costs do.",
+      "src": "Lesson text — pp. 50–52 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "صح — التكاليف الثابتة مش بتتغير مع حجم الإنتاج أو البيع."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Variable costs are the costs that:",
+      "options": [
+        "increase or decrease depending on production or sales volume",
+        "never change whatever the volume",
+        "are paid only once when the company is founded",
+        "are the same as the price of the product"
+      ],
+      "answer": 0,
+      "explain": "Variable costs move with the volume of production or sales, unlike fixed costs.",
+      "src": "Lesson text — pp. 50–52 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "التكاليف المتغيرة بتزيد أو تقل حسب حجم الإنتاج أو البيع."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "When you estimate costs and revenue, you must use the same period for all the estimates.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson asks for a single period across the estimated costs and revenue table.",
+      "src": "Lesson text — pp. 50–52 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "صح — لازم نفس الفترة لكل التقديرات في جدول التكاليف والإيرادات."
+    }
+  ],
+  "essays": [
+    {
+      "q": "What should your company's business plan include, as the lesson sets it out?",
+      "a": "The need or problem the company answers and the value proposition it offers customers; the business model it will use to earn revenue (for example one-time purchase or subscription); the price it will charge and the number of users it assumes; its fixed and variable costs; and an estimated costs and revenue table for the same target period, with every cost and revenue item listed."
+    }
+  ]
+}

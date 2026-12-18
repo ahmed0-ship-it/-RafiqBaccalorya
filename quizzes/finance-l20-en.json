@@ -1,0 +1,96 @@
+{
+  "id": "finance-l20-en",
+  "subject": "finance",
+  "unit": "20",
+  "lesson": "استثمر في الشركة اللي عملتها في الدرس ١٦",
+  "lang": "en",
+  "unitBook": "Lesson 20 — Expand: Invest in the Company You Created in 16",
+  "title": "اختبر نفسك — Invest in the Company You Created",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 61–63",
+  "exercises": "Built from the lesson text",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the investment game, a group may not invest its points in:",
+      "options": [
+        "its own company",
+        "the company with the highest expected revenue",
+        "more than one company",
+        "a company whose costs look high"
+      ],
+      "answer": 0,
+      "explain": "The rules forbid investing in your own group's company, so the choice is judged on the others' plans.",
+      "src": "Lesson text — pp. 61–63 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "ممنوع تستثمر في شركة مجموعتك نفسها."
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Each group must invest at least:",
+      "options": [
+        "50 of its 100 points",
+        "100 of its 100 points",
+        "10 of its 100 points",
+        "nothing at all"
+      ],
+      "answer": 0,
+      "explain": "The lesson sets a minimum of 50 points; the rest may be invested or kept as cash.",
+      "src": "Lesson text — pp. 61–63 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "لازم تستثمر ٥٠ نقطة على الأقل من الـ١٠٠."
+    },
+    {
+      "n": 3,
+      "type": "tf",
+      "lang": "en",
+      "q": "Points a group does not invest are lost.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. Uninvested points are retained as cash and added unchanged to the final game score.",
+      "src": "Lesson text — pp. 61–63 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "غلط — النقط اللي مش استثمرتها تتحفظ ككاش وتتحسب زي ما هي في النتيجة."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When questioning another group's presentation, you focus on:",
+      "options": [
+        "unreasonable assumptions about the number of users, the price or the way revenue is earned, and risks that were not assumed",
+        "the presenter's clothes and voice",
+        "the size of the classroom",
+        "the teacher's personal opinion of the company"
+      ],
+      "answer": 0,
+      "explain": "Those are the points the lesson asks listeners to check: users, price, revenue method, and missing risks.",
+      "src": "Lesson text — pp. 61–63 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "بنسأل عن افتراضات المستخدمين والسعر وطريقة الإيراد والمخاطر اللي محدش حسبها."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "In this simplified game, the investment points a company receives reflect only the decisions made in class — a simplified representation of market sentiment, not a prediction of its future.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson states plainly that the points show class sentiment and do not predict anything.",
+      "src": "Lesson text — pp. 61–63 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "صح — النقط بتعكس رأي الفصل بس، مش تنبؤ بالمستقبل."
+    }
+  ],
+  "essays": [
+    {
+      "q": "How do you judge a company's plan as an investor in this game, and how do you decide where to put your points?",
+      "a": "Check the need the company assumes and the value it creates, and whether the balance of revenue and costs is shown clearly; question unreasonable assumptions about the number of users, the price and the way revenue is earned, and look for risks nobody assumed. Then invest at least 50 of your 100 points, never in your own company, either concentrated in the company you trust most or diversified across several, and you may keep the rest as cash."
+    }
+  ]
+}
