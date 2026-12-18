@@ -1,0 +1,98 @@
+{
+  "id": "physics-1-12",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Kepler’s Laws and Universal Gravitation",
+  "lang": "en",
+  "unitBook": "Lesson 1-12 — Kepler’s Laws and Universal Gravitation",
+  "title": "اختبر نفسك — Kepler’s Laws and Universal Gravitation",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 69–75",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A comet's aphelion distance is 4.0 times its perihelion distance. What is the ratio of its speed at aphelion to its speed at perihelion?",
+      "options": [
+        "0.25",
+        "4.0",
+        "2.0",
+        "16"
+      ],
+      "answer": 0,
+      "explain": "Angular momentum is conserved, so v_a r_a = v_p r_p and v_a / v_p = r_p / r_a = 1/4 = 0.25.",
+      "ar": "v_a/v_p = r_p/r_a = ١/٤ = ٠.٢٥.",
+      "src": "Exercise (a) (p. 75)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An asteroid has a semi-major axis of 9.0 AU. What is its orbital period?",
+      "options": [
+        "27 years",
+        "9.0 years",
+        "81 years",
+        "3.0 years"
+      ],
+      "answer": 0,
+      "explain": "Kepler's third law: T² = a³, so T = 9.0^1.5 = 27 years.",
+      "ar": "T² = a³ ⇒ T = ٩^١.٥ = ٢٧ سنة.",
+      "src": "Exercise (b) (p. 75)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Two 40 kg objects are 3.0 m apart. What is the gravitational force between them? (G = 6.67 × 10⁻¹¹ N·m²/kg²)",
+      "options": [
+        "About 1.2 × 10⁻⁸ N",
+        "About 3.6 × 10⁻⁸ N",
+        "About 1.2 × 10⁻⁹ N",
+        "About 1.2 × 10⁻⁷ N"
+      ],
+      "answer": 0,
+      "explain": "F = G m₁m₂ / r² = 6.67 × 10⁻¹¹ × 1600 / 9.0 ≈ 1.2 × 10⁻⁸ N.",
+      "ar": "F = G m₁m₂/r² ≈ ١.٢ × ١٠⁻⁸ نيوتن.",
+      "src": "Exercise (c) (p. 75)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Kepler's second law (equal areas in equal times) follows from the conservation of:",
+      "options": [
+        "angular momentum",
+        "kinetic energy",
+        "mass",
+        "charge"
+      ],
+      "answer": 0,
+      "explain": "No torque acts about the Sun, so angular momentum is conserved and the planet sweeps equal areas in equal times.",
+      "ar": "قانون كبلر التاني نتيجة حفظ كمية الحركة الزاوية.",
+      "src": "Lesson text (p. 70)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "The gravitational force between two masses is inversely proportional to the square of the distance between them.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. That is Newton's law of universal gravitation, F = G m₁m₂ / r².",
+      "ar": "صح — القوة بتتناسب عكسيًا مع مربع المسافة.",
+      "src": "Lesson text (p. 72)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "State Kepler's three laws and explain how the third law can be used to find the orbital period of a planet from its distance from the Sun.",
+      "a": "First law: each planet moves in an ellipse with the Sun at one focus. Second law: the line joining the planet to the Sun sweeps equal areas in equal times, which follows from conservation of angular momentum. Third law: the square of the orbital period is proportional to the cube of the semi-major axis, T² = a³ when T is in years and a in astronomical units. So for an asteroid with a = 9.0 AU, T = 9.0^1.5 = 27 years."
+    }
+  ]
+}
