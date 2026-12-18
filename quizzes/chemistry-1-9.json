@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-1-9",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Boiling Point Elevation and Freezing Point Depression",
+  "lang": "en",
+  "unitBook": "Lesson 1-9 — Boiling Point Elevation and Freezing Point Depression",
+  "title": "اختبر نفسك — Boiling Point Elevation and Freezing Point Depression",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 43–48",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A solution is cooled below its freezing point and no crystals form yet. What is this state called?",
+      "options": [
+        "Supercooling",
+        "Superheating",
+        "Saturation",
+        "Sublimation"
+      ],
+      "answer": 0,
+      "explain": "Cooling a liquid below its freezing point without crystals forming is supercooling; crystallisation starts when a nucleus forms.",
+      "ar": "تبريد السائل تحت نقطة التجمد من غير بلورات = تبريد فائق.",
+      "src": "Warm Up (a)(i) (p. 46)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "On the cooling curve of a solution, at which point do crystals begin to form?",
+      "options": [
+        "Point b, the lowest temperature reached",
+        "Point a, where cooling starts",
+        "Point d, the end of the experiment",
+        "Crystals form only after the curve is flat"
+      ],
+      "answer": 0,
+      "explain": "When freezing begins in a supercooled liquid the temperature rises to the freezing point, so the lowest point (b) is where crystals first form.",
+      "ar": "أقل نقطة في المنحنى (b) هي اللي بتبدأ عندها البلورات.",
+      "src": "Warm Up (a)(ii) (p. 46)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "11.7 g of NaCl (formula mass 58.5) is dissolved in 500 g of water. What is the freezing point of the solution? (Kf = 1.85 K·kg/mol, NaCl completely ionised)",
+      "options": [
+        "−1.48 °C",
+        "−0.74 °C",
+        "−2.96 °C",
+        "−0.37 °C"
+      ],
+      "answer": 0,
+      "explain": "0.2 mol NaCl in 0.5 kg water gives molality 0.4 mol/kg; with two ions per formula unit the effective molality is 0.8, so ΔTf = 1.85 × 0.8 = 1.48 K and the freezing point is −1.48 °C.",
+      "ar": "٠.٢ مول في ٠.٥ كجم = ٠.٤ مولال، × ٢ أيون = ٠.٨، وΔT = ١.٨٥ × ٠.٨ = ١.٤٨، فالتجمد −١.٤٨ °م.",
+      "src": "Warm Up (b)(i) (p. 46)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "7.5 g of a non-volatile non-electrolyte in 250 g of water lowers the freezing point by 0.30 °C. What is its relative molecular mass? (Kf = 1.85 K·kg/mol)",
+      "options": [
+        "185",
+        "37",
+        "92",
+        "250"
+      ],
+      "answer": 0,
+      "explain": "m = ΔTf / Kf = 0.30 / 1.85 ≈ 0.162 mol/kg, so the moles in 0.25 kg are about 0.0405, and M = 7.5 / 0.0405 ≈ 185 g/mol.",
+      "ar": "مولالية = ٠.٣٠ ÷ ١.٨٥ ≈ ٠.١٦٢، والمولات ٠.٠٤٠٥، فـ M ≈ ١٨٥.",
+      "src": "Warm Up (b)(ii) (p. 46)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Adding a non-volatile solute raises the boiling point of a liquid and lowers its freezing point.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The solute lowers the vapour pressure, so a higher temperature is needed to boil and a lower temperature to freeze.",
+      "ar": "صح — المذاب بيقلل ضغط البخار، فدرجة الغليان تزيد والتجمد يقل.",
+      "src": "Lesson text (pp. 43–45)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why salt water freezes at a lower temperature than pure water, and why a solution's cooling curve shows a rise in temperature when freezing starts.",
+      "a": "The dissolved salt particles occupy part of the surface and lower the vapour pressure of the water, so the liquid has to be cooled further before its vapour pressure equals that of ice — the freezing point drops, and the drop grows with the number of dissolved particles. When the solution has been supercooled, freezing releases the latent heat of fusion, which warms the mixture back up to the true freezing point; that is why the cooling curve rises and then stays flat while the ice forms and the solution becomes more concentrated."
+    }
+  ]
+}
