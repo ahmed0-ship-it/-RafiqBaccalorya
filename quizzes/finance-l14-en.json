@@ -1,0 +1,96 @@
+{
+  "id": "finance-l14-en",
+  "subject": "finance",
+  "unit": "14",
+  "lesson": "نماذج العمل وهياكل الإيراد",
+  "lang": "en",
+  "unitBook": "Lesson 14 — Business Models and Revenue Structures",
+  "title": "اختبر نفسك — Business Models and Revenue Structures",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 44–46",
+  "exercises": "End-of-lesson questions — p. 46",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A company spent 1,500 EGP to acquire 50 new customers. Its Customer Acquisition Cost (CAC) is:",
+      "options": [
+        "30 EGP",
+        "50 EGP",
+        "75 EGP",
+        "300 EGP"
+      ],
+      "answer": 0,
+      "explain": "CAC = total acquisition spending ÷ number of new customers = 1,500 ÷ 50 = 30 EGP per customer.",
+      "ar": "تكلفة اكتساب العميل = ١٥٠٠ ÷ ٥٠ = ٣٠ جنيه للعميل.",
+      "src": "End-of-lesson questions — Q3(f), p. 46"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A business has an average profit of 60 EGP per purchase and expects each customer to make five purchases. The estimated customer value is:",
+      "options": [
+        "300 EGP",
+        "60 EGP",
+        "12 EGP",
+        "65 EGP"
+      ],
+      "answer": 0,
+      "explain": "60 × 5 = 300 EGP. The lesson then asks to compare it with the CAC, and notes that this comparison alone cannot guarantee the actual profit or the sustainability of the business.",
+      "ar": "٦٠ × ٥ = ٣٠٠ جنيه قيمة العميل التقديرية.",
+      "src": "End-of-lesson questions — Q3(g), p. 46"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A marketplace that connects local producers with buyers is best matched with which revenue model?",
+      "options": [
+        "The commission model",
+        "The one-time purchase model",
+        "The subscription model",
+        "The usage-based pricing model"
+      ],
+      "answer": 0,
+      "explain": "A marketplace earns from the transactions it enables between producers and buyers, which fits the commission model best.",
+      "ar": "سوق إلكترونية بتوصل المنتج بالمشتري = نموذج العمولة أنسب حاجة.",
+      "src": "End-of-lesson questions — Q2(e)(iii), p. 46"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Scalability means the ability to serve more customers with relatively small increases in additional cost and effort.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson explains that apps and digital content may serve more customers with relatively small increases in cost and effort, and adds that scalability alone does not decide whether a business is valuable or sustainable.",
+      "ar": "صح — قابلية التوسع: تخدم عملاء أكتر بزيادة صغيرة في التكلفة والمجهود.",
+      "src": "Lesson text — p. 46"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "High scalability alone guarantees that a business is profitable and sustainable.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson states that scalability does not determine whether a business is socially valuable or financially sustainable.",
+      "ar": "غلط — قابلية التوسع لوحدها مش دليل إن المشروع مربح أو مستدام.",
+      "src": "Lesson text — p. 46"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain the subscription model and the freemium model.",
+      "a": "In the subscription model the customer pays a recurring amount for continued access to a product or service. In the freemium model a basic version is offered free and the business earns from customers who pay for additional features or a higher tier."
+    }
+  ]
+}

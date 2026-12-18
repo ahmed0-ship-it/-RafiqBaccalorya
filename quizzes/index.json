@@ -232,5 +232,117 @@
     "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
     "file": "quizzes/finance-l9-ar.json",
     "count": 5
+  },
+  {
+    "id": "finance-l10-en",
+    "subject": "finance",
+    "unit": "10",
+    "lesson": "الادخار والاستقرار والتخطيط للمستقبل",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 10 — Saving, Stability, and Future Planning",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l10-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l10-ar",
+    "subject": "finance",
+    "unit": "10",
+    "lesson": "الادخار والاستقرار والتخطيط للمستقبل",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس العاشر — الادخار والاستقرار والتخطيط للمستقبل",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l10-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l11-en",
+    "subject": "finance",
+    "unit": "11",
+    "lesson": "العقود والشروط والمسؤولية المالية",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 11 — Contracts, Terms, and Financial Responsibility",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l11-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l11-ar",
+    "subject": "finance",
+    "unit": "11",
+    "lesson": "العقود والشروط والمسؤولية المالية",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الحادي عشر — العقود والشروط والمسؤولية المالية",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l11-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l13-en",
+    "subject": "finance",
+    "unit": "13",
+    "lesson": "ما ريادة الأعمال؟",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 13 — What Is Entrepreneurship?",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l13-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l13-ar",
+    "subject": "finance",
+    "unit": "13",
+    "lesson": "ما ريادة الأعمال؟",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثالث عشر — ما ريادة الأعمال؟",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l13-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l14-en",
+    "subject": "finance",
+    "unit": "14",
+    "lesson": "نماذج العمل وهياكل الإيراد",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 14 — Business Models and Revenue Structures",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l14-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l14-ar",
+    "subject": "finance",
+    "unit": "14",
+    "lesson": "نماذج العمل وهياكل الإيراد",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الرابع عشر — نماذج العمل وهياكل الإيراد",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l14-ar.json",
+    "count": 5
   }
 ]

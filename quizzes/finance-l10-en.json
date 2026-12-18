@@ -1,0 +1,96 @@
+{
+  "id": "finance-l10-en",
+  "subject": "finance",
+  "unit": "10",
+  "lesson": "الادخار والاستقرار والتخطيط للمستقبل",
+  "lang": "en",
+  "unitBook": "Lesson 10 — Saving, Stability, and Future Planning",
+  "title": "اختبر نفسك — Saving, Stability, and Future Planning",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 31–33",
+  "exercises": "End-of-lesson questions — p. 33",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Money set aside for a specific goal is called:",
+      "options": [
+        "Goal funds",
+        "Emergency funds",
+        "Compound interest",
+        "Takaful"
+      ],
+      "answer": 0,
+      "explain": "Goal funds are saved for a specific goal, while emergency funds are kept for unexpected needs.",
+      "ar": "فلوس محجوزة لهدف معيّن = ادخار الأهداف. فلوس للطوارئ = أموال الطوارئ.",
+      "src": "End-of-lesson questions — Q1(a)–(b), p. 33"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "With a constant annual interest rate of 3%, the Rule of 72 estimates that an amount of money doubles in about:",
+      "options": [
+        "24 years",
+        "3 years",
+        "72 years",
+        "12 years"
+      ],
+      "answer": 0,
+      "explain": "The Rule of 72 divides 72 by the annual interest rate: 72 ÷ 3 = 24 years.",
+      "ar": "قاعدة ٧٢: ٧٢ ÷ ٣ = ٢٤ سنة للضعف.",
+      "src": "End-of-lesson questions — Q2(g), p. 33"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which financial method is mainly intended to provide protection against the financial impact of a specific risk?",
+      "options": [
+        "Insurance",
+        "Saving in a bank account",
+        "Investing in stocks",
+        "Making a budget"
+      ],
+      "answer": 0,
+      "explain": "Insurance (and takaful as an Islamic form of it) is the method intended mainly to protect against the financial impact of a specific risk.",
+      "ar": "التأمين (والتكافل كصيغة إسلامية) هو السبيل المخصص للحماية من أثر خطر معيّن.",
+      "src": "End-of-lesson questions — Q3(h)–(j), p. 33"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Compound interest is calculated on the principal only, while simple interest is calculated on the principal plus the accumulated interest.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False, it is the other way round: simple interest is calculated on the principal, while compound interest is calculated on the principal plus the interest accumulated before it.",
+      "ar": "غلط — العكس: البسيطة على أصل المبلغ، والمركّبة على الأصل + الفوائد المتراكمة.",
+      "src": "End-of-lesson questions — Q2(f), p. 33"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A single financial method cannot meet every financial goal.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson explains why one method cannot cover every goal: each method has its own purpose, safety and return, so methods are combined.",
+      "ar": "صح — كل سبيل مالي له غرضه وأمانه وعائده، عشان كده بنجمّع أكتر من سبيل.",
+      "src": "End-of-lesson questions — Q1(e), p. 33"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how saving money in a bank and investing in stocks differ in terms of safety and profitability.",
+      "a": "Bank saving is generally safer and more predictable but gives a lower return, while investing in stocks can give a higher return with a real risk of loss because prices move with the market. The choice depends on the goal, the time available and how much risk the person can bear."
+    }
+  ]
+}
