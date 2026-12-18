@@ -1823,5 +1823,71 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-review-b.json",
     "count": 45
+  },
+  {
+    "id": "german-1",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Sechs Freunde",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-1.json",
+    "count": 14
+  },
+  {
+    "id": "german-2",
+    "subject": "german",
+    "unit": "",
+    "lesson": "So sind wir",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-2.json",
+    "count": 14
+  },
+  {
+    "id": "german-3",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Was machen wir heute?",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-3.json",
+    "count": 17
+  },
+  {
+    "id": "german-4",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Ein Geburtstagsgeschenk",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-4.json",
+    "count": 14
+  },
+  {
+    "id": "german-5",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Jakob und Julia",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-5.json",
+    "count": 14
+  },
+  {
+    "id": "german-6",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Jonas",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-6.json",
+    "count": 12
   }
 ]
