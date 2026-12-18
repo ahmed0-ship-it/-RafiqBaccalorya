@@ -1295,5 +1295,49 @@
     "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/math-3-2.json",
     "count": 7
+  },
+  {
+    "id": "math-3-3",
+    "subject": "math",
+    "unit": "3",
+    "lesson": "المعادلات ذات الدرجة العليا",
+    "lang": "en",
+    "unitBook": "Lesson 3-3 — المعادلات ذات الدرجة العليا",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-3-3.json",
+    "count": 6
+  },
+  {
+    "id": "math-4-1",
+    "subject": "math",
+    "unit": "4",
+    "lesson": "أسسيات الهندسة الإحدادية",
+    "lang": "en",
+    "unitBook": "Lesson 4-1 — أسسيات الهندسة الإحدادية",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-4-1.json",
+    "count": 6
+  },
+  {
+    "id": "math-4-2",
+    "subject": "math",
+    "unit": "4",
+    "lesson": "المثلثات والمستقيمات",
+    "lang": "en",
+    "unitBook": "Lesson 4-2 — المثلثات والمستقيمات",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-4-2.json",
+    "count": 6
+  },
+  {
+    "id": "math-4-3",
+    "subject": "math",
+    "unit": "4",
+    "lesson": "الدوائر",
+    "lang": "en",
+    "unitBook": "Lesson 4-3 — الدوائر",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-4-3.json",
+    "count": 6
   }
 ]
