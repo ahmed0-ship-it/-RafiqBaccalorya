@@ -799,6 +799,14 @@ button.tch-badge{cursor:pointer}
 .tch-times input{height:40px;border-radius:10px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;padding:0 10px}
 .tch-times .btn{padding:7px 12px;font-size:12.5px}
 .tch-times .small{font-size:12px;color:var(--muted)}
+.plan-tch{border:1px solid var(--line-soft);border-radius:14px;padding:10px 12px;margin-top:10px;background:var(--surface)}
+.pt-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.pt-head b{font-size:14.5px}
+.pt-head .small{font-size:11.5px;color:var(--muted)}
+.pt-nums{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pt-n{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
+.pt-n input{width:70px;height:38px;border-radius:10px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;text-align:center;padding:0 6px}
+.pt-n input:focus{outline:0;border-color:var(--line);box-shadow:0 0 0 3px rgba(201,162,39,.1)}
 .day-cell{display:flex;flex-direction:column;gap:4px}
 .day-type{font-size:10.5px;padding:3px 6px;border-radius:8px;border:1px solid var(--line-soft);background:var(--surface-2);color:var(--muted);font-family:inherit;cursor:pointer;transition:.15s}
 .day-type:hover{border-color:var(--line);color:var(--text)}
@@ -1230,7 +1238,7 @@ button.tch-badge{cursor:pointer}
   <section class="view" id="view-plan" data-view="plan" hidden>
     <div class="page-head">
       <h1>خطة المتراكم</h1>
-      <p>اكتب اللي عليك من دروس ومحاضرات، اختار الأيام اللي فاضي فيها، والمنصة توزّعهم يوم بيوم حوالين مواعيدك الثابتة.</p>
+      <p>قول لأستاذك نازل كام محاضرة وانت في الكام، اختار الأيام اللي فاضي فيها، والمنصة توزّع المتراكم والجديد يوم بيوم حوالين مواعيدك الثابتة.</p>
     </div>
     <div id="plan-root"></div>
   </section>
@@ -2492,6 +2500,24 @@ window.__CONTENT__ = {
     onTeachersChange: null,
     /* أساتذة الطالب نفسه */
     getMyTeachers: function () { return MT.list || []; },
+    setMyTeacherNums: function (id, total, at) {
+      var t = null;
+      for (var i = 0; i < MT.list.length; i++) if (MT.list[i].id === id) t = MT.list[i];
+      if (!t) return false;
+      var tt = mtNum(total, t.total);
+      if (tt < 0) tt = 0;
+      if (tt > 999) tt = 999;
+      var aa = mtNum(at, t.at);
+      if (aa < 0) aa = 0;
+      if (aa > tt) aa = tt;
+      if (tt === t.total && aa === t.at) return true;
+      t.total = tt; t.at = aa; t.updatedAt = Date.now();
+      mtSave();
+      renderTeachers();
+      renderPlan();
+      renderTodayPlan();
+      return true;
+    },
     mergeMyTeachers: function (list, stamp) {
       if (!(list instanceof Array)) return;
       var remote = mtClean(list), rs = mtNum(stamp, 0);
@@ -3302,7 +3328,7 @@ window.__CONTENT__ = {
 
     h += '<div class="list" style="margin-top:10px"><a class="row" href="#plan">' +
       '<span class="row-ico">' + svg("exam") + "</span>" +
-      '<span class="row-main"><b>خطة المتراكم</b><span>علّم اللي عليك واختار أيامك، والمنصة توزّعهم</span></span>' +
+      '<span class="row-main"><b>خطة المتراكم</b><span>قول أستاذك نازل كام واختار أيامك، والمنصة توزّع الباقي</span></span>' +
       '<span class="row-end">افتح</span></a></div>';
 
     box.innerHTML = h;
@@ -3514,6 +3540,7 @@ window.__CONTENT__ = {
     } catch (e) { PLAN.data = null; }
     if (PLAN.data && !(PLAN.data.days instanceof Array)) PLAN.data = null;
     if (PLAN.data) PLAN.data.fixed = PLAN.data.fixed instanceof Array ? PLAN.data.fixed : [];
+    PLAN.open = (PLAN.data && PLAN.data.open === "order") ? "order" : "open";
     PLAN.hydrated = false;
   }
   function planHydrate() {
@@ -3524,6 +3551,7 @@ window.__CONTENT__ = {
     PLAN.minutes = parseInt(p.minutes, 10) || 90;
     PLAN.schoolMin = parseInt(p.schoolMin, 10) || 45;
     PLAN.horizon = parseInt(p.horizon, 10) || 14;
+    PLAN.open = p.open === "order" ? "order" : "open";
     PLAN.school = {};
     (p.school || []).forEach(function (d) { PLAN.school[d] = true; });
     PLAN.dayType = {};
@@ -3572,11 +3600,112 @@ window.__CONTENT__ = {
     toast("اتمسح الموعد");
   }
 
+  /* ---------- أستاذك: المتراكم = النازل ناقص اللي إنت فيه ---------- */
+  function planTeachers() {
+    return (window.RAFIQ && window.RAFIQ.getMyTeachers) ? (window.RAFIQ.getMyTeachers() || []) : [];
+  }
+  function teacherRate(t) {
+    var n = 0;
+    fixedList().forEach(function (x) {
+      if ((x.kind || "lecture") === "lecture" && x.subject && x.subject === t.subject) n++;
+    });
+    return n || 1;
+  }
+  function planOpen() { return PLAN.open === "order" ? "order" : "open"; }
+  function teacherSeq(t) {
+    var out = [], total = parseInt(t.total, 10) || 0, at = parseInt(t.at, 10) || 0;
+    var weeks = Math.max(1, Math.ceil(planHorizon() / 7)), rate = teacherRate(t);
+    for (var n = at + 1; n <= total; n++) {
+      out.push({
+        k: "mt:" + t.id + ":" + n, kind: "tlec", tid: t.id, no: n,
+        subject: t.subject || "", unit: "", teacher: t.name,
+        title: "محاضرة " + n, minutes: MIN_LECTURE
+      });
+    }
+    for (var j = 0; j < weeks * rate; j++) {
+      var nn = total + 1 + j;
+      out.push({
+        k: "mt:" + t.id + ":" + nn, kind: "tlec", tid: t.id, no: nn,
+        subject: t.subject || "", unit: "", teacher: t.name, fresh: true,
+        title: "محاضرة " + nn, minutes: MIN_LECTURE
+      });
+    }
+    return out;
+  }
+  function teacherPlanItems() {
+    if (planOpen() === "order") {
+      var seqs = planTeachers().map(teacherSeq).filter(function (q) { return q.length; });
+      var mixed = [], gi = 0, more = true;
+      while (more) {
+        more = false;
+        for (var q = 0; q < seqs.length; q++) {
+          if (seqs[q][gi]) { mixed.push(seqs[q][gi]); more = true; }
+        }
+        gi++;
+      }
+      return mixed;
+    }
+    var out = [], weeks = Math.max(1, Math.ceil(planHorizon() / 7));
+    planTeachers().forEach(function (t) {
+      var total = parseInt(t.total, 10) || 0, at = parseInt(t.at, 10) || 0;
+      var left = Math.max(0, total - at);
+      if (!total && !left) return;
+      var rate = teacherRate(t);
+      var perWeek = left ? Math.ceil(left / weeks) : 0;
+      var nextBack = at + 1, nextNew = total + 1;
+      for (var w = 0; w < weeks; w++) {
+        for (var i = 0; i < perWeek && nextBack <= total; i++) {
+          out.push({
+            k: "mt:" + t.id + ":" + nextBack, kind: "tlec", tid: t.id, no: nextBack,
+            subject: t.subject || "", unit: "", teacher: t.name,
+            title: "محاضرة " + nextBack, minutes: MIN_LECTURE
+          });
+          nextBack++;
+        }
+        for (var j = 0; j < rate; j++) {
+          out.push({
+            k: "mt:" + t.id + ":" + nextNew, kind: "tlec", tid: t.id, no: nextNew,
+            subject: t.subject || "", unit: "", teacher: t.name, fresh: true,
+            title: "محاضرة " + nextNew, minutes: MIN_LECTURE
+          });
+          nextNew++;
+        }
+      }
+    });
+    return out;
+  }
+  function planTeacherHTML() {
+    var list = planTeachers();
+    var h = '<p class="plan-hint">اختار أستاذك، وقول نازل كام محاضرة وانت في الكام — الباقي هو المتراكم.</p>';
+    if (!list.length) {
+      return h + '<div class="plan-empty">لسه مفيش أساتذة عندك. ضيف أستاذك من <a class="block-link" href="#teachers">أساتذتي</a> الأول.</div>';
+    }
+    h += list.map(function (t) {
+      var total = parseInt(t.total, 10) || 0, at = parseInt(t.at, 10) || 0;
+      var left = Math.max(0, total - at);
+      return '<div class="plan-tch">' +
+        '<div class="pt-head"><b dir="auto">' + esc(t.name) + '</b>' +
+          '<span class="small">' + esc(subjectName(t.subject)) + " · " + esc(mtModeLabel(t.mode)) + "</span></div>" +
+        '<div class="pt-nums">' +
+          '<label class="pt-n">نازل <input type="number" min="0" max="999" inputmode="numeric" data-mt-total="' + esc(t.id) + '" value="' + total + '"></label>' +
+          '<label class="pt-n">إنت في <input type="number" min="0" max="' + total + '" inputmode="numeric" data-mt-at="' + esc(t.id) + '" value="' + at + '"></label>' +
+          '<span class="tag' + (left ? "" : " soft") + '">' + (left ? "عليك " + left + " محاضرة" : "متظبط ✓") + "</span>" +
+        "</div></div>";
+    }).join("");
+    var items = teacherPlanItems();
+    var weeks = Math.max(1, Math.ceil(planHorizon() / 7));
+    var back = 0;
+    list.forEach(function (t) { back += Math.max(0, (parseInt(t.total, 10) || 0) - (parseInt(t.at, 10) || 0)); });
+    h += '<p class="plan-hint" style="margin:12px 0 0">المتراكم <b class="gold">' + back + "</b> محاضرة + الجديد اللي هينزل في " + weeks +
+      " أسبوع = <b class='gold'>" + items.length + "</b> محاضرة في الخطة · تقدير " + minText(items.length * MIN_LECTURE) + "</p>";
+    return h;
+  }
+
   /* ---------- التوزيع ---------- */
   function planGenerate() {
-    var items = catalog().filter(function (it) { return PLAN.pick[it.k]; });
+    var items = teacherPlanItems();
     var days = planDays().filter(function (d) { return PLAN.days[d]; });
-    if (!items.length) { toast("اختار عنصر واحد على الأقل"); return; }
+    if (!items.length) { toast("مفيش محاضرات تتوزع — ظبط عدد المحاضرات عند أستاذك"); return; }
     if (!days.length) { toast("اختار يوم واحد على الأقل"); return; }
     var cap = Math.max(30, parseInt(PLAN.minutes, 10) || 90);
     var capSchool = Math.max(15, parseInt(PLAN.schoolMin, 10) || 45);
@@ -3597,7 +3726,7 @@ window.__CONTENT__ = {
       i++;
     }
 
-    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }));
+    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), planOpen() === "order" ? 1 : 0);
     var buckets = out.days, left = out.leftover;
 
     PLAN.data = {
@@ -3607,6 +3736,7 @@ window.__CONTENT__ = {
       minutes: cap,
       schoolMin: capSchool,
       horizon: planHorizon(),
+      open: planOpen(),
       school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
       dayType: PLAN.dayType || {},
       fixed: fixedList().slice(),
@@ -3691,66 +3821,6 @@ window.__CONTENT__ = {
     return '<button type="button" class="' + cls + '" data-plan-go="' + esc(it.subject || "") + '">الدرس</button>';
   }
 
-  function planPickRow(it) {
-    var on = !!PLAN.pick[it.k];
-    var meta = (it.kind === "lecture" ? "محاضرة" : (it.kind === "tlec" ? "محاضرة " + (it.teacher || "") : "درس")) +
-      " · تقدير " + minText(it.minutes);
-    if (planDone(it.k)) meta += " · خلصته قبل كده";
-    if (it.locked) {
-      return '<div class="pick-row locked"><span class="pick-cb">•</span>' +
-        '<span class="pick-main"><b dir="auto">' + esc(it.title) + '</b><span>' + esc(meta) + " · مقفولة من أستاذك</span></span>" +
-        '<span class="pick-min">مقفولة</span></div>';
-    }
-    return '<button type="button" class="pick-row' + (on ? " on" : "") + '" data-pick="' + esc(it.k) + '" aria-pressed="' + (on ? "true" : "false") + '">' +
-      '<span class="pick-cb">' + (on ? "✓" : "") + "</span>" +
-      '<span class="pick-main"><b dir="auto">' + esc(it.title) + "</b><span>" + esc(meta) + "</span></span>" +
-      '<span class="pick-min">' + minText(it.minutes) + "</span></button>";
-  }
-
-  function planPickHTML() {
-    var all = catalog();
-    if (!all.length) return '<div class="plan-empty">لسه مفيش دروس أو محاضرات على المنصة — أول ما تنزل هتظهر هنا.</div>';
-    var subs = [], seen = {};
-    all.forEach(function (it) {
-      if (seen[it.subject]) return;
-      seen[it.subject] = 1;
-      subs.push(it.subject);
-    });
-    var show = PLAN.subj === "all" ? subs : [PLAN.subj];
-    var h = "";
-    show.forEach(function (sid) {
-      var list = all.filter(function (it) { return it.subject === sid; });
-      if (!list.length) return;
-      var nSel = list.filter(function (it) { return PLAN.pick[it.k]; }).length;
-      h += '<div class="pick-sub"><span>' + esc(subjectName(sid)) +
-        ' <span class="small">' + nSel + "/" + list.length + "</span></span>" +
-        '<button type="button" class="btn btn-ghost pick-all" data-pick-all="' + esc(sid) + '">' +
-        (nSel === list.length ? "شيل الكل" : "علّم الكل") + "</button></div>";
-      var unit = "";
-      list.forEach(function (it) {
-        var u = it.kind === "tlec" ? "محاضرات أستاذك" : (it.kind === "lecture" ? "المحاضرات" : "وحدة " + (it.unit || "—"));
-        if (u !== unit) { unit = u; h += '<div class="pick-unit">' + esc(u) + "</div>"; }
-        h += planPickRow(it);
-      });
-    });
-    return h || '<div class="plan-empty">مفيش دروس في المادة دي.</div>';
-  }
-
-  function planSubjChips() {
-    var all = catalog(), subs = [], seen = {};
-    all.forEach(function (it) {
-      if (seen[it.subject]) return;
-      seen[it.subject] = 1;
-      subs.push(it.subject);
-    });
-    var h = '<button type="button" class="chip' + (PLAN.subj === "all" ? " active" : "") + '" data-plan-subj="all">كل المواد</button>';
-    subs.forEach(function (sid) {
-      h += '<button type="button" class="chip' + (PLAN.subj === sid ? " active" : "") + '" data-plan-subj="' + esc(sid) + '">' +
-        esc(subjectName(sid)) + "</button>";
-    });
-    return h;
-  }
-
   function planDayHTML() {
     var days = planDays(), nSel = 0, hz = planHorizon();
     var h = '<p class="plan-hint" style="margin:0 0 8px">عايز تخلص المتراكم في قد إيه؟</p>';
@@ -3758,6 +3828,13 @@ window.__CONTENT__ = {
       return '<button type="button" class="chip' + (hz === o[0] ? " active" : "") + '" data-horizon="' + o[0] + '">' + o[1] + "</button>";
     }).join("") +
       '<label class="horizon-custom">أو <input type="number" id="plan-horizon" min="3" max="60" value="' + hz + '"> يوم</label></div>';
+    h += '<p class="plan-hint" style="margin:16px 0 8px">المحاضرات بتتفتح إزاي؟</p>';
+    h += '<div class="chips">' + [["open", "مفتوحة"], ["order", "بالترتيب"]].map(function (o) {
+      return '<button type="button" class="chip' + (planOpen() === o[0] ? " active" : "") + '" data-open="' + o[0] + '">' + o[1] + "</button>";
+    }).join("") + "</div>";
+    h += '<p class="plan-hint" style="margin:8px 0 0">' + (planOpen() === "order"
+      ? "محاضرة واحدة في اليوم، ورا بعض بالترتيب — والجديد بعد ما تخلص المتراكم."
+      : "الجديد بينزل مع المتراكم في نفس الأسبوع، فتفضل ماشي مع أستاذك.") + "</p>";
     h += '<p class="plan-hint" style="margin:14px 0 8px">أيام المدرسة في الأسبوع (الباقي بيت) — وتقدر تغيّر أي يوم لوحده من تحت.</p>';
     h += '<div class="chips">' + WD.map(function (w, i) {
       var on = !!PLAN.school[i];
@@ -3824,8 +3901,8 @@ window.__CONTENT__ = {
     return '<div class="plan-item' + (done ? " done" : "") + '">' +
       '<button type="button" class="pick-cb" data-plan-done="' + esc(it.k) + '" aria-label="خلصت">' + (done ? "✓" : "") + "</button>" +
       '<span class="pi-main"><b dir="auto">' + esc(it.title) + "</b><span>" + esc(subjectName(it.subject)) +
-        (it.unit ? " · وحدة " + esc(it.unit) : "") + (it.kind === "tlec" ? " · محاضرة " + it.no : "") +
-        " · " + minText(it.minutes) + "</span></span>" +
+        (it.unit ? " · وحدة " + esc(it.unit) : "") + (it.kind === "tlec" && it.teacher ? " · " + esc(it.teacher) : "") +
+        (it.fresh ? " · جديدة" : "") + " · " + minText(it.minutes) + "</span></span>" +
       '<span class="pi-actions">' +
         '<button type="button" class="btn btn-ghost pi-btn" data-plan-study="' + esc(it.k) + '" data-plan-title="' + esc(it.title) + '">ذاكر</button>' +
         planOpenBtn(it, true) +
@@ -3900,21 +3977,12 @@ window.__CONTENT__ = {
     var root = document.getElementById("plan-root");
     if (!root) return;
     planHydrate();
-    var all = catalog(), nSel = 0, minSel = 0;
-    all.forEach(function (it) {
-      if (PLAN.pick[it.k]) { nSel++; minSel += it.minutes; }
-    });
+    var nItems = teacherPlanItems().length;
     var nDays = planDays().filter(function (d) { return PLAN.days[d]; }).length;
-    var wrap = root.querySelector(".pick-wrap");
-    var top = wrap ? wrap.scrollTop : 0;
 
     var h = '<div class="plan-step">' +
-      '<div class="plan-step-head"><span class="plan-num">١</span><h2>اللي عليك (المتراكم)</h2></div>' +
-      '<p class="plan-hint">علّم الدروس والمحاضرات اللي لسه مخلّصهاش. اللي علّمت عليه «خلصت» قبل كده بيظهر معاهم.</p>' +
-      '<div class="chips">' + planSubjChips() + "</div>" +
-      '<div class="pick-wrap">' + planPickHTML() + "</div>" +
-      '<p class="plan-hint" style="margin:10px 0 0">مختار <b class="gold">' + nSel + "</b> عنصر · تقدير " + minText(minSel) +
-      ' · <a class="block-link" href="#teachers">اختار أستاذك</a></p></div>';
+      '<div class="plan-step-head"><span class="plan-num">١</span><h2>أستاذك</h2></div>' +
+      planTeacherHTML() + "</div>";
 
     h += '<div class="plan-step">' +
       '<div class="plan-step-head"><span class="plan-num">٢</span><h2>الأيام اللي فاضي فيها</h2></div>' +
@@ -3927,7 +3995,7 @@ window.__CONTENT__ = {
       planFixedHTML() + "</div>";
 
     h += '<div class="form-actions" style="margin:16px 0">' +
-      '<button type="button" class="btn btn-gold" id="plan-gen"' + (nSel && nDays ? "" : " disabled") + ">" +
+      '<button type="button" class="btn btn-gold" id="plan-gen"' + (nItems && nDays ? "" : " disabled") + ">" +
       svg("check") + " " + (PLAN.data && (PLAN.data.days || []).length ? "أعد التوزيع" : "اعمل الخطة") + "</button>" +
       (PLAN.data && (PLAN.data.days || []).length ? '<button type="button" class="btn btn-ghost" id="plan-late">أنا متأخر — وزّع اللي فات</button>' : "") +
       (PLAN.data ? '<button type="button" class="btn btn-ghost" id="plan-clear">امسح الخطة</button>' : "") +
@@ -3937,8 +4005,6 @@ window.__CONTENT__ = {
       '<a class="block-link" href="#home">خطة النهاردة</a></div>' + planOutHTML() + "</div>";
 
     root.innerHTML = h;
-    var wrap2 = root.querySelector(".pick-wrap");
-    if (wrap2) wrap2.scrollTop = top;
   }
 
   /* ---------- صفوف خطة النهاردة ---------- */
@@ -3947,7 +4013,8 @@ window.__CONTENT__ = {
     return '<div class="row">' +
       '<span class="row-ico">' + svg(it.kind === "lecture" ? "play" : "files") + "</span>" +
       '<span class="row-main"><b dir="auto">' + esc(it.title) + "</b><span>" + esc(subjectName(it.subject)) +
-        (it.unit ? " · وحدة " + esc(it.unit) : "") + (it.kind === "tlec" ? " · محاضرة " + it.no : "") + "</span></span>" +
+        (it.unit ? " · وحدة " + esc(it.unit) : "") + (it.kind === "tlec" && it.teacher ? " · " + esc(it.teacher) : "") +
+        (it.fresh ? " · جديدة" : "") + "</span></span>" +
       '<span class="row-end" style="display:flex;gap:6px;align-items:center">' +
         planOpenBtn(it, true) +
         '<button type="button" class="btn btn-ghost pi-btn" data-plan-done="' + esc(it.k) + '">' + (done ? "✓ خلصت" : "خلصت") + "</button>" +
@@ -3957,29 +4024,9 @@ window.__CONTENT__ = {
   /* ---------- أحداث ---------- */
   document.addEventListener("click", function (e) {
     var t = e.target && e.target.closest
-      ? e.target.closest("[data-plan-subj],[data-pick],[data-pick-all],[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],[data-daytype],[data-horizon],[data-fx-day],[data-fx-subject],[data-fx-kind],#plan-gen,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
+      ? e.target.closest("[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],[data-daytype],[data-horizon],[data-open],[data-fx-day],[data-fx-subject],[data-fx-kind],#plan-gen,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
       : null;
     if (!t) return;
-
-    if (t.hasAttribute("data-plan-subj")) { PLAN.subj = t.getAttribute("data-plan-subj"); renderPlan(); return; }
-
-    if (t.hasAttribute("data-pick")) {
-      var k = t.getAttribute("data-pick");
-      if (PLAN.pick[k]) delete PLAN.pick[k]; else PLAN.pick[k] = true;
-      renderPlan();
-      return;
-    }
-
-    if (t.hasAttribute("data-pick-all")) {
-      var sid = t.getAttribute("data-pick-all");
-      var list = catalog().filter(function (it) { return it.subject === sid && !it.locked; });
-      var every = list.length && list.every(function (it) { return PLAN.pick[it.k]; });
-      list.forEach(function (it) {
-        if (every) delete PLAN.pick[it.k]; else PLAN.pick[it.k] = true;
-      });
-      renderPlan();
-      return;
-    }
 
     if (t.hasAttribute("data-day")) {
       var d = t.getAttribute("data-day");
@@ -4008,6 +4055,11 @@ window.__CONTENT__ = {
       return;
     }
     if (t.hasAttribute("data-horizon")) { PLAN.horizon = parseInt(t.getAttribute("data-horizon"), 10) || 14; renderPlan(); return; }
+    if (t.hasAttribute("data-open")) {
+      PLAN.open = t.getAttribute("data-open") === "order" ? "order" : "open";
+      if (PLAN.data) { PLAN.data.open = PLAN.open; PLAN.data.updated = Date.now(); planSave(); }
+      renderPlan(); renderTodayPlan(); return;
+    }
     if (t.hasAttribute("data-fx-day")) { PLAN.fixed.day = parseInt(t.getAttribute("data-fx-day"), 10) || 0; renderPlan(); return; }
     if (t.hasAttribute("data-fx-subject")) { PLAN.fixed.subject = t.getAttribute("data-fx-subject"); renderPlan(); return; }
     if (t.hasAttribute("data-fx-kind")) { PLAN.fixed.kind = t.getAttribute("data-fx-kind"); renderPlan(); return; }
@@ -4062,6 +4114,16 @@ window.__CONTENT__ = {
   });
 
   document.addEventListener("change", function (e) {
+    var el = e.target;
+    if (el && el.getAttribute && (el.hasAttribute("data-mt-total") || el.hasAttribute("data-mt-at"))) {
+      var id0 = el.getAttribute("data-mt-total") || el.getAttribute("data-mt-at");
+      var box = el.parentNode.parentNode;
+      var ti = box.querySelector("[data-mt-total]"), ai = box.querySelector("[data-mt-at]");
+      if (window.RAFIQ && window.RAFIQ.setMyTeacherNums) {
+        window.RAFIQ.setMyTeacherNums(id0, ti ? ti.value : 0, ai ? ai.value : 0);
+      }
+      return;
+    }
     var id = e.target && e.target.id;
     if (id === "plan-horizon") {
       PLAN.horizon = Math.max(3, Math.min(60, parseInt(e.target.value, 10) || 14));
@@ -4490,7 +4552,7 @@ window.__CONTENT__ = {
   });
 
   /* ================= أنا متأخر: توزيع اللي فات ================= */
-  function fillDays(items, buckets) {
+  function fillDays(items, buckets, maxPerDay) {
     var queues = {}, subs = [];
     items.forEach(function (it) {
       var s = it.subject || "—";
@@ -4503,6 +4565,7 @@ window.__CONTENT__ = {
       var capLeft = dayCap(b.date);
       var guard = 0;
       while (guard++ < 60) {
+        if (maxPerDay && b.items.length >= maxPerDay) break;
         var pick = null;
         for (var i = 0; i < subs.length; i++) {
           var q = queues[subs[i]];
@@ -4549,7 +4612,7 @@ window.__CONTENT__ = {
     });
     var future = p.days.filter(function (d) { return d.date >= t; });
     if (!future.length) { toast("مفيش أيام جاية في خطتك — زوّد أيام"); return; }
-    var out = fillDays(pool, future);
+    var out = fillDays(pool, future, planOpen() === "order" ? 1 : 0);
     p.days = p.days.filter(function (d) { return d.date < t; }).concat(out.days);
     p.leftover = out.leftover;
     p.over = out.leftover.length;
