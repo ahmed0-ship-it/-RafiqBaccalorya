@@ -3612,8 +3612,14 @@ window.__CONTENT__ = {
   }
   function fixedMinutes(iso) {
     var m = 0;
-    fixedFor(iso).forEach(function (f) { m += (parseInt(f.mins, 10) || 0); });
+    fixedFor(iso).forEach(function (f) { m += fixedMins(f); });
     return m;
+  }
+  /* مدة الموعد الثابت: محاضرة = ٩٠ دقيقة، واجب/تقييم = ٤٥ دقيقة */
+  function fixedMins(f) {
+    var m = parseInt(f && f.mins, 10);
+    if (m > 0) return m;
+    return (f && f.kind === "lecture") ? MIN_LECTURE : 45;
   }
   function fixedAdd() {
     var f = PLAN.fixed;
@@ -3621,6 +3627,7 @@ window.__CONTENT__ = {
     if (!PLAN.data) PLAN.data = { v: 1, created: Date.now(), updated: Date.now(), minutes: PLAN.minutes, days: [], fixed: [] };
     PLAN.data.fixed = fixedList().slice();
     var item = { id: "fx" + Date.now().toString(36) + Math.random().toString(36).slice(2, 4), day: parseInt(f.day, 10) || 0, subject: f.subject, kind: f.kind || "lecture" };
+    item.mins = (item.kind === "lecture") ? MIN_LECTURE : 45;
     PLAN.data.fixed.push(item);
     PLAN.data.updated = Date.now();
     planSave();
@@ -3764,8 +3771,26 @@ window.__CONTENT__ = {
       i++;
     }
 
-    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), planOpen() === "order" ? 1 : 0);
+    var orderMode = planOpen() === "order" ? 1 : 0;
+    /* نفس أيام الأسبوع اللي اختارها الطالب، من النهاردة لسنة قدام — الخطة تمدد نفسها لو مش كفاية */
+    var wdSel = {};
+    days.forEach(function (d) { wdSel[dateOf(d).getDay()] = true; });
+    var allDays = [];
+    var t0 = new Date();
+    for (var g = 0; g < 400 && allDays.length < 180; g++) {
+      var dtD = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() + g);
+      if (wdSel[dtD.getDay()]) allDays.push(isoOf(dtD));
+    }
+    var use = Math.min(days.length, allDays.length);
+    var out = fillDays(items, allDays.slice(0, use).map(function (d) { return { date: d, items: [] }; }), orderMode);
+    var grew = 0;
+    while (out.leftover.length && use < allDays.length && grew < 60) {
+      use = Math.min(allDays.length, use + 7);
+      grew++;
+      out = fillDays(items, allDays.slice(0, use).map(function (d) { return { date: d, items: [] }; }), orderMode);
+    }
     var buckets = out.days, left = out.leftover;
+    var extended = buckets.length > days.length;
 
     PLAN.data = {
       v: 1,
@@ -3780,12 +3805,17 @@ window.__CONTENT__ = {
       fixed: fixedList().slice(),
       days: buckets,
       leftover: left,
+      extended: extended,
       over: left.length
     };
     planSave();
     renderPlan();
     renderTodayPlan();
-    toast(left.length ? "الخطة اتعملت — بس فيه " + left.length + " مش لاقيين مكان" : "الخطة اتعملت ✓");
+    toast(left.length
+      ? ("الخطة مدت الفترة — ولسه " + left.length + " بره الخطة (شوف قايمة الباقي)")
+      : (extended
+        ? ("الخطة اتعملت — مدت الفترة لـ " + buckets.length + " يوم لحد ما كل حاجة تلاقي مكان ✓")
+        : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم")));
   }
 
   function planClear() {
@@ -3970,8 +4000,8 @@ window.__CONTENT__ = {
       '<span class="tag soft">' + days.length + " يوم</span></div>";
     var freeD = 0, capSum = 0, capOne = -1, sameCap = true;
     p.days.forEach(function (d) {
-      if (fixedFor(d.date).length) return;
-      var c = dayCap(d.date);
+      var c = dayCap(d.date) - fixedMinutes(d.date);
+      if (c <= 0) return;
       freeD++;
       capSum += c;
       if (capOne === -1) capOne = c;
@@ -3980,12 +4010,16 @@ window.__CONTENT__ = {
     h = h.replace('<span class="tag soft">' + days.length + " يوم</span>",
       '<span class="tag soft">' + days.length + " يوم</span>" +
       '<span class="tag soft">متاح ' + minText(capSum) + "</span>");
+    var leftN = (p.leftover || []).length;
+    h += '<p class="plan-hint">اتحط <b>' + totalItems + '</b> عنصر في <b>' + days.length + '</b> يوم' +
+      (!leftN && p.extended ? ' — ومدّينا الفترة لحد ' + dayLong(days[days.length - 1].date) + ' عشان كل حاجة تلاقي مكان' : '') +
+      (leftN ? ' — و<b>' + leftN + '</b> عنصر لسه بره الخطة (القايمة تحت)' : '') + '.</p>';
     if ((p.leftover || []).length) {
       var capLine = (freeD && sameCap)
         ? "عندك " + freeD + " يوم فاضي × " + capOne + " دقيقة = " + capSum + " دقيقة"
         : "عندك " + freeD + " يوم فاضي فيهم " + capSum + " دقيقة متاحة";
-      h += '<div class="plan-warn"><b>' + p.leftover.length + " عنصر لسه مش لاقيين مكان</b> — " + capLine +
-        "، واللي عليك " + needAll + " دقيقة. زوّد يوم، أو زوّد وقت اليوم، وبعدين دوس «أعد التوزيع»." +
+      h += '<div class="plan-warn"><b>' + p.leftover.length + " عنصر باقي بره الخطة</b> — " + capLine +
+        ". ده بيحصل لو الوقت الفاضي في الأيام اللي اختارتها مش كفاية حتى لسنة قدام. زوّد يوم، أو زوّد وقت اليوم، وبعدين دوس «أعد التوزيع»." +
         '<div class="plan-left">' + p.leftover.map(function (it) {
           return '<span class="plan-left-i" dir="auto">' + esc(it.title) + "</span>";
         }).join("") + "</div></div>";
@@ -3993,7 +4027,7 @@ window.__CONTENT__ = {
     days.forEach(function (d) {
       var fx = fixedFor(d.date), items = d.items || [], sum = 0;
       items.forEach(function (it) { sum += (parseInt(it.minutes, 10) || 0); });
-      fx.forEach(function (x) { sum += (parseInt(x.mins, 10) || 0); });
+      fx.forEach(function (x) { sum += fixedMins(x); });
       h += '<div class="plan-day"><div class="plan-day-head"><b>' + dayLong(d.date) +
         (d.date === today ? " · النهاردة" : "") + "</b>" +
         '<span class="small">' + (fx.length ? "مواعيد ثابتة" : (isSchoolDay(d.date) ? "يوم مدرسة" : "يوم بيت")) +
@@ -4003,7 +4037,7 @@ window.__CONTENT__ = {
       fx.forEach(function (x) {
         h += '<div class="plan-item fixed"><span class="tag">ثابت</span>' +
           '<span class="pi-main"><b dir="auto">' + esc(fxLabel(x)) + "</b><span>" +
-          (x.time ? esc(x.time) + " · " : "") + "موعد أسبوعي ثابت</span></span></div>";
+          (x.time ? esc(x.time) + " · " : "") + "موعد أسبوعي ثابت · " + minText(fixedMins(x)) + "</span></span></div>";
       });
       items.forEach(function (it) { h += planItemHTML(it, d.date); });
       h += "</div>";
@@ -4029,7 +4063,7 @@ window.__CONTENT__ = {
 
     h += '<div class="plan-step">' +
       '<div class="plan-step-head"><span class="plan-num">٣</span><h2>مواعيدك الثابتة</h2></div>' +
-      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. الأيام دي بتتحسب لوحدها — الخطة مش بتحط فيها دروس متراكمة.</p>' +
+      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. المواعيد دي بتحتل وقتها في الجدول — والمتراكم بيتوزع على الوقت الباقي منها.</p>' +
       planFixedHTML() + "</div>";
 
     h += '<div class="form-actions" style="margin:16px 0">' +
@@ -4599,8 +4633,9 @@ window.__CONTENT__ = {
     });
     var left = [];
     buckets.forEach(function (b) {
-      if (fixedFor(b.date).length) return;
-      var capLeft = dayCap(b.date);
+      /* المواعيد الثابتة بتحتل وقتها من اليوم، والمتراكم بيتوزع على الباقي */
+      var capLeft = dayCap(b.date) - fixedMinutes(b.date);
+      if (capLeft <= 0) return;
       var guard = 0;
       while (guard++ < 60) {
         if (maxPerDay && b.items.length >= maxPerDay) break;
@@ -4610,7 +4645,7 @@ window.__CONTENT__ = {
           if (q.length && q[0].minutes <= capLeft) { pick = q; break; }
         }
         if (!pick) {
-          if (!b.items.length && !isSchoolDay(b.date) && capLeft > 0) {
+          if (!b.items.length) {
             var small = null, sm = Infinity;
             subs.forEach(function (sk) {
               var qq = queues[sk];
