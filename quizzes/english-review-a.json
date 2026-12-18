@@ -1,0 +1,389 @@
+{
+  "id": "english-review-a",
+  "subject": "english",
+  "unit": "",
+  "lesson": "مراجعة الوحدة A",
+  "lang": "en",
+  "unitBook": "Consolidation Review A",
+  "title": "اختبر نفسك — مراجعة الوحدة A",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 69–73",
+  "exercises": "Consolidation Review A exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Nadia initially felt dissatisfied with her life because she ……… .",
+      "options": [
+        "compared her everyday life with perfect-looking online posts",
+        "spent most weekends studying instead of meeting her friends",
+        "believed her friends had stopped enjoying time with her",
+        "wanted to become a popular photographer on social media"
+      ],
+      "answer": 0,
+      "explain": "The opening paragraph says she checked popular teenagers' accounts every morning, their rooms seemed perfect and their weekends full, and she began to feel her own life was ordinary and uninteresting.",
+      "ar": "قارنت حياتها اليومية بصور مثالية على السوشيال ميديا.",
+      "src": "Review A, text 3, question A1 (p. 70)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Nadia's edited café photo shows that social media users sometimes ……… .",
+      "options": [
+        "avoid changing photographs before showing them to other people",
+        "share every difficult detail of their daily experiences online",
+        "present experiences as better than they really are",
+        "describe ordinary moments exactly as they happen in real life"
+      ],
+      "answer": 2,
+      "explain": "She spent nearly twenty minutes editing the photo to make the café look more expensive than it really was, which shows users presenting experiences as better than they are.",
+      "ar": "الصورة المعدّلة بتبيّن إن الناس بتظهر تجاربها أحسن من الحقيقة.",
+      "src": "Review A, question A2 (p. 70)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The phrase “viewed them differently” in paragraph 4 suggests that Nadia ……… .",
+      "options": [
+        "wanted to improve the quality of the photos on her account",
+        "decided that all social media accounts were completely dishonest",
+        "became more interested in copying the lifestyles she followed",
+        "developed a more realistic understanding of online content"
+      ],
+      "answer": 3,
+      "explain": "In paragraph 4 she realises the people in those perfect photos also have difficult days and worries, so she now understands online content more realistically.",
+      "ar": "بقى عندها فهم واقعي أكتر للمحتوى الأونلاين.",
+      "src": "Review A, question A3 (p. 70)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose an appropriate heading for paragraph 5.",
+      "options": [
+        "Creating the Perfect Photograph",
+        "Making Healthier Online Choices",
+        "Becoming Popular on Social Media",
+        "Returning to an Old Lifestyle"
+      ],
+      "answer": 1,
+      "explain": "Paragraph 5 describes her changing her online habits: unfollowing accounts that made her feel less confident, following realistic accounts and reducing phone time, so “Making Healthier Online Choices” fits.",
+      "ar": "الفقرة 5 عن تغيير عاداتها على الإنترنت → خيارات أونلاين أصح.",
+      "src": "Review A, question A4 (p. 70)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the Student Council message, which of these helps make the well-being fair inclusive?",
+      "options": [
+        "Snacks from local farms are available to everyone, including students with different dietary needs",
+        "Only students who attend every class may collect the free fruit",
+        "The fair is held in the school hall instead of the playground",
+        "Students must bring their own snacks to the fair"
+      ],
+      "answer": 0,
+      "explain": "The message says the snacks provided by local farms will be available to everyone, including students with different dietary needs; the free fruit, advice sessions and rest area are the other inclusive features.",
+      "ar": "الأكل من المزارع متاح للكل بما يناسب احتياجاتهم الغذائية.",
+      "src": "Review A, text 4, question 1 (p. 71)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A student notices that a classmate seems overwhelmed during the fair. What does the message say the student should do?",
+      "options": [
+        "Invite the classmate to the support desk without making assumptions",
+        "Tell the classmate to go home and rest",
+        "Report the classmate to the teacher immediately",
+        "Ignore the classmate so as not to embarrass them"
+      ],
+      "answer": 0,
+      "explain": "The message says: “If you notice a classmate who seems overwhelmed, invite them to the support desk without making assumptions.”",
+      "ar": "يعزمه على مكتب الدعم من غير ما يفترض حاجات عنه.",
+      "src": "Review A, text 4, question 2 (p. 71)"
+    },
+    {
+      "n": 7,
+      "type": "tf",
+      "lang": "en",
+      "q": "The highlight-reel effect happens when people share every detail of their lives honestly.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The highlight-reel effect happens when people post only their happiest photos and most successful moments and hide their ordinary days, problems and failures.",
+      "ar": "خطأ — التأثير ده بيحصل لما الناس تنشر أحسن لحظاتها بس.",
+      "src": "Review A, question 5.1 (p. 71)"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "A person with strong self-efficacy believes that they can achieve goals and make positive changes.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The statement matches the definition given, and Omar's belief that regular practice will make him a confident speaker is the example of it.",
+      "ar": "صح — دي بالظبط تعريف الكفاءة الذاتية.",
+      "src": "Review A, question 5.2 (p. 72)"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "Structural barriers are always caused by people's personal choices.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The example shows structural barriers such as no safe parks nearby or sports club fees being too expensive, which are conditions outside a person's own choice.",
+      "ar": "خطأ — الحواجز الهيكلية مش دايمًا بسبب اختيارات شخصية.",
+      "src": "Review A, question 5.3 (p. 72)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Creative activities improve cognitive ……… (flexible) and help people adapt to new situations.",
+      "options": [
+        "flexibility",
+        "flexibly",
+        "flexible",
+        "flexibleness"
+      ],
+      "answer": 0,
+      "explain": "After the adjective cognitive we need the noun flexibility.",
+      "ar": "بعد cognitive نستخدم الاسم flexibility.",
+      "src": "Review A, question 6.1 (p. 72)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: The two teams played ……… (competitive) until the final whistle.",
+      "options": [
+        "competitively",
+        "competitive",
+        "competition",
+        "competitiveness"
+      ],
+      "answer": 0,
+      "explain": "The adverb competitively describes how the teams played.",
+      "ar": "ظرف يوصف طريقة اللعب: competitively.",
+      "src": "Review A, question 6.2 (p. 72)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: The students participated ……… (active) in the school sports competition.",
+      "options": [
+        "actively",
+        "active",
+        "activity",
+        "activeness"
+      ],
+      "answer": 0,
+      "explain": "The adverb actively describes how the students participated.",
+      "ar": "ظرف: actively.",
+      "src": "Review A, question 6.3 (p. 72)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: The teachers explained that students ……… healthy routines often perform better at school.",
+      "options": [
+        "who follow",
+        "which follow",
+        "whose follow",
+        "whom follow"
+      ],
+      "answer": 0,
+      "explain": "A relative clause about people needs the subject pronoun who: students who follow healthy routines.",
+      "ar": "لازم who لأنها عن أشخاص.",
+      "src": "Review A, question 7.2 (p. 72)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: If the program ……… earlier, fewer students would have experienced severe exam stress.",
+      "options": [
+        "had started",
+        "started",
+        "has started",
+        "would start"
+      ],
+      "answer": 0,
+      "explain": "Third conditional: If + past perfect, would have + past participle. The result clause “would have experienced” fixes the if-clause as had started.",
+      "ar": "شرط ثالث: had started مع would have experienced.",
+      "src": "Review A, question 7.3 (p. 72)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Some students said that they ……… more confident if counseling were available every day.",
+      "options": [
+        "would feel",
+        "will feel",
+        "felt",
+        "have felt"
+      ],
+      "answer": 0,
+      "explain": "Second conditional in reported speech: if counseling were available, they would feel more confident.",
+      "ar": "شرط ثاني: would feel.",
+      "src": "Review A, question 7.4 (p. 72)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: If the program continues next term, the school ……… additional mindfulness activities.",
+      "options": [
+        "will organize",
+        "would organize",
+        "organized",
+        "would have organized"
+      ],
+      "answer": 0,
+      "explain": "First conditional: if + present simple, will + infinitive.",
+      "ar": "شرط أول: will organize.",
+      "src": "Review A, question 7.5 (p. 72)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “arena”.",
+      "options": [
+        "space",
+        "stage",
+        "prize",
+        "lesson"
+      ],
+      "answer": 0,
+      "explain": "The text says art lessons can give teenagers “a special space to express themselves”, so space replaces arena.",
+      "ar": "arena = space.",
+      "src": "Review A, question 8.1 (p. 73)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “authentic”.",
+      "options": [
+        "genuine",
+        "copied",
+        "confident",
+        "ready"
+      ],
+      "answer": 0,
+      "explain": "The text contrasts genuine responses with copied ones, so genuine replaces authentic.",
+      "ar": "authentic = genuine.",
+      "src": "Review A, question 8.2 (p. 73)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “cognitive”.",
+      "options": [
+        "mental",
+        "physical",
+        "social",
+        "creative"
+      ],
+      "answer": 0,
+      "explain": "The text speaks of “mental growth”, so mental replaces cognitive.",
+      "ar": "cognitive = mental.",
+      "src": "Review A, question 8.3 (p. 73)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “engagement”.",
+      "options": [
+        "participation",
+        "adaptability",
+        "confidence",
+        "practice"
+      ],
+      "answer": 0,
+      "explain": "The text says students' participation usually increases, so participation replaces engagement.",
+      "ar": "engagement = participation.",
+      "src": "Review A, question 8.4 (p. 73)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “flexibility”.",
+      "options": [
+        "adaptability",
+        "participation",
+        "mental growth",
+        "practice"
+      ],
+      "answer": 0,
+      "explain": "The text says students also learn adaptability when their first plan does not succeed, so adaptability replaces flexibility.",
+      "ar": "flexibility = adaptability.",
+      "src": "Review A, question 8.5 (p. 73)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the art-lessons text that could replace “rehearsal”.",
+      "options": [
+        "practice",
+        "presentation",
+        "project",
+        "success"
+      ],
+      "answer": 0,
+      "explain": "The text says a short practice before presenting helps students feel ready, so practice replaces rehearsal.",
+      "ar": "rehearsal = practice.",
+      "src": "Review A, question 8.6 (p. 73)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Review A, question 5: Find a sentence from paragraph 3 that shows Nadia understood she was presenting only the positive side of her experience.",
+      "a": "The sentence is: “She was doing exactly what other people did online — showing only the best part of an experience.” It comes right after Jana's teasing reminder that the afternoon was lovely but not perfect, since they waited thirty minutes for their food and Nadia almost dropped the cake, and it is the moment Nadia recognises the highlight-reel effect in her own behaviour."
+    },
+    {
+      "q": "Review A, question 6: To what extent did Nadia's changes to her social media habits improve her well-being? Justify your position with reasons and evidence from the text.",
+      "a": "Her changes improved her well-being substantially, though not completely. She unfollowed accounts that regularly made her feel less confident, followed people who shared realistic stories, cut down the time she spent checking her phone, joined a school art club and started walking with Jana at weekends. The text reports the effect directly: she no longer measured a good day by the number of likes she received, and she learned that real confidence came from accepting herself and appreciating the life she actually lived. That is a real change in how she judges herself, which is the source of the problem described at the start. The limits are that she did not stop using social media and the platform's pressures remain; the improvement came from changing her habits and her comparison, not from removing the app."
+    },
+    {
+      "q": "Review A, question 7: Explain how Jana's comment helped Nadia recognise the highlight-reel effect in her own behaviour. Use evidence from the text to support your answer.",
+      "a": "Jana punctured the edited version with facts: the afternoon was lovely, but they waited thirty minutes for their food and Nadia almost dropped the cake, so it was not perfect. Because the comment came from the friend who had been there, Nadia could not dismiss it as jealousy, and the gap between the polished post (“Perfect afternoon!”) and the real afternoon became obvious. The text says she suddenly realised she was doing exactly what other people did online, showing only the best part of an experience. The comment worked by supplying the missing ordinary detail that the edit had removed."
+    },
+    {
+      "q": "Review A, question 8: What can you infer about Jana's influence on Nadia's changes in attitude? Justify your answer to support your analysis.",
+      "a": "Jana's influence is that of a trusted, honest friend rather than a lecturer. She teased Nadia gently (“you almost dropped the cake!”), which let Nadia laugh instead of becoming defensive, and that laughter opened the realisation. The text shows Nadia's later choices pointing back to that friendship: she unfollowed the accounts that made her feel less confident, and she began meeting Jana for walks at weekends instead of scrolling. The inference is that real, unedited company gave her the confidence the edited photos could not, so the change in attitude came from a relationship that valued the ordinary version of the afternoon."
+    },
+    {
+      "q": "Review A, text 4: Identify two ways the well-being fair aims to be inclusive, and explain how one of them could help a wider range of students.",
+      "a": "Two ways: free fruit, advice sessions and a rest area are offered to everyone, and the snacks provided by local farms are available to all students, including those with different dietary needs. The second one widens the range most: students with allergies, intolerances or religious dietary rules often cannot eat what is handed out at school events, so a fair that checks dietary needs lets them take part without having to explain or opt out. The message also collects suggestions after the fair to plan a more welcoming event next term, which keeps the inclusion improving rather than fixed."
+    },
+    {
+      "q": "Review A, question 9: Write an essay of about 150–180 words on: “To what extent does social media affect teenagers' self-image?”",
+      "a": "Model essay. Social media affects teenagers' self-image considerably, though the effect depends on how the platform is used. The pressure comes from comparison: as the Nadia text shows, a user who checks perfect-looking accounts every morning can begin to feel that her own ordinary life is uninteresting, and the highlight-reel effect makes other people's selected moments look like complete lives. Because the comparison is unfair, self-esteem falls even when nothing in the teenager's real life has changed. The effect is not one-way, however. Nadia's case also shows that the same platforms can support confidence when users follow realistic accounts, limit phone time and keep up face-to-face friendships, and that real confidence came from accepting herself rather than counting likes. On balance, social media affects self-image strongly but not permanently: the damage comes from unedited comparison, and the remedy lies in the accounts a teenager chooses to follow and the relationships outside the screen."
+    }
+  ]
+}

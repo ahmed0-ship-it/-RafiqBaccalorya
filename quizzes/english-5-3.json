@@ -1,0 +1,404 @@
+{
+  "id": "english-5-3",
+  "subject": "english",
+  "unit": "5.3",
+  "lesson": "Greening Projects in Egypt",
+  "lang": "en",
+  "unitBook": "Lesson 5.3 — Greening Projects in Egypt",
+  "title": "اختبر نفسك — Greening Projects in Egypt",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 157–161",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The lesson calls Benban Solar Park Egypt's major green initiative. What is its purpose?",
+      "options": [
+        "To produce clean electricity and reduce pollution",
+        "To create jobs for local people only",
+        "To attract tourists to the area",
+        "To replace all fossil fuel plants in Egypt at once"
+      ],
+      "answer": 0,
+      "explain": "The picture page introduces Benban Solar Park as Egypt's major green initiative, and the listening task's first question asks its purpose: producing clean electricity and reducing pollution.",
+      "ar": "بنبان: كهربا نظيفة وتقليل التلوث.",
+      "src": "Egypt's Journey Towards a Greener Future (p. 157); Listening A1 (p. 158)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the “Go Green Initiative” encourage people to do?",
+      "options": [
+        "Reduce plastic use and recycle waste",
+        "Travel less",
+        "Buy more products",
+        "Build more factories"
+      ],
+      "answer": 0,
+      "explain": "The listening task lists the Go Green Initiative among Egypt's national initiatives, and its aim is to encourage people to reduce plastic use and recycle waste.",
+      "ar": "المبادرة بتشجع على تقليل البلاستيك وإعادة التدوير.",
+      "src": "Listening A2 (p. 158)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the Green Cities Program aim to do?",
+      "options": [
+        "Make cities healthier and more sustainable",
+        "Build more buildings in Cairo",
+        "Increase traffic in cities",
+        "Reduce the number of schools"
+      ],
+      "answer": 0,
+      "explain": "The listening question on the Green Cities Program gives its aim as making cities healthier and more sustainable, with projects such as waste recycling, clean transport and energy efficiency in buildings.",
+      "ar": "برنامج المدن الخضراء: مدن أصح وأكتر استدامة.",
+      "src": "Listening A3 (p. 158); gap-fill B3 (p. 159)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is being done about electronic waste in Egypt?",
+      "options": [
+        "New laws and programs help manage it safely",
+        "It is being sent to other countries",
+        "It is being burned to produce energy",
+        "Nothing is being done about it"
+      ],
+      "answer": 0,
+      "explain": "The listening task and the gap-fill both say new laws and programs help manage electronic waste safely.",
+      "ar": "قوانين وبرامج جديدة لإدارة المخلفات الإلكترونية بأمان.",
+      "src": "Listening A4 (p. 158); gap-fill B4 (p. 159)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the speaker say is needed for Egypt's sustainability efforts to succeed?",
+      "options": [
+        "Both government action and individual behaviour change",
+        "Only government action",
+        "Only individual action",
+        "International help only"
+      ],
+      "answer": 0,
+      "explain": "The last listening question gives the answer as both government action and individual behaviour change, which the gap-fill repeats: success depends not only on governments but also on individuals who must change their daily habits.",
+      "ar": "نجاح الاستدامة محتاج حكومة وأفراد مع بعض.",
+      "src": "Listening A5 (p. 158); gap-fill B6 (p. 159)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The Benban Solar Park uses fossil fuels.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. Benban is a solar park: it produces clean electricity from the sun, not from fossil fuels.",
+      "ar": "خطأ — بنبان للطاقة الشمسية مش للوقود الأحفوري.",
+      "src": "True/False C1 (p. 159)"
+    },
+    {
+      "n": 7,
+      "type": "tf",
+      "lang": "en",
+      "q": "The “Go Green Initiative” is led by the Ministry of Environment.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The lesson's source note describes the material as built from official Ministry of Environment briefings on the national Go Green initiative, so it is a Ministry of Environment initiative.",
+      "ar": "صح — مبادرة وزارة البيئة.",
+      "src": "True/False C2 (p. 159)"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "Recycling projects are not supported by the government.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson lists waste recycling among the Green Cities Program projects and says new laws and programs support managing waste safely.",
+      "ar": "خطأ — إعادة التدوير مدعومة حكوميًا.",
+      "src": "True/False C3 (p. 159)"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "Individuals do not have a role in protecting the environment.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The speaker says success depends on governments and on individuals who must change their daily habits.",
+      "ar": "خطأ — الفرد له دور أساسي.",
+      "src": "True/False C4 (p. 159)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “awareness” means…",
+      "options": [
+        "the state of knowing about and understanding a particular issue",
+        "a plan or program introduced to achieve a specific goal",
+        "gases released into the atmosphere",
+        "the ability to meet present needs without harming future generations"
+      ],
+      "answer": 0,
+      "explain": "The matching table on p. 159 gives awareness = the state of knowing about and understanding a particular issue.",
+      "ar": "awareness = الوعي بموضوع معين.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “sustainability” means…",
+      "options": [
+        "the ability to meet present needs without harming future generations",
+        "the process of converting waste materials into new, reusable products",
+        "the ability to perform a task with minimum waste of time and resources",
+        "the state of knowing about a particular issue"
+      ],
+      "answer": 0,
+      "explain": "The table gives sustainability = the ability to meet present needs without harming future generations.",
+      "ar": "sustainability = تلبية احتياجات الحاضر بدون ضرر للأجيال الجاية.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “initiative” means…",
+      "options": [
+        "a plan or program introduced to achieve a specific goal",
+        "gases released into the atmosphere",
+        "the process of converting waste into new products",
+        "the state of knowing about an issue"
+      ],
+      "answer": 0,
+      "explain": "The table gives initiative = a plan or program introduced to achieve a specific goal, as in the Go Green Initiative.",
+      "ar": "initiative = مبادرة/برنامج لهدف محدد.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “recycling” means…",
+      "options": [
+        "the process of converting waste materials into new, reusable products",
+        "the ability to perform a task with minimum waste",
+        "gases released into the atmosphere",
+        "a plan introduced to achieve a specific goal"
+      ],
+      "answer": 0,
+      "explain": "The table gives recycling = the process of converting waste materials into new, reusable products.",
+      "ar": "recycling = تحويل المخلفات لمنتجات جديدة.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “emissions” means…",
+      "options": [
+        "gases released into the atmosphere, especially those causing pollution",
+        "the ability to meet present needs",
+        "a plan or program to achieve a goal",
+        "the process of converting waste into new products"
+      ],
+      "answer": 0,
+      "explain": "The table gives emissions = gases released into the atmosphere, especially those causing pollution.",
+      "ar": "emissions = الغازات المنبعثة اللي بتلوث الجو.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary match, “efficiency” means…",
+      "options": [
+        "the ability to perform a task with minimum waste of time and resources",
+        "the state of knowing about an issue",
+        "gases released into the atmosphere",
+        "the ability to meet present needs without harming the future"
+      ],
+      "answer": 0,
+      "explain": "The table gives efficiency = the ability to perform a task with minimum waste of time and resources, as in “energy efficiency in buildings”.",
+      "ar": "efficiency = كفاءة: أقل هدر وقت وموارد.",
+      "src": "Vocabulary match (p. 159)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What do adverbs of degree show?",
+      "options": [
+        "How much, or to what extent",
+        "How often something happens",
+        "Who did the action",
+        "When the action happened"
+      ],
+      "answer": 0,
+      "explain": "The writing table gives degree adverbs (significantly, greatly, largely, considerably, slightly) the function of showing how much or to what extent.",
+      "ar": "ظروف الدرجة بتقول «قد إيه».",
+      "src": "Adverbs of Degree and Frequency (p. 160)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which group are adverbs of frequency?",
+      "options": [
+        "consistently, regularly, rarely, frequently",
+        "significantly, greatly, largely, considerably",
+        "clearly, undoubtedly, arguably, currently",
+        "therefore, consequently, however, although"
+      ],
+      "answer": 0,
+      "explain": "The table lists frequency adverbs as consistently, regularly, rarely and frequently, used to show how often something happens.",
+      "ar": "ظروف التكرار: إزاي بيحصل كتير.",
+      "src": "Adverbs of Degree and Frequency (p. 160)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the best adverb: “Egypt has ……… reduced its reliance on fossil fuels.” (degree)",
+      "options": [
+        "significantly",
+        "rarely",
+        "consistently",
+        "frequently"
+      ],
+      "answer": 0,
+      "explain": "This is the table's own example for degree adverbs: “Egypt has significantly reduced its reliance on fossil fuels.”",
+      "ar": "مثال الكتاب: significantly.",
+      "src": "In Context examples (p. 160)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the best adverb: “Egypt is ……… investing in clean energy solutions.”",
+      "options": [
+        "increasingly",
+        "rarely",
+        "slightly",
+        "arguably"
+      ],
+      "answer": 0,
+      "explain": "The table's second In Context example reads “Egypt is increasingly investing in clean energy solutions”, describing a growing trend.",
+      "ar": "مثال الكتاب التاني: increasingly.",
+      "src": "In Context examples (p. 160)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What do certainty/stance adverbs such as clearly, undoubtedly, arguably, currently and generally express?",
+      "options": [
+        "The writer's point of view or attitude",
+        "The exact number of people involved",
+        "The order of events in time",
+        "A cause-and-effect relationship"
+      ],
+      "answer": 0,
+      "explain": "The third row of the table gives certainty/stance adverbs the function of expressing the writer's point of view or attitude, as in “Clearly, individual action alone is not enough to solve the crisis.”",
+      "ar": "ظروف اليقين بتعبّر عن رأي الكاتب.",
+      "src": "Adverbs table (p. 161)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which argument belongs to Team FOR (government) in the class debate?",
+      "options": [
+        "The government has more resources",
+        "Individuals create change from the ground up",
+        "Every person can make changes",
+        "Individual actions add up"
+      ],
+      "answer": 0,
+      "explain": "The debate table gives Team FOR (government) three arguments: the government has more resources, large-scale projects like Benban make a big impact, and policy can create systematic change.",
+      "ar": "فريق الحكومة: موارد أكبر ومشاريع ضخمة وسياسات.",
+      "src": "Debate Task (p. 160)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which argument belongs to Team AGAINST (individual action) in the class debate?",
+      "options": [
+        "Individual actions add up",
+        "The government has more resources",
+        "Policy can create systematic change",
+        "Large-scale projects make a big impact"
+      ],
+      "answer": 0,
+      "explain": "Team AGAINST (individual action) argues that individuals create change from the ground up, every person can make changes, and individual actions add up.",
+      "ar": "فريق الأفراد: كل واحد يقدر يغيّر والجهود بتتجمع.",
+      "src": "Debate Task (p. 160)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the Argumentative Paragraph Checklist, the paragraph must include at least two adverbs of degree and at least…",
+      "options": [
+        "two adverbs of frequency",
+        "two direct quotations",
+        "two statistics",
+        "two questions"
+      ],
+      "answer": 0,
+      "explain": "The checklist requires at least 2 examples of real green projects in Egypt, your own suggestions, at least one cause-and-effect structure, a clear concluding sentence, at least two adverbs of degree and at least two adverbs of frequency.",
+      "ar": "مطلوب ظرفين درجة وظرفين تكرار على الأقل.",
+      "src": "Argumentative Paragraph Checklist (p. 161)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the writing task for this lesson?",
+      "options": [
+        "An argumentative paragraph of 150–180 words about Egypt's Green Future",
+        "A letter to the Ministry of Environment",
+        "A two-page report on Benban",
+        "A poem about the Nile"
+      ],
+      "answer": 0,
+      "explain": "The writing task asks for a 150–180 word argumentative paragraph about Egypt's Green Future, using degree adverbs to strengthen claims and frequency adverbs to describe how efforts are progressing.",
+      "ar": "المطلوب: فقرة جدلية 150–180 كلمة عن مستقبل مصر الأخضر.",
+      "src": "Writing Task (p. 161)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "JRE: To what extent does the Benban Solar Park help protect the environment?",
+      "a": "Benban helps substantially, though it is one project among many. It produces clean electricity from sunlight instead of burning fossil fuels, so it cuts the emissions that drive the greenhouse effect, and the lesson names it as Egypt's major green initiative and as the country's flagship clean energy project in the renewable energy table, where solar is marked by a sharp cost drop. Its scale matters: a large park in the desert produces power for many homes at once, which individual actions cannot match, and it supports the argument that government policy can create systematic change. The limits are equally clear. It does not by itself replace fossil fuels, it does not address the intermittency problem unless paired with battery storage, and it does not touch other sources of damage such as plastic waste, electronic waste or transport emissions, which is why the lesson pairs Benban with the Go Green Initiative, the Green Cities Program and individual habit change. So it is a significant and visible contribution rather than a solution, and its full value depends on the rest of the national programme and on citizens changing daily habits."
+    },
+    {
+      "q": "Writing task: Write an argumentative paragraph (150–180 words) about Egypt's Green Future, using degree adverbs to strengthen your claims and frequency adverbs to describe how environmental efforts are progressing.",
+      "a": "Model paragraph. Egypt's green future is clearly within reach, although the pace must increase. The Benban Solar Park has significantly raised the country's clean electricity capacity, and the Green Cities Program regularly adds waste recycling, clean transport and energy efficiency projects in Cairo. Because these projects are supported by new laws on electronic waste, the environmental impact is considerably larger than scattered individual efforts alone. Some people argue that citizens should lead, and it is true that households must consistently change their habits; however, policy can create the systematic change that individuals cannot, as Benban shows. The Go Green Initiative frequently reminds citizens to cut plastic and recycle, and schools are increasingly teaching students about sustainability. In conclusion, government projects and daily habits together determine the outcome, and the country should greatly expand both if it intends to protect its future generations."
+    }
+  ]
+}

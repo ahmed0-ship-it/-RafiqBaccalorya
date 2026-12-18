@@ -1,0 +1,756 @@
+{
+  "id": "english-review-b",
+  "subject": "english",
+  "unit": "",
+  "lesson": "مراجعة الوحدة B",
+  "lang": "en",
+  "unitBook": "Consolidation Review B",
+  "title": "اختبر نفسك — مراجعة الوحدة B",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 132–139",
+  "exercises": "Consolidation Review B exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“The Grand Egyptian Museum protects valuable artifacts so that future generations can learn from them. This process helps preserve Egypt's heritage.” What does preserve mean here?",
+      "options": [
+        "To protect something from damage or loss",
+        "To hide something from the public",
+        "To replace something with a modern copy",
+        "To move something to another country"
+      ],
+      "answer": 0,
+      "explain": "Protecting artifacts so future generations can learn from them is protecting them from damage or loss.",
+      "ar": "preserve = يحمي من التلف أو الفقد.",
+      "src": "Review B, question 1.1 (p. 132)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A website presents the town's history in chronological order: visitors read about the nineteenth century before each later period. Which situation best reflects the idea of “chronological”?",
+      "options": [
+        "A music app groups songs by whether they are calm, fast or energetic",
+        "A shop displays clothes by colour rather than by when they were made",
+        "A photo album places pictures into sections for holidays and birthdays",
+        "A documentary tells what happened on the first day of a journey before showing the following days"
+      ],
+      "answer": 3,
+      "explain": "Chronological means arranged in the order in which events happened in time, which is what the documentary does.",
+      "ar": "chronological = بترتيب الزمن.",
+      "src": "Review B, question 1.2 (p. 132)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A misleading viral post can distort people's understanding of a historical event. What does distort mean here?",
+      "options": [
+        "To explain something in greater detail",
+        "To record something for the first time",
+        "To change something so that it is no longer accurate",
+        "To translate something into another language"
+      ],
+      "answer": 2,
+      "explain": "A misleading post makes the understanding inaccurate, so distort means to change something so that it is no longer accurate.",
+      "ar": "distort = يغيّر الحقيقة فتطلع غلط.",
+      "src": "Review B, question 1.3 (p. 132)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Visitors from several countries spoke directly with Yasmeen without needing an interpreter because she is multilingual. What does multilingual mean?",
+      "options": [
+        "Able to communicate in more than one language",
+        "Able to understand every language without studying it",
+        "Able to speak one language with complete accuracy",
+        "Able to translate written texts as a professional job"
+      ],
+      "answer": 0,
+      "explain": "Not needing an interpreter means she can communicate in more than one language.",
+      "ar": "multilingual = بيتكلم أكتر من لغة.",
+      "src": "Review B, question 1.4 (p. 132)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Before sharing the old photograph, Salma verified its date and source. What does verified mean here?",
+      "options": [
+        "Shared it with a large audience",
+        "Checked that it was correct and reliable",
+        "Changed its colour and size",
+        "Added an emotional caption to it"
+      ],
+      "answer": 1,
+      "explain": "Verifying the date and source means checking that the information is correct and reliable.",
+      "ar": "verified = اتأكد إنها صح وموثوقة.",
+      "src": "Review B, question 1.5 (p. 133)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“The papyrus is fragile and must be handled carefully.” The adjective is closest in meaning to ……… .",
+      "options": [
+        "strong",
+        "official",
+        "public",
+        "delicate"
+      ],
+      "answer": 3,
+      "explain": "Something that must be handled carefully because it breaks easily is delicate.",
+      "ar": "fragile = delicate = قابل للكسر.",
+      "src": "Review B, question 1.6 (p. 133)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The tendency to fear losing an opportunity more than gaining something is called ……… .",
+      "options": [
+        "belonging",
+        "loss aversion",
+        "awareness",
+        "efficiency"
+      ],
+      "answer": 1,
+      "explain": "Loss aversion is the term for fearing a loss more than valuing an equivalent gain.",
+      "ar": "الخوف من الخسارة أكتر من كسب نفس الحاجة = loss aversion.",
+      "src": "Review B, question 1.7 (p. 133)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "To stop yourself from buying something unnecessary is to ……… the temptation.",
+      "options": [
+        "promote",
+        "resist",
+        "consume",
+        "waste"
+      ],
+      "answer": 1,
+      "explain": "To resist a temptation is to hold yourself back from acting on it.",
+      "ar": "resist = تقاوم الإغراء.",
+      "src": "Review B, question 1.8 (p. 133)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Food waste ……… a serious global problem in recent years.",
+      "options": [
+        "has become",
+        "became",
+        "have become",
+        "is becoming"
+      ],
+      "answer": 0,
+      "explain": "“In recent years” with a singular subject takes the present perfect: food waste has become.",
+      "ar": "in recent years → present perfect مع مفرد: has become.",
+      "src": "Review B, question 1.9 (p. 133)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Many supermarkets have not changed their wasteful practices ……… .",
+      "options": [
+        "already",
+        "since",
+        "yet",
+        "ever"
+      ],
+      "answer": 2,
+      "explain": "In a negative present perfect sentence, the time expression is yet at the end.",
+      "ar": "في النفي مع present perfect: yet.",
+      "src": "Review B, question 1.10 (p. 133)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "……… , the lower sale price seems attractive; however, it may encourage unnecessary spending.",
+      "options": [
+        "At first glance",
+        "Because of",
+        "Although",
+        "As a result of"
+      ],
+      "answer": 0,
+      "explain": "The contrast with however needs a phrase that sets up an initial impression: At first glance.",
+      "ar": "At first glance = من أول نظرة.",
+      "src": "Review B, question 1.11 (p. 133)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Consumers have become more aware of food waste; ……… , many families still buy more than they need.",
+      "options": [
+        "therefore",
+        "however",
+        "because of",
+        "owing to"
+      ],
+      "answer": 1,
+      "explain": "The second clause contrasts with the first, so the linking adverb is however.",
+      "ar": "التناقض محتاج however.",
+      "src": "Review B, question 1.12 (p. 133)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the purpose of the topic sentence in a discursive paragraph?",
+      "options": [
+        "To introduce the main issue",
+        "To give a final opinion",
+        "To list references",
+        "To tell a story"
+      ],
+      "answer": 0,
+      "explain": "The topic sentence introduces the main issue of the paragraph.",
+      "ar": "الجملة الافتتاحية بتقدّم الموضوع الأساسي.",
+      "src": "Review B, question 1.13 (p. 133)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What should usually come after the topic sentence?",
+      "options": [
+        "A greeting",
+        "The first viewpoint",
+        "A signature",
+        "A title"
+      ],
+      "answer": 1,
+      "explain": "After the topic sentence the paragraph moves to the first viewpoint that develops the issue.",
+      "ar": "بعد الجملة الافتتاحية: أول وجهة نظر.",
+      "src": "Review B, question 1.14 (p. 133)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence uses fronting?",
+      "options": [
+        "I will never forget that day.",
+        "That day, I will never forget.",
+        "I forgot that day completely.",
+        "I will forget that day soon."
+      ],
+      "answer": 1,
+      "explain": "Fronting moves an element to the front of the sentence for emphasis: “That day, I will never forget.”",
+      "ar": "fronting = تقديم عنصر في أول الجملة للتأكيد.",
+      "src": "Review B, question 1.15 (p. 134)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which section of a formal report explains why the problem happened?",
+      "options": [
+        "Causes",
+        "Title",
+        "Greeting",
+        "Closing"
+      ],
+      "answer": 0,
+      "explain": "The Causes section explains why the problem happened.",
+      "ar": "جزء الأسباب هو اللي يشرح ليه المشكلة حصلت.",
+      "src": "Review B, question 1.16 (p. 134)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "The statue stands at the entrance to the museum.",
+        "The statue stands in the entrance of the museum.",
+        "The statue stands on the entrance to the museum.",
+        "The statue stands from the entrance to the museum."
+      ],
+      "answer": 0,
+      "explain": "The correct preposition with a point such as an entrance is at, followed by “the entrance to the museum”.",
+      "ar": "الصح: at the entrance to.",
+      "src": "Review B, question 2.1 (p. 134)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "Despite the museum is modern, it preserves ancient history.",
+        "Although the museum is modern, it preserves ancient history.",
+        "Although its modern design, it preserves ancient history.",
+        "In spite the museum is modern, it preserves ancient history."
+      ],
+      "answer": 1,
+      "explain": "Although takes a full clause; despite and in spite of take a noun or -ing form, and in spite needs of.",
+      "ar": "Although + جملة كاملة.",
+      "src": "Review B, question 2.2 (p. 134)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "The inscriptions were translated by experts.",
+        "The inscriptions was translated by experts.",
+        "The inscriptions were translate by experts.",
+        "The inscriptions have translating by experts."
+      ],
+      "answer": 0,
+      "explain": "A plural subject takes were plus the past participle translated in the passive.",
+      "ar": "جمع + were + التصريف التالت.",
+      "src": "Review B, question 2.3 (p. 134)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "At first glance, appears attractive the offer.",
+        "At first glance appears the offer attractive.",
+        "At the first glance, the offer appear attractive.",
+        "At first glance, the offer appears attractive."
+      ],
+      "answer": 3,
+      "explain": "English word order after the fronted phrase is subject then verb: the offer appears attractive.",
+      "ar": "الترتيب الصح: the offer appears attractive.",
+      "src": "Review B, question 2.4 (p. 134)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "The app sends frequent notifications; therefore, users check it more often.",
+        "The app sends frequent notifications because users check it more often.",
+        "The app sends frequent notifications; therefore users checks it more often.",
+        "The app sends frequent notifications owing to users check it more often."
+      ],
+      "answer": 0,
+      "explain": "Cause then result needs therefore; because would reverse the logic, and users takes the base form check.",
+      "ar": "السبب الأول والنتيجة بعدها بـ therefore.",
+      "src": "Review B, question 2.5 (p. 134)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Text “When Places Remember”: A place may become a site of memory when people ……… .",
+      "options": [
+        "protect it mainly because of its unusual architectural and artistic qualities",
+        "rebuild it completely so that it appears exactly as it once did",
+        "transform it into a modern museum containing valuable historical objects",
+        "associate it with meaningful events, experiences or individuals from the past"
+      ],
+      "answer": 3,
+      "explain": "The first paragraph says an ordinary house can become a site of memory when people connect it with important events, experiences or individuals.",
+      "ar": "المكان يبقى موقع ذاكرة لما الناس تربطه بأحداث أو أشخاص مهمين.",
+      "src": "Review B, text 3, question A1 (p. 135)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the text, preserving a historical site may not be enough because ……… .",
+      "options": [
+        "visitors may need information and context to understand its significance",
+        "old buildings usually lose their historical value after many years",
+        "most visitors prefer interactive technology to original historical locations",
+        "historical sites can only communicate meaning when objects are displayed there"
+      ],
+      "answer": 0,
+      "explain": "Paragraph 2 says sites of memory do not tell their stories automatically: a ruined building may appear meaningless to a visitor who knows nothing about its history, so signs, photographs and recorded memories provide context.",
+      "ar": "الحفظ لوحده مش كفاية؛ الزائر محتاج معلومات وسياق.",
+      "src": "Review B, question A2 (p. 136)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The word “interpretation” in paragraph 2 is closest in meaning to ……… .",
+      "options": [
+        "protecting an old place from physical damage",
+        "explaining and understanding the meaning of something",
+        "rebuilding a place exactly as it was",
+        "collecting objects from different historical periods"
+      ],
+      "answer": 1,
+      "explain": "Paragraph 2 says interpretation becomes as important as preservation, meaning explaining and understanding what a place means.",
+      "ar": "interpretation = شرح وفهم المعنى.",
+      "src": "Review B, question A3 (p. 136)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The writer mainly aims to ……… .",
+      "options": [
+        "explain how historical places and museums preserve and interpret collective memory",
+        "argue that digital technology should replace traditional museum exhibitions entirely",
+        "persuade governments to turn every important historical building into a museum",
+        "demonstrate that personal stories are more reliable than official historical records"
+      ],
+      "answer": 0,
+      "explain": "The whole text explains how places and museums preserve memory and interpret it, and how technology should support rather than distract from that story.",
+      "ar": "الهدف: يشرح إزاي الأماكن والمتاحف بتحفظ وتفسّر الذاكرة الجماعية.",
+      "src": "Review B, question A4 (p. 136)"
+    },
+    {
+      "n": 26,
+      "type": "tf",
+      "lang": "en",
+      "q": "Sites of memory can help communities understand their identity and heritage.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The text says such places help communities remember their past and consider how it continues to influence the present.",
+      "ar": "صح — مواقع الذاكرة بتساعد المجتمعات تفهم هويتها.",
+      "src": "Review B, question 4.1 (p. 137)"
+    },
+    {
+      "n": 27,
+      "type": "tf",
+      "lang": "en",
+      "q": "Museums present every surviving artefact without making any choices.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. Museums cannot display every object, so curators choose, organise and explain particular artefacts to create a clear narrative.",
+      "ar": "خطأ — المتاحف بتختار وتنظّم.",
+      "src": "Review B, question 4.2 (p. 137)"
+    },
+    {
+      "n": 28,
+      "type": "tf",
+      "lang": "en",
+      "q": "A chronological display presents objects in a random order.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. A chronological display arranges objects in the order in which events or periods occurred.",
+      "ar": "خطأ — الترتيب الزمني مش عشوائي.",
+      "src": "Review B, question 4.3 (p. 137)"
+    },
+    {
+      "n": 29,
+      "type": "tf",
+      "lang": "en",
+      "q": "Poor planning and storage can increase food waste.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. Food is often wasted because people buy more than they need, store it badly or misunderstand date labels.",
+      "ar": "صح — التخطيط والتخزين السيئ بيزود الهدر.",
+      "src": "Review B, question 4.4 (p. 137)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Personal profile (Grand Egyptian Museum): which two objects made an impression on the writer?",
+      "options": [
+        "A wooden comb and a bread mould",
+        "A gold mask and a stone statue",
+        "A piece of jewellery and a clay pot",
+        "A tool and a written papyrus"
+      ],
+      "answer": 0,
+      "explain": "The profile says the writer was surprised by how familiar some objects seemed, especially a wooden comb and a bread mould.",
+      "ar": "أكتر حاجتين أثرت فيه: مشط خشب وقالب عيش.",
+      "src": "Review B, text 5, question 1 (p. 138)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How did the guide help the writer understand the objects despite the crowded gallery?",
+      "options": [
+        "By giving each visitor time to examine the tools and jewellery closely",
+        "By moving the group quickly through the rooms",
+        "By showing photographs instead of the objects",
+        "By asking visitors to read the labels alone"
+      ],
+      "answer": 0,
+      "explain": "The profile says that although the gallery was crowded, the guide gave each visitor time to examine the tools and jewellery closely, which made history feel less distant.",
+      "ar": "الدليل إدى لكل زائر وقت يبص على الأدوات والمجوهرات.",
+      "src": "Review B, text 5, question 2 (p. 138)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Museums play an important role in the ……… (preserve) of national heritage.",
+      "options": [
+        "preservation",
+        "preserving",
+        "preserved",
+        "preservative"
+      ],
+      "answer": 0,
+      "explain": "After the definite article and before of we need the noun preservation.",
+      "ar": "بعد the وقبل of: اسم → preservation.",
+      "src": "Review B, question 6.1 (p. 138)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Visitors should examine the ……… (accurate) of online historical claims before sharing them.",
+      "options": [
+        "accuracy",
+        "accurate",
+        "accurately",
+        "accurateness"
+      ],
+      "answer": 0,
+      "explain": "The noun accuracy fits after the definite article and before of.",
+      "ar": "الاسم accuracy.",
+      "src": "Review B, question 6.2 (p. 138)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: The new signs have made the exhibition more ……… (access) to international visitors.",
+      "options": [
+        "accessible",
+        "access",
+        "accession",
+        "accessing"
+      ],
+      "answer": 0,
+      "explain": "After make + object + more we need the adjective accessible.",
+      "ar": "صفة: accessible.",
+      "src": "Review B, question 6.3 (p. 138)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Recently, food waste ……… (become) a major concern in many countries.",
+      "options": [
+        "has become",
+        "have become",
+        "became",
+        "becomes"
+      ],
+      "answer": 0,
+      "explain": "Food waste is uncountable and singular, and recently signals the present perfect: has become.",
+      "ar": "has become مع مفرد.",
+      "src": "Review B, question 7.1 (p. 138)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Researchers ……… (already/show) that families often buy more food than they use.",
+      "options": [
+        "have already shown",
+        "has already shown",
+        "already showed",
+        "are already showing"
+      ],
+      "answer": 0,
+      "explain": "A plural subject with already takes have plus the past participle: have already shown.",
+      "ar": "have already shown.",
+      "src": "Review B, question 7.2 (p. 138)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Some schools ……… (start) food-awareness campaigns.",
+      "options": [
+        "have started",
+        "has started",
+        "started",
+        "are start"
+      ],
+      "answer": 0,
+      "explain": "Some schools is plural and the present perfect fits the unfinished time frame: have started.",
+      "ar": "have started.",
+      "src": "Review B, question 7.3 (p. 138)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: Several supermarkets ……… (introduce) donation programs.",
+      "options": [
+        "have introduced",
+        "has introduced",
+        "introducing",
+        "have introduce"
+      ],
+      "answer": 0,
+      "explain": "Plural subject with present perfect: have introduced (past participle).",
+      "ar": "have introduced.",
+      "src": "Review B, question 7.4 (p. 138)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: However, many businesses ……… (not/change) their practices yet.",
+      "options": [
+        "have not changed",
+        "has not changed",
+        "did not changed",
+        "not have changed"
+      ],
+      "answer": 0,
+      "explain": "Negative present perfect with a plural subject: have not changed.",
+      "ar": "have not changed.",
+      "src": "Review B, question 7.5 (p. 138)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the museum text that could replace “artifacts”.",
+      "options": [
+        "relics",
+        "treasures",
+        "families",
+        "languages"
+      ],
+      "answer": 0,
+      "explain": "The text speaks of a collection of ancient relics and treasures, so relics replaces artifacts.",
+      "ar": "artifacts = relics.",
+      "src": "Review B, question 8.1 (p. 139)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the museum text that could replace “curator”.",
+      "options": [
+        "keeper",
+        "visitor",
+        "family",
+        "caption"
+      ],
+      "answer": 0,
+      "explain": "The text says the keeper of the collection makes careful decisions about which objects to display.",
+      "ar": "curator = keeper.",
+      "src": "Review B, question 8.2 (p. 139)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the phrase in the museum text that could replace “dynasties”.",
+      "options": [
+        "ruling families",
+        "time-ordered displays",
+        "ancient relics",
+        "future generations"
+      ],
+      "answer": 0,
+      "explain": "The text refers to the rise and fall of successive ruling families, so ruling families replaces dynasties.",
+      "ar": "dynasties = ruling families.",
+      "src": "Review B, question 8.3 (p. 139)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the word in the museum text that could replace “conservation”.",
+      "options": [
+        "safeguarding",
+        "display",
+        "arrangement",
+        "collection"
+      ],
+      "answer": 0,
+      "explain": "The text says thanks to years of careful safeguarding these treasures will survive, so safeguarding replaces conservation.",
+      "ar": "conservation = safeguarding.",
+      "src": "Review B, question 8.4 (p. 139)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the phrase in the museum text that could replace “accessible”.",
+      "options": [
+        "easy to use",
+        "welcoming",
+        "careful",
+        "remarkable"
+      ],
+      "answer": 0,
+      "explain": "The text says the experience is welcoming and easy to use for everyone, so easy to use replaces accessible.",
+      "ar": "accessible = easy to use.",
+      "src": "Review B, question 8.5 (p. 139)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the phrase in the museum text that could replace “chronological”.",
+      "options": [
+        "time-ordered",
+        "successive",
+        "careful",
+        "remarkable"
+      ],
+      "answer": 0,
+      "explain": "The text describes time-ordered displays that help visitors trace the rise and fall of ruling families, so time-ordered replaces chronological.",
+      "ar": "chronological = time-ordered.",
+      "src": "Review B, question 8.6 (p. 139)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Review B, text 3, question 5: Find a sentence from paragraph 3 that shows museums can present history from different perspectives.",
+      "a": "The sentence is: “By presenting different perspectives, museums can offer a more complex understanding of history.” It follows the contrast between traditional exhibitions that focused on powerful leaders and major political events and today's museums that also include the experiences of workers, women, children, minority communities and ordinary families."
+    },
+    {
+      "q": "Review B, text 3, question 6: To what extent do museums successfully balance the need to present multiple perspectives with the responsibility of telling an accurate historical story? Justify your position with evidence from the text.",
+      "a": "The text argues that the balance is possible but requires deliberate choices rather than being automatic. The gain from multiple perspectives is stated clearly: including workers, women, children, minority communities and ordinary families offers a more complex understanding of history, and museums must decide whose experiences to include and which voices may have been ignored in the past. The risk is equally explicit, because storytelling involves responsibility: technology should support the historical story rather than distract from it, and impressive digital effects are of little value if visitors leave without understanding why a place or object matters. So the balance holds when the added voices are supported by interpretation, signs, photographs and recorded memories that let a visitor understand the place, and it fails when display becomes spectacle or when selection is left unexplained."
+    },
+    {
+      "q": "Review B, text 3, question 7: Why does the writer believe that museums have a responsibility when telling historical stories? Use evidence to support your analysis.",
+      "a": "Because a museum does not simply store objects; it decides what the public will remember. The writer says museums act as storytellers, and storytelling involves responsibility, since museums must decide whose experiences to include and which voices may have been ignored in the past. Those choices shape understanding: traditional exhibitions focused on powerful leaders and major political events, while today's museums also include workers, women, children and ordinary families, which changes the picture of history a visitor takes away. Responsibility also covers accuracy of interpretation, because a ruined building may appear meaningless without context, and the wrong kind of presentation leaves a visitor impressed but not informed."
+    },
+    {
+      "q": "Review B, text 3, question 8: How does the writer connect the role of museums to the idea of preserving historical memory? Use evidence from the text.",
+      "a": "The writer connects them by treating preservation and interpretation as two halves of one job. Preserving a place keeps the physical trace, but the meaning of a place depends on how it is preserved and presented, so interpretation becomes as important as preservation; signs, photographs, recorded memories and personal objects turn an unfamiliar place into a historical experience. Museums then act as storytellers who choose and explain, and technology extends that work through interactive screens, digital reconstructions and virtual reality. The link is completed in the final paragraph: by preserving significant places and telling their stories carefully, societies help future generations understand where they came from and how the past continues to shape their world."
+    },
+    {
+      "q": "Review B, writing task (option 1): Write an essay of about 150–180 words on: “Can viral history be trusted?”",
+      "a": "Model essay. Viral history should be treated with caution rather than dismissed outright. The main danger is distortion: a short post removes the context that gives an event its meaning, and a misleading viral post can change people's understanding of a historical event until it is no longer accurate, which is exactly why the review asks readers to verify a date and source before sharing an old photograph. Speed rewards the striking claim, not the checked one, and a post that travels through thousands of shares is rarely accompanied by its evidence. The same tools can still help, because a museum's digital reconstruction or a well-sourced account can reach students who will never visit the site. The difference lies in whether the claim can be traced. A reader who checks who made the claim, when, and on what evidence is using viral history safely; a reader who shares on impression alone is repeating a story that may already be false. Trust the evidence, not the number of shares."
+    },
+    {
+      "q": "Review B, writing task (option 3): Write an essay of about 150–180 words on: “Reducing food waste at school”.",
+      "a": "Model essay. Reducing food waste at school is achievable because most of the waste comes from planning rather than from hunger. Food is often wasted because people buy more than they need, store it badly or misunderstand date labels, and a school canteen repeats those mistakes at scale when it cooks for an expected number of students who never arrive. The first step is measurement: count what is thrown away for one week, and the pattern becomes visible. The second is adjustment: smaller portions with the option of a second serving, a share table for unopened items, and clear storage so that leftovers are used the next day instead of discarded. Teaching makes the change last, because students who understand date labels and portion size carry the habit home. Finally, donation programs, which several supermarkets have already introduced, show that surplus can be redirected rather than binned. None of these steps is expensive; each one depends on the school deciding that the waste is worth counting."
+    }
+  ]
+}

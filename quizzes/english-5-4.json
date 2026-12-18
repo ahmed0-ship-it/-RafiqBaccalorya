@@ -1,0 +1,345 @@
+{
+  "id": "english-5-4",
+  "subject": "english",
+  "unit": "5.4",
+  "lesson": "Individual and Collective Actions",
+  "lang": "en",
+  "unitBook": "Lesson 5.4 — Individual and Collective Actions",
+  "title": "اختبر نفسك — Individual and Collective Actions",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 162–168",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When is the Young Eco-Leaders Summit held, according to the program overview?",
+      "options": [
+        "Saturday 22 April, Earth Day, 9:00am to 5:00pm",
+        "Friday 22 March, 9:00am to 5:00pm",
+        "Saturday 22 April, 5:00pm to 9:00pm",
+        "Sunday 22 May, all day"
+      ],
+      "answer": 0,
+      "explain": "The program overview table is headed “Young Eco-Leaders Summit — Saturday 22 April — Earth Day — 9:00am to 5:00pm”.",
+      "ar": "البرنامج: السبت 22 أبريل، يوم الأرض، من 9 لـ5.",
+      "src": "Young Eco-Leaders Summit overview (p. 162)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which four strands does the Young Eco-Leaders Summit cover?",
+      "options": [
+        "Climate Science, Sustainable Cities, Eco-Activism and Green Technology",
+        "Climate Science, Renewable Energy, Recycling and Transport",
+        "Green Technology, Media, Politics and Economics",
+        "Sustainable Cities, Water, Agriculture and Tourism"
+      ],
+      "answer": 0,
+      "explain": "The table lists four columns: Climate Science (Debate & Advocacy), Sustainable Cities (Community Projects), Eco-Activism (Media & Campaigns) and Green Technology (Innovation Hub).",
+      "ar": "أربع محاور: علوم المناخ، مدن مستدامة، نشاط بيئي، تكنولوجيا خضراء.",
+      "src": "Summit overview (p. 162)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word in paragraph 1 is similar in meaning to “a strong will to finish a task”?",
+      "options": [
+        "determination",
+        "innovation",
+        "communication",
+        "participation"
+      ],
+      "answer": 0,
+      "explain": "The comprehension task points to paragraph 1, where Ms. Karim says she had never seen so much determination from young Egyptians.",
+      "ar": "determination = إصرار.",
+      "src": "Comprehension A1 (p. 164)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which detail shows that Omar's idea is affordable for many families?",
+      "options": [
+        "The materials cost less than 3000 Egyptian pounds",
+        "It was presented at a conference",
+        "It uses solar energy",
+        "It can reduce electricity bills"
+      ],
+      "answer": 0,
+      "explain": "Omar replied to the journalist that the total cost of materials was less than three thousand Egyptian pounds, which is the detail that shows affordability.",
+      "ar": "تكلفة المواد أقل من 3000 جنيه.",
+      "src": "Comprehension A2 (p. 164)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these does the article suggest young Egyptian activists are NOT doing?",
+      "options": [
+        "Ignoring environmental problems",
+        "Using innovation and technology",
+        "Organizing community campaigns",
+        "Working with community volunteers"
+      ],
+      "answer": 0,
+      "explain": "The article shows young people designing low-cost technology and running clean-up campaigns with volunteers, so ignoring environmental problems is the one thing they are not doing.",
+      "ar": "الشباب مش بيتجاهلوا المشكلة، بالعكس.",
+      "src": "Comprehension A3 (p. 164)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What did Omar Taha's team design?",
+      "options": [
+        "A low-cost solar water heater that can be installed on ordinary rooftops",
+        "A wind turbine for the Nile delta",
+        "A battery for storing solar power",
+        "A filter for drinking water"
+      ],
+      "answer": 0,
+      "explain": "Omar Taha, an engineering student from Cairo University, told the audience that his team had designed a low-cost solar water heater that could be installed on ordinary rooftops.",
+      "ar": "سخّان شمسي رخيص يتركب على أسطح عادية.",
+      "src": "Text, paragraph 2 (p. 163)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "By how much could Omar's device reduce a family's electricity bill?",
+      "options": [
+        "By up to forty percent",
+        "By up to ten percent",
+        "By up to seventy percent",
+        "By up to ninety percent"
+      ],
+      "answer": 0,
+      "explain": "He explained that the device could reduce a family's electricity bill by up to forty percent.",
+      "ar": "يوصل لتقليل 40% من فاتورة الكهرباء.",
+      "src": "Text, paragraph 2 (p. 163)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Who is Farida Mustafa?",
+      "options": [
+        "A sixteen-year-old from Luxor who started a Nile clean-up campaign",
+        "An engineering student from Cairo University",
+        "The conference coordinator",
+        "A journalist who attended the conference"
+      ],
+      "answer": 0,
+      "explain": "The text describes another memorable moment from Farida Mustafa, a sixteen-year-old from Luxor, who said she had started a Nile clean-up campaign with just five friends.",
+      "ar": "فريدة: بنت 16 سنة من الأقصر بدأت حملة تنظيف النيل.",
+      "src": "Text, paragraph 3 (p. 163)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How large did Farida's campaign become within a year?",
+      "options": [
+        "Over two hundred volunteers",
+        "Exactly fifty volunteers",
+        "Over two thousand volunteers",
+        "It stayed at five friends"
+      ],
+      "answer": 0,
+      "explain": "She said she had started the campaign with just five friends and that it had grown to over two hundred volunteers within a year.",
+      "ar": "من 5 أصحاب لأكتر من 200 متطوع في سنة.",
+      "src": "Text, paragraph 3 (p. 163)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word from the text could replace “persistence” in paragraph 1?",
+      "options": [
+        "determination",
+        "affordable",
+        "memorable",
+        "participants"
+      ],
+      "answer": 0,
+      "explain": "The word-replacement task pairs persistence with determination, the word used in paragraph 1.",
+      "ar": "persistence = determination.",
+      "src": "Comprehension B1 (p. 164)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word from the text could replace “inexpensive” in paragraph 2?",
+      "options": [
+        "affordable",
+        "determination",
+        "memorable",
+        "innovators"
+      ],
+      "answer": 0,
+      "explain": "The task pairs inexpensive with affordable, the word Omar used when the journalist asked whether the technology was affordable for lower-income families.",
+      "ar": "inexpensive = affordable.",
+      "src": "Comprehension B2 (p. 164)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word from the text could replace “unforgettable” in paragraph 3?",
+      "options": [
+        "memorable",
+        "affordable",
+        "determination",
+        "specially positioned"
+      ],
+      "answer": 0,
+      "explain": "The task pairs unforgettable with memorable, as in “Another memorable moment came from Farida Mustafa”.",
+      "ar": "unforgettable = memorable.",
+      "src": "Comprehension B3 (p. 164)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which phrase from the text could replace “very well-placed” in paragraph 4?",
+      "options": [
+        "specially positioned",
+        "memorable",
+        "affordable",
+        "determination"
+      ],
+      "answer": 0,
+      "explain": "The task pairs very well-placed with specially positioned, as in “Egypt was specially positioned to lead environmental innovation in Africa”.",
+      "ar": "very well-placed = specially positioned.",
+      "src": "Comprehension B4 (p. 164)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What did Ms. Karim remind the delegates as the conference closed?",
+      "options": [
+        "That Egypt was specially positioned to lead environmental innovation in Africa",
+        "That the conference would be cancelled next year",
+        "That only governments can solve the crisis",
+        "That students should stop campaigning"
+      ],
+      "answer": 0,
+      "explain": "The closing paragraph says Ms. Karim reminded the delegates that Egypt was specially positioned to lead environmental innovation in Africa, and that the decisions their generation made would shape the future.",
+      "ar": "مصر في مكانة تسمح لها تقود الابتكار البيئي في أفريقيا.",
+      "src": "Text, paragraph 4 (p. 164)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What did Farida encourage everyone to do?",
+      "options": [
+        "Take action, however small, in their local community",
+        "Wait for the government to act",
+        "Move to another country",
+        "Stop using water from the Nile"
+      ],
+      "answer": 0,
+      "explain": "She encouraged everyone to take action, however small, in their local community, after warning that the river was changing rapidly.",
+      "ar": "تشجّع أي حد يعمل حاجة ولو صغيرة في مجتمعه.",
+      "src": "Text, paragraph 3 (p. 163)"
+    },
+    {
+      "n": 16,
+      "type": "tf",
+      "lang": "en",
+      "q": "The conference was held by the Egyptian Youth Environment Network in Cairo.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The text says that last spring the Egyptian Youth Environment Network held its annual conference in Cairo.",
+      "ar": "صح — المؤتمر في القاهرة بتنظيم الشبكة.",
+      "src": "Text, paragraph 1 (p. 163)"
+    },
+    {
+      "n": 17,
+      "type": "tf",
+      "lang": "en",
+      "q": "Farida's campaign started with two hundred volunteers.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. It started with just five friends and grew to over two hundred volunteers within a year.",
+      "ar": "خطأ — بدأت بخمسة أصحاب.",
+      "src": "Text, paragraph 3 (p. 163)"
+    },
+    {
+      "n": 18,
+      "type": "tf",
+      "lang": "en",
+      "q": "Ms. Karim said that solutions to Egypt's environmental challenges were already being developed by students and young innovators.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. She added that the solutions to Egypt's environmental challenges were already being developed by students and young innovators across the country.",
+      "ar": "صح — طلاب ومبتكرين شباب بيطوروا الحلول.",
+      "src": "Text, paragraph 1 (p. 163)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence reports Omar's words correctly?",
+      "options": [
+        "Omar explained that his team had designed a low-cost solar water heater and that it could reduce electricity bills.",
+        "Omar explained that his team has design a low-cost solar water heater and it can reduce electricity bills.",
+        "Omar explained that his team designed a low-cost solar water heater and it reduces electricity bills yesterday.",
+        "Omar explained his team design a low-cost solar water heater and it could reduced electricity bills."
+      ],
+      "answer": 0,
+      "explain": "The speaking task's example gives the reported version: “Omar explained that his team had designed a low-cost solar water heater and that it could reduce electricity bills.” The tense shifts back one step and the pronoun changes to his.",
+      "ar": "الكلام المنقول: had designed و could.",
+      "src": "Speaking, reported speech example (p. 165)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence reports Farida's warning correctly?",
+      "options": [
+        "She warned that the river was changing rapidly.",
+        "She warned that the river is changing rapidly yesterday.",
+        "She warns that the river changed rapidly tomorrow.",
+        "She warned the river changing rapidly."
+      ],
+      "answer": 0,
+      "explain": "Reporting Farida's warning shifts the present continuous back: “the river was changing rapidly”, with the reporting verb warn followed by that.",
+      "ar": "التحويل الصحيح: was changing.",
+      "src": "Text (p. 163); Speaking task (p. 165)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Comprehension C: What specific example of youth innovation does the text provide involving clean energy for Egyptian homes, and what message did Farida give to other young people?",
+      "a": "The innovation example is Omar Taha's team at Cairo University: a low-cost solar water heater that can be installed on ordinary rooftops, reduces a family's electricity bill by up to forty percent, and costs less than three thousand Egyptian pounds in materials, which makes it affordable for lower-income families. Farida Mustafa's message was that the river was changing rapidly, that their generation had a responsibility to protect it, and that everyone should take action, however small, in their local community. She backed it with her own evidence: a clean-up campaign that began with five friends grew to over two hundred volunteers within a year."
+    },
+    {
+      "q": "JRE: To what extent should young people lead environmental change in their communities? Support your answer with reasons and evidence from the text.",
+      "a": "The text supports a large role without claiming it is enough on its own. Young people can lead because they act where adults have not: Omar Taha's team designed a solar water heater that cuts a family's bill by up to forty percent for under three thousand pounds, and Farida Mustafa turned five friends into more than two hundred volunteers cleaning the Nile in one year. Their advantage is credibility and energy in their own communities, and Ms. Karim states that the solutions to Egypt's environmental challenges are already being developed by students and young innovators, and that Egypt is specially positioned to lead environmental innovation in Africa. The limit is scale and power: rooftop devices and local clean-ups do not replace national policy, the Green Cities Program or the Benban Solar Park, and the earlier lesson in this unit says success depends on governments and individuals together. So young people should lead in their communities, innovating and organizing, while pressing for the policy and investment only governments can supply."
+    },
+    {
+      "q": "Program plan task: Imagine you could organize a Young Eco-Leaders Summit at your own school. Using the four strands of the book's program, describe what you would add or change.",
+      "a": "Model answer. Keep the four strands — Climate Science, Sustainable Cities, Eco-Activism and Green Technology — because they cover knowledge, place, voice and solution. Add a fifth slot, an audit hour: each team walks a part of the school with a checklist (lights left on, taps dripping, paper in the wrong bin, single-use plastic in the canteen) and reports numbers, because the book's own texts work by evidence, not slogans. Change the format so the Innovation Hub ends with one prototype built that day rather than an idea on paper, following Omar's example of a cheap rooftop device. Make the Media & Campaigns team publish a one-page leaflet using the leaflet features from lesson 5.2 — eye-catching headline, subheadings, bullet points, a call to action. Close with a commitment board where each participant writes one habit change and one policy request for the school, and set a date six weeks later to check whether it happened."
+    }
+  ]
+}
