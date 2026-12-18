@@ -6023,6 +6023,31 @@ function fbApi() {
   const db = getFirestore(app);
   const teamRef = (code) => doc(db, "teams", code);
   const userRef = (uid) => doc(db, "users", uid);
+  /* كتالوج المحتوى: مستند واحد فيه فهرس كل المحتوى بدل قراءة كل مستند في كل فتحة صفحة */
+  const CATALOG_ID = "catalog_index_v1";
+  const CATALOG_REF = doc(db, "content", CATALOG_ID);
+  function readContentCollection() {
+    return getDocs(collection(db, "content")).then(function (snap) {
+      return snap.docs
+        .filter(function (d) { return d.id !== CATALOG_ID; })
+        .map(function (d) { return Object.assign({ id: d.id }, d.data()); });
+    });
+  }
+  function writeCatalog(items) {
+    return setDoc(CATALOG_REF, { items: items, count: items.length, updatedAt: Date.now() }).catch(function () {});
+  }
+  function syncCatalogItem(id, removed) {
+    return getDoc(CATALOG_REF).then(function (s) {
+      const d = s.exists() ? s.data() : null;
+      if (!d || !Array.isArray(d.items) || !d.items.length) return null;
+      const items = d.items.filter(function (x) { return x.id !== id; });
+      if (removed) return writeCatalog(items);
+      return getDoc(doc(db, "content", id)).then(function (cs) {
+        if (cs.exists()) items.push(Object.assign({ id: id }, cs.data()));
+        return writeCatalog(items);
+      });
+    }).catch(function () { return null; });
+  }
   return {
     onChange(cb) { onAuthStateChanged(auth, cb); },
     signUp(name, email, pass) {
@@ -6049,12 +6074,22 @@ function fbApi() {
     countTeams() { return getDocs(collection(db, "teams")).then(function (s) { return s.size; }); },
     patchUser(uid, patch) { return updateDoc(userRef(uid), patch); },
     listContent() {
-      return getDocs(collection(db, "content")).then(function (snap) {
-        return snap.docs.map(function (d) { return Object.assign({ id: d.id }, d.data()); });
+      return getDoc(CATALOG_REF).then(function (s) {
+        const d = s.exists() ? s.data() : null;
+        if (d && Array.isArray(d.items) && d.items.length) return d.items;
+        return readContentCollection().then(function (items) { writeCatalog(items); return items; });
+      }).catch(function () { return readContentCollection(); });
+    },
+    saveContent(id, data) {
+      return setDoc(doc(db, "content", id), data, { merge: true }).then(function () {
+        return syncCatalogItem(id, false).then(function () { return null; });
       });
     },
-    saveContent(id, data) { return setDoc(doc(db, "content", id), data, { merge: true }); },
-    removeContent(id) { return deleteDoc(doc(db, "content", id)); },
+    removeContent(id) {
+      return deleteDoc(doc(db, "content", id)).then(function () {
+        return syncCatalogItem(id, true).then(function () { return null; });
+      });
+    },
     getTeam(code) { return getDoc(teamRef(code)).then((s) => (s.exists() ? s.data() : null)); },
     createTeam(code, data) { return setDoc(teamRef(code), data); },
     setMember(code, uid, member) { return updateDoc(teamRef(code), { ["members." + uid]: member }); },
