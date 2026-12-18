@@ -1,0 +1,344 @@
+{
+  "id": "french-1",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les repas et les habitudes alimentaires",
+  "lang": "fr",
+  "unitBook": "Unité 1 — vue d'ensemble (1.1–1.4)",
+  "title": "اختبر نفسك — Les repas et les habitudes alimentaires",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "pages": "p. 9–45",
+  "exercises": "Activités de l'unité 1",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure Pierre prend-il le petit déjeuner ?",
+      "options": [
+        "à sept heures",
+        "à huit heures",
+        "à neuf heures",
+        "à midi"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « Je prends le petit déjeuner à sept heures, et toi ? »",
+      "ar": "بيير بيفطر الساعة 7.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce qu'Ali mange au petit déjeuner ?",
+      "options": [
+        "du pain et du fromage",
+        "un croissant",
+        "du riz et du poulet",
+        "des biscuits"
+      ],
+      "answer": 0,
+      "explain": "Ali : « Moi, je prends le petit déjeuner à 8 heures. Je mange du pain et du fromage. »",
+      "ar": "علي بيفطر عيش وجبنة.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que Pierre boit au petit déjeuner ?",
+      "options": [
+        "du café",
+        "du thé",
+        "du jus",
+        "du lait"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « Moi, je mange un croissant et je bois du café. »",
+      "ar": "بيير بيشرب قهوة.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Avec qui Ali déjeune-t-il ?",
+      "options": [
+        "avec sa famille",
+        "avec ses amis",
+        "à la cantine",
+        "au restaurant"
+      ],
+      "answer": 0,
+      "explain": "Ali : « À midi, je déjeune avec ma famille. Nous mangeons du riz et du poulet. »",
+      "ar": "علي بيتغدى مع عيلته.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les fraises » sont …",
+      "options": [
+        "des fruits",
+        "des légumes",
+        "des boissons",
+        "des desserts"
+      ],
+      "answer": 0,
+      "explain": "Activité 2, question 4 : les fruits = tomates ? Non — dans la liste du livre, les fruits sont les citrons, les poires, les pommes, les bananes, les oranges et les fraises.",
+      "ar": "الفراولة فاكهة.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les oignons » sont …",
+      "options": [
+        "des légumes",
+        "des fruits",
+        "des céréales",
+        "des boissons"
+      ],
+      "answer": 0,
+      "explain": "Dans l'exercice de classement, les oignons sont avec les légumes.",
+      "ar": "البصل خضار.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les pommes de terre » sont …",
+      "options": [
+        "des légumes",
+        "des fruits",
+        "des desserts",
+        "du pain"
+      ],
+      "answer": 0,
+      "explain": "Les pommes de terre font partie des légumes dans le tableau de classement.",
+      "ar": "البطاطس خضار.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif (tu) : « ___ les tomates, les concombres et la laitue. » (couper)",
+      "options": [
+        "Coupe",
+        "Coupes",
+        "Coupez",
+        "Coupons"
+      ],
+      "answer": 0,
+      "explain": "À l'impératif, les verbes en -er ne prennent pas de -s à la 2e personne du singulier : Coupe !",
+      "ar": "الأمر مع tu: Coupe (بدون s).",
+      "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quand Sara va-t-elle au supermarché ?",
+      "options": [
+        "dimanche après-midi",
+        "samedi matin",
+        "vendredi soir",
+        "lundi matin"
+      ],
+      "answer": 0,
+      "explain": "Le texte commence : « Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. »",
+      "ar": "يوم الأحد بعد الضهر.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Avec qui Sara fait-elle les courses ?",
+      "options": [
+        "avec sa mère",
+        "avec son père",
+        "avec ses amies",
+        "toute seule"
+      ],
+      "answer": 0,
+      "explain": "« Sara va au supermarché avec sa mère ».",
+      "ar": "مع مامتها.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que veut acheter Sara au rayon des desserts ?",
+      "options": [
+        "du chocolat noir, des biscuits sucrés et du jus d'orange",
+        "du yaourt et du lait",
+        "du pain et du poulet",
+        "des légumes et des fruits"
+      ],
+      "answer": 0,
+      "explain": "« Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d'orange. »",
+      "ar": "شوكولاتة سودة وبسكويت وعصير برتقان.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quels produits laitiers Sara achète-t-elle ?",
+      "options": [
+        "du yaourt à la fraise, du fromage blanc et du lait",
+        "du beurre et des œufs",
+        "du fromage et du poulet",
+        "du lait et du chocolat"
+      ],
+      "answer": 0,
+      "explain": "« Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait. »",
+      "ar": "زبادي فراولة وجبنة بيضا ولبن.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Dans le dialogue d'évaluation, qu'est-ce que Sami commande ?",
+      "options": [
+        "une grande pizza aux légumes",
+        "une omelette avec des frites",
+        "du poulet rôti",
+        "une salade verte"
+      ],
+      "answer": 0,
+      "explain": "Sami : « Oui, je voudrais une grande pizza aux légumes s'il vous plaît. »",
+      "ar": "سامي طلب بيتزا خضار كبيرة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Youssef commande une omelette avec …",
+      "options": [
+        "des frites",
+        "du riz",
+        "des pâtes",
+        "du pain"
+      ],
+      "answer": 0,
+      "explain": "Youssef : « Et pour moi, une omelette avec des frites. »",
+      "ar": "أومليت مع بطاطس محمرة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson Sami prend-il ?",
+      "options": [
+        "du jus d'orange frais",
+        "de l'eau minérale",
+        "du coca",
+        "du thé glacé"
+      ],
+      "answer": 0,
+      "explain": "Sami : « Oui, je prends du jus d'orange frais. »",
+      "ar": "عصير برتقان طازة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson Youssef prend-il ?",
+      "options": [
+        "de l'eau minérale",
+        "du jus d'orange",
+        "du café",
+        "de la limonade"
+      ],
+      "answer": 0,
+      "explain": "Youssef : « Pour moi, de l'eau minérale. »",
+      "ar": "مياه معدنية.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "type": "mcq",
+      "q": "Quel repas prend-on à midi ?",
+      "options": [
+        "le déjeuner",
+        "le petit déjeuner",
+        "le goûter",
+        "le dîner"
+      ],
+      "answer": 0,
+      "explain": "Le petit déjeuner le matin, le déjeuner à midi, le goûter l'après-midi, le dîner le soir.",
+      "ar": "الغدا اسمه le déjeuner.",
+      "src": "Activité 2, p. 11",
+      "n": 17,
+      "lang": "fr"
+    },
+    {
+      "type": "mcq",
+      "q": "Quel article partitif utilise-t-on avec « eau » ?",
+      "options": [
+        "de l'",
+        "du",
+        "de la",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "Devant une voyelle : de l'eau.",
+      "ar": "قبل حرف متحرك: de l'.",
+      "src": "Activité 3, p. 13",
+      "n": 18,
+      "lang": "fr"
+    },
+    {
+      "type": "mcq",
+      "q": "Complétez : « Je vais ___ du jus d'orange. » (boire, futur proche)",
+      "options": [
+        "boire",
+        "bois",
+        "buvez",
+        "boit"
+      ],
+      "answer": 0,
+      "explain": "Futur proche : aller + infinitif → je vais boire.",
+      "ar": "aller + المصدر.",
+      "src": "Activité 3, p. 32",
+      "n": 19,
+      "lang": "fr"
+    },
+    {
+      "type": "mcq",
+      "q": "Dans quel rayon achète-t-on du yaourt et du fromage blanc ?",
+      "options": [
+        "les produits laitiers",
+        "la boucherie",
+        "l'épicerie",
+        "les fruits et légumes"
+      ],
+      "answer": 0,
+      "explain": "Le lait, le yaourt et le fromage blanc sont des produits laitiers.",
+      "ar": "الزبادي والجبنة في قسم الألبان.",
+      "src": "Activité 2, p. 31",
+      "n": 20,
+      "lang": "fr"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Présentez en 5 à 6 phrases vos habitudes alimentaires : les quatre repas, ce que vous mangez et buvez, et ce que vous préférez.",
+      "a": "Exemple : Le matin, je prends le petit déjeuner à sept heures : je mange du pain avec du fromage et de la confiture, et je bois du thé. À midi, je déjeune avec ma famille ; nous mangeons du riz, du poulet et de la salade. L'après-midi, je prends un goûter léger : un fruit ou un yaourt. Le soir, je dîne à vingt heures, souvent avec une soupe et du poisson. Je bois beaucoup d'eau et je mange des fruits tous les jours, parce que je préfère une alimentation équilibrée."
+    },
+    {
+      "q": "Vous faites les courses pour la semaine : écrivez votre liste en la classant par rayon (fruits et légumes, boucherie, produits laitiers, épicerie) et justifiez vos choix en deux phrases.",
+      "a": "Exemple : Ma liste : à la boucherie, du poulet et du poisson ; aux fruits et légumes, des tomates, des courgettes, des carottes et des pommes ; aux produits laitiers, du lait et du yaourt ; à l'épicerie, du riz, du pain, des pâtes et de l'huile. J'ai choisi ces produits parce qu'ils permettent de préparer des repas variés et équilibrés pour toute la semaine. En plus, les produits frais ne sont pas chers au marché du quartier."
+    }
+  ]
+}
