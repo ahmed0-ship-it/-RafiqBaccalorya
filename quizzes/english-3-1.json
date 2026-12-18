@@ -1,0 +1,244 @@
+{
+  "id": "english-3-1",
+  "subject": "english",
+  "unit": "3.1",
+  "lesson": "Sites of Memory",
+  "lang": "en",
+  "unitBook": "Lesson 3-1 — Sites of Memory",
+  "title": "اختبر نفسك — Sites of Memory",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 76–81",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the unit timeline, what happened in 3100 BC?",
+      "options": [
+        "King Narmer united Upper and Lower Egypt and the first hieroglyphic records were created",
+        "Alexander the Great founded Alexandria",
+        "Champollion deciphered the Rosetta Stone",
+        "The Egyptian Museum was founded in Cairo"
+      ],
+      "answer": 0,
+      "explain": "The timeline gives 3100 BC: King Narmer united Upper & Lower Egypt — the first hieroglyphic records were created.",
+      "ar": "سنة 3100 ق.م: نارمر وحّد مصر العليا والسفلى وأول نقوش هيروغليفية.",
+      "src": "Timeline (p. 76)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the timeline record for 1822 AD?",
+      "options": [
+        "Champollion deciphered the Rosetta Stone and ancient Egyptian writing was finally understood",
+        "The Grand Egyptian Museum opened to the public",
+        "The Islamic Art Museum was founded",
+        "Alexander the Great founded Alexandria"
+      ],
+      "answer": 0,
+      "explain": "The timeline gives 1822 AD: Champollion deciphered the Rosetta Stone — ancient Egyptian writing was finally understood.",
+      "ar": "1822: شامبليون فك رموز حجر رشيد.",
+      "src": "Timeline (p. 76)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When did the Grand Egyptian Museum open to the public, according to the timeline?",
+      "options": [
+        "4 November 2025",
+        "1858",
+        "1902",
+        "2003"
+      ],
+      "answer": 0,
+      "explain": "The timeline's last row reads: Grand Egyptian Museum (GEM) opened to the public on 4 November 2025.",
+      "ar": "المتحف المصري الكبير اتفتح في 4 نوفمبر 2025.",
+      "src": "Timeline (p. 76)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the listening “The Stones That Remember”, where is the speaker standing at the beginning of the recording?",
+      "options": [
+        "At Karnak, in the early morning before the tour groups arrive",
+        "Inside the Egyptian Museum in Cairo",
+        "On the Giza Plateau at sunset",
+        "In a classroom in Luxor"
+      ],
+      "answer": 0,
+      "explain": "The True/False table's answer for statement 1 quotes the recording: “In the early morning, before the tour groups arrive…”.",
+      "ar": "الراوي واقف في الكرنك الصبح بدري قبل ما مجموعات الزوار تيجي.",
+      "src": "Listening A1 / T-F table 1 (pp. 78–79)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Over how many years was Karnak Temple built, according to the recording?",
+      "options": [
+        "About two thousand years",
+        "About two hundred years",
+        "About fifty years",
+        "About ten thousand years"
+      ],
+      "answer": 0,
+      "explain": "The JRE box on p. 78 says Karnak was built and changed over about two thousand years, and the gap-fill asks the same question of the recording.",
+      "ar": "الكرنك اتبنى على مدى حوالي ألفين سنة.",
+      "src": "Listening A2 (p. 78)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the phrase “a landscape of accumulated memory” mean in the recording?",
+      "options": [
+        "A place where layer after layer of building and memory has built up over time",
+        "A landscape painted by modern artists",
+        "A place where memories are forgotten",
+        "A map of Egypt's modern cities"
+      ],
+      "answer": 0,
+      "explain": "The analysis question asks what the phrase means, and the vocabulary list gives accumulated = built up or collected over time.",
+      "ar": "“landscape of accumulated memory” = مكان تراكمت فيه الذكريات طبقة فوق طبقة.",
+      "src": "Listening C2 / Vocabulary (pp. 78–79)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The speaker says the Hypostyle Hall was designed “not simply to impress”. What was its real purpose?",
+      "options": [
+        "To communicate that the pharaoh was the gods' representative on earth",
+        "To store grain for the city",
+        "To serve as a market for traders",
+        "To hide the temple from invaders"
+      ],
+      "answer": 0,
+      "explain": "The evaluation question and gap-fill 2 show the answer: the columns communicated that the pharaoh was the gods' representative on earth.",
+      "ar": "قاعة الأعمدة كانت بتوصّل إن الفرعون هو ممثل الآلهة على الأرض.",
+      "src": "Listening B2 / C3 (p. 78)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “inscribed” mean?",
+      "options": [
+        "written or carved into a surface",
+        "extremely large in size",
+        "converted into signs or symbols to carry meaning",
+        "strong love and care for someone or something"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives inscribed = written or carved into a surface.",
+      "ar": "inscribed = مكتوب أو محفور على سطح.",
+      "src": "Vocabulary (p. 79)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “converted into signs or symbols to carry meaning”?",
+      "options": [
+        "encoded",
+        "devotion",
+        "representative",
+        "massive"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives encoded = converted into signs or symbols to carry meaning.",
+      "ar": "encoded = محوّل لرموز أو علامات.",
+      "src": "Vocabulary (p. 79)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “a person who speaks for others”?",
+      "options": [
+        "representative",
+        "accumulated",
+        "sphinx",
+        "inscribed"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives representative = a person who speaks for others.",
+      "ar": "representative = شخص بيتكلم باسم غيره.",
+      "src": "Vocabulary (p. 79)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the right prepositional phrase: “Ahmed and his family arrived ______ the morning.”",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "during"
+      ],
+      "answer": 0,
+      "explain": "The grammar table gives in + enclosed space / period of time; “in the morning” is the time phrase used in the gap-fill.",
+      "ar": "بنقول in the morning.",
+      "src": "Grammar in Context B1 (p. 81)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “Later, they walked ______ the Nile and took many photos.”",
+      "options": [
+        "along",
+        "across",
+        "at",
+        "for"
+      ],
+      "answer": 0,
+      "explain": "The grammar table gives along + linear space, e.g. “along the avenue of sphinxes”.",
+      "ar": "along = على طول (خطي).",
+      "src": "Grammar in Context B3 (p. 81)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The mistake-correction passage says “On the entrance, visitors admire the avenue of sphinxes”. What is the correct preposition?",
+      "options": [
+        "At the entrance",
+        "In the entrance",
+        "Along the entrance",
+        "For the entrance"
+      ],
+      "answer": 0,
+      "explain": "The grammar table gives at + specific location, so “at the entrance” is correct.",
+      "ar": "الصح: at the entrance.",
+      "src": "Grammar in Context C (p. 81)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which correction fixes “the great columns during the Hypostyle Hall”?",
+      "options": [
+        "the great columns in the Hypostyle Hall",
+        "the great columns at the Hypostyle Hall",
+        "the great columns for the Hypostyle Hall",
+        "the great columns on the Hypostyle Hall"
+      ],
+      "answer": 0,
+      "explain": "The table gives in + enclosed space / area, so “in the Hypostyle Hall” is correct.",
+      "ar": "in + مكان مغلق: in the Hypostyle Hall.",
+      "src": "Grammar in Context C (p. 81)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "What makes a place a “site of memory”, and why do historical sites still matter? Use Karnak and the unit timeline as examples.",
+      "a": "A site of memory is a place where a nation's identity and heritage are preserved in stone: it reflects the achievements of past civilizations and lets people understand their history more deeply, connect with the past and learn lessons that still influence society. Karnak is the model in this lesson — built and changed over about two thousand years, it is described in the recording as “a landscape of accumulated memory”, and its Hypostyle Hall was designed not simply to impress but to communicate that the pharaoh was the gods' representative on earth. The unit timeline shows the same idea across Egyptian memory: Narmer's unification and the first hieroglyphic records in 3100 BC, Alexander founding Alexandria in 332 BC, Champollion deciphering the Rosetta Stone in 1822, the Egyptian Museum founded in 1858, and the Grand Egyptian Museum opening on 4 November 2025. Sites matter because they are where each generation gives the past a new meaning, and because the prepositions we use about them — at the entrance, in the hall, along the avenue, during the reign, for two thousand years — carry exactly that sense of place, sequence and duration."
+    }
+  ]
+}

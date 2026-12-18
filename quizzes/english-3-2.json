@@ -1,0 +1,206 @@
+{
+  "id": "english-3-2",
+  "subject": "english",
+  "unit": "3.2",
+  "lesson": "The Museum as a Storyteller",
+  "lang": "en",
+  "unitBook": "Lesson 3-2 — The Museum as a Storyteller",
+  "title": "اختبر نفسك — The Museum as a Storyteller",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 82–87",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In what way does a museum act as a “storyteller” rather than just a collection of old objects?",
+      "options": [
+        "It interprets the past: by choosing which artifacts to display and how to describe them, curation creates a narrative",
+        "It stores objects in locked rooms with no explanation",
+        "It only sells souvenirs to tourists",
+        "It shows objects in random order without labels"
+      ],
+      "answer": 0,
+      "explain": "The lesson's opening answer says a museum is a storyteller because it does not just show history, it interprets the past; curation creates a narrative.",
+      "ar": "المتحف راوي حكاية لأنه يفسّر الماضي، والتنظيم نفسه بيخلق حكاية.",
+      "src": "Opening question (p. 82)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which museum in the table is described as the world's largest archaeological museum, founded in 2002 on the Giza Plateau?",
+      "options": [
+        "Grand Egyptian Museum (GEM)",
+        "Coptic Museum",
+        "Islamic Art Museum",
+        "Alexandria National Museum"
+      ],
+      "answer": 0,
+      "explain": "The table gives GEM: Giza Plateau, founded 2002, focus complete Egyptian civilization, notable feature “world's largest archaeological museum”.",
+      "ar": "GEM أكبر متحف أثري في العالم، هضبة الجيزة، 2002.",
+      "src": "Egypt's Major History Museums table (p. 82)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the table, which museum holds the world's largest collection of Coptic artifacts?",
+      "options": [
+        "Coptic Museum in Old Cairo",
+        "Alexandria National Museum",
+        "The Grand Egyptian Museum",
+        "Islamic Art Museum"
+      ],
+      "answer": 0,
+      "explain": "The table gives the Coptic Museum: Old Cairo, founded 1910, focus Christian Egypt (Coptic era), notable feature “the world's largest collection of Coptic artifacts”.",
+      "ar": "المتحف القبطي في مصر القديمة فيه أكبر مجموعة قبطية.",
+      "src": "Museums table (p. 82)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How large is the GEM's site, and how many artifacts does it house?",
+      "options": [
+        "45,000 square meters, more than 100,000 artifacts",
+        "100,000 square meters, 45,000 artifacts",
+        "4,500 square meters, 10,000 artifacts",
+        "450,000 square meters, 1,000 artifacts"
+      ],
+      "answer": 0,
+      "explain": "The article says the museum covers 45,000 square meters and houses more than 100,000 artifacts from ancient Egypt.",
+      "ar": "45 ألف متر مربع وأكتر من 100 ألف قطعة أثرية.",
+      "src": "A Journey Through Time (p. 83)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What makes the Grand Staircase significant?",
+      "options": [
+        "It features 87 colossal royal statues arranged in chronological order, introducing thousands of years of civilization",
+        "It is the only staircase in the world made of gold",
+        "It leads to a car park",
+        "It displays only modern art"
+      ],
+      "answer": 0,
+      "explain": "The comprehension question asks this and the text answers: the Grand Staircase features 87 colossal royal statues arranged in chronological order, giving a breathtaking introduction to thousands of years of Egyptian civilization.",
+      "ar": "السلم العظيم فيه 87 تمثال ملكي ضخم بترتيب زمني.",
+      "src": "Comprehension A (pp. 83–84)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How does the GEM organize the visitor's journey?",
+      "options": [
+        "It begins in prehistory and moves forward through the great dynasties of ancient Egypt",
+        "It starts with modern art and ends with prehistory",
+        "It groups objects only by colour and size",
+        "It has no fixed order at all"
+      ],
+      "answer": 0,
+      "explain": "The text says the journey begins in prehistory and moves forward through the great dynasties, which helps visitors understand how the civilization developed step by step.",
+      "ar": "الرحلة بتبدأ من عصور ما قبل التاريخ وتتقدم خلال الأسرات.",
+      "src": "Comprehension A (p. 84)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “curators” mean in this article?",
+      "options": [
+        "People who look after and organize the contents of a museum or exhibition",
+        "Visitors who buy tickets",
+        "Workers who build the museum walls",
+        "Tour guides who only translate"
+      ],
+      "answer": 0,
+      "explain": "The vocabulary list gives curators = people who look after and organize the contents of a museum or exhibition.",
+      "ar": "curators = اللي بيحافظوا وينظموا محتويات المتحف.",
+      "src": "Vocabulary 2 (p. 85)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “arranged in the order in which events happened over time”?",
+      "options": [
+        "chronological",
+        "multilingual",
+        "accessible",
+        "conservation"
+      ],
+      "answer": 0,
+      "explain": "The vocabulary list gives chronological = arranged in the order in which events happened over time.",
+      "ar": "chronological = بترتيب زمني.",
+      "src": "Vocabulary 6 (p. 85)"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "The article says the complete collection of Tutankhamun had been displayed together before at another museum.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. The text says the complete collection of Tutankhamun is displayed together “for the first time in history”.",
+      "ar": "خطأ — لأول مرة في التاريخ.",
+      "src": "Comprehension B2 (p. 85)"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "The article states that the GEM's full collection is complete and finished.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. The text says the collection continues to grow, develop and surprise its visitors.",
+      "ar": "خطأ — المجموعة لسه بتكبر.",
+      "src": "Comprehension B3 (p. 85)"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "Conservation laboratories inside the GEM help preserve artifacts for future generations.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The text says conservation laboratories allow experts to study and restore artifacts using the latest technology so that national treasures are preserved for future generations.",
+      "ar": "صح — معامل الترميم بتحفظ القطع للأجيال الجاية.",
+      "src": "Comprehension B4 (p. 84)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which two features of the GEM does the text give for making it accessible to Egyptian and international visitors of all ages?",
+      "options": [
+        "Multilingual labels, interactive screens and guided tours",
+        "Free entry and free food",
+        "Silent rooms with no labels",
+        "Only Arabic labels and no guides"
+      ],
+      "answer": 0,
+      "explain": "The text says multilingual labels, interactive screens and guided tours make the experience enjoyable and accessible.",
+      "ar": "لافتات متعددة اللغات وشاشات تفاعلية وجولات مرشدة.",
+      "src": "A Journey Through Time (p. 83)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "“One museum cannot tell every story from Egypt's rich past.” Discuss how the GEM tries to be more than a place for displaying artifacts, and what a single museum cannot do.",
+      "a": "The GEM opened to the public on 4 November 2025 and has been described as the largest archaeological museum in the world: near the Pyramids of Giza, covering 45,000 square meters, housing more than 100,000 artifacts, with the complete collection of Tutankhamun displayed together for the first time and a Grand Staircase of 87 colossal royal statues in chronological order. It is more than a display space because curators make narrative decisions — what to show, how to arrange it, which stories to tell — and the journey runs from prehistory through the great dynasties so visitors understand how the civilization developed step by step. Education is central: school trips, workshops and special programmes, plus multilingual labels, interactive screens and guided tours, make it accessible and give Egyptian students a hands-on connection with their heritage. Conservation laboratories, where experts study and restore objects with the latest technology, add the scientific role. Yet the counter-view in the lesson is fair: one museum cannot tell every story from Egypt's rich past. The GEM represents the depth and variety of ancient Egyptian life as far as it can, but its collection continues to grow and it cannot stand in for the Coptic Museum, the Islamic Art Museum or Alexandria's multi-era displays."
+    }
+  ]
+}
