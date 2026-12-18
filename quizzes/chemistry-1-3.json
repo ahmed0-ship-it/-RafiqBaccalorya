@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-1-3",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Phase Diagram",
+  "lang": "en",
+  "unitBook": "Lesson 1-3 — Phase Diagram",
+  "title": "اختبر نفسك — Phase Diagram",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 13–16",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "On the phase diagram of carbon dioxide, region I is solid, region II is liquid. What is region III?",
+      "options": [
+        "Gas",
+        "Solid",
+        "Liquid",
+        "Supercritical fluid"
+      ],
+      "answer": 0,
+      "explain": "As temperature rises at constant pressure the state goes solid → liquid → gas, so the region above the liquid line is the gas region.",
+      "ar": "بزيادة الحرارة عند ضغط ثابت: صلب ← سائل ← غاز، فمنطقة III غاز.",
+      "src": "Warm Up (p. 15)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The point where the three curves of a phase diagram meet is called the:",
+      "options": [
+        "triple point",
+        "critical point",
+        "boiling point",
+        "melting point"
+      ],
+      "answer": 0,
+      "explain": "At the triple point all three states exist together in equilibrium.",
+      "ar": "نقطة التقاء المنحنيات التلاتة = النقطة الثلاثية، وفيها الحالات التلاتة مع بعض.",
+      "src": "Lesson text (p. 14)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The change of state from region II (liquid) to region I (solid) is called:",
+      "options": [
+        "freezing (solidification)",
+        "melting",
+        "sublimation",
+        "condensation"
+      ],
+      "answer": 0,
+      "explain": "Going from liquid to solid is freezing; the reverse, solid to liquid, is melting.",
+      "ar": "من سائل لصلب = تجمّد.",
+      "src": "Warm Up (b) (p. 15)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Above the critical point the liquid and gas states become indistinguishable.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Beyond the critical point the substance is a supercritical fluid, with no clear boundary between liquid and gas.",
+      "ar": "صح — فوق النقطة الحرجة بيبقى سائل فوق حرج ومفيش فرق واضح بين السائل والغاز.",
+      "src": "Lesson text (p. 14)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "For carbon dioxide, increasing the pressure raises the melting point of the solid.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct for CO₂: its melting curve slopes the other way from water's, so raising the pressure raises the melting point.",
+      "ar": "صح في حالة ثاني أكسيد الكربون: زيادة الضغط بترفع نقطة الانصهار.",
+      "src": "Warm Up (c) (p. 15)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Describe the phase diagram of water: what the three curves show, what the triple point and the critical point mean, and what happens to ice at constant pressure as it is heated.",
+      "a": "The three curves are the sublimation curve (solid–gas), the melting curve (solid–liquid) and the vaporisation curve (liquid–gas); they meet at the triple point, where all three states are in equilibrium, and the vaporisation curve ends at the critical point, above which liquid and gas cannot be told apart. For water the melting curve slopes backwards, so raising the pressure lowers the melting point. At constant pressure, heating ice first melts it at 0 °C (temperature constant while latent heat is absorbed), then raises the temperature of the liquid, and finally boils it at 100 °C at 1 atm, with the temperature constant again during boiling."
+    }
+  ]
+}

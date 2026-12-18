@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-1-1",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Changes of State",
+  "lang": "en",
+  "unitBook": "Lesson 1-1 — Changes of State",
+  "title": "اختبر نفسك — Changes of State",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 1–6",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which substance is expected to have the highest boiling point?",
+      "options": [
+        "CH₄",
+        "H₂S",
+        "H₂O",
+        "CO₂"
+      ],
+      "answer": 2,
+      "explain": "Water forms hydrogen bonds between its molecules, so extra energy is needed to separate them, which raises the boiling point.",
+      "ar": "المية أعلى نقطة غليان لأن بين جزيئاتها روابط هيدروجينية محتاجة طاقة أكبر للفصل.",
+      "src": "Exercise — Choose the correct answer, Q1 (p. 5)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A scientist observes that substance X melts at a much higher temperature than substance Y. What can be inferred?",
+      "options": [
+        "Substance X has stronger attractive forces.",
+        "Substance X contains fewer particles.",
+        "Substance X has a lower molecular mass.",
+        "Substance X contains more gas particles."
+      ],
+      "answer": 0,
+      "explain": "A higher melting point means more energy is needed to overcome the forces between the particles, so those forces are stronger.",
+      "ar": "نقطة انصهار أعلى معناها قوى تجاذب أقوى بين الجزيئات.",
+      "src": "Exercise — Choose the correct answer, Q2 (p. 5)"
+    },
+    {
+      "n": 3,
+      "type": "tf",
+      "lang": "en",
+      "q": "While a solid is melting, the temperature stays constant even though heat is still being added.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The added heat (latent heat of fusion) is used to overcome the attractive forces between particles, not to raise the temperature.",
+      "ar": "صح — الحرارة المستهلكة في الانصهار بتتكسر بيها القوى بين الجزيئات، فالحرارة ثابتة.",
+      "src": "Lesson text — heating curve (pp. 4–5)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How much heat is needed to melt 36 g of ice at 0 °C? (heat of fusion of water = 6.0 kJ/mol; H = 1, O = 16)",
+      "options": [
+        "6 kJ",
+        "12 kJ",
+        "24 kJ",
+        "36 kJ"
+      ],
+      "answer": 1,
+      "explain": "36 g ÷ 18 g/mol = 2.0 mol, and 2.0 mol × 6.0 kJ/mol = 12 kJ.",
+      "ar": "٣٦ جم ÷ ١٨ = ٢ مول، × ٦ كيلوجول = ١٢ كيلوجول.",
+      "src": "Worked example (p. 2)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Water has a much lower molecular mass than H₂Te, yet water boils at a higher temperature.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Molecular mass alone cannot explain boiling points; the hydrogen bonds between water molecules make its boiling point higher.",
+      "ar": "صح — كتلة الجزيء لوحدها مش بتفسّر الغليان، الروابط الهيدروجينية في المية هي السبب.",
+      "src": "Challenge Your Thinking (p. 6)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "How many kJ of heat are required to heat 9.0 g of ice at 0 °C to water at 80 °C? Answer to two significant figures. (Heat of fusion of ice = 6.0 kJ/mol, specific heat capacity of water = 4.2 J/(g·K), H = 1, O = 16.)",
+      "a": "9.0 g ÷ 18 g/mol = 0.50 mol, so melting needs 0.50 × 6.0 = 3.0 kJ. Heating the water from 0 °C to 80 °C needs 9.0 × 4.2 × 80 = 3024 J = 3.0 kJ. Total = 3.0 + 3.0 = 6.0 kJ (two significant figures)."
+    }
+  ]
+}
