@@ -512,5 +512,61 @@
     "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
     "file": "quizzes/finance-l22-ar.json",
     "count": 5
+  },
+  {
+    "id": "finance-l8-en",
+    "subject": "finance",
+    "unit": "8",
+    "lesson": "ابحث عن شركة حولك",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 8 — Expand: Research a Company Around You",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l8-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l8-ar",
+    "subject": "finance",
+    "unit": "8",
+    "lesson": "ابحث عن شركة حولك",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثامن — توسّع: ابحث عن شركة حولك",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l8-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l12-en",
+    "subject": "finance",
+    "unit": "12",
+    "lesson": "استخدم جدول بيانات لإدارة مصروفك",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 12 — Expand: Use a Spreadsheet to Manage Your Allowance",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l12-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l12-ar",
+    "subject": "finance",
+    "unit": "12",
+    "lesson": "استخدم جدول بيانات لإدارة مصروفك",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثاني عشر — توسّع: استخدم جدول بيانات لإدارة مصروفك",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l12-ar.json",
+    "count": 5
   }
 ]
