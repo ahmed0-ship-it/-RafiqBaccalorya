@@ -92,5 +92,89 @@
     "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
     "file": "quizzes/finance-l3-ar.json",
     "count": 5
+  },
+  {
+    "id": "finance-l4-en",
+    "subject": "finance",
+    "unit": "4",
+    "lesson": "فهم الزكاة",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 4 — Understanding Zakat",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l4-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l4-ar",
+    "subject": "finance",
+    "unit": "4",
+    "lesson": "فهم الزكاة",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الرابع — فهم الزكاة",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l4-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l5-en",
+    "subject": "finance",
+    "unit": "5",
+    "lesson": "ما المنشأة؟",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 5 — What Is a Business?",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l5-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l5-ar",
+    "subject": "finance",
+    "unit": "5",
+    "lesson": "ما المنشأة؟",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الخامس — ما المنشأة؟",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l5-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l6-en",
+    "subject": "finance",
+    "unit": "6",
+    "lesson": "عمليات الأعمال والاقتصاد",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 6 — Business Operations and the Economy",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l6-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l6-ar",
+    "subject": "finance",
+    "unit": "6",
+    "lesson": "عمليات الأعمال والاقتصاد",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس السادس — عمليات الأعمال والاقتصاد",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l6-ar.json",
+    "count": 5
   }
 ]
