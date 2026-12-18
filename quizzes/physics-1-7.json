@@ -1,0 +1,98 @@
+{
+  "id": "physics-1-7",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Momentum and Impulse",
+  "lang": "en",
+  "unitBook": "Lesson 1-7 — Momentum and Impulse",
+  "title": "اختبر نفسك — Momentum and Impulse",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 38–43",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A force of 2.5 N acts for 0.40 s on a 2.0 kg object. What is the impulse?",
+      "options": [
+        "1.0 N·s",
+        "2.5 N·s",
+        "6.3 N·s",
+        "0.4 N·s"
+      ],
+      "answer": 0,
+      "explain": "Impulse = F × t = 2.5 × 0.40 = 1.0 N·s.",
+      "ar": "الدفع = القوة × الزمن = ١.٠ نيوتن·ثانية.",
+      "src": "Exercise (a)(i) (p. 43)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "That object was moving at 1.0 m/s. What is its speed after the impulse?",
+      "options": [
+        "1.5 m/s",
+        "2.5 m/s",
+        "1.0 m/s",
+        "3.5 m/s"
+      ],
+      "answer": 0,
+      "explain": "The impulse equals the change in momentum: 2.0 × 1.0 + 1.0 = 3.0 kg·m/s, so v = 3.0 / 2.0 = 1.5 m/s.",
+      "ar": "الدفع = التغير في كمية الحركة، فالسرعة تصبح ١.٥ م/ث.",
+      "src": "Exercise (a)(iii) (p. 43)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 0.14 kg ball moving at 40 m/s is caught and stopped. What is the magnitude of the impulse it receives?",
+      "options": [
+        "5.6 N·s",
+        "0.14 N·s",
+        "40 N·s",
+        "2.8 N·s"
+      ],
+      "answer": 0,
+      "explain": "The impulse equals the change in momentum: 0.14 × 40 = 5.6 N·s.",
+      "ar": "الدفع = ٠.١٤ × ٤٠ = ٥.٦ نيوتن·ثانية.",
+      "src": "Exercise (b)(i) (p. 43)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If the contact time in that catch is 2.0 × 10⁻² s, what is the average force?",
+      "options": [
+        "280 N",
+        "56 N",
+        "5.6 N",
+        "1400 N"
+      ],
+      "answer": 0,
+      "explain": "F = impulse / time = 5.6 / 0.02 = 280 N.",
+      "ar": "القوة = الدفع ÷ الزمن = ٢٨٠ نيوتن.",
+      "src": "Exercise (b)(ii) (p. 43)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "The impulse applied to an object equals its change in momentum.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. That is the impulse–momentum theorem, F × t = Δp, which is Newton's second law rewritten.",
+      "ar": "صح — الدفع = التغير في كمية الحركة.",
+      "src": "Lesson text (p. 38)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why a cricketer or a goalkeeper moves their hands backwards while catching a fast ball, using impulse and momentum.",
+      "a": "The ball has a fixed momentum, so stopping it needs a fixed change in momentum, which means a fixed impulse. Because impulse = average force × contact time, making the contact time longer makes the average force smaller. Moving the hands back as the ball arrives extends the contact time, so the force on the hands (and on the ball) is reduced, which is safer and stops the ball more gently. The same reasoning explains why airbags and crumple zones reduce injury in a crash."
+    }
+  ]
+}

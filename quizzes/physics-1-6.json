@@ -1,0 +1,98 @@
+{
+  "id": "physics-1-6",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Power and Efficiency",
+  "lang": "en",
+  "unitBook": "Lesson 1-6 — Power and Efficiency",
+  "title": "اختبر نفسك — Power and Efficiency",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 32–37",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A lift raises 1.5 × 10³ kg through 18 m at constant speed. What work does it do on the load? (g = 9.8 m/s²)",
+      "options": [
+        "About 2.6 × 10⁵ J",
+        "About 1.5 × 10⁴ J",
+        "About 2.6 × 10⁴ J",
+        "About 8.8 × 10³ J"
+      ],
+      "answer": 0,
+      "explain": "W = mgh = 1500 × 9.8 × 18 ≈ 2.65 × 10⁵ J.",
+      "ar": "الشغل = الكتلة × g × الارتفاع ≈ ٢.٦ × ١٠⁵ جول.",
+      "src": "Exercise (1)(a) (p. 37)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The same lift takes 30 s. What is its power output?",
+      "options": [
+        "About 8.8 kW",
+        "About 2.6 kW",
+        "About 26 kW",
+        "About 0.88 kW"
+      ],
+      "answer": 0,
+      "explain": "P = W / t = 2.65 × 10⁵ / 30 ≈ 8.8 × 10³ W.",
+      "ar": "القدرة = الشغل ÷ الزمن ≈ ٨.٨ كيلوواط.",
+      "src": "Exercise (1)(b) (p. 37)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the constant speed of that load?",
+      "options": [
+        "0.60 m/s",
+        "1.7 m/s",
+        "0.30 m/s",
+        "9.8 m/s"
+      ],
+      "answer": 0,
+      "explain": "v = h / t = 18 / 30 = 0.60 m/s.",
+      "ar": "السرعة = ١٨ ÷ ٣٠ = ٠.٦ م/ث.",
+      "src": "Exercise (1)(c) (p. 37)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Two lifts raise 600 kg through 9.0 m; A takes 24 s and B takes 12 s. How do their powers compare?",
+      "options": [
+        "B is twice A: about 4.4 kW against 2.2 kW",
+        "A is twice B",
+        "They are equal",
+        "B is four times A"
+      ],
+      "answer": 0,
+      "explain": "Both do the same work (5.3 × 10⁴ J), and power is work ÷ time, so halving the time doubles the power.",
+      "ar": "نفس الشغل بس بنص الزمن، فالقدرة بتتضاعف: ٤.٤ مقابل ٢.٢ كيلوواط.",
+      "src": "Exercise (2)(b) (p. 37)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Both lifts do the same useful work on their loads because they raise the same mass through the same height.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Work against gravity depends on mass and height only, not on how fast the lift moves.",
+      "ar": "صح — الشغل ضد الجاذبية بيعتمد على الكتلة والارتفاع بس.",
+      "src": "Exercise (2)(a) (p. 37)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Show that P = Fv gives the same power as P = W/t for the lift, and explain what efficiency means for a real lift.",
+      "a": "For the lift the force needed at constant speed equals the weight, F = mg = 1.5 × 10³ × 9.8 = 1.47 × 10⁴ N, and the speed is v = 18/30 = 0.60 m/s. Then P = Fv = 1.47 × 10⁴ × 0.60 ≈ 8.8 × 10³ W, the same as W/t because W = Fh and h/t = v. In a real lift the motor must supply more than this useful power to overcome friction and the weight of the cage, so the efficiency is useful power ÷ total power supplied, always less than 100%."
+    }
+  ]
+}
