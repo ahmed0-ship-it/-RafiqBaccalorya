@@ -278,6 +278,8 @@ main{max-width:var(--max);margin:0 auto;padding:18px 16px 8px}
 }
 .chip:hover{color:var(--text);border-color:var(--line)}
 .chip.active{background:rgba(201,162,39,.14);border-color:var(--line);color:var(--accent);font-weight:700}
+.chips.big{gap:10px}
+.chips.big .chip{padding:14px 26px;font-size:16px;border-radius:14px;font-weight:700}
 
 /* ---------- cards ---------- */
 .cards{display:grid;gap:12px}
@@ -955,8 +957,8 @@ button.tch-badge{cursor:pointer}
 <!-- ============ اختيار المسار بعد التسجيل ============ -->
 <div class="gate" id="setup" hidden>
   <div class="gate-card">
-    <h1>خطوتين وتبدأ</h1>
-    <p class="gate-sub">اختار مسارك ومادة تخصصك، وهتشوف موادك انت بس.</p>
+    <h1>تلات خطوات وتبدأ</h1>
+    <p class="gate-sub">اختار قسمك ومسارك ومادة تخصصك، وهتشوف موادك انت بس.</p>
     <div class="gate-body" id="setup-body"></div>
     <p class="gate-foot">تقدر تغيّرهم في أي وقت من صفحة حسابي.</p>
   </div>
@@ -1576,10 +1578,26 @@ window.__CONTENT__ = {
   function trackSubjects() {
     return (TRACK && TRACK.subjects && TRACK.subjects.length) ? withCommon(TRACK.subjects) : null;
   }
+  function trackSection() {
+    return (TRACK && TRACK.section) || null;
+  }
+  /* القسم (عربي/لغات): أي عنصر من غير sections بيظهر للقسمين */
+  function sectionAllowed(it) {
+    var sec = trackSection();
+    if (!sec) return true;
+    var list = (it && (it.sections || it.section)) || null;
+    if (!list) return true;
+    if (typeof list === "string") list = [list];
+    if (!list.length) return true;
+    return list.indexOf(sec) !== -1;
+  }
   function subjAllowed(id) {
     var t = trackSubjects();
-    if (!t || !id) return true;
-    return t.indexOf(id) !== -1;
+    if (t && id && t.indexOf(id) === -1) return false;
+    if (!id) return true;
+    var subs = CONTENT.subjects || [];
+    for (var i = 0; i < subs.length; i++) if (subs[i].id === id) return sectionAllowed(subs[i]);
+    return true;
   }
   function subjectsList() {
     return (CONTENT.subjects || []).filter(function (s) { return subjAllowed(s.id); });
@@ -1686,8 +1704,9 @@ window.__CONTENT__ = {
   }
 
   function bySubject(list, sid) {
-    if (sid === "all") return list.filter(function (it) { return subjAllowed(it.subject); });
-    return list.filter(function (it) { return it.subject === sid; });
+    var src = (list || []).filter(sectionAllowed);
+    if (sid === "all") return src.filter(function (it) { return subjAllowed(it.subject); });
+    return src.filter(function (it) { return it.subject === sid; });
   }
 
   function levelOf(points) { return Math.floor(points / 100) + 1; }
@@ -1759,7 +1778,7 @@ window.__CONTENT__ = {
 
   function renderLatest() {
     var all = [];
-    (CONTENT.lectures || []).forEach(function (l) {
+    (CONTENT.lectures || []).filter(sectionAllowed).forEach(function (l) {
       all.push({ icon: "lectures", title: l.title, subject: l.subject, date: l.date || "", href: "#lectures" });
     });
     all.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
@@ -2853,7 +2872,7 @@ window.__CONTENT__ = {
   /* ---------- الملخصات: مادة ← وحدة ← درس ---------- */
   var SUM = { open: null, q: "", quiz: null };
 
-  function sumList() { return (CONTENT.summaries || []).filter(function (it) { return subjAllowed(it.subject || ""); }); }
+  function sumList() { return (CONTENT.summaries || []).filter(sectionAllowed).filter(function (it) { return subjAllowed(it.subject || ""); }); }
   function sumId(it) { return it.id || (String(it.subject) + "|" + String(it.unit) + "|" + String(it.lesson || it.title || "")); }
   function sumIsDone(it) { return !!S.done[sumId(it)]; }
   function sumLessonTitle(it) { return it.lesson || it.title || "درس"; }
@@ -3376,11 +3395,11 @@ window.__CONTENT__ = {
         res.push({ icon: "files", label: sumLessonTitle(it), sub: subjectName(it.subject) + " · وحدة " + (it.unit || "—"), go: "sum", sid: it.subject });
       }
     });
-    (CONTENT.lectures || []).forEach(function (it) {
+    (CONTENT.lectures || []).filter(sectionAllowed).forEach(function (it) {
       var hay = norm([it.title, it.desc, subjectName(it.subject)].join(" "));
       if (hay.indexOf(nq) !== -1) res.push({ icon: "lectures", label: it.title, sub: "محاضرة · " + subjectName(it.subject), go: "#lectures" });
     });
-    (CONTENT.files || []).forEach(function (it) {
+    (CONTENT.files || []).filter(sectionAllowed).forEach(function (it) {
       var hay = norm([it.title, it.desc, it.folder, subjectName(it.subject)].join(" "));
       if (hay.indexOf(nq) !== -1) {
         res.push({
@@ -5256,6 +5275,12 @@ const CONTENT = window.__CONTENT__ || {};
 
 /* المسارات: بتتعرّف في index.html في window.TRACKS */
 function tracksMap() { return (window.TRACKS && window.TRACKS.tracks) || {}; }
+/* أقسام المنصة: عربي ولا لغات */
+const SECTIONS = [{ id: "ar", name: "عربي" }, { id: "lang", name: "لغات" }];
+function sectionName(k) {
+  for (let i = 0; i < SECTIONS.length; i++) if (SECTIONS[i].id === k) return SECTIONS[i].name;
+  return "";
+}
 function basicsList() { return (window.TRACKS && window.TRACKS.basics) || []; }
 function commonList() { return (window.TRACKS && window.TRACKS.common) || []; }
 /* المواد الأساسية + المواد المشتركة (الثقافة المالية) + مادة التخصص، من غير تكرار */
@@ -5420,7 +5445,7 @@ const api = MOCK ? mockApi() : fbApi();
 
 /* ---------- state ---------- */
 const S = { user: null, doc: null, team: null, teamCode: null, busy: false, tab: "in", err: "", ok: "",
-  track: null, spec: null, setup: null, editing: false, board: null, boardErr: "",
+  track: null, spec: null, section: null, setup: null, editing: false, board: null, boardErr: "",
   isAdmin: false, adminTab: "lecture", adminItems: [], adminEditId: null, adminMsg: "", adminErr: false,
   afoldSel: {}, afoldName: "",
   stats: null, statsErr: "" };
@@ -5472,7 +5497,7 @@ function syncNow(silent) {
 function handleUser(u) {
   if (!u) {
     S.user = null; S.doc = null; S.team = null; S.teamCode = null;
-    S.track = null; S.spec = null; S.setup = null; S.editing = false;
+    S.track = null; S.spec = null; S.section = null; S.setup = null; S.editing = false;
     S.isAdmin = false; S.adminItems = []; S.adminEditId = null;
     const sbox = document.getElementById("setup");
     if (sbox) sbox.hidden = true;
@@ -5492,6 +5517,7 @@ function handleUser(u) {
     var _p = d.prefs || null;
     S.track = (_p && _p.track) || d.track || null;
     S.spec = (_p && _p.spec) || d.spec || null;
+    S.section = (_p && _p.section) || d.section || null;
     S.isAdmin = d.role === "admin";
     if (d.exams && window.RAFIQ && window.RAFIQ.mergeExams) window.RAFIQ.mergeExams(d.exams);
     if (d.done && window.RAFIQ && window.RAFIQ.mergeDone) window.RAFIQ.mergeDone(d.done);
@@ -5603,15 +5629,22 @@ function renderSetup() {
   const box = document.getElementById("setup");
   if (!body || !box) return;
   const T = tracksMap();
-  const st = S.setup || (S.setup = { track: S.track || "", spec: S.spec || "" });
-  let html = '<p class="step-label">١. مسارك</p><div class="chips">';
-  Object.keys(T).forEach(function (k) {
-    html += '<button type="button" class="chip' + (st.track === k ? " active" : "") + '" data-track="' + esc(k) + '">' + esc(trackName(k)) + '</button>';
+  const st = S.setup || (S.setup = { section: S.section || "", track: S.track || "", spec: S.spec || "" });
+  let html = '<p class="step-label">١. قسمك</p><div class="chips big">';
+  SECTIONS.forEach(function (s) {
+    html += '<button type="button" class="chip' + (st.section === s.id ? " active" : "") + '" data-section="' + esc(s.id) + '">' + esc(s.name) + '</button>';
   });
   html += "</div>";
-  if (st.track) {
+  if (st.section) {
+    html += '<p class="step-label">٢. مسارك</p><div class="chips">';
+    Object.keys(T).forEach(function (k) {
+      html += '<button type="button" class="chip' + (st.track === k ? " active" : "") + '" data-track="' + esc(k) + '">' + esc(trackName(k)) + '</button>';
+    });
+    html += "</div>";
+  }
+  if (st.section && st.track) {
     const subs = (T[st.track] && T[st.track].specialties) || [];
-    html += '<p class="step-label">٢. مادة التخصص</p><div class="chips">';
+    html += '<p class="step-label">٣. مادة التخصص</p><div class="chips">';
     subs.forEach(function (id) {
       html += '<button type="button" class="chip' + (st.spec === id ? " active" : "") + '" data-spec="' + esc(id) + '">' + esc(subjectLabel(id)) + '</button>';
     });
@@ -5625,7 +5658,7 @@ function renderSetup() {
       '</p>';
   }
   html += '<div class="form-actions">' +
-    '<button class="btn btn-gold" type="button" id="setup-save"' + (st.track && st.spec ? "" : " disabled") + '>كمّل</button>' +
+    '<button class="btn btn-gold" type="button" id="setup-save"' + (st.section && st.track && st.spec ? "" : " disabled") + '>كمّل</button>' +
     (S.editing ? '<button class="btn btn-ghost" type="button" id="setup-cancel">إلغاء</button>' : "") +
     "</div>" + msgBox();
   body.innerHTML = html;
@@ -5634,34 +5667,40 @@ function renderSetup() {
 
 function showSetup(edit) {
   S.editing = !!edit;
-  S.setup = { track: edit ? (S.track || "") : "", spec: edit ? (S.spec || "") : "" };
+  S.setup = { section: edit ? (S.section || "") : "", track: edit ? (S.track || "") : "", spec: edit ? (S.spec || "") : "" };
   S.err = ""; S.ok = "";
   renderSetup();
 }
 
 function saveSetup() {
   const st = S.setup;
-  if (!st || !st.track || !st.spec) return;
+  if (!st || !st.section || !st.track || !st.spec) return;
   const subs = studentSubjects(st.spec);
-  S.track = st.track; S.spec = st.spec;
-  const cache = { track: st.track, spec: st.spec, subjects: subs };
-  S.doc = Object.assign({}, S.doc || {}, { track: st.track, spec: st.spec });
+  S.track = st.track; S.spec = st.spec; S.section = st.section;
+  const cache = { track: st.track, spec: st.spec, section: st.section, subjects: subs };
+  S.doc = Object.assign({}, S.doc || {}, { track: st.track, spec: st.spec, section: st.section });
   if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(cache);
   const box = document.getElementById("setup");
   if (box) box.hidden = true;
-  api.setUser(S.user.uid, { prefs: { track: st.track, spec: st.spec } })
+  api.setUser(S.user.uid, { prefs: { track: st.track, spec: st.spec, section: st.section } })
     .catch(function () {})
     .then(function () { location.reload(); });
 }
 
-/* بيظبط فلتر المواد على الجهاز حسب مسار الحساب */
+/* بيظبط فلتر المواد على الجهاز حسب مسار الحساب وقسمه */
 function applyTrack() {
   if (!hasTracks()) return;
   const cur = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
   const want = S.track
-    ? { track: S.track, spec: S.spec || "", subjects: studentSubjects(S.spec) }
+    ? { track: S.track, spec: S.spec || "", section: S.section || "", subjects: studentSubjects(S.spec) }
     : null;
-  if (JSON.stringify(cur) === JSON.stringify(want)) return;
+  const same = function (a, b) {
+    if (!a || !b) return a === b;
+    return (a.track || "") === (b.track || "") && (a.spec || "") === (b.spec || "") &&
+      (a.section || "") === (b.section || "") &&
+      JSON.stringify(a.subjects || []) === JSON.stringify(b.subjects || []);
+  };
+  if (same(cur, want)) return;
   if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(want);
   if (want) location.reload();
 }
@@ -5690,9 +5729,9 @@ function renderAccount() {
       '<button type="button" class="btn btn-ghost" id="au-out">' + icon("logout") + ' خروج</button>' +
     '</div>' +
     (hasTracks() && (S.track || effTrack())
-      ? '<p class="rule">مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
+      ? '<p class="rule">قسمك: <b>' + esc(sectionName((effTrack() && effTrack().section) || S.section) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
-      : (hasTracks() ? '<p class="rule">لسه مختارتش مسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار مسارك</button></p>' : "")) +
+      : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
     (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a></p>' : "") +
     '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' + msgBox();
 }
@@ -5872,8 +5911,9 @@ function copyText(text) {
 }
 
 document.addEventListener("click", function (e) {
-  const t = e.target && e.target.closest ? e.target.closest("[data-tab],[data-copy],#au-out,#team-leave,[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],#stats-retry") : null;
+  const t = e.target && e.target.closest ? e.target.closest("[data-tab],[data-copy],#au-out,#team-leave,[data-section],[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],[data-asec],#stats-retry") : null;
   if (!t) return;
+  if (t.hasAttribute("data-section")) { S.setup = S.setup || {}; S.setup.section = t.getAttribute("data-section"); renderSetup(); return; }
   if (t.hasAttribute("data-track")) { S.setup = S.setup || {}; S.setup.track = t.getAttribute("data-track"); S.setup.spec = ""; renderSetup(); return; }
   if (t.hasAttribute("data-spec")) { S.setup = S.setup || {}; S.setup.spec = t.getAttribute("data-spec"); renderSetup(); return; }
   if (t.id === "setup-save") { saveSetup(); return; }
@@ -5894,6 +5934,7 @@ document.addEventListener("click", function (e) {
   }
   if (t.id === "af-cancel") { S.adminEditId = null; S.adminMsg = ""; renderAdmin(); return; }
   if (t.hasAttribute("data-atrack")) { t.classList.toggle("active"); return; }
+  if (t.hasAttribute("data-asec")) { t.classList.toggle("active"); return; }
   if (t.id === "stats-retry") { S.statsErr = ""; loadStats(); return; }
   if (t.hasAttribute("data-tab")) {
     S.tab = t.getAttribute("data-tab"); S.err = ""; S.ok = "";
@@ -6035,9 +6076,14 @@ function buildCache(docs) {
       });
     }
   });
-  out.exams.forEach(function (ex) {
-    ex.questions = out.questions.filter(function (q) { return q.exam === ex.id; });
+  /* القسم بيتنقل من المستند لكل عناصر الكاش اللي طالعة منه */
+  var secById = {};
+  (docs || []).forEach(function (d) { if (d && d.id && d.sections) secById[d.id] = d.sections; });
+  Object.keys(out).forEach(function (k) {
+    out[k].forEach(function (it) { if (!it.sections && it.id && secById[it.id]) it.sections = secById[it.id]; });
   });
+  out.exams.forEach(function (ex) {
+    ex.questions = out.questions.filter(function (q) { return q.exam === ex.id; });  });
   var rmap = {};
   out.reviews.forEach(function (r) {
     var k = [r.subject, r.unit, r.lesson].join("|");
@@ -6050,9 +6096,18 @@ function buildCache(docs) {
 }
 
 function filterByTrack(cache) {
-  const t = S.track;
-  if (!t) return cache;
-  const keep = function (it) { return !it.tracks || !it.tracks.length || it.tracks.indexOf(t) !== -1; };
+  const t = S.track, sec = S.section;
+  const keep = function (it) {
+    if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1) return false;
+    if (sec) {
+      let sl = it.sections || it.section || null;
+      if (sl) {
+        if (typeof sl === "string") sl = [sl];
+        if (sl.length && sl.indexOf(sec) === -1) return false;
+      }
+    }
+    return true;
+  };
   return {
     lectures: cache.lectures.filter(keep), summaries: cache.summaries.filter(keep),
     files: cache.files.filter(keep),
@@ -6102,6 +6157,16 @@ function tracksChips(sel) {
   Object.keys(T).forEach(function (k) {
     html += '<button type="button" class="chip' + (chosen.indexOf(k) !== -1 ? " active" : "") +
       '" data-atrack="' + esc(k) + '">' + esc(trackName(k)) + "</button>";
+  });
+  return html + "</div>";
+}
+
+function sectionsChips(sel) {
+  const chosen = sel || [];
+  let html = '<div class="chips">';
+  SECTIONS.forEach(function (s) {
+    html += '<button type="button" class="chip' + (chosen.indexOf(s.id) !== -1 ? " active" : "") +
+      '" data-asec="' + esc(s.id) + '">' + esc(s.name) + "</button>";
   });
   return html + "</div>";
 }
@@ -6285,6 +6350,7 @@ function adminFormHTML() {
     h += '<label class="field"><span>الشرح</span><input id="af-explain" dir="auto" value="' + esc(it.explain || "") + '"></label>';
   }
   h += '<p class="step-label">المسارات اللي تظهر فيها (سيبها فاضية = كل المسارات)</p>' + tracksChips(it.tracks);
+  h += '<p class="step-label">القسم اللي تظهر فيه (سيبها فاضية = عربي ولغات)</p>' + sectionsChips(it.sections);
   h += '<div class="form-actions">' +
     '<button class="btn btn-gold" type="submit">' + (S.adminEditId ? "حفظ التعديل" : "أضف") + "</button>" +
     (S.adminEditId ? '<button class="btn btn-ghost" type="button" id="af-cancel">إلغاء</button>' : "") +
@@ -6304,6 +6370,7 @@ function adminListHTML() {
       : it.type === "summary" ? (it.lesson || it.title || "")
       : (it.type === "teacher" ? (it.name || "") : (it.title || ""));
     const tr = (it.tracks && it.tracks.length) ? " · " + it.tracks.map(trackName).join("، ") : "";
+    const sc = (it.sections && it.sections.length) ? " · " + it.sections.map(sectionName).join("، ") : "";
     const fold = String(it.folder || "").trim();
     return '<div class="lb-row' + (canFold && S.afoldSel[it.id] ? " sel" : "") + '">' +
         (canFold ? '<input type="checkbox" class="af-sel" data-afold-sel="' + esc(it.id) + '"' +
@@ -6312,7 +6379,7 @@ function adminListHTML() {
           '<span class="lb-sub">' + esc(subjectLabel(it.subject)) +
             (it.type === "summary" && it.unit ? " · وحدة " + esc(it.unit) : "") +
             (fold ? " · فولدر: " + esc(fold) : "") +
-            (it.video ? " · فيديو" : "") + esc(tr) + "</span></span>" +
+            (it.video ? " · فيديو" : "") + esc(tr) + esc(sc) + "</span></span>" +
         '<button type="button" class="btn btn-ghost" data-aedit="' + esc(it.id) + '" style="padding:6px 10px;font-size:12.5px">تعديل</button>' +
         '<button type="button" class="btn btn-ghost" data-adel="' + esc(it.id) + '" style="padding:6px 10px;font-size:12.5px">حذف</button>' +
       "</div>";
@@ -6357,7 +6424,10 @@ function saveAdminForm(f) {
   const tracks = Array.prototype.slice.call(f.querySelectorAll("[data-atrack].active")).map(function (b) {
     return b.getAttribute("data-atrack");
   });
-  const data = { type: t, subject: f.querySelector("#af-subject").value, tracks: tracks, updatedAt: Date.now(), createdBy: S.user.uid };
+  const sections = Array.prototype.slice.call(f.querySelectorAll("[data-asec].active")).map(function (b) {
+    return b.getAttribute("data-asec");
+  });
+  const data = { type: t, subject: f.querySelector("#af-subject").value, tracks: tracks, sections: sections, updatedAt: Date.now(), createdBy: S.user.uid };
   if (t === "question") {
     data.q = val("af-title");
     data.exam = f.querySelector("#af-exam").value || "";
