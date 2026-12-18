@@ -1,0 +1,239 @@
+{
+  "id": "english-4-4",
+  "subject": "english",
+  "unit": "4.4",
+  "lesson": "Black Friday and Sales Culture",
+  "lang": "en",
+  "unitBook": "Lesson 4.4 — Black Friday and Sales Culture",
+  "title": "اختبر نفسك — Black Friday and Sales Culture",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 123–125",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What do sale events make people believe, according to the article?",
+      "options": [
+        "That they are saving money",
+        "That prices are rising",
+        "That shops are closing",
+        "That the products are second-hand"
+      ],
+      "answer": 0,
+      "explain": "The article says sale events make people feel excited and believe they are saving money, while companies use clever tricks to influence decisions and push us to buy more.",
+      "ar": "الإعلانات بتخليك تحس إنك بتوفر، والحقيقة عكس كده غالبًا.",
+      "src": "Opening (p. 123)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is “loss aversion” as the article describes it?",
+      "options": [
+        "Not buying something feels like a loss, so we buy to avoid losing the chance",
+        "Refusing to buy anything on sale",
+        "Losing money by shopping online",
+        "A shop's policy of no returns"
+      ],
+      "answer": 0,
+      "explain": "The article explains loss aversion with the jacket example: your brain says “If I don't buy it, I will lose the chance to save 400 pounds”, even though you have lost nothing. Not buying something feels like a loss.",
+      "ar": "loss aversion = إحساس إنك خسرت لو مشتريتش.",
+      "src": "The Tricks Behind Sale Events (p. 124)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the jacket example, what does the sign say?",
+      "options": [
+        "“Was 800 LE, Now 400 LE, Save 50%!”",
+        "“Was 400 LE, Now 800 LE!”",
+        "“Buy one, get one free”",
+        "“Only 3 left in stock!”"
+      ],
+      "answer": 0,
+      "explain": "The example jacket costs 400 Egyptian pounds and the sign reads: “Was 800 LE, Now 400 LE, Save 50%!”.",
+      "ar": "اللافتة: كان 800 وبقى 400، وفّر 50%.",
+      "src": "p. 124, paragraph 2"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the phrase “Only 3 left in stock!” create?",
+      "options": [
+        "A feeling of urgency",
+        "A feeling of trust",
+        "A discount",
+        "A guarantee"
+      ],
+      "answer": 0,
+      "explain": "The article says phrases like “Only 3 left in stock!” create a feeling of urgency: you feel you must decide immediately or you will miss the chance.",
+      "ar": "«فاضل 3 قطع» بتخلق إحساس بالاستعجال.",
+      "src": "p. 124, paragraph 3"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why does seeing many other people buying something influence us?",
+      "options": [
+        "We think it must be a good idea",
+        "We think the price is lower",
+        "We think the shop is closing",
+        "We think the product is rare"
+      ],
+      "answer": 0,
+      "explain": "The article says that when you see many other people buying something, you think it must be a good idea.",
+      "ar": "لما تشوف ناس بتشتري، بتفترض إن ده قرار كويس.",
+      "src": "p. 124, paragraph 3"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the purpose of countdown clocks on websites, according to the article?",
+      "options": [
+        "They force you to decide quickly, before you have time to think carefully",
+        "They show when the shop closes",
+        "They tell you the delivery time",
+        "They show how many items are left"
+      ],
+      "answer": 0,
+      "explain": "The article says countdown clocks force you to decide quickly, before you have time to think carefully; all three tricks work together to push you towards buying.",
+      "ar": "العدّاد بيخليك تقرر بسرعة قبل ما تفكر.",
+      "src": "p. 124, paragraph 3"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What has research found about people who shop during sales?",
+      "options": [
+        "They spend more money overall than people who do not",
+        "They always spend less than regular shoppers",
+        "They never buy anything unnecessary",
+        "They save exactly what the sign promises"
+      ],
+      "answer": 0,
+      "explain": "The article says research has found that people who shop during sales actually spend more money overall than people who do not; they feel they have saved money, but in fact they have spent more.",
+      "ar": "اللي بيتسوق في الأوكازيون بيصرف أكتر في الإجمالي.",
+      "src": "p. 124, paragraph 4"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the writer's main argument about the purpose of a sale?",
+      "options": [
+        "It is designed to make you spend more and feel happy about it",
+        "It is designed to help families save money",
+        "It is designed to clear old stock for charity",
+        "It is designed to teach consumers about prices"
+      ],
+      "answer": 0,
+      "explain": "The final sentence says: “The sale is not designed to save you money. It is designed to make you spend more and feel happy about it.”",
+      "ar": "الهدف من الأوكازيون إنك تصرف أكتر وإنت مبسوط.",
+      "src": "p. 124, paragraph 4"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The word “falling for” in the text is closest in meaning to…",
+      "options": [
+        "being tricked by",
+        "avoiding",
+        "understanding",
+        "comparing"
+      ],
+      "answer": 0,
+      "explain": "The lesson's vocabulary question gives the answer: falling for = being tricked by, as in “are they really saving money, or are they falling for a set of very clever tricks?”",
+      "ar": "falling for = بتقع في الفخ / بتتخدع.",
+      "src": "Vocabulary question (p. 124)"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "In the example, the jacket's original price was 800 LE.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The sign says “Was 800 LE, Now 400 LE”, so the original price given in the example is 800 LE.",
+      "ar": "صح — مكتوب كان 800 جنيه.",
+      "src": "True/False 1 (p. 125)"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "Loss aversion makes people slow down and think more carefully before buying.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. Loss aversion works the other way: not buying feels like a loss, so people buy quickly to avoid losing the chance.",
+      "ar": "خطأ — loss aversion بتسرّع الشراء مش بتأخره.",
+      "src": "True/False 2 (p. 125)"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "en",
+      "q": "Seeing others buying something makes us think the product must be good.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The article says when you see many other people buying something, you think it must be a good idea.",
+      "ar": "صح — كتر المشترين بيخلينا نفكر إنه كويس.",
+      "src": "True/False 3 (p. 125)"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "en",
+      "q": "Research shows that sale shoppers always spend less than regular shoppers.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. Research shows the opposite: sale shoppers spend more overall than people who do not shop during sales.",
+      "ar": "خطأ — بيصرفوا أكتر.",
+      "src": "True/False 4 (p. 125)"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "en",
+      "q": "The article says that countdown clocks were banned in some countries.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 2,
+      "explain": "Not Given. The article describes countdown clocks as a trick but never mentions any country banning them.",
+      "ar": "غير مذكور — مفيش كلام عن حظر العدّادات.",
+      "src": "True/False 5 (p. 125)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain the three tricks the article describes, then evaluate whether sale events help consumers save money or encourage unnecessary spending, using evidence from the article.",
+      "a": "The article's answer is that sale events are built to make us spend more while feeling clever. The first trick is loss aversion, illustrated by a jacket priced at 400 LE under a sign reading “Was 800 LE, Now 400 LE, Save 50%!”. The jacket was not needed, but the brain reads not buying as losing the chance to save 400 pounds, even though nothing has been lost; not buying something feels like a loss. The second is urgency, created by phrases such as “Only 3 left in stock!”, which make you feel you must decide immediately or miss the chance. The third works through other people: when you see many people buying something, you assume it must be a good idea, and countdown clocks add pressure by forcing a quick decision before you have time to think carefully. All three work together to push you towards buying. The evidence on results is striking: research has found that people who shop during sales spend more overall than people who do not, so the feeling of saving is an illusion, and the writer's conclusion is blunt — the sale is not designed to save you money but to make you spend more and feel happy about it. Sale shoppers are therefore partly responsible for their own overspending, but the tricks are engineered precisely to bypass that responsibility, which is why knowing them is the practical defence: plan the purchase before the sale, judge the product rather than the sign, and treat urgency as a warning rather than a reason."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "english-4-3",
+  "subject": "english",
+  "unit": "4.3",
+  "lesson": "Digital Consumption",
+  "lang": "en",
+  "unitBook": "Lesson 4.3 — Digital Consumption",
+  "title": "اختبر نفسك — Digital Consumption",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 117–122",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Although social media platforms seem free, what do they actually do?",
+      "options": [
+        "They collect information about users' behaviour and interests",
+        "They pay users for their time",
+        "They delete all user data after 24 hours",
+        "They keep everything private"
+      ],
+      "answer": 0,
+      "explain": "The opening says that although these platforms seem free, they actually collect information about users' behavior and interests.",
+      "ar": "المنصات مجانية في الظاهر لكنها بتجمع معلومات عن سلوكك واهتماماتك.",
+      "src": "Opening (p. 117)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why are apps designed with features like infinite scroll and autoplay?",
+      "options": [
+        "To keep people online longer by making it hard to stop scrolling",
+        "To save users' battery",
+        "To help students study better",
+        "To reduce screen time"
+      ],
+      "answer": 0,
+      "explain": "The text says apps are carefully designed to keep people online longer through features that make it hard to stop scrolling.",
+      "ar": "التصميم هدفه تخليك تكمل تصفح أطول وقت.",
+      "src": "Opening (p. 117)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the recording, what happens to the data apps collect about you?",
+      "options": [
+        "It is sold to advertising companies",
+        "It is deleted after 24 hours",
+        "It is shared with other users",
+        "It is kept private"
+      ],
+      "answer": 0,
+      "explain": "The listening task's answer is that the data is sold to advertising companies, which is what the phrase “if you are not paying for the product, you are the product” describes.",
+      "ar": "البيانات بتتباع لشركات الإعلانات.",
+      "src": "Listening A1 (p. 117)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which two features does the speaker mention as designed to keep users online?",
+      "options": [
+        "Infinite scroll and autoplay",
+        "Notifications and alerts",
+        "Videos and images",
+        "Messages and comments"
+      ],
+      "answer": 0,
+      "explain": "The answer to the listening question is infinite scroll and autoplay; the lesson notes that these features were not created by accident.",
+      "ar": "الاثنين: infinite scroll و autoplay.",
+      "src": "Listening A2 (p. 118)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does research say about the effect of notifications?",
+      "options": [
+        "They make it harder to concentrate even if they are not opened",
+        "They help students focus better",
+        "They only affect concentration if you read them",
+        "They have no effect on concentration"
+      ],
+      "answer": 0,
+      "explain": "The listening task and the True/False table both give the same finding: simply receiving a notification, even without opening it, can make it harder to focus.",
+      "ar": "مجرد وصول الإشعار بيقلل التركيز حتى لو مفتحتهوش.",
+      "src": "Listening A3 (p. 118)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the speaker's main message about apps and social media?",
+      "options": [
+        "They have benefits, but users should understand how they work",
+        "They should be banned for teenagers",
+        "They are completely harmful and should be avoided",
+        "They are the most important part of modern life"
+      ],
+      "answer": 0,
+      "explain": "The main message is that while social media has benefits, it is important for users to understand how their time and attention are being used.",
+      "ar": "فيهم فوايد، بس لازم تفهم إزاي بيشتغلوا.",
+      "src": "Listening A4 (p. 118)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “If you are not paying for the product, you are the product” mean?",
+      "options": [
+        "The platform earns money from your attention and data instead of from a fee you pay",
+        "The app is free because the government pays for it",
+        "Users must pay a monthly subscription",
+        "The product is sold at a discount"
+      ],
+      "answer": 0,
+      "explain": "The lesson asks students to explain this line; it means the user's attention and data are what the platform sells to advertisers.",
+      "ar": "إنت المنتج: وقتك وبياناتك هما اللي بيتباعوا.",
+      "src": "Listening C (p. 119)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which country in the comparison table has strict app regulations and limits on gaming time for minors?",
+      "options": [
+        "China",
+        "Egypt",
+        "The USA",
+        "South Korea"
+      ],
+      "answer": 0,
+      "explain": "The table lists China as having strict app regulations and limits on gaming time for minors, with the lesson to learn being government regulation.",
+      "ar": "الصين: تنظيم صارم وحدود لوقت الألعاب للأطفال.",
+      "src": "Digital Consumption Around the World (p. 120)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which country is listed with very high screen time and government programs for digital balance?",
+      "options": [
+        "South Korea",
+        "China",
+        "Egypt",
+        "The USA"
+      ],
+      "answer": 0,
+      "explain": "The table lists South Korea with very high screen time and government programs for digital balance.",
+      "ar": "كوريا الجنوبية: وقت شاشة عالي جدًا وبرامج حكومية للتوازن الرقمي.",
+      "src": "Table (p. 120)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the table, what can Egypt learn from other countries?",
+      "options": [
+        "Digital literacy education",
+        "To ban all social media",
+        "To increase screen time",
+        "To stop using smartphones"
+      ],
+      "answer": 0,
+      "explain": "In the table's “What I can learn” column, Egypt's entry is digital literacy education, alongside regulation and awareness from the USA and government regulation from China.",
+      "ar": "مصر تتعلم: تعليم الوعي الرقمي.",
+      "src": "Table (p. 120)"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "Social media apps sell user data to advertising companies.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The listening answer and the phrase “you are the product” both say the platforms profit from users' attention and data.",
+      "ar": "صح — البيانات بتتباع للمعلنين.",
+      "src": "True/False 1 (p. 119)"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "en",
+      "q": "Infinite scroll was created by mistake by app designers.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson says features like infinite scroll and autoplay were not created by accident.",
+      "ar": "خطأ — دي حاجة مقصودة مش غلطة.",
+      "src": "True/False 2 (p. 119)"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "en",
+      "q": "The article says that social media apps should be banned for teenagers.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The article says social media has benefits and that users should understand how it works; it does not call for a ban.",
+      "ar": "خطأ — المقال مش بيطالب بالحظر.",
+      "src": "True/False 5 (p. 119)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the four-part review structure, what belongs in paragraph 3?",
+      "options": [
+        "The negatives: discuss weaknesses or limitations fairly, in a balanced, professional tone",
+        "The introduction with the overall impression",
+        "The positives with specific examples",
+        "The conclusion with a recommendation"
+      ],
+      "answer": 0,
+      "explain": "The table gives paragraph 3 as Negatives: discuss the weaknesses or limitations fairly, avoiding being overly tough, in a balanced, simple and professional tone.",
+      "ar": "الفقرة التالتة = السلبيات بإنصاف ونبرة متوازنة.",
+      "src": "Structure of a Review (p. 121)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which phrase belongs in the “Against” phrase bank for a review?",
+      "options": [
+        "A significant drawback is that …",
+        "One of its greatest strengths is …",
+        "At first glance, … appears to …",
+        "What makes it particularly impressive is …"
+      ],
+      "answer": 0,
+      "explain": "The phrase bank lists “A significant drawback is that …” and “However, it is not without its flaws” under “Against”, while the other options are “For” phrases.",
+      "ar": "عبارات الضد: A significant drawback is that…",
+      "src": "Useful Phrases (p. 122)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how apps capture attention, what the comparison table shows about different countries, and evaluate whether understanding how platforms work is enough to control your digital habits.",
+      "a": "Platforms look free, but the opening of the lesson is blunt: they collect information about users' behaviour and interests, and they are carefully designed to keep people online longer through features that make it hard to stop scrolling. Infinite scroll and autoplay were not created by accident, and the data collected is sold to advertising companies, which is what the phrase “if you are not paying for the product, you are the product” captures. Research on notifications adds a sharper point: simply receiving one, even without opening it, can make it harder to focus, and students who keep their phones nearby while studying perform less well. The comparison table shows that different societies respond differently: Egypt has high social media use with WhatsApp, Instagram and TikTok popular, and the lesson it needs is digital literacy education; the USA shows high screen time and growing concern about mental health; China imposes strict app regulations and limits on gaming time for minors; South Korea combines very high screen time with government programs for digital balance. Understanding how platforms work is necessary but not sufficient. Knowledge makes manipulation visible, yet the features are designed to work faster than reflection, so awareness needs to be paired with rules that do not depend on willpower, such as keeping the phone out of reach while studying, turning off non-essential notifications, and treating attention as something with value."
+    }
+  ]
+}
