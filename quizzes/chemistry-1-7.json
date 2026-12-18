@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-1-7",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Ideal Gas and Real Gas",
+  "lang": "en",
+  "unitBook": "Lesson 1-7 — Ideal Gas and Real Gas",
+  "title": "اختبر نفسك — Ideal Gas and Real Gas",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 31–36",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement correctly describes an ideal gas?",
+      "options": [
+        "Gas molecules have zero volume and no intermolecular forces.",
+        "Gas molecules have finite volume and attractive forces.",
+        "Gas molecules have large volume but no attractive forces.",
+        "Gas molecules occupy half of the container volume."
+      ],
+      "answer": 0,
+      "explain": "The ideal gas model assumes the particles themselves have no volume and exert no forces on each other.",
+      "ar": "الغاز المثالي: جزيئاته حجمها صفر ومفيش قوى بينها.",
+      "src": "Try — Q1 (p. 35)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Under which conditions will a real gas behave most like an ideal gas?",
+      "options": [
+        "High temperature and low pressure",
+        "Low temperature and high pressure",
+        "Low temperature and low pressure",
+        "High temperature and high pressure"
+      ],
+      "answer": 0,
+      "explain": "At high temperature the molecules move fast and the attractive forces matter less; at low pressure they are far apart, so their own volume matters less.",
+      "ar": "حرارة عالية وضغط منخفض: الجزيئات بعيدة وسريعة، فالسلوك أقرب للمثالي.",
+      "src": "Try — Q2 (p. 35)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement is correct?",
+      "options": [
+        "As the temperature rises, the deviation of a real gas from ideal behaviour becomes smaller.",
+        "A gas whose molecules have no volume and no intermolecular forces is a real gas.",
+        "For a real gas the ideal gas equation holds strictly at any temperature, volume and pressure.",
+        "Hydrogen at 300 K and 1.0 × 10⁵ Pa is closer to ideal than hydrogen at 350 K and 4.0 × 10⁴ Pa."
+      ],
+      "answer": 0,
+      "explain": "Raising the temperature weakens the effect of attractive forces, so the gas behaves more ideally. The other statements contradict the model.",
+      "ar": "مع ارتفاع الحرارة، انحراف الغاز الحقيقي عن المثالي بيقل.",
+      "src": "Try — Q3 (p. 35)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "The van der Waals equation is an improved model that takes the volume of the molecules and the attractive forces between them into account.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The ideal model could not explain some observations, so scientists added corrections for molecular volume and attraction.",
+      "ar": "صح — معادلة فان دير فالس بتصحّح الحجم الجزيئي وقوى التجاذب.",
+      "src": "Nature of Science (p. 35)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A real gas deviates most from ideal behaviour when:",
+      "options": [
+        "the pressure is high and the temperature is low",
+        "the pressure is low and the temperature is high",
+        "the pressure and the temperature are both low",
+        "the gas is hydrogen at room temperature"
+      ],
+      "answer": 0,
+      "explain": "High pressure pushes molecules close together, so their volume and their attraction matter; low temperature slows them so attraction has more effect.",
+      "ar": "ضغط عالي وحرارة منخفضة = أكبر انحراف عن السلوك المثالي.",
+      "src": "Lesson text (pp. 31–34)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why real gases deviate from ideal behaviour, and when the deviation grows.",
+      "a": "The ideal model assumes molecules have no volume and no forces between them. Real molecules do occupy a small volume and do attract each other, so the measured pressure and volume differ from the ideal prediction. The deviation grows at high pressure, where the molecules are squeezed close together and their own volume matters, and at low temperature, where they move slowly and the attractive forces pull them together. Raising the temperature and lowering the pressure brings the behaviour closer to ideal."
+    }
+  ]
+}
