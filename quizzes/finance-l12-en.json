@@ -1,0 +1,96 @@
+{
+  "id": "finance-l12-en",
+  "subject": "finance",
+  "unit": "12",
+  "lesson": "استخدم جدول بيانات لإدارة مصروفك",
+  "lang": "en",
+  "unitBook": "Lesson 12 — Expand: Use a Spreadsheet to Manage Your Allowance",
+  "title": "اختبر نفسك — Use a Spreadsheet to Manage Your Allowance",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 39–42",
+  "exercises": "Built from the lesson text",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In a monthly budget spreadsheet, the SUM function is used to:",
+      "options": [
+        "add the amounts and get the total",
+        "sort the rows alphabetically",
+        "draw a chart of the expenses",
+        "hide the rows you do not need"
+      ],
+      "answer": 0,
+      "explain": "The lesson uses SUM to total the income items and the expenditure items.",
+      "src": "Lesson text — pp. 39–42 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "بنستخدم SUM عشان نجمع بنود الدخل وبنود المصروف ونطلع الإجمالي."
+    },
+    {
+      "n": 2,
+      "type": "tf",
+      "lang": "en",
+      "q": "Needs and wants can be entered in one mixed list with no separation.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. The lesson enters possible needs and possible wants as separate groups, then the expected cost of each item.",
+      "src": "Lesson text — pp. 39–42 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "غلط — الحاجات والرغبات بتتسجل منفصلين، وبعدها تكلفة كل بند."
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The balance in the monthly budget equals:",
+      "options": [
+        "total income minus total expenditure",
+        "total expenditure minus total income",
+        "the sum of needs and wants",
+        "the largest single expense"
+      ],
+      "answer": 0,
+      "explain": "Balance = total income − total expenditure; the lesson then checks whether it is negative.",
+      "src": "Lesson text — pp. 39–42 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "الرصيد = إجمالي الدخل − إجمالي المصروف."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If the balance comes out negative, the lesson says you should:",
+      "options": [
+        "review the budget and adjust: check for errors, check the estimates are realistic, cover needs first and cut flexible spending",
+        "ignore it until next year",
+        "borrow the difference at any cost",
+        "increase the wants to balance it"
+      ],
+      "answer": 0,
+      "explain": "The lesson lists checking calculation errors, reviewing whether estimates are realistic, covering needs while cutting flexible spending, and only legal, safe, age-appropriate ways to raise income.",
+      "src": "Lesson text — pp. 39–42 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "لازم تراجع الميزانية: أخطاء الحساب، واقعية التقديرات، تغطية الحاجات أولًا وتقليل المصروف المرن."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "At the end of the month you record the actual income and expenditure, then compare the actual balance with the budgeted one.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson reviews the budget at month end by comparing budgeted and actual figures and asking which decisions could have been better.",
+      "src": "Lesson text — pp. 39–42 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "صح — آخر الشهر بتسجل الفعلي وتقارنه بالمخطط وتشوف قرارات الصرف اللي كان ممكن تتحسن."
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to organise your income and expenditure in a spreadsheet, and what to do if the balance is negative.",
+      "a": "Enter the possible sources of income and the amount from each, then total them with SUM. Enter the possible needs and the possible wants separately with the expected cost of each, total them with SUM, and subtract to get the balance. If the balance is negative, review the budget: check for errors in the amounts or calculations, check the estimates are realistic, make sure needs are covered while cutting flexible spending or postponing goals, and look only at legal, safe and age-appropriate ways to raise income."
+    }
+  ]
+}

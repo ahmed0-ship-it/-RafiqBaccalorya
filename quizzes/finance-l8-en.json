@@ -1,0 +1,96 @@
+{
+  "id": "finance-l8-en",
+  "subject": "finance",
+  "unit": "8",
+  "lesson": "ابحث عن شركة حولك",
+  "lang": "en",
+  "unitBook": "Lesson 8 — Expand: Research a Company Around You",
+  "title": "اختبر نفسك — Research a Company Around You",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 25–29",
+  "exercises": "Built from the lesson text",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When you research a company, your information should come from:",
+      "options": [
+        "the company's official information and at least one other reliable source",
+        "the company's advertisements only",
+        "comments on social media only",
+        "one friend's personal opinion"
+      ],
+      "answer": 0,
+      "explain": "The lesson asks for the company's official information plus at least one other reliable source, so the facts can be compared.",
+      "src": "Lesson text — pp. 25–29 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "المصدر الرسمي للشركة + مصدر موثوق تاني على الأقل، عشان تقدر تقارن."
+    },
+    {
+      "n": 2,
+      "type": "tf",
+      "lang": "en",
+      "q": "The company's own promotional material is enough evidence on its own.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. The lesson requires a second reliable source and warns about bias and limitations in the information.",
+      "src": "Lesson text — pp. 25–29 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "غلط — لازم مصدر تاني موثوق، والدرس بيحذّر من التحيّز وحدود المعلومة."
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "While analysing the information, the group must separate:",
+      "options": [
+        "facts from the group's opinion",
+        "profit from revenue",
+        "needs from wants",
+        "income from expenditure"
+      ],
+      "answer": 0,
+      "explain": "The lesson stresses distinguishing facts from the group's opinion, and using facts and data as evidence.",
+      "src": "Lesson text — pp. 25–29 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "لازم تفرّق بين الحقائق ورأي المجموعة، وتستخدم الأرقام كدليل."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which set is the information the lesson asks the group to collect?",
+      "options": [
+        "What the company does, how it makes a profit, and how it relates to society",
+        "The owners' personal incomes",
+        "The employees' salaries and home addresses",
+        "The competitors' private contracts"
+      ],
+      "answer": 0,
+      "explain": "Those are the three items listed: activity, how it earns profit, and its relation to society.",
+      "src": "Lesson text — pp. 25–29 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "التلات حاجات المطلوبة: نشاط الشركة، إزاي بتكسب، وعلاقتها بالمجتمع."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Noting what remains unclear, and the possible bias and limitations in the information, is part of the analysis.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson asks the group to note both what the evidence shows and what stays unclear, and to watch for bias.",
+      "src": "Lesson text — pp. 25–29 (expansion lesson: no end-of-lesson questions, questions built from the lesson text)",
+      "ar": "صح — الدرس بيطلب تسجيل اللي لسه مش واضح والتحيّز المحتمل."
+    }
+  ],
+  "essays": [
+    {
+      "q": "Describe the steps for researching a company and presenting it, as the lesson sets them out.",
+      "a": "Choose one familiar company and state the reason for choosing it; collect information from the official source and at least one other reliable source on what the company does, how it makes a profit and how it relates to society; analyse by comparing the facts and data, separating facts from opinion, considering strengths, costs, profit and future challenges, and noting bias and what remains unclear; then present: an objective overview of the company, the features of its products or services, and finally your evaluation of its strengths and challenges."
+    }
+  ]
+}
