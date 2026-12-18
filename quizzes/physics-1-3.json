@@ -1,0 +1,98 @@
+{
+  "id": "physics-1-3",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Projectile Motion at an Angle",
+  "lang": "en",
+  "unitBook": "Lesson 1-3 — Projectile Motion at an Angle",
+  "title": "اختبر نفسك — Projectile Motion at an Angle",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 14–19",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A ball is launched at 39.2 m/s at 30° to the horizontal. What is the vertical component of its initial velocity?",
+      "options": [
+        "19.6 m/s",
+        "33.9 m/s",
+        "39.2 m/s",
+        "9.8 m/s"
+      ],
+      "answer": 0,
+      "explain": "v_y = v sin θ = 39.2 × sin 30° = 19.6 m/s.",
+      "ar": "المركبة الرأسية = ٣٩.٢ × sin ٣٠ = ١٩.٦ م/ث.",
+      "src": "Exercise (a)(i) (p. 19)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the horizontal component of that ball's velocity after 1.5 s?",
+      "options": [
+        "33.9 m/s",
+        "19.6 m/s",
+        "39.2 m/s",
+        "14.7 m/s"
+      ],
+      "answer": 0,
+      "explain": "The horizontal component is constant: v_x = 39.2 × cos 30° ≈ 33.9 m/s at every moment of the flight.",
+      "ar": "المركبة الأفقية ثابتة: ٣٩.٢ × cos ٣٠ ≈ ٣٣.٩ م/ث.",
+      "src": "Exercise (a)(ii) (p. 19)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How long does that ball take to reach its maximum height?",
+      "options": [
+        "2.0 s",
+        "4.0 s",
+        "1.0 s",
+        "3.5 s"
+      ],
+      "answer": 0,
+      "explain": "At the top the vertical velocity is zero: t = v_y / g = 19.6 / 9.8 = 2.0 s.",
+      "ar": "عند أقصى ارتفاع السرعة الرأسية صفر: t = ١٩.٦ ÷ ٩.٨ = ٢ ثانية.",
+      "src": "Exercise (a)(iii) (p. 19)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the horizontal range of that ball?",
+      "options": [
+        "About 136 m",
+        "About 68 m",
+        "About 78 m",
+        "About 160 m"
+      ],
+      "answer": 0,
+      "explain": "The total flight time is 4.0 s, so the range is 33.9 × 4.0 ≈ 136 m.",
+      "ar": "زمن الطيران ٤ ثوانٍ، فالمدى ≈ ٣٣.٩ × ٤ ≈ ١٣٦ متر.",
+      "src": "Exercise (a)(iv) (p. 19)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "At the highest point of its path, a projectile is momentarily at rest.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. Only the vertical component becomes zero; the horizontal component stays constant, so the ball is still moving.",
+      "ar": "غلط — المركبة الرأسية بس اللي بتصفر، والأفقية ثابتة، فالكرة لسه بتتحرك.",
+      "src": "Lesson question, answered (p. 19)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what happens to the velocity and acceleration of a ball launched at an angle throughout its flight, and why the path is a parabola when air resistance is ignored.",
+      "a": "The initial velocity is split into a constant horizontal component v cos θ and a vertical component v sin θ that decreases by g every second. The vertical component falls to zero at the highest point, then grows downwards, while the horizontal component never changes. The acceleration is constant at g downwards for the whole flight. Because the horizontal position grows linearly with time while the vertical position changes quadratically, combining them gives a parabolic path; air resistance would make the real path deviate from that parabola."
+    }
+  ]
+}
