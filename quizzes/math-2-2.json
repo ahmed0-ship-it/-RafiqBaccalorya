@@ -1,0 +1,130 @@
+{
+  "id": "math-2-2",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "المتتابعات الهندسية",
+  "lang": "en",
+  "unitBook": "Lesson 2-2 — المتتابعات الهندسية",
+  "title": "اختبر نفسك — المتتابعات الهندسية",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 57–67",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Write the general term of the geometric sequence whose first term is 5 and common ratio is 2.",
+      "options": [
+        "aₙ = 5 × 2ⁿ⁻¹",
+        "aₙ = 5 × 2ⁿ",
+        "aₙ = 2 × 5ⁿ⁻¹",
+        "aₙ = 5 + 2(n − 1)"
+      ],
+      "answer": 0,
+      "explain": "For a geometric sequence aₙ = a rⁿ⁻¹, so aₙ = 5 × 2ⁿ⁻¹.",
+      "ar": "aₙ = a rⁿ⁻¹ = ٥ × ٢ⁿ⁻¹.",
+      "src": "Exercise 1(a) (p. 61)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Write the general term of the geometric sequence 3, 6, 12, 24, …",
+      "options": [
+        "aₙ = 3 × 2ⁿ⁻¹",
+        "aₙ = 3 × 2ⁿ",
+        "aₙ = 2 × 3ⁿ⁻¹",
+        "aₙ = 3ⁿ"
+      ],
+      "answer": 0,
+      "explain": "The first term is 3 and each term is double the one before, so r = 2 and aₙ = 3 × 2ⁿ⁻¹.",
+      "ar": "a = ٣ وr = ٢، فـ aₙ = ٣ × ٢ⁿ⁻¹.",
+      "src": "Exercise 1(j) (p. 61)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Write the general term of the geometric sequence 48, 24, 12, 6, …",
+      "options": [
+        "aₙ = 48 × (1/2)ⁿ⁻¹",
+        "aₙ = 48 × 2ⁿ⁻¹",
+        "aₙ = 24 × (1/2)ⁿ⁻¹",
+        "aₙ = 48 − 12(n − 1)"
+      ],
+      "answer": 0,
+      "explain": "The first term is 48 and each term is half the one before, so r = 1/2 and aₙ = 48(1/2)ⁿ⁻¹.",
+      "ar": "a = ٤٨ وr = ١/٢، فـ aₙ = ٤٨(١/٢)ⁿ⁻¹.",
+      "src": "Exercise 1(m) (p. 61)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the sum of the geometric sequence with first term 5, common ratio 3 and 4 terms.",
+      "options": [
+        "200",
+        "80",
+        "160",
+        "240"
+      ],
+      "answer": 0,
+      "explain": "Sₙ = a(rⁿ − 1)/(r − 1) = 5(3⁴ − 1)/(3 − 1) = 5 × 80/2 = 200.",
+      "ar": "S = ٥(٨١ − ١)/٢ = ٢٠٠.",
+      "src": "Exercise 1(a) (p. 66)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the sum of the geometric sequence with first term 3, common ratio 2 and 10 terms.",
+      "options": [
+        "3069",
+        "3072",
+        "1536",
+        "3066"
+      ],
+      "answer": 0,
+      "explain": "S₁₀ = 3(2¹⁰ − 1)/(2 − 1) = 3 × 1023 = 3069.",
+      "ar": "S₁₀ = ٣(١٠٢٤ − ١) = ٣٠٦٩.",
+      "src": "Exercise 1(d) (p. 66)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find Sₙ from the first term to the n-th term of the geometric sequence 2, 6, 18, 54, …",
+      "options": [
+        "Sₙ = 3ⁿ − 1",
+        "Sₙ = 3ⁿ + 1",
+        "Sₙ = 2 × 3ⁿ⁻¹",
+        "Sₙ = 2(3ⁿ − 1)"
+      ],
+      "answer": 0,
+      "explain": "Here a = 2 and r = 3, so Sₙ = 2(3ⁿ − 1)/(3 − 1) = 3ⁿ − 1.",
+      "ar": "Sₙ = ٢(٣ⁿ − ١)/٢ = ٣ⁿ − ١.",
+      "src": "Exercise 2(c) (p. 66)"
+    },
+    {
+      "n": 7,
+      "type": "tf",
+      "lang": "en",
+      "q": "In a geometric sequence the ratio between any term and the term before it is constant.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. That constant ratio r gives aₙ = a rⁿ⁻¹, and the sum Sₙ = a(rⁿ − 1)/(r − 1) for r ≠ 1.",
+      "ar": "صح — النسبة بين أي حد واللي قبله ثابتة، ومنها aₙ = a rⁿ⁻¹.",
+      "src": "Lesson text (p. 57)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what a geometric sequence is and derive its sum formula, then use it to find the sum of the first 10 terms of the sequence with first term 3 and common ratio 2.",
+      "a": "A geometric sequence has a constant ratio r between consecutive terms, so aₙ = a rⁿ⁻¹. Multiplying Sₙ = a + ar + … + arⁿ⁻¹ by r gives rSₙ = ar + … + arⁿ, and subtracting the two leaves Sₙ(1 − r) = a(1 − rⁿ), so Sₙ = a(rⁿ − 1)/(r − 1) for r ≠ 1. With a = 3, r = 2 and n = 10: S₁₀ = 3(2¹⁰ − 1)/(2 − 1) = 3 × 1023 = 3069. The terms grow quickly because each one doubles, which is why the sum is close to twice the last term."
+    }
+  ]
+}
