@@ -1,0 +1,519 @@
+{
+  "id": "italian-1",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Dove abiti?",
+  "lang": "it",
+  "unitBook": "Unità 1 — Lezioni 1–4 + Test Finale",
+  "title": "اختبر نفسك — Dove abiti?",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)",
+  "pages": "p. 6–41",
+  "exercises": "Attività dell'Unità 1",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove vuole andare Marco nel dialogo?",
+      "options": [
+        "alla stazione",
+        "al supermercato",
+        "in biblioteca",
+        "all'ospedale"
+      ],
+      "answer": 0,
+      "explain": "« Marco: Scusa, dov'è la stazione? »",
+      "ar": "ماركو عايز يروح المحطة.",
+      "src": "Lezione 1, Attività 1, p. 9"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dov'è la stazione?",
+      "options": [
+        "in centro, davanti alla Biblioteca Nazionale",
+        "in periferia, vicino allo stadio",
+        "davanti al supermercato",
+        "accanto alla banca"
+      ],
+      "answer": 0,
+      "explain": "Il passante dice: « Ѐ in centro … La stazione è davanti alla Biblioteca Nazionale. »",
+      "ar": "في السنتر، قصاد المكتبة الوطنية.",
+      "src": "Lezione 1, p. 9"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Come va Marco alla stazione?",
+      "options": [
+        "a piedi",
+        "in metropolitana",
+        "in autobus",
+        "con la macchina"
+      ],
+      "answer": 0,
+      "explain": "« Posso andare a piedi? » — « Sì, è vicina, va' dritto! »",
+      "ar": "ماشي على رجليه.",
+      "src": "Lezione 1, p. 9"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove abita Carla?",
+      "options": [
+        "a Firenze",
+        "a Roma",
+        "a Milano",
+        "a Venezia"
+      ],
+      "answer": 0,
+      "explain": "« Carla è una ragazza italiana che vive a Firenze con la sua famiglia. »",
+      "ar": "في فلورنسا.",
+      "src": "Lezione 1, Attività 2, p. 11"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che piano è l'appartamento di Carla (Lezione 1)?",
+      "options": [
+        "al terzo piano",
+        "al primo piano",
+        "all'ultimo piano",
+        "al secondo piano"
+      ],
+      "answer": 0,
+      "explain": "« Carla abita in un appartamento al terzo piano. »",
+      "ar": "الدور التالت.",
+      "src": "Lezione 1, p. 11"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che ora esce di casa Carla ogni mattina?",
+      "options": [
+        "alle 7:30",
+        "alle 7:00",
+        "alle 8:00",
+        "alle 14:00"
+      ],
+      "answer": 0,
+      "explain": "« Ogni mattina Carla esce di casa alle 7:30 e va a scuola a piedi. »",
+      "ar": "الساعة 7:30.",
+      "src": "Lezione 1, p. 11"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Perché Carla ama il suo quartiere?",
+      "options": [
+        "perché è silenzioso e calmo",
+        "perché è rumoroso e vivo",
+        "perché è vicino al mare",
+        "perché ci sono molti negozi"
+      ],
+      "answer": 0,
+      "explain": "« Carla ama il suo quartiere perché è silenzioso e … » (calmo).",
+      "ar": "لأنه هادي.",
+      "src": "Lezione 1, p. 11"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Preposizione: « Chiara va ___ biblioteca a leggere. »",
+      "options": [
+        "in",
+        "a",
+        "da",
+        "al"
+      ],
+      "answer": 0,
+      "explain": "Andare in + luoghi chiusi: vado in biblioteca, in ufficio, in campagna.",
+      "ar": "in biblioteca.",
+      "src": "Lezione 1, Attività 3, p. 15"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Chiara va ___ Maria a fare i compiti. »",
+      "options": [
+        "da",
+        "a",
+        "in",
+        "al"
+      ],
+      "answer": 0,
+      "explain": "Andare da + persona: vado da Maria (a casa di Maria).",
+      "ar": "da Maria = عند ماريا.",
+      "src": "Lezione 1, Attività 3, p. 13"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Io e Maria andiamo ___ cinema Odeon. »",
+      "options": [
+        "al",
+        "nel",
+        "a",
+        "allo"
+      ],
+      "answer": 0,
+      "explain": "a + il = al : al cinema Odeon.",
+      "ar": "a + il = al.",
+      "src": "Lezione 1, p. 15"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quante stanze/ambienti ha una casa secondo la lezione 2?",
+      "options": [
+        "cucina, bagno, camera da letto, salotto, sala da pranzo, soggiorno",
+        "solo cucina e bagno",
+        "cucina, garage e giardino",
+        "camera da letto e terrazza"
+      ],
+      "answer": 0,
+      "explain": "Attività 1 elenca: sala da pranzo, soggiorno, bagno, camera da letto, salotto, cucina.",
+      "ar": "غرف البيت: مطبخ، حمام، أوضة نوم، صالون...",
+      "src": "Lezione 2, Attività 1, p. 16"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "it",
+      "q": "In che tipo di palazzo abita Carla?",
+      "options": [
+        "un palazzo moderno di sei piani",
+        "un palazzo antico di tre piani",
+        "una villa con giardino",
+        "un palazzo di dieci piani"
+      ],
+      "answer": 0,
+      "explain": "« Carla abita in un palazzo moderno di sei piani vicino al centro. »",
+      "ar": "عمارة حديثة 6 أدوار.",
+      "src": "Lezione 2, Attività 2, p. 18"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "it",
+      "q": "Nel palazzo di Carla c'è l'ascensore.",
+      "options": [
+        "vero",
+        "falso",
+        "non menzionato"
+      ],
+      "answer": 1,
+      "explain": "Falso — « Il palazzo è molto bello e tranquillo, ma non c'è l'ascensore. »",
+      "ar": "غلط — مفيش أسانسير.",
+      "src": "Lezione 2, p. 19"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che piano abitano i nonni di Carla?",
+      "options": [
+        "al secondo piano",
+        "al terzo piano",
+        "all'ultimo piano",
+        "al primo piano"
+      ],
+      "answer": 0,
+      "explain": "« Al secondo piano abitano i suoi nonni, mentre Carla abita all'ultimo piano. »",
+      "ar": "الجدود في الدور التاني.",
+      "src": "Lezione 2, p. 18"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Nel giardino ___ una bella fontana. »",
+      "options": [
+        "c'è",
+        "ci sono",
+        "sono",
+        "è"
+      ],
+      "answer": 0,
+      "explain": "c'è + singolare: c'è una fontana.",
+      "ar": "مفرد → c'è.",
+      "src": "Lezione 2, Attività 3, p. 20"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Nel giardino ___ molti fiori. »",
+      "options": [
+        "ci sono",
+        "c'è",
+        "sono",
+        "hanno"
+      ],
+      "answer": 0,
+      "explain": "ci sono + plurale: ci sono molti fiori.",
+      "ar": "جمع → ci sono.",
+      "src": "Lezione 2, Attività 3, p. 20"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« In cucina ___ un grande tavolo di legno. »",
+      "options": [
+        "c'è",
+        "ci sono",
+        "è",
+        "sono"
+      ],
+      "answer": 0,
+      "explain": "Un solo oggetto: c'è un grande tavolo.",
+      "ar": "مفرد → c'è.",
+      "src": "Lezione 2, p. 21"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Il bar è ___ alla scuola. »",
+      "options": [
+        "di fronte",
+        "a sinistra",
+        "lontano",
+        "sopra"
+      ],
+      "answer": 0,
+      "explain": "L'espressione di luogo: di fronte a = facing.",
+      "ar": "قصاد = di fronte a.",
+      "src": "Lezione 3, p. 27"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Il gatto dorme ___ divano. »",
+      "options": [
+        "sul",
+        "sopra",
+        "in",
+        "dentro"
+      ],
+      "answer": 0,
+      "explain": "su + il = sul : sul divano.",
+      "ar": "su + il = sul.",
+      "src": "Lezione 3, p. 29"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« ___ l'armadio ci sono molti vestiti. »",
+      "options": [
+        "Dentro",
+        "Sopra",
+        "Davanti",
+        "Lontano"
+      ],
+      "answer": 0,
+      "explain": "Dentro + luogo: dentro l'armadio.",
+      "ar": "جوه الدولاب: dentro.",
+      "src": "Lezione 3, p. 29"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che cosa serve la lavatrice?",
+      "options": [
+        "per lavare i vestiti",
+        "per stirare i vestiti",
+        "per pulire la casa",
+        "per raffreddare la stanza"
+      ],
+      "answer": 0,
+      "explain": "« La lavatrice serve per lavare i vestiti. »",
+      "ar": "الغسالة لغسل الهدوم.",
+      "src": "Lezione 4, p. 32"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che cosa serve l'aspirapolvere?",
+      "options": [
+        "per pulire la casa",
+        "per lavare i piatti",
+        "per cucinare",
+        "per stirare"
+      ],
+      "answer": 0,
+      "explain": "« L'aspirapolvere serve per pulire la casa. »",
+      "ar": "المكنسة لتنظيف البيت.",
+      "src": "Lezione 4, p. 32"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Carlo, vieni ___ metropolitana per evitare il traffico! »",
+      "options": [
+        "in",
+        "con",
+        "a",
+        "da"
+      ],
+      "answer": 0,
+      "explain": "IN con i mezzi di trasporto quando indichiamo come ci muoviamo: in metropolitana.",
+      "ar": "in metropolitana.",
+      "src": "Lezione 4, Attività 3, p. 35"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Andiamo a Milano ___ la macchina di Giovanni. »",
+      "options": [
+        "con",
+        "in",
+        "a",
+        "su"
+      ],
+      "answer": 0,
+      "explain": "CON quando il mezzo appartiene a qualcuno: con la macchina di Giovanni.",
+      "ar": "con la macchina di Giovanni.",
+      "src": "Lezione 4, Attività 3, p. 35"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cos'è la smart home?",
+      "options": [
+        "una casa tecnologica",
+        "una casa antica",
+        "una casa in campagna",
+        "una casa al mare"
+      ],
+      "answer": 0,
+      "explain": "« La smart home è una casa … tecnologica. »",
+      "ar": "بيت تكنولوجي.",
+      "src": "Lezione 4, p. 34"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove si trova Venezia?",
+      "options": [
+        "nel nord-est d'Italia, in Veneto",
+        "nel sud d'Italia, in Sicilia",
+        "al centro, in Toscana",
+        "nel nord-ovest, in Piemonte"
+      ],
+      "answer": 0,
+      "explain": "« Venezia … Si trova nel nord-est del Paese, nella regione Veneto. »",
+      "ar": "شمال شرق إيطاليا، في فينيتو.",
+      "src": "Occhiata all'Italia, p. 39"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Come si chiamano le barche tipiche di Venezia?",
+      "options": [
+        "le gondole",
+        "i vaporetti",
+        "le barche a vela",
+        "i traghetti"
+      ],
+      "answer": 0,
+      "explain": "« A Venezia ci sono le gondole, le tipiche barche veneziane. »",
+      "ar": "الجندول.",
+      "src": "Occhiata all'Italia, p. 39"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel Test Finale, quante camere da letto ha la casa di Luigi?",
+      "options": [
+        "tre",
+        "due",
+        "quattro",
+        "una"
+      ],
+      "answer": 0,
+      "explain": "« Ha tre camere da letto, un soggiorno spazioso, una cucina moderna e due bagni. »",
+      "ar": "3 أوض نوم.",
+      "src": "Test Finale, p. 40"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Nella strada ___ molta gente. »",
+      "options": [
+        "c'è",
+        "ci sono",
+        "è",
+        "sono"
+      ],
+      "answer": 0,
+      "explain": "« molta gente » è singolare: c'è molta gente.",
+      "ar": "gente مفرد → c'è.",
+      "src": "Test Finale, p. 41"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Il venerdì andiamo dai nonni ___ la macchina del padre. »",
+      "options": [
+        "con",
+        "in",
+        "a",
+        "da"
+      ],
+      "answer": 0,
+      "explain": "Il mezzo appartiene a qualcuno: con la macchina del padre.",
+      "ar": "con la macchina.",
+      "src": "Test Finale, p. 41"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Faccio il bagno ___ la doccia. »",
+      "options": [
+        "dentro",
+        "accanto",
+        "sopra",
+        "sotto"
+      ],
+      "answer": 0,
+      "explain": "« Faccio il bagno dentro la doccia » — l'opzione corretta è « dentro ».",
+      "ar": "dentro = جوه.",
+      "src": "Test Finale, p. 41"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Descrivi in 6–8 frasi il quartiere in cui abiti e la strada per arrivare a scuola (i luoghi vicini, i mezzi di trasporto, quanto tempo ci vuole).",
+      "a": "Esempio: Abito in un quartiere tranquillo vicino al centro. Davanti a casa mia c'è un supermercato e accanto c'è una farmacia. Vicino c'è anche un bar e una pizzeria, e non lontano si trova la stazione. Ogni mattina esco di casa alle sette e vado a scuola in metropolitana, perché è più veloce della macchina e non devo cercare parcheggio. Dalla stazione a scuola vado a piedi per cinque minuti: vado dritto, poi giro a destra e la scuola è davanti alla biblioteca. Il viaggio dura circa venti minuti. Amo il mio quartiere perché è silenzioso e pulito."
+    },
+    {
+      "q": "Scrivi un tema e descrivi la tua casa dei sogni (Task finale, p. 36): il luogo, i mobili e gli elettrodomestici, e la smart home.",
+      "a": "Esempio: La mia casa dei sogni si trova in campagna, vicino a un piccolo lago e non lontano dal mare. È una casa moderna e luminosa con quattro camere da letto, un soggiorno grande, una cucina moderna e due bagni. Nel soggiorno ci sono due divani comodi, una libreria e un grande televisore; in cucina ci sono il frigorifero, il forno, la lavastoviglie e la lavatrice. La casa è una smart home: le luci si accendono automaticamente quando entro in una stanza e il condizionatore regola la temperatura da solo. In bagno lo specchio mostra le notizie del giorno. Vorrei anche un balcone con una bella vista sul lago, dove fare colazione la mattina."
+    }
+  ]
+}
