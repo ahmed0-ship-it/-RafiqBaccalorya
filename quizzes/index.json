@@ -811,5 +811,27 @@
     "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/chemistry-2-4.json",
     "count": 5
+  },
+  {
+    "id": "chemistry-2-5",
+    "subject": "chemistry",
+    "unit": "2",
+    "lesson": "Electrolysis (1) (Reactions at Electrodes)",
+    "lang": "en",
+    "unitBook": "Lesson 2-5 — Electrolysis (1) (Reactions at Electrodes)",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-2-5.json",
+    "count": 5
+  },
+  {
+    "id": "chemistry-2-6",
+    "subject": "chemistry",
+    "unit": "2",
+    "lesson": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+    "lang": "en",
+    "unitBook": "Lesson 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-2-6.json",
+    "count": 5
   }
 ]
