@@ -1,0 +1,96 @@
+{
+  "id": "finance-l2-en",
+  "subject": "finance",
+  "unit": "2",
+  "lesson": "دور التمويل في المجتمع",
+  "lang": "en",
+  "unitBook": "Lesson 2 — Role of Finance in Society",
+  "title": "اختبر نفسك — Role of Finance in Society",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 6–8",
+  "exercises": "End-of-lesson questions — p. 8",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A method in which companies raise funds directly from investors by issuing stocks or bonds is called:",
+      "options": [
+        "Direct finance",
+        "Indirect finance",
+        "Crowdfunding",
+        "Microfinance"
+      ],
+      "answer": 0,
+      "explain": "The lesson defines direct finance as a method in which companies raise funds directly from investors by issuing stocks or bonds (p. 6).",
+      "ar": "الشركة بتجمع فلوس من المستثمرين على طول بإصدار أسهم أو سندات — ده «التمويل المباشر».",
+      "src": "End-of-lesson questions — Q1(b), p. 8"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A unit of ownership in a company issued to raise money for the business is called:",
+      "options": [
+        "A bond",
+        "A stock",
+        "Interest",
+        "A share of profit"
+      ],
+      "answer": 1,
+      "explain": "A stock is a unit of ownership in a company issued to raise money for the business, while a bond is a certificate issued by a government or company to borrow money from investors (p. 6).",
+      "ar": "السهم = حصة ملكية في الشركة. السند = ورقة استدانة، مش ملكية.",
+      "src": "Lesson text — p. 6"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A system in which many people each provide a small amount of money through the internet to support a business or project is called:",
+      "options": [
+        "Crowdfunding",
+        "Direct finance",
+        "Microfinance",
+        "Insurance"
+      ],
+      "answer": 0,
+      "explain": "That is crowdfunding. The lesson notes that in Egypt crowdfunding must be conducted in compliance with the applicable laws and regulations (p. 6).",
+      "ar": "ناس كتير كل واحد بيدفع مبلغ صغير على النت لدعم مشروع — «التمويل الجماعي»، وله قواعد قانونية في مصر.",
+      "src": "Lesson text — p. 6"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "In indirect finance, depositors buy a company's stocks and bonds directly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. Banks may use deposited money to buy stocks and bonds, but depositors do not buy a company's stocks or bonds directly; because the funds are provided through banks, the finance is indirect (p. 6).",
+      "ar": "غلط — في التمويل غير المباشر البنك هو الوسيط؛ المودع مش بيشتري أسهم الشركة بنفسه.",
+      "src": "Lesson text — p. 6"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "When a bank collects funds from depositors and lends them to companies or individuals, this is indirect finance.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. Indirect finance is a method in which financial institutions collect funds from depositors and lend them to companies or individuals (p. 6).",
+      "ar": "صح — البنك بيجمع ودائع ويقرضها، وده بالتعريف تمويل غير مباشر.",
+      "src": "Lesson text — p. 6"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Compare direct finance and indirect finance in terms of how funds are obtained.",
+      "a": "In direct finance the company obtains funds directly from investors by issuing stocks or bonds. In indirect finance, financial institutions (such as banks) collect funds from depositors and then lend them to companies or individuals, so the funds reach the company through the institution, not directly from savers (p. 6)."
+    }
+  ]
+}
