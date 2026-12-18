@@ -2429,6 +2429,7 @@ window.__CONTENT__ = {
       renderTeachers();
       renderSummaries();
       renderTodayPlan();
+      renderPlan();
       renderExamList();
       Object.keys(LISTS).forEach(function (k) { if (LISTS[k].rebuild) LISTS[k].rebuild(); });
       if (window.__QUIZ_REBUILD) window.__QUIZ_REBUILD();
@@ -3609,7 +3610,6 @@ window.__CONTENT__ = {
       school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
       dayType: PLAN.dayType || {},
       fixed: fixedList().slice(),
-      exams: planExams().slice(),
       days: buckets,
       leftover: left,
       over: left.length
@@ -3627,7 +3627,7 @@ window.__CONTENT__ = {
         v: 1, created: Date.now(), updated: Date.now(), minutes: PLAN.minutes,
         schoolMin: PLAN.schoolMin,
         school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
-        days: [], fixed: fx, exams: planExams().slice()
+        days: [], fixed: fx
       }
       : null;
     planSave();
@@ -3764,11 +3764,11 @@ window.__CONTENT__ = {
       return '<button type="button" class="chip' + (on ? " active" : "") + '" data-school-day="' + i + '" aria-pressed="' + (on ? "true" : "false") + '">' + w + "</button>";
     }).join("") + "</div>";
     h += '<p class="plan-hint" style="margin:14px 0 6px">وقت المذاكرة في يوم البيت:</p>';
-    h += '<div class="chips">' + [60, 90, 120, 180].map(function (m) {
+    h += '<div class="chips">' + [60, 90, 120, 150, 180].map(function (m) {
       return '<button type="button" class="chip' + (PLAN.minutes === m ? " active" : "") + '" data-plan-min="' + m + '">' + m + " دقيقة</button>";
     }).join("") + "</div>";
     h += '<p class="plan-hint" style="margin:12px 0 6px">وفي يوم المدرسة (خفيف):</p>';
-    h += '<div class="chips">' + [30, 45, 60].map(function (m) {
+    h += '<div class="chips">' + [30, 45, 60, 90].map(function (m) {
       return '<button type="button" class="chip' + (PLAN.schoolMin === m ? " active" : "") + '" data-plan-smin="' + m + '">' + m + " دقيقة</button>";
     }).join("") + "</div>";
     h += '<p class="plan-hint" style="margin:14px 0 6px">أنهي أيام هتذاكر فيها فعلًا؟ (تحت كل يوم: مدرسة ولا بيت — دوس عليها تبدّلها)</p>';
@@ -3846,13 +3846,31 @@ window.__CONTENT__ = {
         if (planDone(it.k)) doneItems++;
       });
     });
+    var needAll = totalMin;
+    (p.leftover || []).forEach(function (it) { needAll += (parseInt(it.minutes, 10) || 0); });
     var h = '<div class="plan-sum">' +
-      '<span class="tag">' + totalItems + " عنصر</span>" +
-      '<span class="tag soft">' + minText(totalMin) + " متراكم</span>" +
+      '<span class="tag">' + totalItems + " في الخطة</span>" +
+      '<span class="tag soft">' + minText(needAll) + " متراكم</span>" +
       '<span class="tag soft">خلصت ' + doneItems + " من " + totalItems + "</span>" +
       '<span class="tag soft">' + days.length + " يوم</span></div>";
+    var freeD = 0, capSum = 0, capOne = -1, sameCap = true;
+    p.days.forEach(function (d) {
+      if (fixedFor(d.date).length) return;
+      var c = dayCap(d.date);
+      freeD++;
+      capSum += c;
+      if (capOne === -1) capOne = c;
+      else if (capOne !== c) sameCap = false;
+    });
+    h = h.replace('<span class="tag soft">' + days.length + " يوم</span>",
+      '<span class="tag soft">' + days.length + " يوم</span>" +
+      '<span class="tag soft">متاح ' + minText(capSum) + "</span>");
     if ((p.leftover || []).length) {
-      h += '<div class="plan-warn"><b>' + p.leftover.length + " عنصر لسه مش لاقيين مكان</b> — الأيام اللي اخترتها مش كفاية. زوّد يوم، أو زوّد وقت اليوم، وبعدين دوس «أعد التوزيع»." +
+      var capLine = (freeD && sameCap)
+        ? "عندك " + freeD + " يوم فاضي × " + capOne + " دقيقة = " + capSum + " دقيقة"
+        : "عندك " + freeD + " يوم فاضي فيهم " + capSum + " دقيقة متاحة";
+      h += '<div class="plan-warn"><b>' + p.leftover.length + " عنصر لسه مش لاقيين مكان</b> — " + capLine +
+        "، واللي عليك " + needAll + " دقيقة. زوّد يوم، أو زوّد وقت اليوم، وبعدين دوس «أعد التوزيع»." +
         '<div class="plan-left">' + p.leftover.map(function (it) {
           return '<span class="plan-left-i" dir="auto">' + esc(it.title) + "</span>";
         }).join("") + "</div></div>";
