@@ -1,0 +1,96 @@
+{
+  "id": "physics-1-5",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Equilibrium of Forces",
+  "lang": "en",
+  "unitBook": "Lesson 1-5 — Equilibrium of Forces",
+  "title": "اختبر نفسك — Equilibrium of Forces",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 26–31",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An 8.0 kg sign hangs from two cables making 30° and 55° with the horizontal. Which cable carries the greater tension?",
+      "options": [
+        "The right cable at 55°, about 68 N",
+        "The left cable at 30°, about 68 N",
+        "Both carry the same tension",
+        "The cable at 30°, about 45 N"
+      ],
+      "answer": 0,
+      "explain": "The horizontal components must cancel and the vertical components must support 78.4 N; solving gives about 68 N in the 55° cable and 45 N in the 30° one, so the steeper cable carries more.",
+      "ar": "الكابل الأقرب للرأسي بيشيل توتر أكبر: حوالي ٦٨ نيوتن مقابل ٤٥.",
+      "src": "Exercise (a) (p. 31)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A body is in equilibrium when:",
+      "options": [
+        "the net force and the net moment on it are both zero",
+        "its speed is zero",
+        "only the net force on it is zero",
+        "it is moving in a straight line"
+      ],
+      "answer": 0,
+      "explain": "Equilibrium requires no resultant force and no resultant turning effect.",
+      "ar": "الاتزان بيحتاج محصلة قوى صفر ومحصلة عزوم صفر.",
+      "src": "Lesson text (p. 26)"
+    },
+    {
+      "n": 3,
+      "type": "tf",
+      "lang": "en",
+      "q": "For a sign hanging from two cables, the horizontal components of the two tensions must be equal and opposite.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Otherwise there would be a net horizontal force and the sign would accelerate sideways.",
+      "ar": "صح — وإلا هيبقى فيه محصلة أفقية واللوحة تتحرك.",
+      "src": "Lesson text (p. 28)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Replacing the sign with a heavier one increases the tension in both cables.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The vertical components must support a larger weight, so both tensions grow.",
+      "ar": "صح — الوزن الأكبر محتاج توتر أكبر في الكابلات.",
+      "src": "Lesson text (p. 29)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 3.0 kg lamp hangs from a cable making 25° with the vertical, held by a horizontal cord. What is the tension in the cable? (g = 9.8 m/s²)",
+      "options": [
+        "About 32 N",
+        "About 29 N",
+        "About 14 N",
+        "About 39 N"
+      ],
+      "answer": 0,
+      "explain": "The vertical component must equal the weight: T cos 25° = 3.0 × 9.8 = 29.4 N, so T ≈ 32 N.",
+      "ar": "T cos ٢٥ = ٢٩.٤، فـ T ≈ ٣٢ نيوتن.",
+      "src": "Exercise (b) (p. 31)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how a free-body diagram is used to find the tensions in two cables holding a sign in equilibrium, and why the cable closer to the vertical carries the larger tension.",
+      "a": "Draw the sign as a point and show the weight acting down and the two tensions acting along the cables. Resolve each tension into horizontal and vertical components. Because the sign is in equilibrium, the horizontal components must cancel and the vertical components must add up to the weight. Solving those two equations gives each tension. The cable closer to the vertical has a larger vertical component for the same tension, so it needs a smaller tension to support a given share of the weight — the other cable, at the shallower angle, must pull harder to supply the same vertical support, which is why the steeper cable carries more tension."
+    }
+  ]
+}
