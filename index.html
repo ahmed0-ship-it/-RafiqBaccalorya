@@ -3431,8 +3431,12 @@ window.__CONTENT__ = {
     });
   }
 
+  /* قفل الدروس بالتواريخ متوقف بقرار الإدارة — كل الدروس مفتوحة على طول.
+     لو رجع تاني يوم، خلّي LESSON_LOCKS = true. */
+  var LESSON_LOCKS = false;
   /* الدرس مقفول لو ليه openAt لسه مجاش */
   function sumLocked(it) {
+    if (!LESSON_LOCKS) return false;
     var d = String((it && it.openAt) || "").trim();
     if (!d) return false;
     return d > todayISO();
