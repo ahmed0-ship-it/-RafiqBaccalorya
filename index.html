@@ -6364,7 +6364,7 @@ function copyText(text) {
 }
 
 document.addEventListener("click", function (e) {
-  const t = e.target && e.target.closest ? e.target.closest("[data-tab],[data-copy],#au-out,#team-leave,[data-section],[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],[data-asec],#stats-retry") : null;
+  const t = e.target && e.target.closest ? e.target.closest("[data-tab],[data-copy],#au-out,#team-leave,[data-section],[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],[data-asec],[data-aspec],#stats-retry") : null;
   if (!t) return;
   if (t.hasAttribute("data-section")) { S.setup = S.setup || {}; S.setup.section = t.getAttribute("data-section"); renderSetup(); return; }
   if (t.hasAttribute("data-track")) { S.setup = S.setup || {}; S.setup.track = t.getAttribute("data-track"); S.setup.spec = ""; renderSetup(); return; }
@@ -6388,6 +6388,12 @@ document.addEventListener("click", function (e) {
   if (t.id === "af-cancel") { S.adminEditId = null; S.adminMsg = ""; renderAdmin(); return; }
   if (t.hasAttribute("data-atrack")) { t.classList.toggle("active"); return; }
   if (t.hasAttribute("data-asec")) { t.classList.toggle("active"); return; }
+  if (t.hasAttribute("data-aspec")) {
+    const was = t.classList.contains("active");
+    Array.prototype.forEach.call(t.parentNode.querySelectorAll("[data-aspec]"), function (b) { b.classList.remove("active"); });
+    if (!was) t.classList.add("active");
+    return;
+  }
   if (t.id === "stats-retry") { S.statsErr = ""; loadStats(); return; }
   if (t.hasAttribute("data-tab")) {
     S.tab = t.getAttribute("data-tab"); S.err = ""; S.ok = "";
@@ -6531,10 +6537,17 @@ function buildCache(docs) {
     }
   });
   /* القسم بيتنقل من المستند لكل عناصر الكاش اللي طالعة منه */
-  var secById = {};
-  (docs || []).forEach(function (d) { if (d && d.id && d.sections) secById[d.id] = d.sections; });
+  var secById = {}, specById = {};
+  (docs || []).forEach(function (d) {
+    if (!d || !d.id) return;
+    if (d.sections) secById[d.id] = d.sections;
+    if (d.spec) specById[d.id] = d.spec;
+  });
   Object.keys(out).forEach(function (k) {
-    out[k].forEach(function (it) { if (!it.sections && it.id && secById[it.id]) it.sections = secById[it.id]; });
+    out[k].forEach(function (it) {
+      if (!it.sections && it.id && secById[it.id]) it.sections = secById[it.id];
+      if (it.id && specById[it.id]) it.spec = specById[it.id];
+    });
   });
   out.exams.forEach(function (ex) {
     ex.questions = out.questions.filter(function (q) { return q.exam === ex.id; });  });
@@ -6569,11 +6582,11 @@ const secNorm = (typeof window !== "undefined" && window.SECN) ? window.SECN : _
 const secList = (typeof window !== "undefined" && window.SECL) ? window.SECL : _secList;
 
 function filterByTrack(cache) {
-  const t = S.track, sec = secNorm(S.section);
+  const t = S.track, sec = secNorm(S.section), sp = String(S.spec || "").trim();
   const keep = function (it) {
-    /* مادة لغات متسجّلة لقسم لغات: القسم بيغلب فلترة المسار */
-    const langSubject = sec === "lang" && LANG_SUBJECTS.indexOf(String((it && it.subject) || "")) !== -1;
-    if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1 && !langSubject) return false;
+    if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1) return false;
+    /* التخصص: المستند اللي له تخصص بيظهر لصاحب التخصص ده بس */
+    if (it && it.spec && String(it.spec) !== sp) return false;
     if (sec) {
       const sl = secList(it.sections || it.section);
       if (sl.length && sl.indexOf(sec) === -1) return false;
@@ -6657,6 +6670,19 @@ function tracksChips(sel) {
   Object.keys(T).forEach(function (k) {
     html += '<button type="button" class="chip' + (chosen.indexOf(k) !== -1 ? " active" : "") +
       '" data-atrack="' + esc(k) + '">' + esc(trackName(k)) + "</button>";
+  });
+  return html + "</div>";
+}
+
+/* شرائح التخصص: كل تخصصات المسارات، واللي يختاره الأدمن بيقفل المستند على التخصص ده */
+function specChips(sel) {
+  const T = tracksMap(), chosen = String(sel || "").trim();
+  let html = '<div class="chips">';
+  Object.keys(T).forEach(function (k) {
+    ((T[k] && T[k].specialties) || []).forEach(function (id) {
+      html += '<button type="button" class="chip' + (chosen === id ? " active" : "") +
+        '" data-aspec="' + esc(id) + '">' + esc(subjectLabel(id)) + "</button>";
+    });
   });
   return html + "</div>";
 }
@@ -6853,6 +6879,7 @@ function adminFormHTML() {
   }
   h += '<p class="step-label">المسارات اللي تظهر فيها (سيبها فاضية = كل المسارات)</p>' + tracksChips(it.tracks);
   h += '<p class="step-label">القسم اللي تظهر فيه (سيبها فاضية = عربي ولغات)</p>' + sectionsChips(it.sections);
+  h += '<p class="step-label">التخصص اللي تظهر فيه (سيبها فاضية = كل تخصصات المسار)</p>' + specChips(it.spec);
   h += '<div class="form-actions">' +
     '<button class="btn btn-gold" type="submit">' + (S.adminEditId ? "حفظ التعديل" : "أضف") + "</button>" +
     (S.adminEditId ? '<button class="btn btn-ghost" type="button" id="af-cancel">إلغاء</button>' : "") +
@@ -6872,8 +6899,9 @@ function adminListHTML() {
       : it.type === "summary" ? (it.lesson || it.title || "")
       : (it.type === "teacher" ? (it.name || "") : (it.title || ""));
     const tr = (it.tracks && it.tracks.length) ? " · " + it.tracks.map(trackName).join("، ") : "";
+    const _sp = String(it.spec || "").trim();
     const _sl = secList(it.sections);
-    const sc = _sl.length ? " · " + _sl.map(sectionName).join("، ") : "";
+    const sc = (_sl.length ? " · " + _sl.map(sectionName).join("، ") : "") + (_sp ? " · " + subjectLabel(_sp) : "");
     const fold = String(it.folder || "").trim();
     return '<div class="lb-row' + (canFold && S.afoldSel[it.id] ? " sel" : "") + '">' +
         (canFold ? '<input type="checkbox" class="af-sel" data-afold-sel="' + esc(it.id) + '"' +
@@ -6930,7 +6958,8 @@ function saveAdminForm(f) {
   const sections = Array.prototype.slice.call(f.querySelectorAll("[data-asec].active")).map(function (b) {
     return b.getAttribute("data-asec");
   });
-  const data = { type: t, subject: f.querySelector("#af-subject").value, tracks: tracks, sections: sections, updatedAt: Date.now(), createdBy: S.user.uid };
+  const specEl = f.querySelector("[data-aspec].active");
+  const data = { type: t, subject: f.querySelector("#af-subject").value, tracks: tracks, sections: sections, spec: specEl ? specEl.getAttribute("data-aspec") : "", updatedAt: Date.now(), createdBy: S.user.uid };
   const openAt = val("af-openat");
   if (openAt) data.openAt = openAt; else if (S.adminEditId) data.openAt = "";
   if (t === "question") {
