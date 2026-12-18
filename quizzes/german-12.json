@@ -1,0 +1,210 @@
+{
+  "id": "german-12",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Neue Freunde",
+  "lang": "de",
+  "unitBook": "Modul 8 — Lektion 24",
+  "title": "اختبر نفسك — Neue Freunde",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 61–64",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was ist Fabio?",
+      "options": [
+        "Italiener",
+        "Italienerin",
+        "Deutscher",
+        "Österreicher"
+      ],
+      "answer": 0,
+      "explain": "Fabio ist ein Junge aus Italien: der Italiener. Die weibliche Form ist die Italienerin.",
+      "ar": "فابيو إيطالي (مذكر).",
+      "src": "Übung 1b, S. 61"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt die Person aus Deutschland auf Deutsch?",
+      "options": [
+        "der Deutsche / die Deutsche",
+        "der Deutsch",
+        "der Deutscher",
+        "die Deutschin"
+      ],
+      "answer": 0,
+      "explain": "Im Buch: „Deutschland — Person: der/die Deutsche, die Deutschen; Sprache: Deutsch.“",
+      "ar": "الألماني: der Deutsche.",
+      "src": "Grammatik, S. 61"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich komme ___ Italien.“",
+      "options": [
+        "aus",
+        "von",
+        "in",
+        "nach"
+      ],
+      "answer": 0,
+      "explain": "Herkunft: Ich komme aus Italien.",
+      "ar": "الأصل: aus.",
+      "src": "Übung 4, S. 62"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Perfekt mit haben: „Sandra ___ gelacht.“",
+      "options": [
+        "hat",
+        "ist",
+        "habe",
+        "sind"
+      ],
+      "answer": 0,
+      "explain": "Perfekt mit haben: Sandra hat gelacht.",
+      "ar": "hat gelacht.",
+      "src": "Grammatik, S. 63"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich ___ die erste Nacht im Zelt geschlafen.“",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "war"
+      ],
+      "answer": 0,
+      "explain": "Perfekt mit haben: Ich habe geschlafen.",
+      "ar": "habe geschlafen.",
+      "src": "Übung 7, S. 63"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Am ersten Tag ___ wir das Zelt fertig gemacht.“",
+      "options": [
+        "haben",
+        "sind",
+        "hat",
+        "waren"
+      ],
+      "answer": 0,
+      "explain": "Perfekt mit haben: Wir haben das Zelt fertig gemacht.",
+      "ar": "haben … gemacht.",
+      "src": "Übung 7, S. 63"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Tageszeit ist um zwölf Uhr?",
+      "options": [
+        "am Mittag",
+        "am Morgen",
+        "am Abend",
+        "in der Nacht"
+      ],
+      "answer": 0,
+      "explain": "Die Tageszeiten im Buch: am Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, in der Nacht.",
+      "ar": "الساعة 12: am Mittag.",
+      "src": "Grammatik, S. 63"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie bittet man um Verständnishilfe?",
+      "options": [
+        "Kannst du das bitte wiederholen?",
+        "Wie alt bist du?",
+        "Was kostet das?",
+        "Wohin fährst du?"
+      ],
+      "answer": 0,
+      "explain": "Die Redemittel im Buch: Wie bitte? / Kannst du das bitte wiederholen? / Noch einmal, bitte. / Tut mir leid, das verstehe ich nicht. / Bitte langsam sprechen.",
+      "ar": "لو مش فاهم: ممكن تعيد؟",
+      "src": "Grammatik, S. 67"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie alt sind die beiden Mädchen, die beide Sandra heißen?",
+      "options": [
+        "dreizehn",
+        "zwölf",
+        "vierzehn",
+        "sechzehn"
+      ],
+      "answer": 0,
+      "explain": "Im Dialog: „Dreizehn.“ — „Was? Ich bin auch dreizehn. Das ist ja lustig.“",
+      "ar": "الاتنين 13 سنة.",
+      "src": "Übung 3, S. 61"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "de",
+      "q": "Sandra und Sandra sind beide dreizehn Jahre alt.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — beide sagen, sie sind dreizehn.",
+      "ar": "صح.",
+      "src": "Übung 3, S. 61"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "de",
+      "q": "Fabio hat einen Bruder und eine Schwester.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — im Lückentext: „Ich habe … Geschwister, einen … und eine Schwester.“",
+      "ar": "صح — عنده أخ وأخت.",
+      "src": "Übung 4, S. 62"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo liegt Elba, wo Lilly und ihre Familie Ferien machen?",
+      "options": [
+        "in Italien",
+        "in Spanien",
+        "in Österreich",
+        "in der Schweiz"
+      ],
+      "answer": 0,
+      "explain": "In Lektion 22/23 fährt die Familie „nach Italien, auf die Insel Elba“.",
+      "ar": "إلبا في إيطاليا.",
+      "src": "Übung 1c, S. 55"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib eine Postkarte an deine Oma auf Deutsch (Übung 7, S. 63): Wo bist du, wie ist das Wetter, was hast du gemacht? Benutze das Perfekt (habe/hat … gemacht, geschlafen, gespielt).",
+      "a": "Beispiel: Liebe Oma, hier ist das Wetter super! Am ersten Tag haben wir das Zelt fertig gemacht. Dann habe ich die erste Nacht im Zelt geschlafen. Gestern haben wir Fabio und seine Familie kennengelernt. Ein Mädchen heißt Sandra, so wie meine Freundin. Wir haben zusammen Volleyball gespielt. Super! Liebe Grüße, dein Ahmed"
+    }
+  ]
+}

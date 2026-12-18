@@ -1,0 +1,242 @@
+{
+  "id": "german-7",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Viele Tiere",
+  "lang": "de",
+  "unitBook": "Modul 7 — Lektion 19",
+  "title": "اختبر نفسك — Viele Tiere",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 41–44",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt der Plural von „der Hund“?",
+      "options": [
+        "die Hunde",
+        "die Hünde",
+        "die Hunden",
+        "die Hunds"
+      ],
+      "answer": 0,
+      "explain": "Übung 1c zeigt: Hunde – Hund, Papageien – Papagei, Meerschweinchen, Katzen – Katze, Schildkröten – Schildkröte.",
+      "ar": "الجمع: die Hunde.",
+      "src": "Übung 1, S. 41"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt der Plural von „die Katze“?",
+      "options": [
+        "die Katzen",
+        "die Kätze",
+        "die Katzes",
+        "die Katze"
+      ],
+      "answer": 0,
+      "explain": "Katze – Katzen (Endung -n).",
+      "ar": "الجمع: die Katzen.",
+      "src": "Übung 1, S. 41"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie begründet man seine Meinung über ein Tier?",
+      "options": [
+        "… sind intelligent / lustig / süß.",
+        "Ich heiße …",
+        "Wo wohnst du?",
+        "Das kostet fünf Euro."
+      ],
+      "answer": 0,
+      "explain": "Übung 3 zeigt die Redemittel: „… sind lustig / intelligent / dumm / lieb / süß / doof / schnell / langsam“ und „… können (nicht) gut sprechen / schwimmen / laufen / fliegen“.",
+      "ar": "السبب: … sind intelligent.",
+      "src": "Übung 3, S. 41"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welchen Hund möchte Alex aus dem Tierheim holen?",
+      "options": [
+        "einen braun-schwarzen, der nicht so groß ist",
+        "einen ganz großen schwarzen Hund",
+        "einen weißen Hund",
+        "einen gelb-blauen Papagei"
+      ],
+      "answer": 0,
+      "explain": "Alex sagt: „Der ist es! Braun-schwarz und nicht so groß. Den hole ich aus dem Tierheim.“",
+      "ar": "أليكس عايز الكلب البني-الأسود الصغير.",
+      "src": "Übung 4c, S. 42"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Farben mag Elli besonders gern?",
+      "options": [
+        "schwarz-weiß-braun",
+        "nur weiß",
+        "rot-weiß",
+        "gelb-blau"
+      ],
+      "answer": 0,
+      "explain": "Elli sagt: „Oh, ist das süß! Schwarz-weiß-braun mag ich doch so gern.“",
+      "ar": "إيلي بتحب الأسود-الأبيض-البني.",
+      "src": "Übung 4c, S. 42"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Anzeige A: „Katze, weiß, 8 Wo., nur an Fam. mit Garten.“ — Was bedeutet das?",
+      "options": [
+        "Die Katze bekommt nur eine Familie mit Garten.",
+        "Die Katze ist acht Jahre alt.",
+        "Die Katze kostet acht Euro.",
+        "Man braucht keinen Garten."
+      ],
+      "answer": 0,
+      "explain": "„8 Wo.“ heißt acht Wochen (Alter), und „nur an Fam. mit Garten“ ist die Bedingung für die Abgabe.",
+      "ar": "8 أسابيع سنّها، ولازم أسرة عندها جنينة.",
+      "src": "Übung 5, S. 42"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie viel kostet die Landschildkröte in Anzeige D?",
+      "options": [
+        "15 €",
+        "35 €",
+        "3 €",
+        "50 €"
+      ],
+      "answer": 0,
+      "explain": "Anzeige D: „Landschildkröte, Papiere, 15.– €“.",
+      "ar": "السلحفاة البرية بـ15 يورو.",
+      "src": "Übung 5, S. 42"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was ist bei der Wasserschildkröte dabei?",
+      "options": [
+        "ein Aquarium",
+        "ein Käfig",
+        "Papiere",
+        "ein Garten"
+      ],
+      "answer": 0,
+      "explain": "Anzeige C: „Wasserschildkröte mit Aquarium, 35.– €“.",
+      "ar": "معاها حوض.",
+      "src": "Übung 5, S. 42"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Warum gibt Familie Meier zwei Katzen ab?",
+      "options": [
+        "wegen einer Allergie",
+        "weil die Katzen alt sind",
+        "weil sie umziehen",
+        "weil die Katzen zu teuer sind"
+      ],
+      "answer": 0,
+      "explain": "Anzeige E: „Wegen Allergie 2 Katzen rot-weiß, 10 Mon. abzugeben“.",
+      "ar": "بسبب حساسية.",
+      "src": "Übung 5, S. 42"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "sein im Präteritum: „Wo ___ du denn?“",
+      "options": [
+        "warst",
+        "war",
+        "wart",
+        "waren"
+      ],
+      "answer": 0,
+      "explain": "ich war, du warst, er/es/sie war — bei „du“ steht warst.",
+      "ar": "du → warst.",
+      "src": "Übung 8, S. 44"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich ___ in der Stadt. Aber mein Handy ___ zu Hause.“",
+      "options": [
+        "war / war",
+        "war / warst",
+        "warst / war",
+        "waren / war"
+      ],
+      "answer": 0,
+      "explain": "Beide Sätze haben die 1. Person bzw. „mein Handy“ (er/es/sie) — beide Male war.",
+      "ar": "الاتنين war.",
+      "src": "Übung 8, S. 44"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was bringt Mama am Ende mit nach Hause?",
+      "options": [
+        "eine Schildkröte",
+        "einen Hund",
+        "einen Papagei",
+        "ein Meerschweinchen"
+      ],
+      "answer": 0,
+      "explain": "Mama sagt: „Und ich habe eine Schildkröte für euch … Hier ist sie.“ Danach sagt Pia: „Aber fünf Tiere!“",
+      "ar": "ماما جابت سلحفاة، وبقى عندهم خمسة حيوانات.",
+      "src": "Übung 9, S. 44"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Alex holt einen Hund aus dem Tierheim.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — er sagt: „Den hole ich aus dem Tierheim.“",
+      "ar": "صح.",
+      "src": "Übung 4c, S. 42"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "de",
+      "q": "Die Familie hat am Ende nur zwei Tiere.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — am Ende sind es fünf Tiere.",
+      "ar": "غلط — خمسة.",
+      "src": "Übung 9, S. 44"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib 5 Sätze auf Deutsch über dein Lieblingstier: Wie heißt es, wie sieht es aus, was kann es, und warum magst du es? Benutze „… sind lustig / intelligent / süß“ und „Es kann gut …“.",
+      "a": "Beispiel: Mein Lieblingstier ist die Katze. Sie ist klein und weich, und ihre Augen sind grün. Katzen sind sehr intelligent und oft lustig. Sie können gut springen und laufen, aber sie können nicht gut schwimmen. Ich mag Katzen, weil sie ruhig sind und weil sie zu Hause bei mir sitzen."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "german-10",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Bald sind Ferien",
+  "lang": "de",
+  "unitBook": "Modul 8 — Lektion 22",
+  "title": "اختبر نفسك — Bald sind Ferien",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 55–56",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Warum fährt eine Familie in die Türkei nicht mit dem Flugzeug?",
+      "options": [
+        "Das Flugzeug ist zu teuer, und sie nehmen viele Sachen für die Großeltern mit.",
+        "Sie haben Angst vor dem Fliegen.",
+        "Es gibt keinen Flughafen.",
+        "Die Kinder wollen Fahrrad fahren."
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Das ist weit, aber wir fahren doch mit … Wir nehmen nämlich immer viele Sachen für die Großeltern mit. Und außerdem ist das Flugzeug zu teuer.“",
+      "ar": "الطايرة غالية وعندهم حاجات كتير.",
+      "src": "Übung 1c, S. 55"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin fährt Tim in den Ferien?",
+      "options": [
+        "in die Schweiz",
+        "nach Spanien",
+        "nach Österreich",
+        "in die Türkei"
+      ],
+      "answer": 0,
+      "explain": "Im Schülerforum: „Wir fahren im Juli in die Schweiz. Man kann da so schön wandern. Tim“",
+      "ar": "تيم رايح سويسرا.",
+      "src": "Übung 2, S. 56"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Eva in Spanien?",
+      "options": [
+        "Camping an der Costa Brava",
+        "Sie besucht ihre Großeltern",
+        "Sie geht in ein Jugendcamp",
+        "Sie fährt Ski"
+      ],
+      "answer": 0,
+      "explain": "„Wir fahren nach Spanien, an die Costa Brava. Wir machen Camping. Eva“",
+      "ar": "إيفا كامبينج على كوستا برافا.",
+      "src": "Übung 2, S. 56"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Linus im August?",
+      "options": [
+        "Er geht in ein Jugendcamp nach Österreich.",
+        "Er fliegt nach Spanien.",
+        "Er wandert in der Schweiz.",
+        "Er bleibt zu Hause."
+      ],
+      "answer": 0,
+      "explain": "„Ich darf im August in ein Jugendcamp nach Österreich. Man lernt da sicher viele Leute aus anderen Ländern kennen.“",
+      "ar": "لينوس رايح معسكر في النمسا.",
+      "src": "Übung 2, S. 56"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht das Pronomen „man“?",
+      "options": [
+        "Es sagt allgemein, was möglich ist (3. Person Singular).",
+        "Es ersetzt „ich“.",
+        "Es ist ein Name.",
+        "Es bedeutet „niemand“."
+      ],
+      "answer": 0,
+      "explain": "Im Buch: „unpersönliches Pronomen man = 3. Person Singular: Er/Sie kann surfen. → Man kann surfen.“",
+      "ar": "man = صيغة عامة للكلام.",
+      "src": "Grammatik, S. 56"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Ich möchte ___ Türkei fahren.“",
+      "options": [
+        "in die",
+        "nach",
+        "in den",
+        "an die"
+      ],
+      "answer": 0,
+      "explain": "Länder mit Artikel: in die Türkei, in die Schweiz; ohne Artikel: nach Spanien, nach Österreich.",
+      "ar": "في تركيا: in die Türkei.",
+      "src": "Grammatik, S. 56"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir fahren im Juli ___ Schweiz.“",
+      "options": [
+        "in die",
+        "nach",
+        "ins",
+        "an die"
+      ],
+      "answer": 0,
+      "explain": "Die Schweiz hat einen Artikel: in die Schweiz.",
+      "ar": "سويسرا: in die.",
+      "src": "Grammatik, S. 56"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir fliegen ___ Spanien.“",
+      "options": [
+        "nach",
+        "in die",
+        "nach der",
+        "zu"
+      ],
+      "answer": 0,
+      "explain": "Spanien steht ohne Artikel: nach Spanien.",
+      "ar": "أسبانيا: nach.",
+      "src": "Grammatik, S. 56"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "de",
+      "q": "Anna war schon einmal in Spanien.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — sie schreibt: „Ich war auch schon mal in Spanien. Das war toll.“",
+      "ar": "صح.",
+      "src": "Übung 2, S. 56"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "de",
+      "q": "Mit der Seilbahn kann man in Seefeld auf die Berge fahren.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — Text 4: „Wir fahren mit dem Bus nach Seefeld in Tirol … Dann fahren wir mit der Seilbahn auf die Berge.“",
+      "ar": "صح — بالتليفريك على الجبال.",
+      "src": "Übung 1c, S. 55"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib 5 Sätze auf Deutsch: Wohin möchtest du in den Ferien fahren, mit wem und warum? Benutze „Ich möchte … fahren“ und „Man kann da …“.",
+      "a": "Beispiel: In den Ferien möchte ich nach Italien fahren. Ich fahre mit meiner Familie, und wir machen Camping am Meer. Man kann da gut schwimmen und surfen, und das Essen ist super. Wir fahren mit dem Zug, weil das billiger ist als das Flugzeug. Ich möchte auch viele Fotos machen und am Abend am Strand sitzen."
+    }
+  ]
+}

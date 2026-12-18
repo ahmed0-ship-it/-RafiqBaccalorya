@@ -1,0 +1,194 @@
+{
+  "id": "german-11",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Wir fahren ab",
+  "lang": "de",
+  "unitBook": "Modul 8 — Lektion 23",
+  "title": "اختبر نفسك — Wir fahren ab",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 57–60",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welcher Satz ist richtig? (Verb an zweiter Stelle)",
+      "options": [
+        "Im Hotel kann man gut essen.",
+        "Im Hotel man kann gut essen.",
+        "Man im Hotel gut essen kann.",
+        "Gut essen man kann im Hotel."
+      ],
+      "answer": 0,
+      "explain": "Das Verb steht an Position 2: „Im Hotel kann man gut essen.“ = „Man kann im Hotel gut essen.“",
+      "ar": "الفعل في المكان التاني.",
+      "src": "Grammatik, S. 57"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ohne ___ Skateboard fahre ich nicht mit.“ (Akkusativ)",
+      "options": [
+        "mein",
+        "meinem",
+        "meinen",
+        "meiner"
+      ],
+      "answer": 0,
+      "explain": "ohne + Akkusativ; „das Skateboard“ ist neutrum, also „ohne mein Skateboard“.",
+      "ar": "بدون أداة: ohne mein Skateboard.",
+      "src": "Grammatik, S. 58"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich brauche doch ___ Fußball!“ (ohne + Akkusativ)",
+      "options": [
+        "ohne den",
+        "ohne dem",
+        "ohne der",
+        "ohne das"
+      ],
+      "answer": 0,
+      "explain": "Maskulin im Akkusativ nach ohne: ohne den Fußball.",
+      "ar": "مذكر: ohne den.",
+      "src": "Grammatik, S. 58"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "wollen: „Lillys Vater ___ Camping-Ferien machen.“",
+      "options": [
+        "will",
+        "willst",
+        "wollen",
+        "wollt"
+      ],
+      "answer": 0,
+      "explain": "ich will, du willst, er/es/sie will, wir wollen, ihr wollt, sie wollen.",
+      "ar": "er → will.",
+      "src": "Grammatik, S. 59"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„___ du mitkommen?“ (wollen)",
+      "options": [
+        "Willst",
+        "Will",
+        "Wollt",
+        "Wollen"
+      ],
+      "answer": 0,
+      "explain": "Bei „du“ steht willst.",
+      "ar": "du → willst.",
+      "src": "Grammatik, S. 59"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ihr ___ doch nach Spanien fahren.“",
+      "options": [
+        "wollt",
+        "wollen",
+        "will",
+        "willst"
+      ],
+      "answer": 0,
+      "explain": "ihr wollt.",
+      "ar": "ihr → wollt.",
+      "src": "Übung 5c, S. 59"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Reisetipp: Was braucht man im Norden (Norwegen, Schweden)?",
+      "options": [
+        "Jeans, eine Jacke und einen Pullover",
+        "nur Schwimmsachen",
+        "nur eine Regenjacke",
+        "Sportschuhe und einen Ball"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Du fährst in den Norden, nach Norwegen oder Schweden? Dann musst du Jeans, eine Jacke und sicher auch einen Pullover mitnehmen. Es kann kalt werden.“",
+      "ar": "الشمال: بنطلون وجاكيت وبليوفر.",
+      "src": "Übung 9, S. 60"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Reisetipp: Was nimmt man in den Süden mit?",
+      "options": [
+        "eine Regenjacke",
+        "einen dicken Pullover",
+        "Skischuhe",
+        "einen Schal"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Fährst du in den Süden? … Da brauchst du wohl keinen Pullover. Aber auch dort kann es mal regnen. Nimm also eine Regenjacke mit.“",
+      "ar": "الجنوب: جاكيت مطر.",
+      "src": "Übung 9, S. 60"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo kauft man am Bahnhof Fahrkarten?",
+      "options": [
+        "am Automaten",
+        "am Bahnsteig",
+        "am Gleis",
+        "im Gepäck"
+      ],
+      "answer": 0,
+      "explain": "Im Dialog: „Hier ist der Automat. Da gibt es Fahrkarten.“",
+      "ar": "من الماكينة.",
+      "src": "Übung 4, S. 58"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "de",
+      "q": "Man soll nicht zu viel Gepäck mitnehmen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — im Text steht: „Ganz wichtig. Nimm nicht zu viel Gepäck mit.“",
+      "ar": "صح.",
+      "src": "Übung 9, S. 60"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "de",
+      "q": "Im Norden braucht man keinen Pullover.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — im Norden braucht man Jeans, eine Jacke und einen Pullover.",
+      "ar": "غلط.",
+      "src": "Übung 9, S. 60"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib 5 Tipps auf Deutsch für eine Reise in ein Land deiner Wahl: Was muss man mitnehmen und warum? Benutze „Du musst … mitnehmen“, „Du brauchst …“.",
+      "a": "Beispiel: Wenn du nach Schweden fährst, musst du warme Sachen mitnehmen. Du brauchst Jeans, eine Jacke und einen Pullover, denn im Norden kann es kalt werden. Nimm auch feste Schuhe mit, weil du viel wandern kannst. Eine Regenjacke ist wichtig, denn es regnet oft. Und du darfst nicht zu viel Gepäck mitnehmen — sonst wird die Reise anstrengend."
+    }
+  ]
+}

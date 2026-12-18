@@ -1,0 +1,210 @@
+{
+  "id": "german-9",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Wir und unsere Tiere",
+  "lang": "de",
+  "unitBook": "Modul 7 — Lektion 21",
+  "title": "اختبر نفسك — Wir und unsere Tiere",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 48–50",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "haben im Präteritum: „Ich ___ keine Zeit.“",
+      "options": [
+        "hatte",
+        "hattest",
+        "hatten",
+        "hattet"
+      ],
+      "answer": 0,
+      "explain": "ich hatte, du hattest, er/es/sie hatte, wir hatten, ihr hattet.",
+      "ar": "ich → hatte.",
+      "src": "Grammatik, S. 48"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ihr ___ ja Sport.“ (haben, Präteritum)",
+      "options": [
+        "hattet",
+        "hatten",
+        "hatte",
+        "hattest"
+      ],
+      "answer": 0,
+      "explain": "ihr hattet.",
+      "ar": "ihr → hattet.",
+      "src": "Grammatik, S. 48"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Wir ___ Probleme mit den Tieren.“",
+      "options": [
+        "hatten",
+        "hattet",
+        "hatte",
+        "hatten wir"
+      ],
+      "answer": 0,
+      "explain": "wir hatten.",
+      "ar": "wir → hatten.",
+      "src": "Übung 2, S. 48"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Von jetzt an ist er ___ Hund.“ (wir)",
+      "options": [
+        "unser",
+        "euer",
+        "mein",
+        "dein"
+      ],
+      "answer": 0,
+      "explain": "Possessivartikel zu „wir“: unser Hund.",
+      "ar": "wir → unser.",
+      "src": "Übung 3, S. 49"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Darfst du denn ___ Hund behalten?“ (ihr)",
+      "options": [
+        "euren",
+        "unseren",
+        "deinen",
+        "ihren"
+      ],
+      "answer": 0,
+      "explain": "Possessivartikel zu „ihr“ + Akkusativ maskulin: euren Hund.",
+      "ar": "ihr → euren.",
+      "src": "Übung 4, S. 49"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„___ Hund frisst gerade die Würstchen.“",
+      "options": [
+        "Unser",
+        "Euer",
+        "Mein",
+        "Dein"
+      ],
+      "answer": 0,
+      "explain": "Alex sagt: „Also gut. Unser Hund frisst gerade die Würstchen.“",
+      "ar": "Unser Hund.",
+      "src": "Übung 3, S. 49"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wer ist der bekannte Filmhunde-Trainer im Lesetext?",
+      "options": [
+        "Robert Janovic",
+        "Alexander Kern",
+        "Robin",
+        "Fabio"
+      ],
+      "answer": 0,
+      "explain": "Der Text beginnt: „Robert Janovic ist ein bekannter Filmhunde-Trainer, nicht nur in Deutschland.“",
+      "ar": "روبرت يانوفيتش مدرّب كلاب أفلام.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche vier Kinder spielen in der TV-Serie „Unsere Hunde und wir“ mit?",
+      "options": [
+        "Jonas, Lotte, Paula und Ben",
+        "Alex, Pia, Elli und Robin",
+        "Lilly, Sandra, Fabio und Anna",
+        "Tim, Eva, Linus und Anna"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „… spielen vier Kinder mit, die Geschwister Jonas und Lotte und ihre Freunde Paula und Ben.“",
+      "ar": "الأربعة: يوناس، لوتة، باولا، بين.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Rolle spielt die Hündin Hella im Fernsehen?",
+      "options": [
+        "„Romy“, die intelligente Hündin von Ben",
+        "„Alex“, der Familienhund",
+        "„Lumpi“",
+        "„Rudi“"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Hella spielt im Fernsehen ‚Romy‘, die intelligente Hündin von Ben.“",
+      "ar": "هيلا بتلعب دور رومي.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welcher Hund spielt „Alex“, den Familienhund von Jonas und Lotte?",
+      "options": [
+        "Hund Toni",
+        "Hund Hella",
+        "Lumpi",
+        "Rudi"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „‚Alex‘ ist der Familienhund von Jonas und Lotte. Er wird von Hund Toni gespielt.“",
+      "ar": "الكلب توني.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "de",
+      "q": "Robert Janovic hat in seinem Beruf sehr viel Freizeit.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — er sagt: „Wenn ich an einem Filmprojekt arbeite, habe ich wenig Freizeit. Ich habe auch fast keine Ferien.“",
+      "ar": "غلط — وقت فراغه قليل.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "de",
+      "q": "Die Hunde Toni und Hella arbeiten sehr gut zusammen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — der letzte Satz des Textes sagt es.",
+      "ar": "صح.",
+      "src": "Zum Schluss, Lesen, S. 51"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib eine Antwort-E-Mail an Tante Lina (Übung 6b, S. 50): Wie heißen eure Tiere, wie alt sind sie, wie sehen sie aus und was können sie? Benutze unser/euer richtig.",
+      "a": "Beispiel: Liebe Tante Lina, danke für deine E-Mail! Unser Hund heißt Rudi und ist zwei Jahre alt. Er ist braun-schwarz und sehr lieb. Unsere Katze Mimi ist weiß und schläft immer in Pias Bett. Unser Meerschweinchen Tipsi mag Gemüse, und unsere Schildkröte Erika wohnt im Bad. Unser Papagei kann schon ein paar Wörter sprechen. Komm bald! Liebe Grüße, Alex, Pia und Elli"
+    }
+  ]
+}

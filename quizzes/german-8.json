@@ -1,0 +1,226 @@
+{
+  "id": "german-8",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Fünf Tiere auf Probe",
+  "lang": "de",
+  "unitBook": "Modul 7 — Lektion 20",
+  "title": "اختبر نفسك — Fünf Tiere auf Probe",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 45–47",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was mögen Meerschweinchen?",
+      "options": [
+        "Gemüse",
+        "Marmelade",
+        "Schokolade",
+        "Kuchen"
+      ],
+      "answer": 0,
+      "explain": "Im Dialog: „Marmelade ist nicht gut für ein Tier. Meerschweinchen mögen Gemüse.“",
+      "ar": "خنازير غينيا بتحب الخضار.",
+      "src": "Übung 2, S. 45"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was ist laut dem Zeitschriften-Text kein Fressen für einen Hund?",
+      "options": [
+        "Schokolade und Süßigkeiten",
+        "Fleisch",
+        "Gemüse",
+        "Wasser"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Schokolade ist kein Fressen für einen Hund. Süßigkeiten sind nichts für Tiere.“",
+      "ar": "الشوكولاتة والحلويات ممنوعة للكلب.",
+      "src": "Übung 4, S. 46"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dativ: „Das schmeckt ___ Hund.“",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "explain": "Maskulin im Dativ: dem Hund.",
+      "ar": "مذكر داتيف: dem.",
+      "src": "Grammatik, S. 45"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dativ: „Das schmeckt ___ Katze.“",
+      "options": [
+        "der",
+        "dem",
+        "die",
+        "den"
+      ],
+      "answer": 0,
+      "explain": "Feminin im Dativ: der Katze.",
+      "ar": "مؤنث داتيف: der.",
+      "src": "Grammatik, S. 45"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Das schmeckt ___ gut.“ (ich)",
+      "options": [
+        "mir",
+        "mich",
+        "dir",
+        "uns"
+      ],
+      "answer": 0,
+      "explain": "Personalpronomen im Dativ: ich — mir.",
+      "ar": "ich → mir.",
+      "src": "Grammatik, S. 46"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Das schmeckt ___ gut.“ (wir)",
+      "options": [
+        "uns",
+        "mir",
+        "euch",
+        "dir"
+      ],
+      "answer": 0,
+      "explain": "wir — uns.",
+      "ar": "wir → uns.",
+      "src": "Grammatik, S. 46"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist das Meerschweinchen Tipsi?",
+      "options": [
+        "in der Küche am Kühlschrank",
+        "im Bad",
+        "in Pias Zimmer",
+        "auf dem Tisch"
+      ],
+      "answer": 0,
+      "explain": "Elli sagt: „Hier, in der Küche. Sieh mal, es wartet schon am Kühlschrank. Es hat Hunger.“",
+      "ar": "في المطبخ عند التلاجة.",
+      "src": "Übung 5, S. 47"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist die Katze Mimi?",
+      "options": [
+        "in Pias Zimmer, im Bett",
+        "in der Küche",
+        "im Bad",
+        "im Wohnzimmer"
+      ],
+      "answer": 0,
+      "explain": "„Mimi ist in Pias Zimmer.“ — „Mimi ist ja im Bett! Pia, die Katze darf doch nicht im Bett sein.“",
+      "ar": "ميمي في أوضة بيا على السرير.",
+      "src": "Übung 5, S. 47"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist die Wasserschildkröte Erika?",
+      "options": [
+        "im Bad",
+        "in der Küche",
+        "auf dem Stuhl",
+        "im Schlafzimmer"
+      ],
+      "answer": 0,
+      "explain": "„Wo ist eigentlich Erika?“ — „Ach da, im Bad.“ — „Erika, was machst du denn im Bad?“",
+      "ar": "إيريكا في الحمام.",
+      "src": "Übung 5, S. 47"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist der Hund Rudi?",
+      "options": [
+        "auf dem Stuhl und auf dem Tisch",
+        "im Bett",
+        "am Kühlschrank",
+        "in der Küche unter dem Schrank"
+      ],
+      "answer": 0,
+      "explain": "„Auf dem Stuhl und auf dem Tisch!“ — „Oje, Papas Zeitung. Rudi, weg da!“",
+      "ar": "رودي على الكرسي والترابيزة.",
+      "src": "Übung 5, S. 47"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Sieh mal, es wartet schon ___ Kühlschrank.“",
+      "options": [
+        "am",
+        "im",
+        "an der",
+        "auf dem"
+      ],
+      "answer": 0,
+      "explain": "Ortsangabe mit Dativ: am Kühlschrank (an + dem).",
+      "ar": "an + dem = am.",
+      "src": "Übung 5, S. 47"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "de",
+      "q": "Schokolade ist gut für Hunde.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — der Text sagt: „Schokolade ist kein Fressen für einen Hund.“",
+      "ar": "غلط.",
+      "src": "Übung 4, S. 46"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Die Katze darf nicht im Bett sein.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — Pia sagt: „Ich weiß. Mimi, raus hier.“",
+      "ar": "صح.",
+      "src": "Übung 5, S. 47"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib 5 Sätze auf Deutsch: Was isst und trinkst du gern zum Frühstück? Was schmeckt dir nicht? Benutze „Ich esse gern …“, „… schmeckt mir (nicht)“.",
+      "a": "Beispiel: Zum Frühstück esse ich gern Brot mit Marmelade und Käse. Ich trinke gern Milch oder Tee. Ei esse ich auch gern, aber ich esse morgens kein Fleisch. Kaffee schmeckt mir nicht, und Schokolade esse ich nur am Wochenende. Meine Schwester isst lieber Kuchen zum Frühstück."
+    }
+  ]
+}
