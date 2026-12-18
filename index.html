@@ -37,16 +37,19 @@ window.RAFIQ_WEEK = (function () {
 <!-- ============================================================
      ★★★  المسارات وموادها  ★★★
      basics: المواد اللي كل المسارات بتاخدها.
+     common: مواد مشتركة بتظهر لكل الطلاب في كل المسارات (الثقافة المالية).
      tracks: كل مسار اسمه، ومواده الاختيارية (الطالب يختار واحدة بس).
      المواد بتتكتب بالـ id من قايمة المواد:
-     arabic, english, history, chemistry, physics, math,
+     arabic, english, history, finance, chemistry, physics, math,
      programming, accounting, business, psychology, french, german, italian
 
-     الطالب بيشوف: المواد الأساسية + المادة اللي اختارها من specialties.
+     الطالب بيشوف: المواد الأساسية + المواد المشتركة + المادة اللي اختارها من specialties.
      ============================================================ -->
 <script>
 window.TRACKS = {
   basics: ["arabic", "english", "history"],
+  /* الثقافة المالية مادة مستقلة متاحة لكل التخصصات */
+  common: ["finance"],
   tracks: {
     med:      { name: "طب وعلوم الحياة",    specialties: ["physics", "math"] },
     eng:      { name: "هندسة وعلوم الحاسب", specialties: ["chemistry", "programming"] },
@@ -1456,6 +1459,10 @@ window.__CONTENT__ = {
       "name": "التاريخ"
     },
     {
+      "id": "finance",
+      "name": "الثقافة المالية"
+    },
+    {
       "id": "accounting",
       "name": "المحاسبة"
     },
@@ -1555,8 +1562,19 @@ window.__CONTENT__ = {
   var TRACK = null;
   try { var rawTrack = localStorage.getItem(TRACK_KEY); if (rawTrack) TRACK = JSON.parse(rawTrack); } catch (e) { TRACK = null; }
 
+  function trackCommon() {
+    return (window.TRACKS && window.TRACKS.common) || [];
+  }
+  /* بيضيف المواد المشتركة على أي قايمة مواد، من غير تكرار */
+  function withCommon(list) {
+    var out = [];
+    (list || []).concat(trackCommon()).forEach(function (id) {
+      if (id && out.indexOf(id) === -1) out.push(id);
+    });
+    return out;
+  }
   function trackSubjects() {
-    return (TRACK && TRACK.subjects && TRACK.subjects.length) ? TRACK.subjects : null;
+    return (TRACK && TRACK.subjects && TRACK.subjects.length) ? withCommon(TRACK.subjects) : null;
   }
   function subjAllowed(id) {
     var t = trackSubjects();
@@ -1589,6 +1607,7 @@ window.__CONTENT__ = {
   }
 
   function setTrackCache(t) {
+    if (t && t.subjects && t.subjects.length) t = Object.assign({}, t, { subjects: withCommon(t.subjects) });
     TRACK = t || null;
     try {
       if (t) localStorage.setItem(TRACK_KEY, JSON.stringify(t));
@@ -5238,6 +5257,15 @@ const CONTENT = window.__CONTENT__ || {};
 /* المسارات: بتتعرّف في index.html في window.TRACKS */
 function tracksMap() { return (window.TRACKS && window.TRACKS.tracks) || {}; }
 function basicsList() { return (window.TRACKS && window.TRACKS.basics) || []; }
+function commonList() { return (window.TRACKS && window.TRACKS.common) || []; }
+/* المواد الأساسية + المواد المشتركة (الثقافة المالية) + مادة التخصص، من غير تكرار */
+function studentSubjects(spec) {
+  const out = [];
+  basicsList().concat(commonList()).concat(spec ? [spec] : []).forEach(function (id) {
+    if (id && out.indexOf(id) === -1) out.push(id);
+  });
+  return out;
+}
 function hasTracks() { return Object.keys(tracksMap()).length > 0; }
 function trackName(k) { const t = tracksMap()[k]; return (t && t.name) || k || ""; }
 function subjectLabel(id) {
@@ -5589,8 +5617,12 @@ function renderSetup() {
     });
     html += "</div>";
   }
-  if (basicsList().length) {
-    html += '<p class="rule">ومعاهم المواد الأساسية: ' + basicsList().map(subjectLabel).join(" · ") + '</p>';
+  if (basicsList().length || commonList().length) {
+    html += '<p class="rule">' +
+      (basicsList().length ? 'ومعاهم المواد الأساسية: ' + basicsList().map(subjectLabel).join(" · ") : '') +
+      (basicsList().length && commonList().length ? ' — ' : '') +
+      (commonList().length ? 'ومواد مشتركة لكل المسارات: ' + commonList().map(subjectLabel).join(" · ") : '') +
+      '</p>';
   }
   html += '<div class="form-actions">' +
     '<button class="btn btn-gold" type="button" id="setup-save"' + (st.track && st.spec ? "" : " disabled") + '>كمّل</button>' +
@@ -5610,7 +5642,7 @@ function showSetup(edit) {
 function saveSetup() {
   const st = S.setup;
   if (!st || !st.track || !st.spec) return;
-  const subs = basicsList().concat([st.spec]);
+  const subs = studentSubjects(st.spec);
   S.track = st.track; S.spec = st.spec;
   const cache = { track: st.track, spec: st.spec, subjects: subs };
   S.doc = Object.assign({}, S.doc || {}, { track: st.track, spec: st.spec });
@@ -5627,7 +5659,7 @@ function applyTrack() {
   if (!hasTracks()) return;
   const cur = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
   const want = S.track
-    ? { track: S.track, spec: S.spec || "", subjects: basicsList().concat(S.spec ? [S.spec] : []) }
+    ? { track: S.track, spec: S.spec || "", subjects: studentSubjects(S.spec) }
     : null;
   if (JSON.stringify(cur) === JSON.stringify(want)) return;
   if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(want);
@@ -6617,7 +6649,8 @@ const SUBJ_ALIASES = {
   "ايطالي": "italian", "الايطاليه": "italian", "italian": "italian",
   "علم النفس": "psychology", "النفس": "psychology", "psychology": "psychology",
   "برمجه": "programming", "البرمجه": "programming", "programming": "programming",
-  "اداره اعمال": "business", "اعمال": "business", "business": "business"
+  "اداره اعمال": "business", "اعمال": "business", "business": "business",
+  "الثقافه الماليه": "finance", "ثقافه ماليه": "finance", "finance": "finance"
 };
 
 function arNorm(v) {
