@@ -1,0 +1,257 @@
+{
+  "id": "english-4-2",
+  "subject": "english",
+  "unit": "4.2",
+  "lesson": "Beyond the Brand",
+  "lang": "en",
+  "unitBook": "Lesson 4.2 — Beyond the Brand",
+  "title": "اختبر نفسك — Beyond the Brand",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 111–115",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the article say brands are designed to do?",
+      "options": [
+        "Influence how people think and feel, connecting products to identity and belonging",
+        "Only identify the company that made the product",
+        "Guarantee the best quality",
+        "Lower the price of goods"
+      ],
+      "answer": 0,
+      "explain": "The opening says brands are not just simple logos; they are carefully designed to influence how people think and feel, and companies use powerful ideas and emotions to connect their products to identity and belonging.",
+      "ar": "البراندات مصممة تأثر في تفكيرنا وإحساسنا وتربط المنتج بالهوية والانتماء.",
+      "src": "Opening (p. 111)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the article, a well-known brand is…",
+      "options": [
+        "more valuable than any single product",
+        "worth less than the products it sells",
+        "only a logo printed on a box",
+        "always cheaper than an unbranded product"
+      ],
+      "answer": 0,
+      "explain": "The text says the biggest companies invest more heavily in brand-building than in almost anything else because a well-known brand is more valuable than any single product.",
+      "ar": "البراند المعروف أغلى قيمة من أي منتج لوحده.",
+      "src": "p. 112, paragraph 1"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the “find a word or phrase” task, which word means “put money and effort into something”?",
+      "options": [
+        "invest",
+        "recognized",
+        "valuable",
+        "consistently"
+      ],
+      "answer": 0,
+      "explain": "The task asks for the word meaning “put money and effort into something”, which is invest, from “The biggest companies invest more heavily in brand-building”.",
+      "ar": "invest = تحط فلوس ومجهود في حاجة.",
+      "src": "Find a word (p. 112)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the article say a brand is, beyond a logo?",
+      "options": [
+        "A set of feelings and ideas",
+        "A legal document",
+        "A price tag",
+        "A shop window"
+      ],
+      "answer": 0,
+      "explain": "The text states: “A brand is much more than a logo. It is a set of feelings and ideas, and the strongest brands build those feelings more carefully and more consistently than smaller companies ever could.”",
+      "ar": "البراند أكتر من لوجو: مجموعة إحساس وأفكار.",
+      "src": "p. 112, paragraph 2"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When a shoe brand writes “Just Do It”, what is it selling besides shoes?",
+      "options": [
+        "The idea that the wearer is stronger, more determined and more ready for a challenge",
+        "A guarantee of comfort",
+        "A cheaper price",
+        "A running technique"
+      ],
+      "answer": 0,
+      "explain": "The text says the brand is selling not only shoes but also the idea that the person who wears them is stronger, more determined and more ready for a challenge than someone who does not.",
+      "ar": "بيبيع فكرة إن اللي لابسها أقوى وأصمّم.",
+      "src": "p. 112, paragraph 2"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why do people still choose a branded product when the quality difference is small?",
+      "options": [
+        "Because the feeling it gives them is worth more than the price difference",
+        "Because the product always lasts longer",
+        "Because unbranded products are illegal",
+        "Because brands never advertise"
+      ],
+      "answer": 0,
+      "explain": "The text says a branded product is almost always more expensive, and even though the quality difference is often smaller than people expect, they still choose the brand because the feeling it gives them feels worth far more than the price difference.",
+      "ar": "الإحساس اللي البراند بيديه بيساوي فرق السعر عندهم.",
+      "src": "p. 112, paragraph 3"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What have psychologists found about brand logos and the brain?",
+      "options": [
+        "Seeing the logo of a favourite brand makes the part of the brain linked to personal identity more active",
+        "Logos make no difference to brain activity",
+        "Logos only affect memory of prices",
+        "Only unfamiliar logos activate the brain"
+      ],
+      "answer": 0,
+      "explain": "The text says that when people see the logo of their favorite brand, the part of the brain linked to personal identity becomes more active than when they see an unknown label.",
+      "ar": "لوجو البراند المفضل بينشّط الجزء المرتبط بالهوية الشخصية.",
+      "src": "p. 112, paragraph 4"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why does the article call choosing X over Z a “deeper choice”?",
+      "options": [
+        "Because the buyer is saying something about who they are or who they most want to be",
+        "Because the product is always more expensive",
+        "Because the choice is made quickly",
+        "Because shoes are more important than phones"
+      ],
+      "answer": 0,
+      "explain": "The text says people choosing X over Z are often making a deeper choice than picking a more comfortable shoe: they are saying something about who they are, or who they most want to be.",
+      "ar": "الاختيار بيقول حاجة عن هويتك أو عن اللي نفسك تكونه.",
+      "src": "p. 112, paragraph 4"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the article say about young people in Egypt and brands?",
+      "options": [
+        "Wearing the most popular brand can feel more important than wearing the most practical one, because brands are a language for showing where we belong",
+        "Young people in Egypt are not influenced by brands at all",
+        "Brands are illegal in Egyptian schools",
+        "Egyptian teenagers only buy unbranded goods"
+      ],
+      "answer": 0,
+      "explain": "The text says that for many young people in Egypt wearing the most popular brand feels more important than wearing the most practical one, because brands have become one of the most powerful languages we use to show where we belong.",
+      "ar": "في مصر البراند الشعبي ممكن يبقى أهم من العملي لأنه لغة انتماء.",
+      "src": "p. 113, paragraph 1"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is “blind brand loyalty”, as the article describes it?",
+      "options": [
+        "Buying a product based on emotion rather than quality",
+        "Refusing to buy any brand",
+        "Buying only the cheapest product",
+        "Changing brands every week"
+      ],
+      "answer": 0,
+      "explain": "The text says understanding how brands work helps us avoid blind brand loyalty, where we buy a product based on emotion rather than quality.",
+      "ar": "الولاء الأعمى = شراء بالعاطفة مش بالجودة.",
+      "src": "p. 113, paragraph 2"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "The article says teenagers see more than ten brands before breakfast.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 2,
+      "explain": "Not Given. The article says teenagers have made more brand choices than they realize before breakfast, but it never gives the number ten.",
+      "ar": "غير مذكور — مفيش رقم عشرة في النص.",
+      "src": "Comprehension B1 (p. 114)"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "en",
+      "q": "The cereal box character has changed its design recently.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The text says the cartoon bird on the cereal box has remained unchanged longer than many brands have survived.",
+      "ar": "خطأ — الشخصية ثابتة من زمان.",
+      "src": "Comprehension B2 (p. 114)"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "en",
+      "q": "The writer believes that consumers are completely free in their brand choices.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The writer asks whether we are truly free when we choose or whether companies create our preference for us, and argues awareness can make choices “better and freer”, which implies they are not completely free now.",
+      "ar": "خطأ — الكاتب بيسأل إذا كنا أحرار فعلاً.",
+      "src": "Comprehension B4 (p. 114)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “belonging” mean?",
+      "options": [
+        "the feeling of being part of a group",
+        "liking one thing more than another",
+        "a picture or symbol used to represent a company",
+        "to stop yourself from doing something"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives belonging = the feeling of being part of a group.",
+      "ar": "belonging = الإحساس إنك جزء من مجموعة.",
+      "src": "Vocabulary 2 (p. 114)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “always choosing the same brand and not wanting to change”?",
+      "options": [
+        "loyalty",
+        "preference",
+        "resist",
+        "brand"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives loyalty = always choosing the same brand and not wanting to change.",
+      "ar": "loyalty = تفضل نفس البراند ومش عايز تغيّر.",
+      "src": "Vocabulary 5 (p. 114)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "“A brand is not just a logo.” To what extent do you agree, using evidence from the article, and explain how awareness of brand culture can make consumers freer.",
+      "a": "The article argues strongly that a brand is far more than a logo: it is a set of feelings and ideas, and the strongest brands build those feelings more carefully and more consistently than smaller companies can. The evidence is everywhere in the text. A shoe brand that writes “Just Do It” sells not only shoes but the idea that the wearer is stronger and more determined; a phone shown in a clean white room sells simplicity and elegance; and the cereal box carries a cartoon bird that has outlived many of the brands around it. Companies invest more in brand-building than in almost anything else because a well-known brand is more valuable than any single product, and they spend more on emotional storytelling than on describing what the product does. Brain research supports the point: seeing a favourite logo activates the part of the brain linked to personal identity, so choosing one product over another is a statement about who we are or want to be — which is why a branded item can cost more even when the quality gap is small. I therefore agree to a large extent, while noting that not everyone is equally influenced. The article's practical answer is awareness: understanding how brands work helps us avoid blind loyalty, where we buy on emotion rather than quality, and the more aware we are of how brands shape our thinking, the better and freer our choices can become."
+    }
+  ]
+}
