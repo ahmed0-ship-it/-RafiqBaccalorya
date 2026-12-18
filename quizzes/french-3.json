@@ -1,0 +1,264 @@
+{
+  "id": "french-3",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les aliments et les boissons",
+  "lang": "fr",
+  "unitBook": "Unité 1 — 1.2",
+  "title": "اختبر نفسك — Les aliments et les boissons",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "pages": "p. 18–25",
+  "exercises": "Activités du manuel",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les fraises » sont …",
+      "options": [
+        "des fruits",
+        "des légumes",
+        "des boissons",
+        "des desserts"
+      ],
+      "answer": 0,
+      "explain": "Activité 2, question 4 : les fruits = tomates ? Non — dans la liste du livre, les fruits sont les citrons, les poires, les pommes, les bananes, les oranges et les fraises.",
+      "ar": "الفراولة فاكهة.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les oignons » sont …",
+      "options": [
+        "des légumes",
+        "des fruits",
+        "des céréales",
+        "des boissons"
+      ],
+      "answer": 0,
+      "explain": "Dans l'exercice de classement, les oignons sont avec les légumes.",
+      "ar": "البصل خضار.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Classez : « les pommes de terre » sont …",
+      "options": [
+        "des légumes",
+        "des fruits",
+        "des desserts",
+        "du pain"
+      ],
+      "answer": 0,
+      "explain": "Les pommes de terre font partie des légumes dans le tableau de classement.",
+      "ar": "البطاطس خضار.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif (tu) : « ___ les tomates, les concombres et la laitue. » (couper)",
+      "options": [
+        "Coupe",
+        "Coupes",
+        "Coupez",
+        "Coupons"
+      ],
+      "answer": 0,
+      "explain": "À l'impératif, les verbes en -er ne prennent pas de -s à la 2e personne du singulier : Coupe !",
+      "ar": "الأمر مع tu: Coupe (بدون s).",
+      "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif (tu) : « ___ du sel, du poivre et de l'huile. » (ajouter)",
+      "options": [
+        "Ajoute",
+        "Ajoutes",
+        "Ajoutez",
+        "Ajoutons"
+      ],
+      "answer": 0,
+      "explain": "Impératif 2e personne du singulier : Ajoute !",
+      "ar": "Ajoute.",
+      "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif (nous) : « ___ de l'huile à la salade ! » (ajouter)",
+      "options": [
+        "Ajoutons",
+        "Ajoute",
+        "Ajoutez",
+        "Nous ajoutons"
+      ],
+      "answer": 0,
+      "explain": "Impératif à la 1re personne du pluriel : Ajoutons !",
+      "ar": "مع nous: Ajoutons.",
+      "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif (vous) : « ___ vos mains avant de manger. » (laver)",
+      "options": [
+        "Lavez",
+        "Lave",
+        "Lavons",
+        "Laves"
+      ],
+      "answer": 0,
+      "explain": "Impératif 2e personne du pluriel : Lavez !",
+      "ar": "مع vous: Lavez.",
+      "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Au restaurant, comment commande-t-on poliment ?",
+      "options": [
+        "Je voudrais des pâtes, s'il vous plaît.",
+        "Je veux des pâtes.",
+        "Donne-moi des pâtes.",
+        "Des pâtes !"
+      ],
+      "answer": 0,
+      "explain": "Le livre donne : « Que voulez-vous ? — Je voudrais des pâtes, s'il vous plaît. / Moi, j'aimerais un café. / Est-ce que je peux avoir un thé ? »",
+      "ar": "الطلب المؤدب: Je voudrais… s'il vous plaît.",
+      "src": "Activité 3, p. 23"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « ___ je peux avoir un thé ? »",
+      "options": [
+        "Est-ce que",
+        "Qu'est-ce que",
+        "Parce que",
+        "Est-ce qui"
+      ],
+      "answer": 0,
+      "explain": "La structure polie du livre : « Est-ce que je peux avoir un thé ? »",
+      "ar": "Est-ce que je peux…",
+      "src": "Activité 3, p. 23"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez la commande : « ___ le menu, s'il vous plaît ? » (Le client)",
+      "options": [
+        "Je voudrais",
+        "Je veux",
+        "Je prends",
+        "Je mange"
+      ],
+      "answer": 0,
+      "explain": "Le dialogue du koshari : « Bonjour monsieur. Je voudrais le menu, s'il vous plaît ? »",
+      "ar": "Je voudrais le menu.",
+      "src": "Activité 3, p. 23"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Forme négative : « Je ne bois pas ___ jus d'orange. »",
+      "options": [
+        "de",
+        "du",
+        "des",
+        "le"
+      ],
+      "answer": 0,
+      "explain": "À la forme négative, du / de la / des deviennent « de » : Je ne bois pas de jus d'orange.",
+      "ar": "في النفي: de بدل du.",
+      "src": "Activité 4, p. 24"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel produit est un produit laitier ?",
+      "options": [
+        "le beurre",
+        "la confiture",
+        "les biscuits",
+        "le thé"
+      ],
+      "answer": 0,
+      "explain": "La liste des aliments de l'activité 2 comprend le beurre, le lait, le yaourt, la crème et le fromage — les produits laitiers.",
+      "ar": "الزبدة من منتجات الألبان.",
+      "src": "Activité 2, p. 20"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le koshari est …",
+      "options": [
+        "l'un des plats les plus célèbres en Égypte",
+        "un dessert français",
+        "une boisson chaude",
+        "une salade verte"
+      ],
+      "answer": 0,
+      "explain": "Le livre dit : « Le koshari est l'un des plats les plus célèbres en Égypte. »",
+      "ar": "الكشري من أشهر الأكلات المصرية.",
+      "src": "Activité 3, p. 23"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle phrase exprime un goût négatif ?",
+      "options": [
+        "Je ne préfère pas la confiture parce que c'est trop sucré.",
+        "J'aime les bananes parce que c'est délicieux.",
+        "Je préfère le koshari égyptien.",
+        "Je mange une pizza."
+      ],
+      "answer": 0,
+      "explain": "L'exemple du livre pour exprimer un goût négatif : « Je ne préfère pas la confiture parce que c'est trop sucré. »",
+      "ar": "التعبير عن عدم الإعجاب: trop sucré.",
+      "src": "Activité 2, p. 21"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Impératif : quelle série est correcte ?",
+      "options": [
+        "Prends ! Mangez ! Ajoutons !",
+        "Prends ! Manges ! Ajoutez !",
+        "Prend ! Mangez ! Ajoutons !",
+        "Prends ! Mangez ! Ajoute !"
+      ],
+      "answer": 0,
+      "explain": "Les tableaux de l'activité 3 donnent : Prends des fruits ! Mangez des légumes ! Ajoutons de l'huile !",
+      "ar": "الأوامر الصح: Prends / Mangez / Ajoutons.",
+      "src": "Activité 3, p. 22"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Écrivez une recette simple en français (5 à 6 phrases) pour une salade verte, en utilisant l'impératif (coupe, ajoute, mélange…).",
+      "a": "Exemple : Pour préparer une salade verte, prends des tomates, des concombres et de la laitue. Coupe les tomates et les concombres en petits morceaux. Lave la laitue et ajoute-la dans un grand saladier. Ajoute du sel, du poivre et de l'huile d'olive. Mélange le tout avant de servir pour garder la fraîcheur. Sers la salade tout de suite, avec du pain."
+    },
+    {
+      "q": "Exprimez vos goûts alimentaires en 4 phrases : deux aliments que vous aimez et deux que vous n'aimez pas, avec une justification (« parce que c'est délicieux / trop sucré… »).",
+      "a": "Exemple : J'aime les fraises parce que c'est délicieux et frais. J'aime aussi le fromage parce qu'il est bon avec du pain. Je ne préfère pas la confiture parce que c'est trop sucré. Et je n'aime pas le café parce que c'est amer ; je bois du thé à la place."
+    }
+  ]
+}

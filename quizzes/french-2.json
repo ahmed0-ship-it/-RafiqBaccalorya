@@ -1,0 +1,341 @@
+{
+  "id": "french-2",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les repas de la journée",
+  "lang": "fr",
+  "unitBook": "Unité 1 — 1.1",
+  "title": "اختبر نفسك — Les repas de la journée",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "pages": "p. 9–16",
+  "exercises": "Activités du manuel",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure Pierre prend-il le petit déjeuner ?",
+      "options": [
+        "à sept heures",
+        "à huit heures",
+        "à neuf heures",
+        "à midi"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « Je prends le petit déjeuner à sept heures, et toi ? »",
+      "ar": "بيير بيفطر الساعة 7.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce qu'Ali mange au petit déjeuner ?",
+      "options": [
+        "du pain et du fromage",
+        "un croissant",
+        "du riz et du poulet",
+        "des biscuits"
+      ],
+      "answer": 0,
+      "explain": "Ali : « Moi, je prends le petit déjeuner à 8 heures. Je mange du pain et du fromage. »",
+      "ar": "علي بيفطر عيش وجبنة.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que Pierre boit au petit déjeuner ?",
+      "options": [
+        "du café",
+        "du thé",
+        "du jus",
+        "du lait"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « Moi, je mange un croissant et je bois du café. »",
+      "ar": "بيير بيشرب قهوة.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Avec qui Ali déjeune-t-il ?",
+      "options": [
+        "avec sa famille",
+        "avec ses amis",
+        "à la cantine",
+        "au restaurant"
+      ],
+      "answer": 0,
+      "explain": "Ali : « À midi, je déjeune avec ma famille. Nous mangeons du riz et du poulet. »",
+      "ar": "علي بيتغدى مع عيلته.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Où Pierre déjeune-t-il ?",
+      "options": [
+        "à la cantine",
+        "à la maison",
+        "au restaurant",
+        "chez Ali"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « Moi, je déjeune à la cantine. Je prends des légumes et de la viande. »",
+      "ar": "بيير بيتغدى في الكانتين.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure Ali dîne-t-il ?",
+      "options": [
+        "à vingt heures",
+        "à dix-neuf heures",
+        "à seize heures",
+        "à midi"
+      ],
+      "answer": 0,
+      "explain": "Ali : « Je dîne à vingt heures avec ma famille. » Pierre dîne à dix-neuf heures.",
+      "ar": "علي بيتعشى الساعة 8 بالليل.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que prend Pierre à seize heures (le goûter) ?",
+      "options": [
+        "un fruit ou un sandwich et du jus",
+        "du riz et du poulet",
+        "du pain et du fromage",
+        "un croissant et du café"
+      ],
+      "answer": 0,
+      "explain": "Pierre : « À seize heures, je mange un fruit ou un sandwich et je bois du jus. »",
+      "ar": "الساعة 4: فاكهة أو ساندويتش وعصير.",
+      "src": "Activité 1, p. 9"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Articles partitifs : « Au petit-déjeuner, je mange ___ fromage. »",
+      "options": [
+        "du",
+        "de la",
+        "des",
+        "le"
+      ],
+      "answer": 0,
+      "explain": "Masculin singulier : du fromage.",
+      "ar": "مذكر: du.",
+      "src": "Activité 3, p. 13"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Pour faire cette tarte, il faut ___ farine. »",
+      "options": [
+        "de la",
+        "du",
+        "des",
+        "de"
+      ],
+      "answer": 0,
+      "explain": "Féminin singulier : de la farine.",
+      "ar": "مؤنث: de la.",
+      "src": "Activité 3, p. 13"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« … et ___ œufs. »",
+      "options": [
+        "des",
+        "du",
+        "de la",
+        "de l'"
+      ],
+      "answer": 0,
+      "explain": "Pluriel : des œufs.",
+      "ar": "جمع: des.",
+      "src": "Activité 3, p. 13"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Comme dessert, je prends beaucoup ___ gâteaux. »",
+      "options": [
+        "de",
+        "des",
+        "du",
+        "de la"
+      ],
+      "answer": 0,
+      "explain": "Après une expression de quantité (beaucoup, peu, trop…), on emploie « de » : beaucoup de gâteaux.",
+      "ar": "بعد beaucoup نستخدم de.",
+      "src": "Activité 3, p. 13"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Conjugaison : « Françoise ___ du gâteau comme dessert. » (prendre)",
+      "options": [
+        "prend",
+        "prends",
+        "prennent",
+        "prendre"
+      ],
+      "answer": 0,
+      "explain": "prendre au présent : je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils/elles prennent.",
+      "ar": "هي → prend.",
+      "src": "Activité 3, p. 14"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Mes amis ___ du café le matin. » (boire)",
+      "options": [
+        "boivent",
+        "boit",
+        "buvons",
+        "bois"
+      ],
+      "answer": 0,
+      "explain": "boire : je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.",
+      "ar": "هم → boivent.",
+      "src": "Activité 3, p. 14"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Qu'est-ce que vous ___ comme boisson ? » (prendre)",
+      "options": [
+        "prenez",
+        "prend",
+        "prennent",
+        "prends"
+      ],
+      "answer": 0,
+      "explain": "Avec « vous » : prenez.",
+      "ar": "vous → prenez.",
+      "src": "Activité 3, p. 14"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Je ___ toujours un jus d'orange. » (boire)",
+      "options": [
+        "bois",
+        "boit",
+        "boivent",
+        "buvez"
+      ],
+      "answer": 0,
+      "explain": "Avec « je » : bois.",
+      "ar": "je → bois.",
+      "src": "Activité 3, p. 14"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel mot contient le son [ɥ] (comme « suis ») ?",
+      "options": [
+        "fruit",
+        "boire",
+        "poisson",
+        "soir"
+      ],
+      "answer": 0,
+      "explain": "Activité 4 classe : son [w] comme moi (boire, poisson, soir) et son [ɥ] comme suis (fruit, nuit, huit).",
+      "ar": "الصوت [ɥ] في fruit.",
+      "src": "Activité 4, p. 15"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« L'après-midi, il prend ___ . »",
+      "options": [
+        "le goûter",
+        "le petit déjeuner",
+        "le déjeuner",
+        "le dîner"
+      ],
+      "answer": 0,
+      "explain": "Activité 2B : le matin → le petit déjeuner, à midi → le déjeuner, l'après-midi → le goûter, le soir → le dîner.",
+      "ar": "بعد الضهر: le goûter.",
+      "src": "Activité 2, p. 11"
+    },
+    {
+      "n": 18,
+      "type": "tf",
+      "lang": "fr",
+      "q": "Ali prend le petit déjeuner à 7 heures.",
+      "options": [
+        "vrai",
+        "faux",
+        "non mentionné"
+      ],
+      "answer": 1,
+      "explain": "Faux — Ali prend le petit déjeuner à 8 heures ; c'est Pierre qui le prend à 7 heures.",
+      "ar": "غلط — علي بيفطر 8.",
+      "src": "Activité 1, p. 10"
+    },
+    {
+      "n": 19,
+      "type": "tf",
+      "lang": "fr",
+      "q": "Pierre mange des biscuits au goûter.",
+      "options": [
+        "vrai",
+        "faux",
+        "non mentionné"
+      ],
+      "answer": 1,
+      "explain": "Faux — c'est Ali qui prend du jus et mange des biscuits ; Pierre mange un fruit ou un sandwich.",
+      "ar": "غلط — علي هو اللي بياخد بسكويت.",
+      "src": "Activité 1, p. 10"
+    },
+    {
+      "n": 20,
+      "type": "tf",
+      "lang": "fr",
+      "q": "Ali déjeune avec ses amis.",
+      "options": [
+        "vrai",
+        "faux",
+        "non mentionné"
+      ],
+      "answer": 1,
+      "explain": "Faux — il déjeune avec sa famille.",
+      "ar": "غلط — مع عيلته.",
+      "src": "Activité 1, p. 10"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Votre ami(e) français(e) vous demande : « Que manges-tu au petit-déjeuner ? » Répondez en 4 à 5 phrases (Activité 1, question 6).",
+      "a": "Exemple : Le matin, je prends le petit déjeuner à sept heures et demie. Je mange du pain avec du fromage et de la confiture, et je bois du thé avec du lait. Parfois je mange aussi un œuf ou un yaourt. Je ne bois pas de café parce que je préfère le thé. Le week-end, je prends le petit déjeuner avec ma famille, et nous mangeons des croissants."
+    },
+    {
+      "q": "Présentez votre repas préféré en utilisant : l'heure et le lieu du repas, le plat préféré, les boissons (Activité 4).",
+      "a": "Exemple : Mon repas préféré est le déjeuner. Je déjeune à quatorze heures, le vendredi, chez ma grand-mère. Comme plat principal, je mange du riz avec du poulet et de la salade verte. Je bois du jus de mangue et, comme dessert, je prends un fruit. J'aime ce repas parce que toute la famille est ensemble et parce que ma grand-mère cuisine très bien."
+    }
+  ]
+}
