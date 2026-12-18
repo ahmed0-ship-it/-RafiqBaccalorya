@@ -8,5 +8,89 @@
     "book": "التاريخ الوطني — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
     "file": "quizzes/history-u3-l1.json",
     "count": 9
+  },
+  {
+    "id": "finance-l1-en",
+    "subject": "finance",
+    "unit": "1",
+    "lesson": "دور النقود",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 1 — Role of Money",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l1-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l1-ar",
+    "subject": "finance",
+    "unit": "1",
+    "lesson": "دور النقود",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الأول — دور النقود",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l1-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l2-en",
+    "subject": "finance",
+    "unit": "2",
+    "lesson": "دور التمويل في المجتمع",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 2 — Role of Finance in Society",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l2-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l2-ar",
+    "subject": "finance",
+    "unit": "2",
+    "lesson": "دور التمويل في المجتمع",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثاني — دور التمويل في المجتمع",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l2-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l3-en",
+    "subject": "finance",
+    "unit": "3",
+    "lesson": "البنية الأساسية للاقتصاد",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 3 — Basic Structure of the Economy",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l3-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l3-ar",
+    "subject": "finance",
+    "unit": "3",
+    "lesson": "البنية الأساسية للاقتصاد",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثالث — البنية الأساسية للاقتصاد",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l3-ar.json",
+    "count": 5
   }
 ]
