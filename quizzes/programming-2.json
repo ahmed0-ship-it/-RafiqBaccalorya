@@ -1,0 +1,210 @@
+{
+  "id": "programming-2",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "كيف يعمل الذكاء الاصطناعي",
+  "lang": "en",
+  "unitBook": "Lesson 1-2",
+  "title": "اختبر نفسك — كيف يعمل الذكاء الاصطناعي",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 13–19",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does machine learning do?",
+      "options": [
+        "It learns patterns from data to make predictions and judgments",
+        "It stores data in the cloud",
+        "It writes hand-written rules for every case",
+        "It replaces the operating system"
+      ],
+      "answer": 0,
+      "explain": "« Machine Learning … one of the learning technologies that makes AI work. It learns patterns from data to make predictions and judgments. »",
+      "ar": "التعلم الآلي: يتعلم أنماط من البيانات ويتوقع.",
+      "src": "Hierarchy of AI Technologies, p. 15"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does deep learning use?",
+      "options": [
+        "Neural networks and large-scale data",
+        "Hand-written rules only",
+        "A single spreadsheet",
+        "Printed manuals"
+      ],
+      "answer": 0,
+      "explain": "« Deep Learning … an advanced technology within machine learning that uses neural networks. It learns complex patterns using large-scale data. »",
+      "ar": "التعلم العميق: شبكات عصبية وبيانات ضخمة.",
+      "src": "p. 15"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does generative AI do?",
+      "options": [
+        "It uses deep learning to generate new data",
+        "It only sorts emails",
+        "It only stores images",
+        "It replaces neural networks"
+      ],
+      "answer": 0,
+      "explain": "Key terms: generative AI — uses deep learning to generate new data.",
+      "ar": "الذكاء التوليدي: يولّد بيانات جديدة.",
+      "src": "Key Terms, p. 18"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement best describes the relationship between AI, machine learning, deep learning and generative AI?",
+      "options": [
+        "Machine learning is a type of AI, and deep learning is a type of machine learning.",
+        "AI is a type of machine learning, and generative AI is a type of deep learning only.",
+        "They are four names for the same technology.",
+        "Deep learning is a type of AI but machine learning is not."
+      ],
+      "answer": 0,
+      "explain": "The hierarchy is nested: AI contains machine learning, which contains deep learning, on which generative AI is built.",
+      "ar": "علاقة تداخل: AI > ML > DL > Generative AI.",
+      "src": "Exercise, p. 19"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Automatically sorting spam emails is most closely related to …",
+      "options": [
+        "machine learning",
+        "deep learning",
+        "generative AI",
+        "virtual reality"
+      ],
+      "answer": 0,
+      "explain": "Solution: spam filtering is a classic machine-learning example (learns patterns from data).",
+      "ar": "فلترة السبام = تعلم آلي.",
+      "src": "Exercise, p. 19"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Recognizing pedestrians on the road in autonomous driving is most closely related to …",
+      "options": [
+        "deep learning",
+        "machine learning only",
+        "generative AI",
+        "cloud storage"
+      ],
+      "answer": 0,
+      "explain": "Solution: image recognition with neural networks is deep learning.",
+      "ar": "التعرف على الصور = تعلم عميق.",
+      "src": "Exercise, p. 19"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Automatically generating new images from text is most closely related to …",
+      "options": [
+        "generative AI",
+        "machine learning",
+        "deep learning",
+        "edge computing"
+      ],
+      "answer": 0,
+      "explain": "Solution: generating new data from a prompt is generative AI.",
+      "ar": "توليد صور من نص = ذكاء توليدي.",
+      "src": "Exercise, p. 19"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Recommending products based on a user's purchase history is most closely related to …",
+      "options": [
+        "machine learning",
+        "generative AI",
+        "virtual reality",
+        "quantum computing"
+      ],
+      "answer": 0,
+      "explain": "Solution: recommendation from past behaviour is machine learning.",
+      "ar": "التوصيات = تعلم آلي.",
+      "src": "Exercise, p. 19"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a neural network modelled after?",
+      "options": [
+        "The nerve cells (neurons) of the human brain",
+        "A telephone exchange",
+        "A library catalogue",
+        "A printed circuit board only"
+      ],
+      "answer": 0,
+      "explain": "« A neural network … a system modeled after the workings of the nerve cells (neurons) of the human brain. »",
+      "ar": "الشبكة العصبية مبنية على خلايا المخ.",
+      "src": "p. 15"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "AI and machine learning have exactly the same meaning.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — machine learning is one of the technologies that makes AI work; AI is the general term.",
+      "ar": "غلط — ML جزء من AI.",
+      "src": "Worked Example, p. 16"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "Deep learning is a completely different technology from machine learning.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — deep learning is an advanced technology within machine learning.",
+      "ar": "غلط — DL جوه ML.",
+      "src": "Worked Example, p. 16"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What risk must be checked when using generative AI answers?",
+      "options": [
+        "The answer may be factually incorrect",
+        "The answer is always too short",
+        "The answer cannot be copied",
+        "The answer uses too little data"
+      ],
+      "answer": 0,
+      "explain": "The lesson notes one benefit is speed; one risk is that the answer may be factually incorrect, so it must be checked.",
+      "ar": "خطر: الإجابة ممكن تكون غلط في المعلومة.",
+      "src": "p. 18"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Analyse the relationship between AI, machine learning, deep learning and generative AI. Use the idea of nested categories and give one example of each.",
+      "a": "The four are nested rather than separate: AI is the general term for technologies that reproduce intelligent human behaviour on a computer; machine learning is one technology inside AI, learning patterns from data to make predictions, as a spam filter does; deep learning is an advanced part of machine learning that uses neural networks on large-scale data, as pedestrian recognition in autonomous driving does; and generative AI is built on deep learning to produce new data, as a text-to-image tool does. Because the categories are nested, a statement such as « AI and machine learning are the same » is false, and a deep-learning system is also, by definition, a machine-learning system and an AI system."
+    }
+  ]
+}

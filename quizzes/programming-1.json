@@ -1,0 +1,209 @@
+{
+  "id": "programming-1",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "lang": "en",
+  "unitBook": "Lesson 1-1",
+  "title": "اختبر نفسك — تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 5–12",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which option lists the stages of information technology development in the correct chronological order?",
+      "options": [
+        "Birth of the computer → Commercialization of the Internet → Rise of smartphones → Spread of cloud computing",
+        "Birth of the computer → Rise of smartphones → Commercialization of the Internet → Spread of cloud computing",
+        "Commercialization of the Internet → Birth of the computer → Spread of cloud computing → Rise of smartphones",
+        "Rise of smartphones → Commercialization of the Internet → Birth of the computer → Spread of cloud computing"
+      ],
+      "answer": 0,
+      "explain": "The worked example gives the order: computer, then commercial Internet, then smartphones, then cloud computing.",
+      "ar": "الترتيب: الكمبيوتر ← الإنترنت التجاري ← السمارتفون ← الكلاود.",
+      "src": "Worked Example, p. 9"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does Moore's Law state?",
+      "options": [
+        "The number of transistors on a chip roughly doubles about every two years",
+        "Computing power halves every two years",
+        "The price of computers doubles every year",
+        "Every computer needs a new operating system every two years"
+      ],
+      "answer": 0,
+      "explain": "Key terms: Moore's Law — the number of transistors on a chip roughly doubles about every two years.",
+      "ar": "قانون مور: عدد الترانزستورات بيتضاعف كل سنتين تقريبًا.",
+      "src": "Key Terms, p. 7"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why is edge computing used in autonomous driving?",
+      "options": [
+        "Because a delay of even 0.1 seconds can lead to an accident, so data is processed on the vehicle itself",
+        "Because the cloud is cheaper than the vehicle's computer",
+        "Because cameras cannot send data to the cloud",
+        "Because edge computing stores more data than the cloud"
+      ],
+      "answer": 0,
+      "explain": "The book explains that because a delay of 0.1 seconds can cause an accident, processing is done instantly on the vehicle instead of sending data to the cloud.",
+      "ar": "تأخير 0.1 ثانية ممكن يعمل حادثة، فالمعالجة بتحصل في العربية نفسها.",
+      "src": "Point!, p. 8"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is augmented reality (AR)?",
+      "options": [
+        "Overlaying digital information on real-world images",
+        "Immersing oneself completely in a virtual space",
+        "Driving a vehicle without human operation",
+        "Storing data on a remote server"
+      ],
+      "answer": 0,
+      "explain": "Solution: overlaying digital information on real-world images is AR; immersing oneself in a virtual space is VR.",
+      "ar": "AR: معلومات رقمية فوق صور الواقع.",
+      "src": "Worked Example, p. 10"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is virtual reality (VR)?",
+      "options": [
+        "Immersing oneself in a virtual space",
+        "Overlaying digital information on real images",
+        "Paying without cash",
+        "Analysing large-scale data in the cloud"
+      ],
+      "answer": 0,
+      "explain": "VR means immersing oneself in a virtual space.",
+      "ar": "VR: الانغماس في عالم افتراضي.",
+      "src": "Worked Example, p. 10"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What problem appears as transistors approach their physical miniaturization limit?",
+      "options": [
+        "Quantum tunneling and leakage current",
+        "The screen becomes too bright",
+        "The battery becomes too large",
+        "The Internet connection becomes slower"
+      ],
+      "answer": 0,
+      "explain": "The text names the quantum tunneling effect (electrons slip through barriers) and leakage current.",
+      "ar": "المشاكل: quantum tunneling و leakage current.",
+      "src": "Point!, p. 7"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which technology uses AI, cameras and sensors to drive a vehicle without human operation?",
+      "options": [
+        "Autonomous driving",
+        "Cloud computing",
+        "Edge computing",
+        "Cashless payment"
+      ],
+      "answer": 0,
+      "explain": "« Autonomous driving … a technology that uses AI to drive a vehicle without human operation. It uses cameras and sensors. »",
+      "ar": "القيادة الذاتية: AI + كاميرات وحساسات.",
+      "src": "Point!, p. 8"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "Cloud computing spread after the rise of smartphones.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — the correct chronological order puts the spread of cloud computing last.",
+      "ar": "صح — الكلاود جاء بعد السمارتفون.",
+      "src": "Worked Example, p. 9"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "Moore's Law says that computing power halves every two years.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — Moore's Law is about the number of transistors roughly doubling every two years.",
+      "ar": "غلط — العدد بيتضاعف مش بيقل.",
+      "src": "Key Terms, p. 7"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is an example of cashless payment?",
+      "options": [
+        "Paying with a card, mobile app or QR code",
+        "Paying with coins",
+        "Bartering goods",
+        "Writing a cheque in person"
+      ],
+      "answer": 0,
+      "explain": "The lesson uses cashless payment (card, mobile app, QR code) as an example of a social change brought by IT.",
+      "ar": "الدفع بدون كاش: كارت أو أب أو QR.",
+      "src": "Think as an Engineer, p. 11"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "Computers were invented in the 1940s and were first used mainly for military and scientific computation.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — the Exercise passage says exactly this.",
+      "ar": "صح.",
+      "src": "Exercise, p. 12"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does SNS stand for in the lesson's opening example?",
+      "options": [
+        "Social networking service",
+        "Secure network system",
+        "Smart navigation software",
+        "Standard number system"
+      ],
+      "answer": 0,
+      "explain": "The student checks messages on an SNS (social networking service) app.",
+      "ar": "SNS = شبكة تواصل اجتماعي.",
+      "src": "Point!, p. 6"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Analyse how the spread of cloud computing (from the 2010s onward) has changed the way information technology is used. Refer to large-scale data analysis, AI, and at least one everyday service.",
+      "a": "Before cloud computing, each organization had to buy and maintain its own servers, so the size of the data it could analyse and the AI it could train were limited by that hardware. Cloud computing turned computing power into a service rented over the Internet, so a school, a hospital or a small company can now store very large data sets and run large-scale data analysis without owning a data centre. That change made AI practical: training a model needs far more data and processing than one machine holds, and the cloud supplies both on demand, which is why recommendation systems, translation apps and voice assistants can run for millions of users at once. Everyday services changed too: a student in Egypt can join an online lesson, pay with a cashless app and order a book from an e-commerce shop from the same phone. The trade-off is dependence: when the connection or the provider fails, the service fails with it, and personal data now sits on someone else's servers, which is why privacy and security became central issues in the following lessons."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "programming-4",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "lang": "en",
+  "unitBook": "Lesson 1-4",
+  "title": "اختبر نفسك — القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 27–33",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is algorithmic bias?",
+      "options": [
+        "Bias in AI judgments caused by bias in the training data",
+        "A bug in the programming language",
+        "A slow Internet connection",
+        "A rule written by the developer on purpose"
+      ],
+      "answer": 0,
+      "explain": "« Algorithmic bias is bias in AI judgments caused by bias in the training data. »",
+      "ar": "التحيز الخوارزمي: تحيز في البيانات اللي اتعلم منها.",
+      "src": "Worked Example, p. 30"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is explainable AI (XAI)?",
+      "options": [
+        "A technology that makes it possible for humans to understand why an AI made a judgment",
+        "A technology that makes AI faster",
+        "A technology that stores more data",
+        "A technology that replaces the developer"
+      ],
+      "answer": 0,
+      "explain": "« Explainable AI (XAI) is a technology that makes it possible for humans to understand the AI's judgment. »",
+      "ar": "XAI: نخلي الإنسان يفهم سبب قرار الـ AI.",
+      "src": "Worked Example, p. 30"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which principle of AI ethics means no unjust discrimination against a person or group?",
+      "options": [
+        "Fairness",
+        "Transparency",
+        "Privacy protection",
+        "Accountability"
+      ],
+      "answer": 0,
+      "explain": "Key terms: fairness — no unjust discrimination against a person or group.",
+      "ar": "العدالة: fairness.",
+      "src": "Key Terms, p. 30"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which principle means being answerable for the AI's decisions?",
+      "options": [
+        "Accountability",
+        "Fairness",
+        "Privacy protection",
+        "Transparency"
+      ],
+      "answer": 0,
+      "explain": "Key terms: accountability — being answerable for the AI's decisions.",
+      "ar": "المساءلة: accountability.",
+      "src": "Key Terms, p. 30"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which principle is closest to « showing the decision-making process »?",
+      "options": [
+        "Transparency",
+        "Fairness",
+        "Accountability",
+        "Privacy protection"
+      ],
+      "answer": 0,
+      "explain": "Solution: showing the decision-making process is transparency.",
+      "ar": "الشفافية: transparency.",
+      "src": "p. 31"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which principle is closest to « protecting personal data »?",
+      "options": [
+        "Privacy protection",
+        "Transparency",
+        "Fairness",
+        "Accountability"
+      ],
+      "answer": 0,
+      "explain": "Solution: protecting privacy is privacy protection.",
+      "ar": "حماية الخصوصية.",
+      "src": "p. 31"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is a privacy issue raised by AI?",
+      "options": [
+        "Surveillance through face-recognition cameras in public spaces",
+        "A slow processor",
+        "A broken screen",
+        "A long battery life"
+      ],
+      "answer": 0,
+      "explain": "Privacy issues: surveillance through face-recognition technology, and mass collection of personal data.",
+      "ar": "المراقبة بالكاميرات = مشكلة خصوصية.",
+      "src": "Point!, p. 29"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "If the AI's decision-making process is opaque, there is no problem as long as the result is correct.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — an opaque process is a transparency problem even when the result looks right.",
+      "ar": "غلط — عدم الوضوح مشكلة بحد ذاتها.",
+      "src": "Worked Example, p. 30"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "Biased training data leads to biased AI judgments.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — this is the definition of algorithmic bias.",
+      "ar": "صح.",
+      "src": "Point!, p. 29"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "When an AI makes an unfair decision, who may be responsible?",
+      "options": [
+        "The developer, the company using it, or the operator — no clear standard is yet established",
+        "Only the user",
+        "Nobody, because AI decides alone",
+        "Only the government"
+      ],
+      "answer": 0,
+      "explain": "The lesson notes that responsibility is questioned but no clear standard has yet been established among developers, users and operators.",
+      "ar": "المسؤولية مش واضحة بين المطوّر والشركة والمشغّل.",
+      "src": "p. 33"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A hiring AI rates applicants of a particular gender lower. What is the most likely cause?",
+      "options": [
+        "Algorithmic bias from biased training data",
+        "A faster processor",
+        "A larger screen",
+        "Too much privacy protection"
+      ],
+      "answer": 0,
+      "explain": "If the training data reflects past bias, the AI can repeat it.",
+      "ar": "تحيز في بيانات التدريب.",
+      "src": "p. 32"
+    }
+  ],
+  "essays": [
+    {
+      "q": "A hiring AI was found to rate applicants of a particular gender lower. Using algorithmic bias and the four principles of AI ethics, explain what went wrong and propose one rule the company should follow.",
+      "a": "The AI learned from historical hiring data in which one gender was favoured, so the pattern it learned reproduced that bias: this is algorithmic bias, bias in AI judgments caused by bias in the training data. It breaks fairness, because the system discriminates unjustly against a group, and it also breaks transparency, because the applicants cannot see why they were rated lower — which is exactly what explainable AI (XAI) is meant to fix. Privacy protection matters because the model processes personal data, and accountability matters because someone must answer for the outcome. The rule I would set is: before deployment, audit the training data for historical bias and test the model's results separately across gender, age and other groups, and repeat that test after every update. This makes the bias measurable, keeps the decision process open to inspection, and gives a named person responsibility for the results."
+    }
+  ]
+}
