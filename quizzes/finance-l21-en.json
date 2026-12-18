@@ -1,0 +1,96 @@
+{
+  "id": "finance-l21-en",
+  "subject": "finance",
+  "unit": "21",
+  "lesson": "شركات الذكاء الاصطناعي ونماذج الأعمال",
+  "lang": "en",
+  "unitBook": "Lesson 21 — AI Companies and Business Models",
+  "title": "اختبر نفسك — AI Companies and Business Models",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 64–66",
+  "exercises": "End-of-lesson questions — p. 66",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Generative AI is best described as:",
+      "options": [
+        "AI that produces new content — text, images or code — in response to a prompt",
+        "a database that stores customers' records",
+        "a spreadsheet used to prepare budgets",
+        "a payment network that links banks"
+      ],
+      "answer": 0,
+      "explain": "Generative AI creates new content instead of only sorting or classifying data that already exists.",
+      "src": "تدريبات الدرس — السؤال ١ (أ)، ص ٦٦",
+      "ar": "الذكاء الاصطناعي التوليدي بيعمل محتوى جديد (كلام أو صور أو كود) من طلب واحد."
+    },
+    {
+      "n": 2,
+      "type": "tf",
+      "lang": "en",
+      "q": "Whatever an AI model outputs in a financial decision can be used directly, with no human review.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. Using AI raises issues such as errors, bias and invented facts, so a critical attitude and human review are required.",
+      "src": "تدريبات الدرس — السؤال ١ (ب)، ص ٦٦",
+      "ar": "غلط — لازم مراجعة بشرية، لأن الموديل ممكن يغلط أو يخترع معلومات."
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "FinTech means:",
+      "options": [
+        "technology used to deliver financial services such as payments, lending and investing",
+        "a new kind of banknote issued by the central bank",
+        "financial-literacy training for company staff",
+        "a government department that collects taxes"
+      ],
+      "answer": 0,
+      "explain": "FinTech is short for financial technology: technology that delivers or improves financial services.",
+      "src": "تدريبات الدرس — السؤال ٢ (ج)، ص ٦٦",
+      "ar": "فينتك = تكنولوجيا بتقدّم أو تحسّن الخدمات المالية زي الدفع والإقراض والاستثمار."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A phone costs 12,000 EGP cash. A BNPL plan takes 12 monthly payments of 1,100 EGP plus a 600 EGP fee. What is the total amount payable, and how much more than the cash price is it?",
+      "options": [
+        "13,200 EGP — 1,200 EGP more",
+        "13,800 EGP — 1,800 EGP more",
+        "12,600 EGP — 600 EGP more",
+        "13,800 EGP — 600 EGP more"
+      ],
+      "answer": 1,
+      "explain": "12 × 1,100 = 13,200 EGP, plus the 600 EGP fee = 13,800 EGP. That is 13,800 − 12,000 = 1,800 EGP more than paying cash.",
+      "src": "تدريبات الدرس — السؤال ٢ (هـ)، ص ٦٦",
+      "ar": "١٢ × ١١٠٠ = ١٣٢٠٠، وزوّد ٦٠٠ رسوم = ١٣٨٠٠، يعني أغلى من الكاش بـ ١٨٠٠ جنيه."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A diet app that calculates a calorie target needs the user's location and address book, so granting both is necessary.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. A calorie target needs height, weight and activity level. Location and contacts are not needed for that function, so asking for them is over-collection of data.",
+      "src": "تدريبات الدرس — السؤال ٣ (و)، ص ٦٦",
+      "ar": "غلط — السعرات محتاجة الطول والوزن ومستوى النشاط بس؛ الموقع وجهات الاتصال مش لازمين."
+    }
+  ],
+  "essays": [
+    {
+      "q": "Before using a BNPL service, what points other than the monthly payment should you check? Give three.",
+      "a": "The total amount payable compared with the cash price, so you know the real extra cost; the fees and penalties for late or missed payment; the number and size of instalments measured against monthly income, so the plan does not eat savings; and the provider's licence and the contract terms."
+    }
+  ]
+}

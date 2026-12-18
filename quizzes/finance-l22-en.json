@@ -1,0 +1,96 @@
+{
+  "id": "finance-l22-en",
+  "subject": "finance",
+  "unit": "22",
+  "lesson": "أثر الذكاء الاصطناعي والوعي به",
+  "lang": "en",
+  "unitBook": "Lesson 22 — AI Impact and Literacy",
+  "title": "اختبر نفسك — AI Impact and Literacy",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 67–69",
+  "exercises": "End-of-lesson questions — p. 69",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "AI literacy means:",
+      "options": [
+        "understanding what AI can and cannot do, and judging its output critically",
+        "being able to write the code that trains AI models",
+        "owning the newest AI application",
+        "using AI output without checking it"
+      ],
+      "answer": 0,
+      "explain": "AI literacy is knowing the limits of the tool and checking its output, not just using it.",
+      "src": "تدريبات الدرس — السؤال ٢ (ج)، ص ٦٩",
+      "ar": "الوعي بالذكاء الاصطناعي = تعرف قدراته وحدوده وتحكم على ناتجه بحذر."
+    },
+    {
+      "n": 2,
+      "type": "tf",
+      "lang": "en",
+      "q": "When AI organises economic or financial information, the final decision stays with the human, who must check the source and the date of the data.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The AI prepares and summarises; the person checks the source, the date and the logic, and takes the decision.",
+      "src": "تدريبات الدرس — السؤال ٢ (د)، ص ٦٩",
+      "ar": "صح — الـ AI بيرتّب ويلخّص، والقرار النهائي للإنسان بعد ما يتأكد من المصدر وتاريخ البيانات."
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A “skill portfolio” is:",
+      "options": [
+        "a set of skills a person builds over time, mixing technical and human skills",
+        "a folder that holds certificates only",
+        "the number of jobs a person has had",
+        "a list of AI applications installed on a phone"
+      ],
+      "answer": 0,
+      "explain": "A skill portfolio is the range of skills a person accumulates, which is what keeps them useful as tasks change.",
+      "src": "تدريبات الدرس — السؤال ٣ (هـ)، ص ٦٩",
+      "ar": "محفظة المهارات = مجموعة المهارات اللي بتبنيها مع الوقت، فيها مهارات تقنية وإنسانية."
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A message promises a guaranteed 20% profit in 30 days on 5,000 EGP. The AI says the profit is 1,000 EGP and the total 6,000 EGP. What is right?",
+      "options": [
+        "The AI's arithmetic is correct, but the promise itself is a warning sign: no investment guarantees a profit",
+        "The AI's arithmetic is wrong: the profit is 500 EGP",
+        "The arithmetic is correct, so the offer is safe",
+        "The arithmetic cannot be checked at all"
+      ],
+      "answer": 0,
+      "explain": "20% of 5,000 = 1,000, and the total is 6,000, so the arithmetic is right. A guaranteed return with no risk is still a fraud signal, and arithmetic never proves an offer is real.",
+      "src": "تدريبات الدرس — السؤال ٤ (ط)، ص ٦٩",
+      "ar": "حساب الـ AI صح: ٢٠٪ من ٥٠٠٠ = ١٠٠٠، والإجمالي ٦٠٠٠، بس ضمان الربح من غير خسارة علامة نصب."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A message that says the offer is approved by a public authority, carries no possibility of loss, and is open only to those who apply today needs no verification.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "Wrong. Urgency, a guaranteed return, a no-loss claim and an unnamed authority are all classic warning signs. Check the licence with the regulator, and the sender and the account independently.",
+      "src": "تدريبات الدرس — السؤال ٤ (ز) و(ح)، ص ٦٩",
+      "ar": "غلط — الاستعجال وضمان الربح وعدم الخسارة وجهة غير مسمّاة كلها علامات خطر؛ لازم تتحقق من الترخيص والمرسل والحساب."
+    }
+  ],
+  "essays": [
+    {
+      "q": "Why is continuous learning important in the age of AI, and which skills should you build?",
+      "a": "AI automates routine tasks and changes job requirements quickly, so skills lose value faster than before. Build a portfolio that mixes digital and AI literacy, judgement about data and sources, and human skills such as communication, critical thinking and problem solving, and keep updating it with courses and practice."
+    }
+  ]
+}
