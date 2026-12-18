@@ -1372,5 +1372,93 @@
     "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
     "file": "quizzes/arabic-03-l1.json",
     "count": 6
+  },
+  {
+    "id": "arabic-q1",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "الأسماء الخمسة",
+    "lang": "ar",
+    "unitBook": "الأسماء الخمسة",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q1.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q2",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "تابع الأسماء الخمسة",
+    "lang": "ar",
+    "unitBook": "تابع الأسماء الخمسة",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q2.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q3",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "تطبيق على الأسماء الخمسة",
+    "lang": "ar",
+    "unitBook": "تطبيق على الأسماء الخمسة",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q3.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q4",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "الممنوع من الصرف وعلل منعه",
+    "lang": "ar",
+    "unitBook": "الممنوع من الصرف وعلل منعه",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q4.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q5",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "تابع الممنوع من الصرف وعلل منعه",
+    "lang": "ar",
+    "unitBook": "تابع الممنوع من الصرف وعلل منعه",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q5.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q6",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "تطبيق على الممنوع من الصرف",
+    "lang": "ar",
+    "unitBook": "تطبيق على الممنوع من الصرف",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q6.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q7",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "النعت والبدل والفرق بينهما",
+    "lang": "ar",
+    "unitBook": "النعت والبدل والفرق بينهما",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q7.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-q8",
+    "subject": "arabic",
+    "unit": "قواعد",
+    "lesson": "العطف",
+    "lang": "ar",
+    "unitBook": "العطف",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-q8.json",
+    "count": 6
   }
 ]
