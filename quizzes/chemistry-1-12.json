@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-1-12",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Structure of Metallic Crystals",
+  "lang": "en",
+  "unitBook": "Lesson 1-12 — Structure of Metallic Crystals",
+  "title": "اختبر نفسك — Structure of Metallic Crystals",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 57–61",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A metallic crystal has a coordination number of 8. Which structure is most likely present?",
+      "options": [
+        "BCC",
+        "FCC",
+        "HCP",
+        "Amorphous structure"
+      ],
+      "answer": 0,
+      "explain": "In the body-centred cubic lattice the central atom touches the eight atoms at the corners, so the coordination number is 8.",
+      "ar": "في الشبكة المكعبة مركزية الجسم كل ذرة بتلمس ٨ ذرات، فالعدد التناسقي ٨.",
+      "src": "Try — Q1 (p. 60)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Both FCC and HCP structures have a coordination number of:",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "explain": "In both the face-centred cubic and hexagonal close-packed lattices each atom touches twelve neighbours.",
+      "ar": "FCC و HCP الاتنين العدد التناسقي فيهم ١٢.",
+      "src": "Try — Q2 (p. 60)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How many atoms are there in one unit cell of a face-centred cubic lattice?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explain": "Eight corner atoms count as one, and six face atoms count as three, so the FCC cell holds four atoms.",
+      "ar": "٨ أركان = ١ و٦ أوجه = ٣، فالمجموع ٤ ذرات في الخلية.",
+      "src": "Lesson text (p. 58)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which metallic lattice has the smallest coordination number?",
+      "options": [
+        "BCC, with a coordination number of 8",
+        "FCC, with a coordination number of 12",
+        "HCP, with a coordination number of 12",
+        "They all have the same coordination number"
+      ],
+      "answer": 0,
+      "explain": "BCC has 8 neighbours per atom, while FCC and HCP have 12, so BCC has the smallest coordination number.",
+      "ar": "BCC عددها التناسقي ٨، وهو الأصغر مقارنة بـ١٢ في FCC وHCP.",
+      "src": "Exercise — Q1(c) (p. 61)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A solid whose particles are arranged regularly is called a crystal, while one with an irregular arrangement is amorphous.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The regular three-dimensional arrangement is what makes a crystal; without it the solid is amorphous.",
+      "ar": "صح — الترتيب المنتظم هو اللي بيعمل البلورة، ومن غيره يبقى غير متبلور.",
+      "src": "Try — Q3(d) (p. 61)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Name the three types of metallic crystal lattice, give the number of atoms in a unit cell and the coordination number of each, and explain why metals can be hammered into sheets.",
+      "a": "The three lattices are body-centred cubic (BCC: 2 atoms per unit cell, coordination number 8), face-centred cubic (FCC: 4 atoms per unit cell, coordination number 12) and hexagonal close-packed (HCP: 6 atoms per unit cell, coordination number 12). Metals can be hammered into sheets because the atoms are held by a sea of delocalised electrons rather than by fixed bonds, so layers of atoms can slide over each other without the crystal breaking."
+    }
+  ]
+}
