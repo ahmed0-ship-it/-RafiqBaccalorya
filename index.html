@@ -35,6 +35,227 @@ window.RAFIQ_WEEK = (function () {
 })();
 </script>
 <!-- ============================================================
+     ★★★  ترتيب الدروس على خطة المنهج  ★★★
+     CURRICULUM: لكل مادة، عناوين الدروس بالترتيب الرسمي.
+     اللي مش موجود في القائمة بيتحط في الآخر.
+     ============================================================ -->
+<script>
+window.CURRICULUM = {
+ "arabic": [
+  "الدرس الأول العلم بين القانون والضمير",
+  "الأسماء الخمسة",
+  "الدرس الثاني الخلق جوهر الفضيلة",
+  "تابع الأسماء الخمسة",
+  "الدرس الثالث العلم نور (نص شعري)",
+  "تطبيق على الأسماء الخمسة",
+  "الدرس الأول التقنية وصناعة الرأي العام",
+  "الممنوع من الصرف وعلل منعه",
+  "الدرس الثاني بين الذوق والعقل",
+  "تابع الممنوع من الصرف وعلل منعه",
+  "الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)",
+  "تطبيق على الممنوع من الصرف",
+  "الدرس الأول حقوق الإنسان بين العالمية والخصوصية",
+  "النعت والبدل والفرق بينهما",
+  "الدرس الثاني الحرية الفكرية",
+  "العطف",
+  "الدرس الثالث يا أخي الإنسان (نص شعري)"
+ ],
+ "english": [
+  "Social Media and Self-Image",
+  "Exploring Modern Lifestyles",
+  "Whose Responsibility Is It",
+  "Understanding Mental Health",
+  "Screen Time and Young People",
+  "Creative Arts as Leisure Activities",
+  "Sport and Physical Activity as Leisure",
+  "Not Exactly a Relaxing Day",
+  "Sites of Memory",
+  "The Museum as a Storyteller",
+  "The Viral Past",
+  "Social Media and Historical Events",
+  "Food Waste",
+  "Beyond the Brand",
+  "Digital Consumption",
+  "Black Friday and Sales Culture",
+  "The Climate Crisis",
+  "Renewable Energy - Powering a Sustainable Future",
+  "Greening Projects in Egypt",
+  "Individual and Collective Actions",
+  "مراجعة الوحدة A",
+  "مراجعة الوحدة B"
+ ],
+ "history": [
+  "بناء الدولة المصرية واستمرارها عبر التاريخ",
+  "الدولة المصرية القديمة ومقاومة الاحتلال",
+  "التحولات الكبرى في مصر (العصر الوسيط)",
+  "التحولات الكبرى في مصر (العصر الحديث)",
+  "سياسات الاحتلال بمصر في العصر الحديث",
+  "صمود الشعب المصري ومقاومة الاحتلال",
+  "ثورة ٢٣ يوليو والتحولات الكبرى في مصر",
+  "الهوية الوطنية في مواجهة الاستعمار الجديد",
+  "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
+  "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
+  "مرتكزات الدور المصري إقليميًا ودوليًا",
+  "دور مصر في دعم حركات التحرر الوطني"
+ ],
+ "chemistry": [
+  "تغيرات الحالة",
+  "اتزان السائل والبخار وضغط البخار",
+  "مخطط الطور",
+  "قوانين الغازات",
+  "معادلة الغاز المثالي",
+  "الضغط الكلي والضغط الجزئي",
+  "الغاز المثالي والغاز الحقيقي",
+  "خصائص المحاليل",
+  "ارتفاع درجة الغليان وانخفاض درجة التجمد",
+  "الضغط الأسموزي",
+  "الغرويات (محاليل الغرويات)",
+  "بنية البلورات الفلزية",
+  "بنية البلورات الأيونية",
+  "التفاعلات الكيميائية وتغيرات الإنثالبي",
+  "قانون هس",
+  "الخلية الكهروكيميائية (1) خلية دانيال",
+  "الخلية الكهروكيميائية (2) خلايا متنوعة",
+  "التفاعلات عند الأقطاب الكهربائية (1)",
+  "التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان",
+  "سرعة التفاعل",
+  "العوامل المؤثرة في سرعة التفاعل",
+  "الاتزان الكيميائي",
+  "مبدأ لوشاتيليه",
+  "الاتزان الأيوني",
+  "الأملاح والمحاليل المائية",
+  "حاصل الإذابة"
+ ],
+ "physics": [
+  "متجهات السرعة والسرعة النسبية",
+  "حركة المقذوفات الأفقية",
+  "حركة المقذوفات بزاوية",
+  "عزم القوة",
+  "اتزان القوى",
+  "القدرة والكفاءة",
+  "كمية التحرك والدفع",
+  "حفظ كمية الحركة",
+  "كمية التحرك والطاقة الميكانيكية",
+  "الحركة الدائرية المنتظمة والقوة المركزية",
+  "الحركة الدائرية: الأفقية والرأسية",
+  "قوانين كبلر والجاذبية الكونية",
+  "الحركة التوافقية البسيطة",
+  "البندول الزنبركي",
+  "البندول البسيط",
+  "الموجات الجيبية",
+  "تداخل الموجات والموجات الموقوفة",
+  "انكسار الموجات",
+  "تداخل موجات الصوت",
+  "تأثير دوبلر",
+  "انكسار الضوء والانعكاس الكلي الداخلي",
+  "العدسات والصور",
+  "تجربة الشق المزدوج ليونج"
+ ],
+ "math": [
+  "نظرية ذات الحدين ونظرية متعددة الحدود",
+  "قسمة كثيرات الحدود",
+  "المقادير النسبية",
+  "المتطابقات والبراهين",
+  "المتباينات",
+  "المتتابعات الحسابية",
+  "المتتابعات الهندسية",
+  "التجميع",
+  "متتابعات متقدّمة",
+  "علاقات التكرار والاستقراء",
+  "العدد المركّب",
+  "المعادلات التربيعية",
+  "Polynomial Theorems",
+  "المعادلات ذات الدرجة العليا",
+  "أسسيات الهندسة الإحدادية",
+  "المثلثات والمستقيمات",
+  "الدوائر"
+ ],
+ "programming": [
+  "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "كيف يعمل الذكاء الاصطناعي",
+  "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "تقنيات التشفير والمصادقة",
+  "تصميم أمان الشبكات",
+  "الاستجابة للحوادث وإدارة المخاطر",
+  "البنية العامة لتطبيقات الويب",
+  "طرق الاتصال في تطبيقات الويب",
+  "أساسيات تكنولوجيا الواجهة الأمامية",
+  "أنواع الوسائط وخصائصها",
+  "تصميم المعلومات وتجربة المستخدم للمواقع",
+  "أساليب تقييم المواقع الإلكترونية",
+  "عملية التحسين التكراري للمواقع"
+ ],
+ "accounting": [
+  "لماذا نتعلم المحاسبة؟",
+  "Why Accounting Exists",
+  "قاعدة القيد المزدوج وحسابات دفاتر الأستاذ",
+  "Double-Entry System & Ledger Accounts",
+  "دفاتر اليومية المساعدة",
+  "Subsidiary Journals",
+  "ميزان المراجعة وتصحيح الأخطاء",
+  "Trial Balance & Correction of Errors",
+  "القوائم المالية – المنشأة الفردية",
+  "Financial Statements – Sole Trader"
+ ],
+ "business": [
+  "مدخل إلى الأعمال وغايتها",
+  "Introduction to Business & Purpose",
+  "أنواع منظمات الأعمال",
+  "Types of Business Organizations",
+  "أهداف منظمات الأعمال وأصحاب المصلحة",
+  "Business Objectives & Stakeholders",
+  "البيئة الداخلية والخارجية",
+  "External & Internal Environment",
+  "الإدارة والقيادة",
+  "Management & Leadership"
+ ],
+ "finance": [],
+ "psychology": [
+  "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "أنت لست مجرد رد فعل: سر المثير والاستجابة",
+  "علم النفس في حياتك: أكثر مما تتخيل",
+  "كيف يفكر عالم النفس؟",
+  "كيف يبدأ السلوك؟ (الأسس البيولوجية والمعرفية)",
+  "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+  "كيف نتعلم ونحتفظ بالمعلومات؟",
+  "كيف نفكر ونتخذ قراراتنا؟",
+  "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "المراهقة وتكوين الهوية (من أنا؟)",
+  "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)",
+  "مهارات الحياة والتكيف النفسي"
+ ],
+ "french": [
+  "Les repas et les habitudes alimentaires (الأكل وعاداته)",
+  "Les repas de la journée",
+  "Les aliments et les boissons",
+  "Au supermarché",
+  "Au restaurant",
+  "Le look quotidien (اللوك اليومي)",
+  "Mon temps libre (وقت فراغي)"
+ ],
+ "german": [
+  "Sechs Freunde",
+  "So sind wir",
+  "Was machen wir heute?",
+  "Ein Geburtstagsgeschenk",
+  "Jakob und Julia",
+  "Jonas",
+  "Viele Tiere",
+  "Fünf Tiere auf Probe",
+  "Wir und unsere Tiere",
+  "Bald sind Ferien",
+  "Wir fahren ab",
+  "Neue Freunde"
+ ],
+ "italian": [
+  "Dove abiti? (إنت ساكن فين؟)",
+  "Tempo libero (وقت الفراغ)",
+  "Cosa mangiamo? (بناكل إيه؟)"
+ ]
+};
+</script>
+<!-- ============================================================
      ★★★  المسارات وموادها  ★★★
      basics: المواد اللي كل المسارات بتاخدها.
      common: مواد مشتركة بتظهر لكل الطلاب في كل المسارات (الثقافة المالية).
@@ -619,6 +840,10 @@ body.locked .topbar,body.locked #main,body.locked .tabbar,body.locked .site-foot
 .sum-unit-head b{font-size:13.5px}
 .sum-unit-head .small{font-size:12px;color:var(--muted)}
 .sum-lesson{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.sum-lesson.soon{opacity:.55}
+.sum-lesson.locked{opacity:.6}
+.sum-lesson.locked .sum-mark svg{width:15px;height:15px}
+.card.locked{opacity:.65}
 .sum-lesson:last-child{border-bottom:0}
 .sum-lesson.done{background:var(--green-bg)}
 .sum-mark{color:var(--gold);font-weight:700}
@@ -1602,6 +1827,29 @@ window.__CONTENT__ = {
   function subjectsList() {
     return (CONTENT.subjects || []).filter(function (s) { return subjAllowed(s.id); });
   }
+
+  /* اسم الطالب اللي بيدخل المنصة (بيتبعت من سكربت الحساب) */
+  var ME_NAME = "";
+
+  /* ---------- ترتيب الدروس على خطة المنهج ---------- */
+  var CURR_MAP = null;
+  function currMap() {
+    if (CURR_MAP) return CURR_MAP;
+    CURR_MAP = {};
+    var src = window.CURRICULUM || {};
+    Object.keys(src).forEach(function (sid) {
+      var m = {};
+      (src[sid] || []).forEach(function (t, i) { m[norm(t)] = i; });
+      CURR_MAP[sid] = m;
+    });
+    return CURR_MAP;
+  }
+  function currIdx(sid, title) {
+    var m = currMap()[sid];
+    if (!m) return 9999;
+    var k = norm(title || "");
+    return (m[k] === undefined) ? 9999 : m[k];
+  }
   /* ---------- المحتوى الجاي من لوحة التحكم (Firestore) ---------- */
   var BASE_CONTENT = null;
   function applyRemoteContent() {
@@ -1657,6 +1905,7 @@ window.__CONTENT__ = {
     user: '<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/>',
     logout: '<path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="M10 8l-4 4 4 4"/><path d="M6 12h9"/>',
     copy: '<rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6.5A2.5 2.5 0 0 0 4 5.5v6A2.5 2.5 0 0 0 6.5 14"/>',
+    lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/>',
     trophy: '<path d="M8 4h8v4a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3"/><path d="M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 12v5"/><path d="M9 21h6"/><path d="M10 17h4l.5 4h-5z"/>'
   };
 
@@ -1705,8 +1954,20 @@ window.__CONTENT__ = {
 
   function bySubject(list, sid) {
     var src = (list || []).filter(sectionAllowed);
-    if (sid === "all") return src.filter(function (it) { return subjAllowed(it.subject); });
-    return src.filter(function (it) { return it.subject === sid; });
+    var out = (sid === "all")
+      ? src.filter(function (it) { return subjAllowed(it.subject); })
+      : src.filter(function (it) { return it.subject === sid; });
+    var sorder = {};
+    (CONTENT.subjects || []).forEach(function (s, i) { sorder[s.id] = i; });
+    return out.slice().sort(function (a, b) {
+      var sa = sorder[a.subject] === undefined ? 999 : sorder[a.subject];
+      var sb = sorder[b.subject] === undefined ? 999 : sorder[b.subject];
+      if (sa !== sb) return sa - sb;
+      var ia = currIdx(a.subject, a.title || a.lesson || "");
+      var ib = currIdx(b.subject, b.title || b.lesson || "");
+      if (ia !== ib) return ia - ib;
+      return String(a.title || a.lesson || "").localeCompare(String(b.title || b.lesson || ""), "ar");
+    });
   }
 
   function levelOf(points) { return Math.floor(points / 100) + 1; }
@@ -2199,6 +2460,15 @@ window.__CONTENT__ = {
 
   function cardHTML(item, opts) {
     var hasFile = !!item.file;
+    if (sumLocked(item)) {
+      return '<article class="card locked">' +
+        '<div class="card-top"><span class="tag">' + esc(subjectName(item.subject)) + "</span>" +
+          (opts && opts.type ? '<span class="tag soft">' + esc(opts.type) + "</span>" : "") + "</div>" +
+        '<h3 dir="auto">' + esc(item.title) + "</h3>" +
+        (item.desc ? '<p dir="auto">' + esc(item.desc) + "</p>" : "") +
+        '<div class="card-actions"><span class="tag soft">' + svg("lock") + " هيتفتح يوم " + esc(fmtDate(String(item.openAt).trim())) + "</span></div>" +
+        '<div class="card-meta">' + esc(item.date ? fmtDate(item.date) : "") + "</div></article>";
+    }
     var demo = item.demo ? '<span class="tag soft">نموذج</span>' : "";
     var actions;
     if (item.video) {
@@ -2581,6 +2851,8 @@ window.__CONTENT__ = {
       renderTodayPlan();
     },
     onPlanChange: null,
+    setMe: function (n) { ME_NAME = String(n || ""); },
+    myName: function () { return ME_NAME; },
     setTrack: setTrackCache,
     toast: toast,
     icon: svg,
@@ -3095,8 +3367,21 @@ window.__CONTENT__ = {
     });
   }
 
+  /* الدرس مقفول لو ليه openAt لسه مجاش */
+  function sumLocked(it) {
+    var d = String((it && it.openAt) || "").trim();
+    if (!d) return false;
+    return d > todayISO();
+  }
+
   function sumLessonHTML(it) {
     var id = sumId(it), isDone = sumIsDone(it);
+    if (sumLocked(it)) {
+      return '<div class="sum-lesson locked">' +
+        '<span class="sum-mark">' + svg("lock") + "</span>" +
+        '<span class="sum-title" dir="auto">' + esc(sumLessonTitle(it)) + "</span>" +
+        '<span class="sum-actions"><span class="tag soft">هيتفتح يوم ' + esc(fmtDate(String(it.openAt).trim())) + "</span></span></div>";
+    }
     return '<div class="sum-lesson' + (isDone ? " done" : "") + '">' +
       '<span class="sum-mark">' + (isDone ? "✓" : "•") + "</span>" +
       '<span class="sum-title" dir="auto">' + esc(sumLessonTitle(it)) + "</span>" +
@@ -3142,19 +3427,42 @@ window.__CONTENT__ = {
       var u = String(it.unit == null || it.unit === "" ? "بدون وحدة" : it.unit);
       (units[u] = units[u] || []).push(it);
     });
-    var keys = Object.keys(units).sort(unitSort);
+    var keys = Object.keys(units).sort(function (a, b) {
+      var ma = 9999, mb = 9999;
+      units[a].forEach(function (it) { var i = currIdx(sid, sumLessonTitle(it)); if (i < ma) ma = i; });
+      units[b].forEach(function (it) { var i = currIdx(sid, sumLessonTitle(it)); if (i < mb) mb = i; });
+      if (ma !== mb) return ma - mb;
+      return unitSort(a, b);
+    });
     var done = items.filter(sumIsDone).length;
     var h = '<button type="button" class="btn btn-ghost sum-back" id="sum-back">‹ كل المواد</button>';
     h += '<div class="sum-head"><h2>' + esc(subjectName(sid)) + "</h2>" +
       '<span class="small">خلصت ' + done + " من " + items.length + " درس</span>" + barHTML(done, items.length) + "</div>";
     keys.forEach(function (u) {
-      var list = units[u].slice().sort(function (a, b) { return String(sumLessonTitle(a)).localeCompare(String(sumLessonTitle(b)), "ar"); });
+      var list = units[u].slice().sort(function (a, b) {
+        var ia = currIdx(sid, sumLessonTitle(a)), ib = currIdx(sid, sumLessonTitle(b));
+        if (ia !== ib) return ia - ib;
+        return String(sumLessonTitle(a)).localeCompare(String(sumLessonTitle(b)), "ar");
+      });
       var uDone = list.filter(sumIsDone).length;
       h += '<div class="sum-unit"><div class="sum-unit-head"><b>الوحدة ' + esc(u) + "</b>" +
         '<span class="small">خلصت ' + uDone + " من " + list.length + "</span></div>";
       h += sumLessonsHTML(list);
       h += "</div>";
     });
+    /* دروس المنهج اللي لسه مرفوعتش — تظهر باهتة «لسه» من غير لينكات */
+    var have = {};
+    items.forEach(function (it) { have[norm(sumLessonTitle(it))] = 1; });
+    var missing = (window.CURRICULUM && window.CURRICULUM[sid]) ? window.CURRICULUM[sid].filter(function (t) { return !have[norm(t)]; }) : [];
+    if (missing.length) {
+      h += '<div class="sum-unit"><div class="sum-unit-head"><b>لسه في المنهج</b>' +
+        '<span class="small">' + missing.length + " درس</span></div>" +
+        missing.map(function (t) {
+          return '<div class="sum-lesson soon"><span class="sum-mark">•</span>' +
+            '<span class="sum-title" dir="auto">' + esc(t) + '</span>' +
+            '<span class="sum-actions"><span class="tag soft">لسه</span></span></div>';
+        }).join("") + "</div>";
+    }
     return h;
   }
 
@@ -3772,47 +4080,16 @@ window.__CONTENT__ = {
     }
 
     var orderMode = planOpen() === "order" ? 1 : 0;
-    /* ١) أيام الأسبوع اللي اختارها الطالب، من النهاردة لسنة قدام */
-    var wdSel = {};
-    days.forEach(function (d) { wdSel[dateOf(d).getDay()] = true; });
-    var all = [];
-    var t0 = new Date();
-    for (var g = 0; g < 400 && all.length < 400; g++) {
-      var dtD = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() + g);
-      if (wdSel[dtD.getDay()]) all.push(isoOf(dtD));
-    }
-    var baseN = Math.min(days.length, all.length);
-    var mk = function (n) { return all.slice(0, n).map(function (d) { return { date: d, items: [] }; }); };
-    /* ٢) الأول نوسّع دقايق اليوم لحد الحد الأقصى (بيت ١٨٠ / مدرسة ٩٠) */
-    var capSets = [{ h: cap, s: capSchool }, { h: 180, s: 90 }];
-    var used = capSets[0], out = null;
-    for (var ci = 0; ci < capSets.length; ci++) {
-      out = fillDays(items, mk(baseN), orderMode, capSets[ci]);
-      if (!out.leftover.length) { used = capSets[ci]; break; }
-    }
-    /* ٣) وبعدين نمدّد يوم بيوم بأقل قدر لحد ما كل حاجة تدخل */
-    var useN = baseN;
-    if (out.leftover.length) {
-      used = capSets[capSets.length - 1];
-      var prevLeft = out.leftover.length, stalls = 0;
-      while (out.leftover.length && useN < all.length) {
-        useN++;
-        out = fillDays(items, mk(useN), orderMode, used);
-        if (out.leftover.length >= prevLeft) { stalls++; if (stalls >= 7) break; }
-        else stalls = 0;
-        prevLeft = out.leftover.length;
-      }
-    }
+    /* المدة والدقايق اللي اختارها الطالب هي السقف — مفيش تمديد ولا توسيع */
+    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), orderMode, { h: cap, s: capSchool });
     var buckets = out.days, left = out.leftover;
-    var grewDays = useN > baseN;
-    var raisedCap = used.h > cap || used.s > capSchool;
 
     PLAN.data = {
       v: 1,
       created: (PLAN.data && PLAN.data.created) || Date.now(),
       updated: Date.now(),
-      minutes: used.h,
-      schoolMin: used.s,
+      minutes: cap,
+      schoolMin: capSchool,
       horizon: planHorizon(),
       open: planOpen(),
       school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
@@ -3820,18 +4097,16 @@ window.__CONTENT__ = {
       fixed: fixedList().slice(),
       days: buckets,
       leftover: left,
-      extended: grewDays,
-      raised: raisedCap,
+      extended: false,
+      raised: false,
       over: left.length
     };
     planSave();
     renderPlan();
     renderTodayPlan();
     toast(left.length
-      ? ("اتحط " + (items.length - left.length) + " من " + items.length + " — والباقي " + left.length + " (مفيش وقت فاضي خالص)")
-      : (grewDays
-        ? ("كله دخل ✓ — المدة اللي اخترتها مش كفاية، فمدّينا لـ " + buckets.length + " يوم")
-        : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم")));
+      ? ("اتحط " + (items.length - left.length) + " من " + items.length + " في " + buckets.length + " يوم")
+      : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم"));
   }
 
   function planClear() {
@@ -3973,7 +4248,7 @@ window.__CONTENT__ = {
             (x.time ? " · " + esc(x.time) : "") + "</span></span>" +
           '<span class="row-end"><button type="button" class="btn btn-ghost pick-all" data-fx-del="' + esc(x.id) + '">امسح</button></span></div>';
       }).join("") + "</div>";
-      h += '<p class="plan-hint" style="margin-top:10px">الأيام اللي فيها مواعيد ثابتة بتتحسب لوحدها — الخطة مش بتحط فيها دروس متراكمة.</p>';
+      h += '<p class="plan-hint" style="margin-top:10px">المواعيد دي بتحتل وقتها في الجدول، والمتراكم بيتوزع على الوقت الباقي منها.</p>';
     } else {
       h += '<p class="plan-hint" style="margin-top:12px">مفيش مواعيد ثابتة لسه. ضيف محاضرة إنجليزي الاثنين والخميس، أو واجب تاريخ الخميس، وهكذا.</p>';
     }
@@ -4034,22 +4309,9 @@ window.__CONTENT__ = {
     var placedAll = totalItems + fxTotal;
     var totalAll = placedAll + leftN;
     h += '<p class="plan-hint">اتحط <b>' + placedAll + '</b> من <b>' + totalAll + '</b> في <b>' + days.length + '</b> يوم' +
-      (leftN ? ' — الباقي <b>' + leftN + '</b> (مفيش وقت فاضي خالص).' : ' — كله دخل.') + '</p>';
-    if (p.extended && !leftN) {
-      h += '<p class="plan-hint">المدة اللي اخترتها مش كفاية لكل حاجة، فمدّينا لـ<b>' + days.length + '</b> يوم لحد ما كله دخل.</p>';
-    }
-    if (p.raised) {
-      h += '<p class="plan-hint">وسّعنا وقت المذاكرة في اليوم لـ<b>' + capHome + '</b> دقيقة (بيت) و<b>' + capSchool + '</b> دقيقة (مدرسة) عشان كله يدخل.</p>';
-    }
-    if (leftN && capSum === 0) {
-      var capLine = (freeD && sameCap)
-        ? "عندك " + freeD + " يوم فاضي × " + capOne + " دقيقة = " + capSum + " دقيقة"
-        : "عندك " + freeD + " يوم فاضي فيهم " + capSum + " دقيقة متاحة";
-      h += '<div class="plan-warn"><b>الباقي: ' + p.leftover.length + ' عنصر</b> — ' + capLine +
-        ". محتاج مدة أطول؟ اختار مدة أطول من فوق، أو زوّد أيام، وبعدين دوس «أعد التوزيع»." +
-        '<div class="plan-left">' + p.leftover.map(function (it) {
-          return '<span class="plan-left-i" dir="auto">' + esc(it.title) + "</span>";
-        }).join("") + "</div></div>";
+      (leftN ? '.' : ' — كله دخل.') + '</p>';
+    if (leftN) {
+      h += '<p class="plan-hint">باقي <b>' + leftN + '</b> محاضرة مش هيلحقوا في المدة دي.</p>';
     }
     days.forEach(function (d) {
       var fx = fixedFor(d.date), items = d.items || [], sum = 0;
@@ -4077,33 +4339,102 @@ window.__CONTENT__ = {
     if (!root) return;
     planHydrate();
     var nItems = teacherPlanItems().length;
-    var nDays = planDays().filter(function (d) { return PLAN.days[d]; }).length;
 
     var h = '<div class="plan-step">' +
       '<div class="plan-step-head"><span class="plan-num">١</span><h2>أستاذك</h2></div>' +
       planTeacherHTML() + "</div>";
 
     h += '<div class="plan-step">' +
-      '<div class="plan-step-head"><span class="plan-num">٢</span><h2>الأيام اللي فاضي فيها</h2></div>' +
-      '<p class="plan-hint">اختار الأيام اللي تقدر تذاكر فيها، وقد إيه وقت فاضي في اليوم.</p>' +
-      planDayHTML() + "</div>";
+      '<div class="plan-step-head"><span class="plan-num">٢</span><h2>المدة</h2></div>' +
+      planHorizonHTML() + "</div>";
 
     h += '<div class="plan-step">' +
       '<div class="plan-step-head"><span class="plan-num">٣</span><h2>مواعيدك الثابتة</h2></div>' +
-      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. المواعيد دي بتحتل وقتها في الجدول — والمتراكم بيتوزع على الوقت الباقي منها.</p>' +
+      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. المواعيد دي بتحتل وقتها في الجدول.</p>' +
       planFixedHTML() + "</div>";
 
     h += '<div class="form-actions" style="margin:16px 0">' +
-      '<button type="button" class="btn btn-gold" id="plan-gen"' + (nItems && nDays ? "" : " disabled") + ">" +
-      svg("check") + " " + (PLAN.data && (PLAN.data.days || []).length ? "أعد التوزيع" : "اعمل الخطة") + "</button>" +
-      (PLAN.data && (PLAN.data.days || []).length ? '<button type="button" class="btn btn-ghost" id="plan-late">أنا متأخر — وزّع اللي فات</button>' : "") +
-      (PLAN.data ? '<button type="button" class="btn btn-ghost" id="plan-clear">امسح الخطة</button>' : "") +
-      "</div>";
-
-    h += '<div class="block"><div class="block-head"><h2>خطتك يوم بيوم</h2>' +
-      '<a class="block-link" href="#home">خطة النهاردة</a></div>' + planOutHTML() + "</div>";
+      '<button type="button" class="btn btn-gold" id="plan-wa"' + (nItems ? "" : " disabled") + ">" +
+      svg("whatsapp") + " ابعت الخطة على واتساب</button></div>";
 
     root.innerHTML = h;
+  }
+
+  /* المدة بس (من غير أي خيارات تانية) */
+  function planHorizonHTML() {
+    var hz = planHorizon();
+    var h = '<p class="plan-hint" style="margin:0 0 8px">عايز تخلص المتراكم في قد إيه؟</p>';
+    h += '<div class="chips">' + [[7, "أسبوع"], [14, "أسبوعين"], [21, "٣ أسابيع"], [28, "٤ أسابيع"]].map(function (o) {
+      return '<button type="button" class="chip' + (hz === o[0] ? " active" : "") + '" data-horizon="' + o[0] + '">' + o[1] + "</button>";
+    }).join("") +
+      '<label class="horizon-custom">أو <input type="number" id="plan-horizon" min="3" max="60" value="' + hz + '"> يوم</label></div>';
+    return h;
+  }
+
+  /* نص الخطة اللي بيتبعت على واتساب */
+  function planMessageText() {
+    var items = teacherPlanItems();
+    var days = planDays();
+    var cap = Math.max(30, parseInt(PLAN.minutes, 10) || 90);
+    var capSchool = Math.max(15, parseInt(PLAN.schoolMin, 10) || 45);
+    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), 0, { h: cap, s: capSchool });
+    var lines = [];
+    var name = (window.RAFIQ && window.RAFIQ.myName) ? window.RAFIQ.myName() : "";
+    lines.push("خطة المتراكم — رفيق البكالوريا");
+    if (name) lines.push("الطالب: " + name);
+    lines.push("المدة: " + days.length + " يوم (من " + dayLong(days[0]) + " لحد " + dayLong(days[days.length - 1]) + ")");
+
+    var tch = planTeachers().filter(function (t) { return (parseInt(t.total, 10) || 0) > 0; });
+    if (tch.length) {
+      lines.push("");
+      lines.push("المدرسين والمتراكم:");
+      tch.forEach(function (t) {
+        var total = parseInt(t.total, 10) || 0, at = parseInt(t.at, 10) || 0;
+        var left = Math.max(0, total - at);
+        lines.push("• " + t.name + " (" + subjectName(t.subject) + "): نازل " + total + "، إنت في " + at + "، عليك " + left);
+      });
+    }
+
+    var fxAll = [], fxSeen = {};
+    days.forEach(function (d) {
+      fixedFor(d).forEach(function (x) {
+        var k = WD[dateOf(d).getDay()] + "|" + fxLabel(x);
+        if (fxSeen[k]) return;
+        fxSeen[k] = 1;
+        fxAll.push({ d: d, x: x });
+      });
+    });
+    if (fxAll.length) {
+      lines.push("");
+      lines.push("المواعيد الثابتة:");
+      fxAll.forEach(function (o) {
+        lines.push("• " + WD[dateOf(o.d).getDay()] + ": " + fxLabel(o.x));
+      });
+    }
+
+    lines.push("");
+    lines.push("الخطة اليومية:");
+    var placed = 0;
+    out.days.forEach(function (d) {
+      var parts = [];
+      fixedFor(d.date).forEach(function (x) { parts.push("ثابت: " + fxLabel(x)); });
+      (d.items || []).forEach(function (it) {
+        placed++;
+        parts.push(it.title + " (" + subjectName(it.subject) + ")");
+      });
+      if (parts.length) lines.push("• " + dayLong(d.date) + ": " + parts.join(" — "));
+    });
+    if (!placed && !fxAll.length) lines.push("• مفيش حاجة متسجلة — ظبط عدد المحاضرات عند أستاذك");
+    if (out.leftover.length) {
+      lines.push("");
+      lines.push("باقي " + out.leftover.length + " محاضرة مش هيلحقوا في المدة دي.");
+    }
+    return lines.join("\n");
+  }
+
+  function planWhatsAppURL() {
+    var enc = "?text=" + encodeURIComponent(planMessageText());
+    return CERT_WHATSAPP ? "https://wa.me/" + CERT_WHATSAPP + enc : "https://wa.me/" + enc;
   }
 
   /* ---------- صفوف خطة النهاردة ---------- */
@@ -4123,7 +4454,7 @@ window.__CONTENT__ = {
   /* ---------- أحداث ---------- */
   document.addEventListener("click", function (e) {
     var t = e.target && e.target.closest
-      ? e.target.closest("[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],[data-daytype],[data-horizon],[data-open],[data-fx-day],[data-fx-subject],[data-fx-kind],#plan-gen,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
+      ? e.target.closest("[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],[data-daytype],[data-horizon],[data-open],[data-fx-day],[data-fx-subject],[data-fx-kind],#plan-gen,#plan-wa,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
       : null;
     if (!t) return;
 
@@ -4170,6 +4501,7 @@ window.__CONTENT__ = {
       renderPlan();
       return;
     }
+    if (t.id === "plan-wa") { window.open(planWhatsAppURL(), "_blank"); return; }
     if (t.id === "plan-gen") { planGenerate(); return; }
     if (t.id === "plan-late") { planCatchUp(); return; }
     if (t.id === "ex-add") { examAdd(); return; }
@@ -5566,6 +5898,7 @@ function handleUser(u) {
   if (!u) {
     S.user = null; S.doc = null; S.team = null; S.teamCode = null;
     S.track = null; S.spec = null; S.section = null; S.setup = null; S.editing = false;
+    if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe("");
     S.isAdmin = false; S.adminItems = []; S.adminEditId = null;
     const sbox = document.getElementById("setup");
     if (sbox) sbox.hidden = true;
@@ -5573,6 +5906,7 @@ function handleUser(u) {
     return;
   }
   S.user = { uid: u.uid, name: u.displayName || (u.email || "").split("@")[0], email: u.email || "" };
+  if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe(S.user.name);
   setGate(false);
   api.getUser(u.uid).then((d) => {
     const L = local();
@@ -6095,13 +6429,13 @@ function buildCache(docs) {
       out.summaries.push({
         id: d.id, subject: d.subject || "", unit: d.unit == null ? "" : String(d.unit),
         lesson: d.lesson || d.title || "", url: d.url || "", folder: d.folder || "",
-        audio: d.audio || "", tracks: d.tracks || []
+        audio: d.audio || "", openAt: d.openAt || "", tracks: d.tracks || []
       });
     } else if (d.type === "lecture" || d.type === "file") {
       out[d.type === "lecture" ? "lectures" : "files"].push({
         id: d.id, title: d.title || "", subject: d.subject || "", desc: d.desc || "",
         date: d.date || "", file: d.url || "", video: d.video || "", folder: d.folder || "",
-        audio: d.audio || "", tracks: d.tracks || []
+        audio: d.audio || "", openAt: d.openAt || "", tracks: d.tracks || []
       });
     } else if (d.type === "card") {
       out.cards.push({
@@ -6358,6 +6692,7 @@ function adminFormHTML() {
     h += '<label class="field"><span>لينك الملف (PDF أو درايف)</span><input id="af-url" dir="ltr" placeholder="https://..." value="' + esc(it.url || "") + '"></label>' +
       '<label class="field"><span>أو ارفع PDF من جهازك (١٠ ميجا كحد أقصى)</span><input type="file" id="af-file" accept="application/pdf"></label>' +
       '<div class="upload" id="af-upload" hidden><div class="bar"><i style="width:0%"></i></div><small></small></div>';
+    h += '<label class="field"><span>يتفتح يوم (اختياري — فاضية = مفتوح على طول)</span><input id="af-openat" type="date" dir="ltr" value="' + esc(it.openAt || "") + '"></label>';
     h += '<label class="field"><span>وصف قصير</span><input id="af-desc" dir="auto" value="' + esc(it.desc || "") + '"></label>';
     h += '<label class="field"><span>التاريخ</span><input id="af-date" dir="ltr" placeholder="2026-01-20" value="' + esc(it.date || "") + '"></label>';
     h += '<label class="field"><span>لينك صوت الدرس (mp3 — اختياري)</span><input id="af-audio" dir="ltr" placeholder="https://...mp3" value="' + esc(it.audio || "") + '"></label>';
@@ -6366,6 +6701,7 @@ function adminFormHTML() {
     h += '<label class="field"><span>الوحدة (01 أو 1.1 أو قواعد أو مهارات)</span>' +
       '<input id="af-unit" dir="auto" placeholder="01" value="' + esc(it.unit || "") + '"></label>' +
       '<label class="field"><span>لينك الملف (PDF أو درايف)</span><input id="af-url" dir="ltr" placeholder="https://..." value="' + esc(it.url || "") + '"></label>' +
+      '<label class="field"><span>يتفتح يوم (اختياري — فاضية = مفتوح على طول)</span><input id="af-openat" type="date" dir="ltr" value="' + esc(it.openAt || "") + '"></label>' +
       '<label class="field"><span>أو ارفع ملفات الدرس مرة واحدة (PDF — ١٠ ميجا للملف)</span>' +
       '<input type="file" id="af-files" accept="application/pdf" multiple></label>' +
       '<label class="field"><span>لينك صوت الدرس (mp3 — اختياري)</span><input id="af-audio" dir="ltr" placeholder="https://...mp3" value="' + esc(it.audio || "") + '"></label>' +
@@ -6496,6 +6832,8 @@ function saveAdminForm(f) {
     return b.getAttribute("data-asec");
   });
   const data = { type: t, subject: f.querySelector("#af-subject").value, tracks: tracks, sections: sections, updatedAt: Date.now(), createdBy: S.user.uid };
+  const openAt = val("af-openat");
+  if (openAt) data.openAt = openAt; else if (S.adminEditId) data.openAt = "";
   if (t === "question") {
     data.q = val("af-title");
     data.exam = f.querySelector("#af-exam").value || "";
