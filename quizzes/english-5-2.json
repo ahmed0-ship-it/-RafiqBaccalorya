@@ -1,0 +1,358 @@
+{
+  "id": "english-5-2",
+  "subject": "english",
+  "unit": "5.2",
+  "lesson": "Renewable Energy - Powering a Sustainable Future",
+  "lang": "en",
+  "unitBook": "Lesson 5.2 — Renewable Energy - Powering a Sustainable Future",
+  "title": "اختبر نفسك — Renewable Energy - Powering a Sustainable Future",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 150–156",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the renewable energy sources table, what do photovoltaic panels do?",
+      "options": [
+        "Convert sunlight into electricity",
+        "Harness the kinetic energy of wind",
+        "Use the Earth's heat to power turbines",
+        "Store energy in batteries"
+      ],
+      "answer": 0,
+      "explain": "The solar column says photovoltaic panels convert sunlight into electricity, and notes a cost drop, with Benban Solar Park as Egypt's flagship clean energy project.",
+      "ar": "الألواح الكهروضوئية بتحوّل ضوء الشمس لكهرباء.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What do wind turbines harness?",
+      "options": [
+        "The kinetic energy of wind",
+        "The heat of the Earth",
+        "The movement of water",
+        "Sunlight"
+      ],
+      "answer": 0,
+      "explain": "The wind column says turbines harness the kinetic energy of wind, and offshore wind farms provide consistent clean power.",
+      "ar": "توربينات الرياح بتستغل الطاقة الحركية للهواء.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which source is described as “reliable” because moving water provides stable power regardless of weather?",
+      "options": [
+        "Hydro",
+        "Solar",
+        "Wind",
+        "Geothermal"
+      ],
+      "answer": 0,
+      "explain": "The hydro column says moving water drives turbines and is labelled reliable: it provides stable power regardless of weather.",
+      "ar": "المائية = موثوقة، كهربا ثابتة في أي طقس.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which source is labelled “non-stop” with consistent energy and a very low carbon footprint?",
+      "options": [
+        "Geothermal",
+        "Solar",
+        "Hydro",
+        "Wind"
+      ],
+      "answer": 0,
+      "explain": "The geothermal column says the Earth's heat powers turbines and is labelled non-stop, with consistent energy and a very low carbon footprint.",
+      "ar": "الجيوثيرمال = شغالة على طول وبصمة كربون قليلة جدًا.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is Benban Solar Park?",
+      "options": [
+        "Egypt's flagship clean energy project",
+        "A wind farm in the North Sea",
+        "A hydro station in the Netherlands",
+        "A battery factory in China"
+      ],
+      "answer": 0,
+      "explain": "The solar column names Benban Solar Park as Egypt's flagship clean energy project.",
+      "ar": "بنبان = مشروع مصر الرائد للطاقة النظيفة.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the Green Energy podcast gap-fill, Dr. Hussain argued that the move away from fossil fuels is no longer just an environmental choice but …",
+      "options": [
+        "an economic one",
+        "a political one",
+        "a temporary one",
+        "a national one"
+      ],
+      "answer": 0,
+      "explain": "The completed gap-fill reads: the move away from fossil fuels is no longer just an environmental choice but an economic one.",
+      "ar": "مش اختيار بيئي بس، ده اختيار اقتصادي كمان.",
+      "src": "Green Energy podcast gap-fill (pp. 152–153)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the completed podcast text say remains the biggest challenge for renewable energy?",
+      "options": [
+        "Intermittency",
+        "Cost",
+        "Public opinion",
+        "Manufacturing jobs"
+      ],
+      "answer": 0,
+      "explain": "The gap-fill says she confirmed that the biggest challenge remains the intermittency of renewable energy.",
+      "ar": "أكبر تحدي: انقطاع/تقطّع الإنتاج (intermittency).",
+      "src": "Green Energy podcast gap-fill (p. 153)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is rapidly solving the intermittency problem, according to the podcast text?",
+      "options": [
+        "Advances in battery storage",
+        "Cheaper coal",
+        "Building fewer turbines",
+        "Reducing electricity use"
+      ],
+      "answer": 0,
+      "explain": "The text says advances in battery storage are rapidly solving this problem.",
+      "ar": "تقدم تخزين البطاريات هو الحل.",
+      "src": "Green Energy podcast gap-fill (p. 153)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does Dr. Hussain conclude is needed for a fully renewable energy grid to be achievable within our lifetime?",
+      "options": [
+        "The right investment from governments and businesses",
+        "Only public investment",
+        "A single international law",
+        "Lower taxes for fossil fuels"
+      ],
+      "answer": 0,
+      "explain": "She concluded that with the right investment from governments and businesses, a fully renewable energy grid is achievable within our lifetime.",
+      "ar": "محتاج استثمار صح من الحكومات والشركات.",
+      "src": "Green Energy podcast gap-fill (p. 153)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct modal: “Solar energy ……… power entire cities by 2050.” (possibility or potential)",
+      "options": [
+        "could",
+        "must",
+        "should",
+        "ought to"
+      ],
+      "answer": 0,
+      "explain": "The grammar table gives can / could for possibility or potential, with the example “Solar energy could power entire cities by 2050.”",
+      "ar": "could = إمكانية، مش إلزام.",
+      "src": "Grammar Focus (p. 154)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct modal: “Households ……… switch to renewable energy sources.” (recommendation)",
+      "options": [
+        "should",
+        "may",
+        "might",
+        "can"
+      ],
+      "answer": 0,
+      "explain": "The grammar table gives should / ought to for recommendations or obligations, with the example “Households should switch to renewable energy sources.”",
+      "ar": "should = نصيحة/توصية.",
+      "src": "Grammar Focus (p. 154)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which modal verbs are used to express uncertainty or to hedge a debatable claim?",
+      "options": [
+        "may / might",
+        "must / have to",
+        "should / ought to",
+        "can / could"
+      ],
+      "answer": 0,
+      "explain": "The grammar table lists may / might as expressing uncertainty or hedging debatable claims, e.g. “Battery storage technology may solve the problem of intermittency.”",
+      "ar": "may/might = تخمين وعدم تأكد.",
+      "src": "Grammar Focus (p. 154)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct modal: “Governments ……… invest in clean energy infrastructure now.” (strong necessity or urgency)",
+      "options": [
+        "must",
+        "might",
+        "could",
+        "may"
+      ],
+      "answer": 0,
+      "explain": "The table gives must for strong necessity or urgency, with exactly this example sentence.",
+      "ar": "must = ضرورة قوية.",
+      "src": "Grammar Focus (p. 154)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct modal (ability or capacity): “Wind farms ……… generate enough electricity to power entire regions when supported by proper infrastructure.”",
+      "options": [
+        "can",
+        "must",
+        "should",
+        "ought to"
+      ],
+      "answer": 0,
+      "explain": "The grammar in context task marks this item as ability/capacity, which takes can (or could).",
+      "ar": "قدرة = can.",
+      "src": "Grammar in Context 1 (p. 154)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct modal (possibility): “Experts believe electric vehicles ……… become the global standard within a decade, although this is not certain.”",
+      "options": [
+        "may",
+        "must",
+        "should",
+        "have to"
+      ],
+      "answer": 0,
+      "explain": "The task marks this item as possibility and the sentence says it is not certain, so may (or might / could) fits; must and should would remove the uncertainty.",
+      "ar": "احتمال مش تأكيد = may.",
+      "src": "Grammar in Context 3 (p. 154)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which leaflet feature grabs the reader's attention immediately, using a question or a bold statement?",
+      "options": [
+        "An eye-catching headline",
+        "Subheadings",
+        "Bullet points",
+        "A call to action"
+      ],
+      "answer": 0,
+      "explain": "The Key Features table defines the eye-catching headline as the feature that grabs the reader's attention immediately — use a question or a bold statement.",
+      "ar": "العنوان الجذاب هو اللي بيمسك القارئ فورًا.",
+      "src": "Key Features of a Well-Written Leaflet (p. 155)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the job of a call to action in a leaflet?",
+      "options": [
+        "It encourages the reader to do something specific, such as “Switch to solar today!”",
+        "It lists the sources used",
+        "It summarizes the whole leaflet",
+        "It gives the writer's name"
+      ],
+      "answer": 0,
+      "explain": "The table defines the call to action as encouraging the reader to do something specific, with the example “Switch to solar today!”.",
+      "ar": "الـ call to action بتخلي القارئ يعمل حاجة محددة.",
+      "src": "Key Features of a Well-Written Leaflet (p. 155)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the primary purpose of an informational leaflet?",
+      "options": [
+        "To educate the reader, raise awareness, or explain a process clearly",
+        "To tell a long story",
+        "To advertise a single product's price",
+        "To review a film"
+      ],
+      "answer": 0,
+      "explain": "The definition box says an informational leaflet is designed to provide concise, factual, easy-to-read information, and its primary purpose is to educate the reader, raise awareness, or explain a process.",
+      "ar": "الغرض: تعليم وتوعية وشرح واضح.",
+      "src": "Definition box (p. 155)"
+    },
+    {
+      "n": 19,
+      "type": "tf",
+      "lang": "en",
+      "q": "Hydro power is described as providing stable power regardless of weather.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The table labels hydro reliable and says it provides stable power regardless of weather.",
+      "ar": "صح — المائية كهربا ثابتة في أي طقس.",
+      "src": "Renewable Energy Sources table (p. 150)"
+    },
+    {
+      "n": 20,
+      "type": "tf",
+      "lang": "en",
+      "q": "The podcast text says battery storage technology is no longer needed.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The text says advances in battery storage are rapidly solving the intermittency problem, so the technology is essential, not unnecessary.",
+      "ar": "خطأ — تخزين البطاريات هو الحل.",
+      "src": "Green Energy podcast gap-fill (p. 153)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the gap-fill, what does Dr. Hussain say the global transition is moving away from?",
+      "options": [
+        "Fossil fuels",
+        "Renewable energy",
+        "Battery storage",
+        "Solar power"
+      ],
+      "answer": 0,
+      "explain": "The gap-fill reads “the move away from (2) fossil fuels is no longer just an environmental choice but an economic one.”",
+      "ar": "التحول بعيد عن الوقود الأحفوري.",
+      "src": "Green Energy podcast gap-fill (pp. 152–153)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "JRE: To what extent do you agree that solar energy is currently the most important source of renewable energy? Give evidence for your claim.",
+      "a": "The lesson gives strong but not complete support. Solar has the clearest momentum: the table lists solar's advantage as a cost drop, photovoltaic panels convert sunlight directly into electricity, and Benban Solar Park is named as Egypt's flagship clean energy project, which shows a country with very high sunlight investing at scale. The podcast task adds the economic argument that the shift away from fossil fuels is no longer only environmental but economic. Against calling it the single most important source, the table shows the others carry advantages solar cannot match: wind is growing, with offshore wind farms providing consistent clean power; hydro is reliable and provides stable power regardless of weather; geothermal is non-stop with consistent energy and a very low carbon footprint, while solar produces nothing at night and less under cloud. The honest conclusion is that solar is the fastest-scaling and cheapest-looking option, but the grid needs reliability from hydro and geothermal and storage to solve intermittency, which the podcast names as the biggest remaining challenge; so solar is essential rather than sufficient."
+    },
+    {
+      "q": "Writing task: Design an informational leaflet for your school about one renewable energy source, using the key features: an eye-catching headline, subheadings, bullet points, a call to action, a friendly tone and visuals.",
+      "a": "Model leaflet. Headline: “What if our school ran on sunshine?” Subheading: Solar power in one minute. Bullet points: photovoltaic panels on the roof turn sunlight into electricity with no fuel and no smoke; the cost of solar has dropped sharply, which is why projects such as Benban Solar Park now power Egyptian homes; panels work best on sunny days, and battery storage is what makes the power available after sunset. Subheading: Why it matters here. Bullet points: Egypt receives strong sunlight most of the year; the electricity comes from the sun rather than imported fuel, so the money stays in the country; a school roof is space that is otherwise unused. Subheading: What we are asking. Bullet points: sign the petition for a solar study on the science block roof; join the energy club on Sundays; tell one friend one fact from this leaflet. Call to action: “Switch to solar thinking today — start by switching off one light you do not need.” Friendly tone, short sentences, and one diagram of a panel feeding a battery."
+    }
+  ]
+}

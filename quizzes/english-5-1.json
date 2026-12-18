@@ -1,0 +1,441 @@
+{
+  "id": "english-5-1",
+  "subject": "english",
+  "unit": "5.1",
+  "lesson": "The Climate Crisis",
+  "lang": "en",
+  "unitBook": "Lesson 5.1 — The Climate Crisis",
+  "title": "اختبر نفسك — The Climate Crisis",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 143–149",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the article, what is the primary driver of the climate crisis?",
+      "options": [
+        "Human activity",
+        "Volcanic eruptions",
+        "Changes in the Earth's orbit",
+        "Ocean currents"
+      ],
+      "answer": 0,
+      "explain": "The first paragraph says scientists around the world agree that human activity is the primary driver of what we now call the climate crisis.",
+      "ar": "النشاط البشري هو السبب الرئيسي لأزمة المناخ.",
+      "src": "Opening paragraph (p. 143)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Since the Industrial Revolution, which human activity has released billions of tonnes of carbon dioxide into the atmosphere?",
+      "options": [
+        "Burning fossil fuels — coal, oil and natural gas",
+        "Planting forests",
+        "Building wind farms",
+        "Recycling plastic"
+      ],
+      "answer": 0,
+      "explain": "The text says that since the Industrial Revolution, the burning of fossil fuels — coal, oil and natural gas — has released billions of tonnes of carbon dioxide into the atmosphere.",
+      "ar": "حرق الوقود الأحفوري: فحم وبترول وغاز طبيعي.",
+      "src": "Opening paragraph (p. 143)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the “Greenhouse Effect” as the article explains it?",
+      "options": [
+        "Gases in the atmosphere trap heat and raise global temperatures",
+        "Plants growing inside a glass building",
+        "The cooling of the Earth's surface",
+        "A reduction in air pollution"
+      ],
+      "answer": 0,
+      "explain": "The comprehension check asks exactly this, and the text defines it: these emissions create what is known as the “Greenhouse Effect”, which traps heat and raises global temperatures.",
+      "ar": "الاحتباس الحراري: الغازات بتحبس الحرارة وترفع درجة حرارة الأرض.",
+      "src": "Comprehension A1 (p. 145)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which heading belongs to the paragraph about ice sheets, glaciers and rising sea levels?",
+      "options": [
+        "Melting ice & rising seas",
+        "Biodiversity loss",
+        "Food security threats",
+        "Extreme weather events"
+      ],
+      "answer": 0,
+      "explain": "The headings task asks students to match the five headings to paragraphs 2–6. Paragraph 2 is about Arctic ice sheets, shrinking glaciers and rising sea levels.",
+      "ar": "الفقرة التانية = ذوبان الجليد وارتفاع البحار.",
+      "src": "Headings task (pp. 143–144)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which heading belongs to the paragraph about hurricanes, wildfires, droughts and floods?",
+      "options": [
+        "Extreme weather events",
+        "Melting ice & rising seas",
+        "The urgency of action",
+        "Food security threats"
+      ],
+      "answer": 0,
+      "explain": "Paragraph 3 describes more frequent and more severe hurricanes, wildfires, droughts and floods because of rising global temperatures, so its heading is extreme weather events.",
+      "ar": "الفقرة التالتة = الظواهر الجوية المتطرفة.",
+      "src": "Headings task (p. 144)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which heading belongs to the paragraph about coral reefs and the sixth mass extinction event?",
+      "options": [
+        "Biodiversity loss",
+        "Food security threats",
+        "Extreme weather events",
+        "Melting ice & rising seas"
+      ],
+      "answer": 0,
+      "explain": "Paragraph 4 says biodiversity is under serious threat, with coral reefs dying and experts warning of the sixth mass extinction event, so its heading is biodiversity loss.",
+      "ar": "الفقرة الرابعة = فقدان التنوع البيولوجي.",
+      "src": "Headings task (p. 144)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which heading belongs to the paragraph about changing rainfall patterns, fertile regions and harvests?",
+      "options": [
+        "Food security threats",
+        "Biodiversity loss",
+        "The urgency of action",
+        "Melting ice & rising seas"
+      ],
+      "answer": 0,
+      "explain": "Paragraph 5 explains that agriculture and food security are at risk because of changing rainfall patterns and extreme heat, so its heading is food security threats.",
+      "ar": "الفقرة الخامسة = تهديدات الأمن الغذائي.",
+      "src": "Headings task (p. 144)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which heading belongs to the final paragraph about the 1.5°C limit and the narrowing window for action?",
+      "options": [
+        "The urgency of action",
+        "Extreme weather events",
+        "Food security threats",
+        "Biodiversity loss"
+      ],
+      "answer": 0,
+      "explain": "The last paragraph says the window for action is narrowing and every fraction of a degree matters, so its heading is the urgency of action.",
+      "ar": "الفقرة الأخيرة = سرعة التحرك ضرورية.",
+      "src": "Headings task (p. 144)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to scientists, how much could sea levels rise by 2100 without immediate action?",
+      "options": [
+        "By up to one metre",
+        "By up to ten centimetres",
+        "By up to ten metres",
+        "They will not rise at all"
+      ],
+      "answer": 0,
+      "explain": "The text states that scientists predict that without immediate action, sea levels could rise by up to one metre by 2100, making hundreds of millions of people homeless.",
+      "ar": "متر واحد بحلول 2100 لو مفيش تحرك فوري.",
+      "src": "Paragraph 2 (p. 144)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why are coral reefs dying, according to the article?",
+      "options": [
+        "Because of ocean warming and acidification",
+        "Because of too much rainfall",
+        "Because tourists touch them",
+        "Because sea levels are rising"
+      ],
+      "answer": 0,
+      "explain": "The text says coral reefs, often called the rain forests of the sea, are dying due to ocean warming and acidification, and the Great Barrier Reef has experienced repeated mass bleaching events.",
+      "ar": "بسبب سخونة المحيط والتحمّض.",
+      "src": "Paragraph 4 (p. 144)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In 2023, wildfires damaged parts of which countries?",
+      "options": [
+        "Canada, Greece and Australia",
+        "Egypt, Libya and Sudan",
+        "Brazil, Peru and Chile",
+        "India, China and Japan"
+      ],
+      "answer": 0,
+      "explain": "The text says that in 2023 alone, wildfires damaged parts of Canada, Greece, and Australia, and record-breaking temperatures were recorded on every continent.",
+      "ar": "كندا واليونان وأستراليا سنة 2023.",
+      "src": "Paragraph 3 (p. 144)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which communities are hardest hit by food insecurity, according to the text?",
+      "options": [
+        "The poorest communities, who contribute the least to climate change",
+        "The richest communities, who produce the most emissions",
+        "Island nations only",
+        "Communities living in cold climates"
+      ],
+      "answer": 0,
+      "explain": "The text says sadly the poorest communities, who contribute the least to climate change, are often the hardest hit.",
+      "ar": "أفقر المجتمعات هي الأكتر تضررًا مع إنها أقل مساهمة في المشكلة.",
+      "src": "Paragraph 5 (p. 144)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What temperature limit does the scientific consensus say must not be exceeded?",
+      "options": [
+        "1.5°C above pre-industrial levels",
+        "2.5°C above pre-industrial levels",
+        "1.5°C below pre-industrial levels",
+        "5°C above pre-industrial levels"
+      ],
+      "answer": 0,
+      "explain": "The final paragraph says if global temperatures rise by more than 1.5°C above pre-industrial levels, the results could be disastrous and irreversible.",
+      "ar": "أكتر من 1.5 درجة فوق مستويات ما قبل الثورة الصناعية = كارثة.",
+      "src": "Paragraph 6 (p. 144)"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "en",
+      "q": "Human activity is a contributing factor to climate change.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The article states that human activity is the primary driver of the climate crisis, so it is certainly a contributing factor.",
+      "ar": "صح — النشاط البشري سبب أساسي.",
+      "src": "Comprehension B1 (p. 145)"
+    },
+    {
+      "n": 15,
+      "type": "tf",
+      "lang": "en",
+      "q": "Sea levels are currently falling around the world.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The text says the opposite: as a result of rapid melting, sea levels are rising and threatening coastal communities and low-lying island nations.",
+      "ar": "خطأ — مستويات البحر بترتفع مش بتنزل.",
+      "src": "Comprehension B2 (p. 145)"
+    },
+    {
+      "n": 16,
+      "type": "tf",
+      "lang": "en",
+      "q": "The poorest communities are also the biggest contributors to climate change.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The text says the poorest communities contribute the least to climate change, yet they are often the hardest hit.",
+      "ar": "خطأ — هم أقل اللي بيساهموا.",
+      "src": "Comprehension B3 (p. 145)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, “alarming rate” means…",
+      "options": [
+        "a speed or level that causes worry because it is increasing quickly",
+        "a very slow and steady change",
+        "the strength or degree of something",
+        "a small part or amount of something"
+      ],
+      "answer": 0,
+      "explain": "The matching task on p. 146 gives this meaning for alarming rate, used in “ice sheets are melting at an alarming rate”.",
+      "ar": "alarming rate = سرعة مقلقة وبتزيد.",
+      "src": "Vocabulary match (p. 146)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, “fertile” means…",
+      "options": [
+        "able to produce many plants or crops",
+        "the process of becoming more acidic",
+        "general agreement among a group of people",
+        "very strong storms with powerful winds"
+      ],
+      "answer": 0,
+      "explain": "The matching task gives fertile = able to produce many plants or crops, as in “regions that were once fertile are becoming increasingly dry”.",
+      "ar": "fertile = خصبة، بتنتج زرع كتير.",
+      "src": "Vocabulary match (p. 146)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, “consensus” means…",
+      "options": [
+        "general agreement among a group of people",
+        "the process of losing colour",
+        "the variety of plant and animal life",
+        "a small part or amount of something"
+      ],
+      "answer": 0,
+      "explain": "The matching task gives consensus = general agreement among a group of people, as in “the scientific consensus is clear”.",
+      "ar": "consensus = إجماع/اتفاق عام.",
+      "src": "Vocabulary match (p. 146)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, “bleaching” means…",
+      "options": [
+        "the process of losing colour",
+        "the process of becoming more acidic",
+        "the strength or degree of something",
+        "able to produce many plants or crops"
+      ],
+      "answer": 0,
+      "explain": "The matching task gives bleaching = the process of losing colour, as in the Great Barrier Reef's mass bleaching events.",
+      "ar": "bleaching = فقدان اللون (ابيضاض الشعاب).",
+      "src": "Vocabulary match (p. 146)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the climate comparison table, what can Egypt learn from the Maldives?",
+      "options": [
+        "International advocacy",
+        "Engineering solutions",
+        "Disaster preparedness",
+        "Digital literacy"
+      ],
+      "answer": 0,
+      "explain": "The table lists the Maldives' impact as rising sea levels threatening the country's existence, and what Egypt can learn from it as international advocacy.",
+      "ar": "من المالديف: المناصرة الدولية.",
+      "src": "Climate Change Around the World (p. 146)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the climate comparison table, what can Egypt learn from the Netherlands?",
+      "options": [
+        "Engineering solutions",
+        "International advocacy",
+        "Disaster preparedness",
+        "Government regulation"
+      ],
+      "answer": 0,
+      "explain": "The table lists the Netherlands' impact as sea level rise with innovative flood defences, and what Egypt can learn as engineering solutions.",
+      "ar": "من هولندا: الحلول الهندسية.",
+      "src": "Climate Change Around the World (p. 147)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct connector: “……… the planet is warming, glaciers are melting faster than ever.”",
+      "options": [
+        "Since",
+        "Because of",
+        "Due to",
+        "Owing to"
+      ],
+      "answer": 0,
+      "explain": "“The planet is warming” is a full clause, so it needs because / since / as. Because of, due to and owing to are followed by a noun phrase.",
+      "ar": "قبل جملة كاملة نستخدم Since مش Because of.",
+      "src": "Writing in Context A1 (p. 147)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct connector: “Extreme heat ……… reducing crop yields in many parts of the world.”",
+      "options": [
+        "leads to",
+        "since",
+        "because",
+        "as"
+      ],
+      "answer": 0,
+      "explain": "The box offers leads to, and the cause-and-effect table shows lead(s) to is followed by a noun phrase, which fits “reducing crop yields”.",
+      "ar": "leads to + اسم/مصدر، مش جملة كاملة.",
+      "src": "Writing in Context A2 (p. 148)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the structure of an argumentative paragraph, what does the concession sentence do?",
+      "options": [
+        "It mentions the opposite view and then refutes it",
+        "It introduces a completely new idea",
+        "It restates the opinion word for word",
+        "It gives the page reference"
+      ],
+      "answer": 0,
+      "explain": "The table gives the concession as: mention the opposite view, then refute it, because this makes your argument stronger.",
+      "ar": "الاعتراض: تذكر الرأي المخالف وبعدين ترد عليه.",
+      "src": "Structure of an argumentative paragraph (p. 148)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What must the concluding sentence of an argumentative paragraph do?",
+      "options": [
+        "Restate the opinion in different words without introducing a new idea",
+        "Add one more new reason",
+        "Copy the topic sentence word for word",
+        "Ask the reader a question"
+      ],
+      "answer": 0,
+      "explain": "The table and the Remember box both say the concluding sentence restates your opinion in different words and must NOT introduce a new idea or copy it word for word.",
+      "ar": "الخاتمة تعيد صياغة الرأي بدون فكرة جديدة.",
+      "src": "p. 148 and Remember box (p. 149)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "JRE: To what extent do you agree that humans are mainly responsible for climate change? Support your answer with reasons and evidence from the text.",
+      "a": "The article supports strong agreement. Its opening states that scientists around the world agree that human activity is the primary driver of the climate crisis, and it gives the mechanism: since the Industrial Revolution, burning fossil fuels — coal, oil and natural gas — has released billions of tonnes of carbon dioxide into the atmosphere, and these emissions create the greenhouse effect, which traps heat and raises global temperatures. The consequences it lists follow from that warming: ice sheets melting at an alarming rate and sea levels that could rise by up to one metre by 2100; hurricanes, wildfires, droughts and floods of greater intensity, with 2023 wildfires damaging Canada, Greece and Australia; ocean warming and acidification killing coral reefs and driving the sixth mass extinction event; and changing rainfall and extreme heat threatening food security, hitting the poorest communities hardest. The article also states that the scientific consensus is clear and that every fraction of a degree matters. A fair answer notes the limit of the claim: the text does not say nature plays no part, only that human activity is the primary driver, which is a statement about the dominant cause rather than the only one."
+    },
+    {
+      "q": "Comprehension C: How do the consequences of unchecked climate change affect both people and the environment? Use examples from the text.",
+      "a": "People: rising seas threaten coastal communities and low-lying island nations, and up to one metre of rise by 2100 could make hundreds of millions homeless; extreme weather destroys lives and livelihoods, and the human and economic cost of disasters is shocking and growing each year; food security is at risk as once fertile regions dry out and floods destroy harvests, and the poorest communities, who contribute least, are hardest hit. Environment: ice sheets and glaciers shrink; coral reefs die from ocean warming and acidification, with repeated mass bleaching on the Great Barrier Reef; habitats shift and countless species struggle to adapt, which experts warn has led to the sixth mass extinction event in Earth's history. The two are connected: damage to ecosystems removes the food, water and stability people depend on, so an environmental loss becomes a human one."
+    },
+    {
+      "q": "Writing task: Write a structured argumentative paragraph (150–180 words) about an environmental issue of your choice. Include a clear topic sentence, a clear cause-and-effect relationship, at least TWO cause-and-effect structures from the table, and a concluding sentence that reinforces your argument.",
+      "a": "Model paragraph. There is no doubt that food waste is one of the most wasteful habits in modern cities. Households buy more than they need, store food badly and misunderstand date labels, so edible food is thrown away every day. Because of this careless planning, perfectly good bread, vegetables and milk end up in bins while farmers use land, water and fuel to produce food that nobody eats. As a result, the waste does not only cost families money; it also produces methane in landfills and raises emissions that heat the planet. Although some people believe that individual habits are too small to matter, the total effect of millions of kitchens is enormous, and small changes such as planning meals, buying less and storing food correctly cost nothing. In conclusion, reducing food waste is the cheapest environmental action a family can take, and it should start this week, not next year."
+    }
+  ]
+}
