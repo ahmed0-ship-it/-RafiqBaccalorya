@@ -1,0 +1,486 @@
+{
+  "id": "french-6",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Le look quotidien",
+  "lang": "fr",
+  "unitBook": "Unité 2 — vue d'ensemble (2.1–2.4)",
+  "title": "اختبر نفسك — Le look quotidien",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 2)",
+  "pages": "p. 51–86",
+  "exercises": "Activités de l'unité 2",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Avec qui Léa va-t-elle à la boutique de mode ?",
+      "options": [
+        "avec sa mère",
+        "avec sa sœur",
+        "avec ses amies",
+        "toute seule"
+      ],
+      "answer": 0,
+      "explain": "« Généralement, Léa va à la boutique de mode avec sa mère. »",
+      "ar": "مع مامتها.",
+      "src": "2.1 Activité 1, p. 51"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que Léa veut acheter pour la fête ?",
+      "options": [
+        "une robe bleue et des chaussures noires",
+        "une veste rouge et un manteau",
+        "une jupe grise et un pull",
+        "un jean et des baskets"
+      ],
+      "answer": 0,
+      "explain": "« Elle veut acheter une robe bleue et des chaussures noires pour une fête. »",
+      "ar": "فستان أزرق وجزمة سودة.",
+      "src": "2.1 Activité 1, p. 51"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Combien coûte la robe ?",
+      "options": [
+        "40 euros",
+        "14 euros",
+        "50 euros",
+        "25 euros"
+      ],
+      "answer": 0,
+      "explain": "« La robe coûte 40 euros. »",
+      "ar": "40 يورو.",
+      "src": "2.1 Activité 1, p. 51"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que la mère de Léa achète aussi ?",
+      "options": [
+        "un manteau et une écharpe",
+        "une robe et des chaussures",
+        "un jean et un tee-shirt",
+        "un sac et une casquette"
+      ],
+      "answer": 0,
+      "explain": "« Sa mère achète aussi un manteau et une écharpe. »",
+      "ar": "بالطو وكوفية.",
+      "src": "2.1 Activité 1, p. 51"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Accord de l'adjectif : « Les chaussures de Magdy sont … »",
+      "options": [
+        "noires",
+        "noir",
+        "noire",
+        "noirs"
+      ],
+      "answer": 0,
+      "explain": "« chaussures » est féminin pluriel : noires.",
+      "ar": "مؤنث جمع: noires.",
+      "src": "2.1 Activité 3, p. 55"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Jean préfère porter les chemises … »",
+      "options": [
+        "vertes",
+        "verts",
+        "verte",
+        "vert"
+      ],
+      "answer": 0,
+      "explain": "« chemises » est féminin pluriel : vertes.",
+      "ar": "chemises مؤنث جمع → vertes.",
+      "src": "2.1 Activité 3, p. 55"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« … chemises préfères-tu ? »",
+      "options": [
+        "Quelles",
+        "Quel",
+        "Quelle",
+        "Quels"
+      ],
+      "answer": 0,
+      "explain": "L'adjectif interrogatif s'accorde : chemises = féminin pluriel → Quelles.",
+      "ar": "مؤنث جمع → Quelles.",
+      "src": "2.1 Activité 3, p. 56"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel est le style préféré de Camille ?",
+      "options": [
+        "moderne et confortable",
+        "classique et cher",
+        "coloré et excentrique",
+        "sportif seulement"
+      ],
+      "answer": 0,
+      "explain": "« Camille adore la mode et aime porter des vêtements modernes et confortables. »",
+      "ar": "ستايل مودرن ومريح.",
+      "src": "2.2 Activité 1, p. 60"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que porte Camille pour aller au lycée ?",
+      "options": [
+        "un jean bleu, un tee-shirt blanc et des baskets",
+        "une robe et des sandales",
+        "une jupe et une blouse",
+        "un manteau et des bottes"
+      ],
+      "answer": 0,
+      "explain": "« Pour aller au lycée, elle préfère un jean bleu, un tee-shirt blanc et des baskets. »",
+      "ar": "جينز وتيشيرت وسنيكرز.",
+      "src": "2.2 Activité 1, p. 60"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel style aime Julie, la sœur de Camille ?",
+      "options": [
+        "les robes, les jupes et les couleurs vives",
+        "les jeans et les baskets",
+        "les vêtements noirs seulement",
+        "les tenues de sport"
+      ],
+      "answer": 0,
+      "explain": "« Sa sœur Julie a un style différent. Elle aime les robes, les jupes et les couleurs vives. »",
+      "ar": "فساتين وجيبات وألوان قوية.",
+      "src": "2.2 Activité 1, p. 60"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Où vont les deux filles le week-end ?",
+      "options": [
+        "au centre commercial",
+        "au marché",
+        "à la bibliothèque",
+        "au cinéma"
+      ],
+      "answer": 0,
+      "explain": "« Le week-end, les deux filles vont parfois au centre commercial pour regarder les nouvelles collections et essayer des vêtements. »",
+      "ar": "المول.",
+      "src": "2.2 Activité 1, p. 60"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Adjectif démonstratif : « Préfères-tu ___ chemises ? »",
+      "options": [
+        "ces",
+        "ce",
+        "cet",
+        "cette"
+      ],
+      "answer": 0,
+      "explain": "Pluriel : ces chemises.",
+      "ar": "جمع → ces.",
+      "src": "2.2 Activité 3, p. 64"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ tenue est très chic. »",
+      "options": [
+        "Cette",
+        "Ce",
+        "Cet",
+        "Ces"
+      ],
+      "answer": 0,
+      "explain": "« tenue » est féminin singulier : cette.",
+      "ar": "مؤنث → cette.",
+      "src": "2.2 Activité 3, p. 64"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Sara et ses amies ___ des vêtements à la mode. » (porter)",
+      "options": [
+        "portent",
+        "portes",
+        "porter",
+        "portons"
+      ],
+      "answer": 0,
+      "explain": "porter au présent : ils/elles portent.",
+      "ar": "هم → portent.",
+      "src": "2.2 Activité 3, p. 65"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que porte Lina en été ?",
+      "options": [
+        "un short, un chapeau et des sandales",
+        "un manteau, des bottes et une écharpe",
+        "une veste légère et une jupe jaune",
+        "un pull marron et un pantalon"
+      ],
+      "answer": 0,
+      "explain": "« En été, je préfère un short, un chapeau et des sandales parce qu'il fait chaud. »",
+      "ar": "الصيف: شورت وقبعة وصندل.",
+      "src": "2.3 Activité 1, p. 69"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que porte Lina en hiver ?",
+      "options": [
+        "un manteau bleu marine, des bottes et une écharpe grise",
+        "un short et des sandales",
+        "une jupe jaune",
+        "un pull marron seulement"
+      ],
+      "answer": 0,
+      "explain": "« En hiver, je mets un manteau bleu marine, des bottes et une écharpe grise à carreaux parce qu'il fait froid. »",
+      "ar": "الشتا: بالطو وبوت وكوفية.",
+      "src": "2.3 Activité 1, p. 69"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle est la couleur de la jupe de Lina au printemps ?",
+      "options": [
+        "jaune",
+        "grise",
+        "bleue",
+        "marron"
+      ],
+      "answer": 0,
+      "explain": "« Au printemps, j'aime porter une veste légère et une jupe jaune. »",
+      "ar": "صفرا.",
+      "src": "2.3 Activité 1, p. 69"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Matière : « Ce pull est ___ laine. »",
+      "options": [
+        "en",
+        "au",
+        "à la",
+        "aux"
+      ],
+      "answer": 0,
+      "explain": "La matière s'exprime avec « en » : en laine, en coton, en soie, en cuir.",
+      "ar": "المادة بـ en.",
+      "src": "2.3 Activité 3, p. 73"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ été, je porte un short. »",
+      "options": [
+        "En",
+        "Au",
+        "À l'",
+        "Aux"
+      ],
+      "answer": 0,
+      "explain": "Avec les saisons : en été, en hiver, en automne, au printemps.",
+      "ar": "en été.",
+      "src": "2.3 Activité 3, p. 73"
+    },
+    {
+      "n": 20,
+      "type": "tf",
+      "lang": "fr",
+      "q": "On porte un manteau en été.",
+      "options": [
+        "vrai",
+        "faux",
+        "non mentionné"
+      ],
+      "answer": 1,
+      "explain": "Faux — le manteau est un vêtement d'hiver.",
+      "ar": "غلط.",
+      "src": "2.3 Activité 2, p. 71"
+    },
+    {
+      "n": 21,
+      "type": "tf",
+      "lang": "fr",
+      "q": "Une veste légère est parfaite pour l'hiver.",
+      "options": [
+        "vrai",
+        "faux",
+        "non mentionné"
+      ],
+      "answer": 1,
+      "explain": "Faux — une veste légère est pour le printemps, pas pour l'hiver.",
+      "ar": "غلط.",
+      "src": "2.3 Activité 2, p. 71"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quand célèbre-t-on Sham El-Nessim ?",
+      "options": [
+        "au printemps",
+        "en hiver",
+        "en été",
+        "en automne"
+      ],
+      "answer": 0,
+      "explain": "« En Égypte, les familles célèbrent Sham El-Nessim au printemps. »",
+      "ar": "في الربيع.",
+      "src": "2.4 Activité 1, p. 78"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que portent les filles à Sham El-Nessim ?",
+      "options": [
+        "des robes légères et des chapeaux",
+        "des manteaux et des bottes",
+        "des jeans et des baskets",
+        "des tenues de sport"
+      ],
+      "answer": 0,
+      "explain": "« Les filles mettent souvent des robes légères et des chapeaux, tandis que les garçons portent des tee-shirts, des pantalons et des baskets. »",
+      "ar": "فساتين خفيفة وطواقي.",
+      "src": "2.4 Activité 1, p. 78"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle fête célèbrent les jeunes en France le 21 juin ?",
+      "options": [
+        "la Fête de la Musique",
+        "la Fête nationale",
+        "Noël",
+        "la Fête du Travail"
+      ],
+      "answer": 0,
+      "explain": "« En France, les jeunes célèbrent aussi la Fête de la Musique le 21 juin. »",
+      "ar": "عيد الموسيقى 21 يونيو.",
+      "src": "2.4 Activité 1, p. 78"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Tu peux venir à la fête ? » — cette phrase sert à …",
+      "options": [
+        "inviter",
+        "accepter",
+        "refuser",
+        "décrire"
+      ],
+      "answer": 0,
+      "explain": "L'activité 3 classe : « Tu peux venir ? » = inviter ; « D'accord, j'aime ça ! » = accepter ; « Pardon, je ne peux pas » = refuser ; « La fête est géniale ! » = décrire.",
+      "ar": "دعوة: inviter.",
+      "src": "2.4 Activité 3, p. 82"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Pardon, je ne peux pas car je suis malade. » — cette phrase sert à …",
+      "options": [
+        "refuser",
+        "inviter",
+        "accepter",
+        "décrire"
+      ],
+      "answer": 0,
+      "explain": "C'est un refus poli.",
+      "ar": "رفض: refuser.",
+      "src": "2.4 Activité 3, p. 82"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« D'accord, j'aime ça ! » — cette phrase sert à …",
+      "options": [
+        "accepter",
+        "refuser",
+        "inviter",
+        "décrire"
+      ],
+      "answer": 0,
+      "explain": "C'est une acceptation.",
+      "ar": "قبول: accepter.",
+      "src": "2.4 Activité 3, p. 82"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Je préfère cette jupe ___ elle est confortable. »",
+      "options": [
+        "parce qu'",
+        "modé",
+        "démodé",
+        "géniale"
+      ],
+      "answer": 0,
+      "explain": "On justifie avec « parce que / parce qu' » : parce qu'elle est confortable.",
+      "ar": "التبرير بـ parce que.",
+      "src": "2.4 Activité 3, p. 83"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Je n'aime pas ça, c'est … »",
+      "options": [
+        "démodé",
+        "géniale",
+        "modé",
+        "parce qu'"
+      ],
+      "answer": 0,
+      "explain": "Pour exprimer un avis négatif : c'est démodé (contraire de « à la mode »).",
+      "ar": "رأي سلبي: démodé.",
+      "src": "2.4 Activité 3, p. 83"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Décrivez votre look quotidien en 6 à 8 phrases : les vêtements, leurs couleurs, les accessoires et les chaussures, et pourquoi vous aimez cette tenue (2.2, Activité 4).",
+      "a": "Exemple : Pour aller au lycée, je porte un jean bleu, un tee-shirt blanc et des baskets noires. En hiver, je mets un pull chaud et un blouson noir, parce qu'il fait froid le matin. Mes accessoires préférés sont une montre en argent et une casquette. J'aime cette tenue parce qu'elle est simple et confortable, et parce que les couleurs vont bien ensemble. Le week-end, je préfère porter une chemise et des chaussures en cuir. Pour une fête, je choisis une chemise blanche et un pantalon noir."
+    },
+    {
+      "q": "Vous allez à la fête du mariage de votre cousin : décrivez votre tenue et vos accessoires en 6 à 8 phrases, et expliquez pourquoi vous aimez cette tenue (2.2, Activité 4).",
+      "a": "Exemple : Pour le mariage de mon cousin, je vais porter un costume bleu marine et une chemise blanche en coton. Je mets des chaussures noires en cuir et une ceinture noire. Comme accessoire, j'ai une montre en argent et un petit mouchoir blanc dans la poche. Je préfère cette tenue parce qu'elle est élégante mais simple, et parce que le bleu marine va avec tout. Ma sœur porte une robe longue en soie et des sandales dorées. J'aime aussi son style, mais je préfère les vêtements classiques."
+    }
+  ]
+}
