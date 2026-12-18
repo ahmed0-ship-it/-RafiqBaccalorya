@@ -3772,25 +3772,9 @@ window.__CONTENT__ = {
     }
 
     var orderMode = planOpen() === "order" ? 1 : 0;
-    /* نفس أيام الأسبوع اللي اختارها الطالب، من النهاردة لسنة قدام — الخطة تمدد نفسها لو مش كفاية */
-    var wdSel = {};
-    days.forEach(function (d) { wdSel[dateOf(d).getDay()] = true; });
-    var allDays = [];
-    var t0 = new Date();
-    for (var g = 0; g < 400 && allDays.length < 180; g++) {
-      var dtD = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() + g);
-      if (wdSel[dtD.getDay()]) allDays.push(isoOf(dtD));
-    }
-    var use = Math.min(days.length, allDays.length);
-    var out = fillDays(items, allDays.slice(0, use).map(function (d) { return { date: d, items: [] }; }), orderMode);
-    var grew = 0;
-    while (out.leftover.length && use < allDays.length && grew < 60) {
-      use = Math.min(allDays.length, use + 7);
-      grew++;
-      out = fillDays(items, allDays.slice(0, use).map(function (d) { return { date: d, items: [] }; }), orderMode);
-    }
+    /* الخطة بتلتزم بالمدة اللي اختارها الطالب — مفيش تمديد تلقائي */
+    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), orderMode);
     var buckets = out.days, left = out.leftover;
-    var extended = buckets.length > days.length;
 
     PLAN.data = {
       v: 1,
@@ -3805,17 +3789,15 @@ window.__CONTENT__ = {
       fixed: fixedList().slice(),
       days: buckets,
       leftover: left,
-      extended: extended,
+      extended: false,
       over: left.length
     };
     planSave();
     renderPlan();
     renderTodayPlan();
     toast(left.length
-      ? ("الخطة مدت الفترة — ولسه " + left.length + " بره الخطة (شوف قايمة الباقي)")
-      : (extended
-        ? ("الخطة اتعملت — مدت الفترة لـ " + buckets.length + " يوم لحد ما كل حاجة تلاقي مكان ✓")
-        : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم")));
+      ? ("اتحط " + (items.length - left.length) + " من " + items.length + " — والباقي " + left.length + " في قايمة الباقي")
+      : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم"));
   }
 
   function planClear() {
@@ -3892,7 +3874,7 @@ window.__CONTENT__ = {
   function planDayHTML() {
     var days = planDays(), nSel = 0, hz = planHorizon();
     var h = '<p class="plan-hint" style="margin:0 0 8px">عايز تخلص المتراكم في قد إيه؟</p>';
-    h += '<div class="chips">' + [[7, "أسبوع"], [14, "أسبوعين"], [21, "٣ أسابيع"]].map(function (o) {
+    h += '<div class="chips">' + [[7, "أسبوع"], [14, "أسبوعين"], [21, "٣ أسابيع"], [28, "٤ أسابيع"]].map(function (o) {
       return '<button type="button" class="chip' + (hz === o[0] ? " active" : "") + '" data-horizon="' + o[0] + '">' + o[1] + "</button>";
     }).join("") +
       '<label class="horizon-custom">أو <input type="number" id="plan-horizon" min="3" max="60" value="' + hz + '"> يوم</label></div>';
@@ -4011,15 +3993,17 @@ window.__CONTENT__ = {
       '<span class="tag soft">' + days.length + " يوم</span>" +
       '<span class="tag soft">متاح ' + minText(capSum) + "</span>");
     var leftN = (p.leftover || []).length;
-    h += '<p class="plan-hint">اتحط <b>' + totalItems + '</b> عنصر في <b>' + days.length + '</b> يوم' +
-      (!leftN && p.extended ? ' — ومدّينا الفترة لحد ' + dayLong(days[days.length - 1].date) + ' عشان كل حاجة تلاقي مكان' : '') +
-      (leftN ? ' — و<b>' + leftN + '</b> عنصر لسه بره الخطة (القايمة تحت)' : '') + '.</p>';
+    var totalAll = totalItems + leftN;
+    h += '<p class="plan-hint">اتحط <b>' + totalItems + '</b> من <b>' + totalAll + '</b> في <b>' + days.length + '</b> يوم' +
+      (leftN
+        ? ' — الباقي <b>' + leftN + '</b>. لو عايز كله يدخل، اختار مدة أطول أو أيام أكتر.'
+        : ' — كل حاجة دخلت.') + '</p>';
     if ((p.leftover || []).length) {
       var capLine = (freeD && sameCap)
         ? "عندك " + freeD + " يوم فاضي × " + capOne + " دقيقة = " + capSum + " دقيقة"
         : "عندك " + freeD + " يوم فاضي فيهم " + capSum + " دقيقة متاحة";
-      h += '<div class="plan-warn"><b>' + p.leftover.length + " عنصر باقي بره الخطة</b> — " + capLine +
-        ". ده بيحصل لو الوقت الفاضي في الأيام اللي اختارتها مش كفاية حتى لسنة قدام. زوّد يوم، أو زوّد وقت اليوم، وبعدين دوس «أعد التوزيع»." +
+      h += '<div class="plan-warn"><b>الباقي: ' + p.leftover.length + ' عنصر</b> — ' + capLine +
+        ". محتاج مدة أطول؟ اختار مدة أطول من فوق، أو زوّد أيام، وبعدين دوس «أعد التوزيع»." +
         '<div class="plan-left">' + p.leftover.map(function (it) {
           return '<span class="plan-left-i" dir="auto">' + esc(it.title) + "</span>";
         }).join("") + "</div></div>";
