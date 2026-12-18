@@ -1053,5 +1053,71 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-2-1.json",
     "count": 5
+  },
+  {
+    "id": "physics-2-2",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "The Mass–Spring Oscillator",
+    "lang": "en",
+    "unitBook": "Lesson 2-2 — The Mass–Spring Oscillator",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-2.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-3",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "The Simple Pendulum",
+    "lang": "en",
+    "unitBook": "Lesson 2-3 — The Simple Pendulum",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-3.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-4",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Sine Waves",
+    "lang": "en",
+    "unitBook": "Lesson 2-4 — Sine Waves",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-4.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-5",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Wave Interference and Standing Waves",
+    "lang": "en",
+    "unitBook": "Lesson 2-5 — Wave Interference and Standing Waves",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-5.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-6",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Refraction of Waves",
+    "lang": "en",
+    "unitBook": "Lesson 2-6 — Refraction of Waves",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-6.json",
+    "count": 7
+  },
+  {
+    "id": "physics-2-7",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Interference of Sound",
+    "lang": "en",
+    "unitBook": "Lesson 2-7 — Interference of Sound",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-7.json",
+    "count": 6
   }
 ]
