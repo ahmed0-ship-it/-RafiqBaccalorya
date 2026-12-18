@@ -1031,5 +1031,27 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-1-11.json",
     "count": 5
+  },
+  {
+    "id": "physics-1-12",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Kepler’s Laws and Universal Gravitation",
+    "lang": "en",
+    "unitBook": "Lesson 1-12 — Kepler’s Laws and Universal Gravitation",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-12.json",
+    "count": 5
+  },
+  {
+    "id": "physics-2-1",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Simple Harmonic Motion",
+    "lang": "en",
+    "unitBook": "Lesson 2-1 — Simple Harmonic Motion",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-1.json",
+    "count": 5
   }
 ]
