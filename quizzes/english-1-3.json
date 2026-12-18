@@ -1,0 +1,114 @@
+{
+  "id": "english-1-3",
+  "subject": "english",
+  "unit": "1.3",
+  "lesson": "Whose Responsibility Is It",
+  "lang": "en",
+  "unitBook": "Lesson 1-3 — Whose Responsibility Is It",
+  "title": "اختبر نفسك — Whose Responsibility Is It",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 26–31",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the text, what does having an “internal locus of control” mean?",
+      "options": [
+        "Believing that your own actions and choices influence what happens to you",
+        "Believing that outside forces decide everything in your life",
+        "Relying on the government to solve every problem",
+        "Ignoring the effect of advertising on your decisions"
+      ],
+      "answer": 0,
+      "explain": "An internal locus of control is the belief that one's own actions influence outcomes; psychologists link it to better well-being because it supports agency.",
+      "ar": "internal locus of control = إن تصرفاتك هي اللي بتأثر في اللي بيحصلك.",
+      "src": "Comprehension Check 1 (p. 30)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these does the text give as an example of a “structural barrier” to healthy choices?",
+      "options": [
+        "Taxes on high sugar drinks",
+        "A personal decision to sleep earlier",
+        "Reading a health article",
+        "Setting a study timetable"
+      ],
+      "answer": 0,
+      "explain": "The text lists public health policies — taxes on high sugar drinks, restrictions on junk food advertising near schools, and national campaigns for physical activity — as changes to the structures around the individual.",
+      "ar": "من الأمثلة في النص: ضرائب على المشروبات السكرية.",
+      "src": "Comprehension Check 3 (p. 30)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How does advertising complicate the idea of personal responsibility, according to the article?",
+      "options": [
+        "It persuades people to want unhealthy products, so the “free choice” is shaped before the person chooses",
+        "It gives people all the information they need to choose well",
+        "It has no effect on what people buy",
+        "It makes healthy food cheaper"
+      ],
+      "answer": 0,
+      "explain": "The article argues that advertising shapes desire, so the individual is choosing inside an environment built to push certain products.",
+      "ar": "الإعلانات بتشكّل الرغبة قبل ما الشخص يختار.",
+      "src": "Comprehension Check 4 (p. 30)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is Richard Thaler's idea of a “nudge” as the text presents it?",
+      "options": [
+        "A small, well-designed change in the context of a decision that shifts behaviour without restricting freedom",
+        "A law that forbids unhealthy products",
+        "A campaign that shames people for their choices",
+        "A financial punishment for bad habits"
+      ],
+      "answer": 0,
+      "explain": "The text defines a nudge as a small, well-designed change to the context in which decisions are made, which can shift behaviour without restricting freedom.",
+      "ar": "nudge = تغيير صغير في سياق القرار بيغيّر السلوك من غير ما يقيّد الحرية.",
+      "src": "Text (p. 30)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What do proponents of public health policies argue about individual freedom?",
+      "options": [
+        "The measures do not remove freedom; they reshape the environment so the healthier choice becomes the easier choice",
+        "The measures should replace all personal decisions",
+        "Freedom is not important in health policy",
+        "Only doctors should decide what people eat"
+      ],
+      "answer": 0,
+      "explain": "Proponents argue the measures do not remove individual freedom — they reshape the environment so that the healthier choice becomes the easier choice.",
+      "ar": "السياسات بتغيّر البيئة عشان الاختيار الصحي يبقى الأسهل، مش بتلغي الحرية.",
+      "src": "Text (p. 30)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The text's position is that responsibility for health is abandoned by the individual and handed entirely to the state.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. From the text's viewpoint responsibility is not abandoned by the individual — it is supported and shared by the structures around them.",
+      "ar": "غلط — المسؤولية مشتركة بين الفرد والهياكل حواليه.",
+      "src": "Text (p. 30)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Is health mainly a personal responsibility or a shared one? Answer using the text's ideas about internal locus of control, structural barriers, advertising and nudges.",
+      "a": "The text argues that responsibility is shared rather than either purely personal or purely structural. Personal responsibility matters: an internal locus of control — the belief that your own actions influence what happens to you — supports agency and well-being. But the individual does not choose in a vacuum. Structural barriers shape the options: taxes on high sugar drinks, restrictions on junk food advertising near schools and national campaigns for physical activity all change the environment around the choice. Advertising complicates the idea of free choice further, because it persuades people to want certain products before they decide. Richard Thaler's idea of a nudge captures the middle ground: small, well-designed changes to the context of a decision can shift behaviour without restricting freedom. So responsibility is not abandoned by the individual; it is supported and shared by the structures around them."
+    }
+  ]
+}

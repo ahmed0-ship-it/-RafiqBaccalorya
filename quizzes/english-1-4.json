@@ -1,0 +1,114 @@
+{
+  "id": "english-1-4",
+  "subject": "english",
+  "unit": "1.4",
+  "lesson": "Understanding Mental Health",
+  "lang": "en",
+  "unitBook": "Lesson 1-4 — Understanding Mental Health",
+  "title": "اختبر نفسك — Understanding Mental Health",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 32–36",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct conditional form: “If teenagers exercise regularly, they ______.”",
+      "options": [
+        "improve their mood and concentration",
+        "improved their mood and concentration",
+        "would have improved their mood",
+        "will have improved their mood yesterday"
+      ],
+      "answer": 0,
+      "explain": "This is the zero conditional (present + present) for a general truth about regular exercise.",
+      "ar": "شرط من النوع الصفري: مضارع + مضارع.",
+      "src": "Grammar in Context A1 (p. 35)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “If schools had offered health support earlier, fewer students ______ stress.”",
+      "options": [
+        "would have suffered",
+        "will suffer",
+        "suffer",
+        "would suffer"
+      ],
+      "answer": 0,
+      "explain": "The if-clause is past perfect, so this is the third conditional: would have + past participle for an unreal past situation.",
+      "ar": "الشرط التالت: had + p.p. مع would have + p.p.",
+      "src": "Grammar in Context A2 (p. 35)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “If social media were less popular, teenagers ______ less pressure.”",
+      "options": [
+        "would feel",
+        "will feel",
+        "would have felt",
+        "feel"
+      ],
+      "answer": 0,
+      "explain": "The if-clause uses the past simple “were” for an unreal present, so the main clause takes would + infinitive.",
+      "ar": "الشرط التاني: ماضي بسيط + would + مصدر.",
+      "src": "Grammar in Context A3 (p. 35)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence uses the first conditional correctly to talk about a real possibility?",
+      "options": [
+        "If the school opens a counselling room, students will get help earlier.",
+        "If the school opened a counselling room, students would get help earlier.",
+        "If the school had opened a counselling room, students would have got help earlier.",
+        "If the school opens a counselling room, students got help earlier."
+      ],
+      "answer": 0,
+      "explain": "The first conditional is if + present simple, then will + infinitive, for a real future possibility.",
+      "ar": "الشرط الأول: مضارع بسيط + will.",
+      "src": "Grammar in Context (p. 35)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the unit's vocabulary list, what does “resilience” mean?",
+      "options": [
+        "The ability to recover and keep going after difficulty",
+        "The habit of avoiding all problems",
+        "A state of being comfortable and healthy",
+        "A feeling of being powerless"
+      ],
+      "answer": 0,
+      "explain": "The unit's vocabulary (well-being, sedentary, mindfulness, resilience) uses resilience for the ability to recover and cope after difficulty.",
+      "ar": "resilience = القدرة على الرجوع بعد الصعوبات.",
+      "src": "Self-Assessment vocabulary (p. 37)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "“Agency” and “self-efficacy” are part of the unit's vocabulary for taking action and believing you can succeed.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The self-assessment lists agency, self-efficacy, structural barriers, locus of control, nudge and disempowering as the unit's key vocabulary.",
+      "ar": "صح — من مفردات الوحدة.",
+      "src": "Self-Assessment (p. 37)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Write about mental health support in school life using conditional structures, and explain why asking for help early matters.",
+      "a": "Conditional structures let us talk about mental health support at different levels of reality. For a general truth we use the zero conditional: if teenagers exercise regularly, they improve their mood and concentration. For a real possibility in the future we use the first conditional: if the school opens a counselling room, students will get help earlier. For an imagined present we use the second conditional: if social media were less popular, teenagers would feel less pressure. And to look back at what did not happen we use the third conditional: if schools had offered health support earlier, fewer students would have suffered stress. Asking for help early matters because the earlier a difficulty is named, the smaller the pressure becomes; resilience is the ability to recover and keep going, and it grows when students have agency, self-efficacy and someone to turn to rather than feeling disempowered."
+    }
+  ]
+}
