@@ -1779,5 +1779,49 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-5-2.json",
     "count": 21
+  },
+  {
+    "id": "english-5-3",
+    "subject": "english",
+    "unit": "5.3",
+    "lesson": "Greening Projects in Egypt",
+    "lang": "en",
+    "unitBook": "Lesson 5.3 — Greening Projects in Egypt",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-5-3.json",
+    "count": 24
+  },
+  {
+    "id": "english-5-4",
+    "subject": "english",
+    "unit": "5.4",
+    "lesson": "Individual and Collective Actions",
+    "lang": "en",
+    "unitBook": "Lesson 5.4 — Individual and Collective Actions",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-5-4.json",
+    "count": 20
+  },
+  {
+    "id": "english-review-a",
+    "subject": "english",
+    "unit": "",
+    "lesson": "مراجعة الوحدة A",
+    "lang": "en",
+    "unitBook": "Consolidation Review A",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-review-a.json",
+    "count": 22
+  },
+  {
+    "id": "english-review-b",
+    "subject": "english",
+    "unit": "",
+    "lesson": "مراجعة الوحدة B",
+    "lang": "en",
+    "unitBook": "Consolidation Review B",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-review-b.json",
+    "count": 45
   }
 ]
