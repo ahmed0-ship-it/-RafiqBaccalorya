@@ -5506,26 +5506,31 @@ function saveSetup() {
   S.track = st.track; S.spec = st.spec;
   const cache = { track: st.track, spec: st.spec, subjects: subs };
   S.doc = Object.assign({}, S.doc || {}, { track: st.track, spec: st.spec });
-  api.setUser(S.user.uid, { track: st.track, spec: st.spec })
-    .catch(function () { toast("اتحفظ على الجهاز — مش قادر أوصله للسيرفر"); })
-    .then(function () {
-      if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(cache);
-      const box = document.getElementById("setup");
-      if (box) box.hidden = true;
-      location.reload();
-    });
+  cache.local = true;
+  cache.at = Date.now();
+  if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(cache);
+  const box = document.getElementById("setup");
+  if (box) box.hidden = true;
+  api.setUser(S.user.uid, { track: st.track, spec: st.spec }).catch(function () {});
+  location.reload();
 }
 
 /* بيظبط فلتر المواد على الجهاز حسب مسار الحساب */
 function applyTrack() {
   if (!hasTracks()) return;
   const cur = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
+  if (cur && cur.local) return;
   const want = S.track
     ? { track: S.track, spec: S.spec || "", subjects: basicsList().concat(S.spec ? [S.spec] : []) }
     : null;
   if (JSON.stringify(cur) === JSON.stringify(want)) return;
   if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(want);
   if (want) location.reload();
+}
+
+function effTrack() {
+  var c = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
+  return (c && c.local && c.track) ? c : null;
 }
 
 function renderAccount() {
@@ -5546,8 +5551,8 @@ function renderAccount() {
       (S.teamCode ? '<span class="pill">فريقك · ' + esc(S.teamCode) + '</span>' : '<span class="pill muted">من غير فريق</span>') +
       '<button type="button" class="btn btn-ghost" id="au-out">' + icon("logout") + ' خروج</button>' +
     '</div>' +
-    (hasTracks() && S.track
-      ? '<p class="rule">مسارك: <b>' + esc(trackName(S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(S.spec)) + '</b>' +
+    (hasTracks() && (S.track || effTrack())
+      ? '<p class="rule">مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
       : (hasTracks() ? '<p class="rule">لسه مختارتش مسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار مسارك</button></p>' : "")) +
     (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a></p>' : "") +
