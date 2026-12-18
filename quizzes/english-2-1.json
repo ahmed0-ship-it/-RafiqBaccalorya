@@ -1,0 +1,114 @@
+{
+  "id": "english-2-1",
+  "subject": "english",
+  "unit": "2.1",
+  "lesson": "Screen Time and Young People",
+  "lang": "en",
+  "unitBook": "Lesson 2-1 — Screen Time and Young People",
+  "title": "اختبر نفسك — Screen Time and Young People",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 40–46",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The text gives a “seven-hour figure” for teenagers' screen use. What is it a figure for?",
+      "options": [
+        "Screen time that excludes school screen time",
+        "Screen time including lessons and homework",
+        "The time teenagers spend sleeping",
+        "The average time spent on sport"
+      ],
+      "answer": 0,
+      "explain": "The True/False task in the lesson marks “Teenagers spend an average of seven hours on screens, including school screen time” as FALSE, because the seven-hour figure excludes school screen time.",
+      "ar": "الرقم سبع ساعات مش بيشمل وقت الشاشة في المدرسة.",
+      "src": "True/False task 1 (p. 44)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement does the lesson treat as supported by the material?",
+      "options": [
+        "Heavy social media use is linked to increased anxiety and loneliness",
+        "All forms of screen time are equally harmful to mental health",
+        "Screen breaks have no effect on mood",
+        "Gaming disorder is not recognised by any health body"
+      ],
+      "answer": 0,
+      "explain": "The task's statements include “Heavy social media use is linked to increased anxiety and loneliness”, which the material supports, while “All forms of screen time are equally harmful” is not supported.",
+      "ar": "الاستخدام الكتير للسوشيال ميديا مرتبط بقلق ووحدة أكتر.",
+      "src": "True/False task 2 (p. 44)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “replicate” mean?",
+      "options": [
+        "to copy something exactly or produce something similar",
+        "to affect a situation negatively",
+        "to take or move out or back",
+        "to pay conscious attention to the present moment"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives replicate = to copy something exactly or produce something similar.",
+      "ar": "replicate = تنسخ أو تعمل حاجة شبهها.",
+      "src": "Vocabulary 1 (p. 44)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “boundaries” mean in the lesson's vocabulary?",
+      "options": [
+        "limits or rules that show what is acceptable or allowed",
+        "a strong need or desire to keep doing something",
+        "an uncomfortable feeling of nervousness",
+        "a feeling of being satisfied and complete"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives boundaries = limits or rules that show what is acceptable or allowed.",
+      "ar": "boundaries = حدود أو قواعد.",
+      "src": "Vocabulary 5 (p. 44)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “causing a very strong need or desire to keep doing or using something”?",
+      "options": [
+        "addictive",
+        "mindful",
+        "fulfilling",
+        "withdraw"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives addictive = causing a very strong need or desire to keep doing or using something.",
+      "ar": "addictive = بيخلق حاجة قوية إنك تكمّل.",
+      "src": "Vocabulary 7 (p. 44)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The lesson asks you to justify every True or False answer with evidence from the text.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The table has a “Justify your answer” column, and the note explains what to write if a statement is Not Given.",
+      "ar": "صح — لازم تبرر كل إجابة بدليل من النص.",
+      "src": "True/False task (p. 44)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Summarise what the lesson says about screen time and young people's mental health, and explain how you decide whether a statement is True, False or Not Given.",
+      "a": "The lesson looks at how screen time affects young people's well-being. It warns against overstating the evidence: the widely quoted seven-hour figure excludes school screen time, so it must not be presented as total screen use. Heavy social media use is linked to increased anxiety and loneliness, and taking regular breaks from screens can improve mood and sleep quality, but it would be wrong to claim that all forms of screen time are equally harmful. In the True/False/Not Given task you justify each answer with evidence from the text; if a statement is Not Given, you say in one line what the text would need to say for it to be true or false, and where in the text you looked. This trains the same skill as the vocabulary work: careful reading, clear boundaries and mindful use of screens."
+    }
+  ]
+}

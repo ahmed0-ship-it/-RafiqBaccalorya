@@ -1,0 +1,114 @@
+{
+  "id": "english-2-3",
+  "subject": "english",
+  "unit": "2.3",
+  "lesson": "Sport and Physical Activity as Leisure",
+  "lang": "en",
+  "unitBook": "Lesson 2-3 — Sport and Physical Activity as Leisure",
+  "title": "اختبر نفسك — Sport and Physical Activity as Leisure",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 53–58",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct form: “Sport has a ______ impact on teenagers' mental health.”",
+      "options": [
+        "significant",
+        "significance",
+        "significantly",
+        "signify"
+      ],
+      "answer": 0,
+      "explain": "An adjective is needed before the noun “impact”, so the adjective form is “significant”.",
+      "ar": "محتاج صفة قبل الاسم: significant.",
+      "src": "Reflection A1 (p. 56)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “Many students do not ______ in any physical activity.”",
+      "options": [
+        "participate",
+        "participation",
+        "participant",
+        "participating"
+      ],
+      "answer": 0,
+      "explain": "After “do not” a verb is needed, so the verb form is “participate”.",
+      "ar": "بعد do not بنستخدم الفعل: participate.",
+      "src": "Reflection A2 (p. 56)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “The game was played ______, with both teams trying their best.”",
+      "options": [
+        "competitively",
+        "competition",
+        "competitive",
+        "compete"
+      ],
+      "answer": 0,
+      "explain": "An adverb is needed to describe how the game was played, so “competitively”.",
+      "ar": "محتاج ظرف يوصف طريقة اللعب: competitively.",
+      "src": "Reflection A3 (p. 56)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete: “Young people find sport more ______ when they choose it freely.”",
+      "options": [
+        "enjoyable",
+        "enjoyment",
+        "enjoy",
+        "enjoyably"
+      ],
+      "answer": 0,
+      "explain": "After “more” and before the clause, an adjective is needed: “enjoyable”.",
+      "ar": "محتاج صفة: enjoyable.",
+      "src": "Reflection A4 (p. 56)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a “word family” as the lesson defines it?",
+      "options": [
+        "Groups of words that share the same root but belong to different grammatical categories",
+        "Words that rhyme",
+        "Words borrowed from other languages",
+        "Words with the same number of letters"
+      ],
+      "answer": 0,
+      "explain": "The lesson explains that word families are groups of words that share the same root but belong to different grammatical categories — nouns, verbs, adjectives and adverbs — like act, action, active, actively.",
+      "ar": "word family = كلمات من نفس الجذر بفئات نحوية مختلفة.",
+      "src": "Writing in Action (p. 56)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The speaking task asks you to argue for or against making physical education compulsory every day, giving two arguments and one counter-argument.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The individual presentation task asks you to argue for or against “Physical education should be compulsory every day in Egyptian secondary schools”, with two arguments and one counter-argument.",
+      "ar": "صح — مهمة التحدث بتطلب حجتين وحجة مضادة.",
+      "src": "Speaking (p. 56)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what word families are and use the “act” family to show how the same root changes grammatical category; then argue for or against daily compulsory physical education.",
+      "a": "A word family is a group of words that share the same root but belong to different grammatical categories, which is why recognising it helps you understand new words and use them correctly. From the root “act” we get the noun action, the verb act, the adjective active and the adverb actively; the same pattern gives significance/significant, participation/participate, competition/competitive/competitively, and enjoyment/enjoyable. Choosing the right member depends on the grammar of the sentence: “Sport has a significant impact” needs an adjective, while “The game was played competitively” needs an adverb. On the speaking task, one can argue that daily physical education should be compulsory because it builds a habit of activity and supports mental health, with two arguments and one counter-argument about timetables and students who already play sport outside school."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-2-4",
+  "subject": "english",
+  "unit": "2.4",
+  "lesson": "Not Exactly a Relaxing Day",
+  "lang": "en",
+  "unitBook": "Lesson 2-4 — Not Exactly a Relaxing Day",
+  "title": "اختبر نفسك — Not Exactly a Relaxing Day",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 59–64",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the writing guide, what belongs in the opening of a diary entry?",
+      "options": [
+        "The date and a salutation, plus setting the scene: where you were and what you had just done",
+        "The final insight of the day",
+        "Only a list of events with no feeling",
+        "A summary written by someone else"
+      ],
+      "answer": 0,
+      "explain": "The structure table puts the date and salutation in the opening and asks you to set the scene.",
+      "ar": "الافتتاحية: التاريخ والتحية وتحديد المكان واللي كنت بتعمله.",
+      "src": "How to Structure Your Diary Entry (p. 62)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tenses does the guide ask for when recounting the main events?",
+      "options": [
+        "Narrative tenses, using the past continuous to show what was happening at the turning point",
+        "Only the future tense",
+        "Only the present perfect",
+        "Only imperatives"
+      ],
+      "answer": 0,
+      "explain": "The guide asks for narrative tenses for the story and the past continuous to show what was happening around the moment you wanted to stop.",
+      "ar": "نستخدم أزمنة الحكي، والماضي المستمر عند نقطة التحول.",
+      "src": "The story / Turning point (p. 62)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the guide ask you to do in the ending?",
+      "options": [
+        "Describe how it felt when you finally stopped, using a simile or vivid detail to show exhaustion and satisfaction",
+        "Introduce a new character",
+        "Repeat the opening sentence",
+        "List your homework"
+      ],
+      "answer": 0,
+      "explain": "The ending describes the feeling when you finally stopped, using a simile or vivid detail about exhaustion and satisfaction.",
+      "ar": "النهاية: إحساسك لما وقفت، بتشبيه أو تفصيلة حيّة.",
+      "src": "The ending (p. 62)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these does the lesson list as a purpose of a diary?",
+      "options": [
+        "A safe outlet, self-reflection, creative growth and stress reduction",
+        "Winning competitions",
+        "Recording other people's secrets",
+        "Preparing for exams only"
+      ],
+      "answer": 0,
+      "explain": "The side note lists the purposes of a diary: a safe outlet, self-reflection and clarity, creative growth, and stress reduction.",
+      "ar": "أهداف اليوميات: متنفس آمن، تأمل، نمو إبداعي، تقليل توتر.",
+      "src": "The purpose of a Diary (p. 62)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Who is the audience for the diary entry, according to the writing-reflection table?",
+      "options": [
+        "Yourself — your private, honest reader",
+        "The school principal",
+        "The whole class",
+        "A newspaper's readers"
+      ],
+      "answer": 0,
+      "explain": "The writing-reflection table gives the audience as yourself, a private and honest reader, and the purpose as reflecting and making sense of the day.",
+      "ar": "الجمهور هو انت نفسك، قارئ خاص وصادق.",
+      "src": "Writing Reflection (p. 62)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The guide says the final sentence should capture your key insight and can be funny or philosophical.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The final sentence should end with a memorable line that captures your key insight, and it can be funny, philosophical or both.",
+      "ar": "صح — الجملة الأخيرة بتلخّص الفكرة وممكن تكون طريفة أو فلسفية.",
+      "src": "Final sentence (p. 62)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Write a short diary entry about a day that was “not exactly relaxing”, following the structure in the lesson: opening, story, turning point, ending, reflection, final sentence.",
+      "a": "Friday, 12 December — Dear Diary, I am writing this on the balcony with aching legs, and the whole day feels like a story I did not plan. The opening: we set off at seven for a hike I had agreed to in a moment of enthusiasm. The story: the first hour was easy and full of jokes; we climbed steadily, took photographs and felt unstoppable. Then came the turning point: the path narrowed and the sun was directly overhead, and I wanted to stop — my legs were shaking and every step was heavier than the one before, while the others were already far ahead. The ending: when we finally reached the top I sat down and laughed, exhausted and satisfied at the same time, like a kettle that has boiled and gone quiet. Reflection: I learned that I keep going when I say the difficulty out loud instead of hiding it, and that leisure is not always rest — sometimes it is effort that leaves you lighter. Final sentence: not exactly a relaxing day, but exactly the day I needed."
+    }
+  ]
+}

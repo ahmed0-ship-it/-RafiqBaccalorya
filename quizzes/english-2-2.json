@@ -1,0 +1,116 @@
+{
+  "id": "english-2-2",
+  "subject": "english",
+  "unit": "2.2",
+  "lesson": "Creative Arts as Leisure Activities",
+  "lang": "en",
+  "unitBook": "Lesson 2-2 — Creative Arts as Leisure Activities",
+  "title": "اختبر نفسك — Creative Arts as Leisure Activities",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 47–52",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to the comprehension questions, how do creative activities affect the brain?",
+      "options": [
+        "They engage cognitive processes such as thinking, understanding and learning",
+        "They stop the brain from working",
+        "They only affect physical strength",
+        "They have no measurable effect"
+      ],
+      "answer": 0,
+      "explain": "The lesson's comprehension task asks how creative activities affect the brain and to support the answer with evidence from the text; the vocabulary pairs cognitive with mental processes such as thinking, understanding and learning.",
+      "ar": "الأنشطة الإبداعية بتشغّل عمليات ذهنية زي التفكير والفهم.",
+      "src": "Comprehension Check 2 (p. 50)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why are the creative arts particularly valuable for teenagers, according to the article?",
+      "options": [
+        "Because teenagers are forming their identity, and creative work lets them explore who they are",
+        "Because teenagers have no free time",
+        "Because creative work replaces school subjects",
+        "Because teenagers dislike collaboration"
+      ],
+      "answer": 0,
+      "explain": "The comprehension task asks what the article says about teenagers and identity, and why the creative arts are particularly valuable at that stage.",
+      "ar": "الفنون مفيدة للمراهقين لأنهم بيكوّنوا هويتهم.",
+      "src": "Comprehension Check 3 (p. 50)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is a social benefit of creative collaboration mentioned in the article?",
+      "options": [
+        "Working with others and sharing a rehearsal or performance",
+        "Studying alone in silence",
+        "Avoiding all feedback",
+        "Competing only for marks"
+      ],
+      "answer": 0,
+      "explain": "The task asks you to name two social benefits of creative collaboration; the article links them to working with others, rehearsal and performance.",
+      "ar": "من الفوايد الاجتماعية: الشغل مع التانيين والتمرين المشترك.",
+      "src": "Comprehension Check 4 (p. 50)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The writer calls “embracing failure” an important benefit of the creative arts. What does this mean?",
+      "options": [
+        "Treating mistakes as part of learning and trying again",
+        "Giving up after the first mistake",
+        "Hiding your work from others",
+        "Only doing what you already do well"
+      ],
+      "answer": 0,
+      "explain": "The evaluation question asks whether you agree that embracing failure is a benefit; the idea is that the arts let you try, fail and revise safely.",
+      "ar": "embracing failure = تتقبل الغلط كجزء من التعلم.",
+      "src": "Comprehension Check 5 (p. 50)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “authentic” mean?",
+      "options": [
+        "real and genuine, not false or copied",
+        "relating to mental processes",
+        "a practice session before the real event",
+        "the ability to adapt easily"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives authentic = real and genuine, not false or copied.",
+      "ar": "authentic = حقيقي وأصلي.",
+      "src": "Vocabulary 4 (p. 50)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “a practice session for a performance before the real event”?",
+      "options": [
+        "rehearsal",
+        "arena",
+        "engagement",
+        "flexibility"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives rehearsal = a practice session for a performance before the real event.",
+      "ar": "rehearsal = تمرين قبل العرض.",
+      "src": "Vocabulary 6 (p. 50)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Why are creative arts valuable leisure activities for teenagers? Use the article's ideas about the brain, identity, collaboration and failure.",
+      "a": "Creative arts are valuable because they work on several levels at once. Cognitively, they engage mental processes such as thinking, understanding and learning, and they ask for flexibility — the ability to adapt to new situations. For teenagers they matter especially because identity is being formed: making something authentic of your own lets you explore who you are and try on different versions of yourself without risk. Socially, creative collaboration brings the benefits of working with others, rehearsing and performing together, so leisure becomes shared rather than solitary. And the arts make room for embracing failure: a sketch, a scene or a rehearsal can go wrong and be revised, which teaches that mistakes are part of learning. That is why the lesson asks you to evaluate whether embracing failure is a real benefit of creative work."
+    }
+  ]
+}
