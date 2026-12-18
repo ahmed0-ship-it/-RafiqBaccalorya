@@ -2043,5 +2043,27 @@
     "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)",
     "file": "quizzes/italian-1.json",
     "count": 31
+  },
+  {
+    "id": "italian-2",
+    "subject": "italian",
+    "unit": "",
+    "lesson": "Tempo libero",
+    "lang": "it",
+    "unitBook": "Unità 2 — Lezioni 1–4 + Test Finale",
+    "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
+    "file": "quizzes/italian-2.json",
+    "count": 34
+  },
+  {
+    "id": "italian-3",
+    "subject": "italian",
+    "unit": "",
+    "lesson": "Cosa mangiamo?",
+    "lang": "it",
+    "unitBook": "Unità 3 — Lezioni 1–4 + Test Finale",
+    "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
+    "file": "quizzes/italian-3.json",
+    "count": 32
   }
 ]
