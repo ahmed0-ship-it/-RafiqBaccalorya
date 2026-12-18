@@ -1,0 +1,98 @@
+{
+  "id": "math-1-5",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المتباينات",
+  "lang": "en",
+  "unitBook": "Lesson 1-5 — المتباينات",
+  "title": "اختبر نفسك — المتباينات",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 31–33",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If x > y, which step proves 3x − 4y > 2x − 3y?",
+      "options": [
+        "Subtract 2x − 3y from both sides to get x − y > 0",
+        "Divide both sides by x",
+        "Multiply both sides by −1",
+        "Add 4y to both sides only"
+      ],
+      "answer": 0,
+      "explain": "3x − 4y − (2x − 3y) = x − y, which is positive because x > y, so the inequality holds.",
+      "ar": "الفرق = x − y وده موجب، فالمتباينة صح.",
+      "src": "Exercise 1 (p. 32)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If a > 1 and b > 1, why is ab + 1 > a + b?",
+      "options": [
+        "Because ab + 1 − a − b = (a − 1)(b − 1) > 0",
+        "Because ab is always greater than a",
+        "Because a + b is always negative",
+        "Because 1 is smaller than a and b"
+      ],
+      "answer": 0,
+      "explain": "ab + 1 − a − b = (a − 1)(b − 1), and both factors are positive, so the difference is positive.",
+      "ar": "ab + ١ − a − b = (a − ١)(b − ١) وده موجب.",
+      "src": "Exercise 3 (p. 32)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If a > c and b > d, which product proves ab + cd > ad + bc?",
+      "options": [
+        "ab + cd − ad − bc = (a − c)(b − d)",
+        "ab + cd − ad − bc = (a + c)(b + d)",
+        "ab + cd − ad − bc = (a − d)(b − c)",
+        "ab + cd − ad − bc = ab − cd"
+      ],
+      "answer": 0,
+      "explain": "Rearranging gives ab − ad + cd − bc = a(b − d) − c(b − d) = (a − c)(b − d), which is positive since a > c and b > d.",
+      "ar": "ab + cd − ad − bc = (a − c)(b − d) وده موجب.",
+      "src": "Exercise 2 (p. 32)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "If a > b > x > y, which factorisation proves ax + by > ay + bx?",
+      "options": [
+        "ax + by − ay − bx = (a − b)(x − y)",
+        "ax + by − ay − bx = (a − x)(b − y)",
+        "ax + by − ay − bx = (a + b)(x + y)",
+        "ax + by − ay − bx = (a − y)(b − x)"
+      ],
+      "answer": 0,
+      "explain": "ax − ay + by − bx = a(x − y) − b(x − y) = (a − b)(x − y), and both factors are positive.",
+      "ar": "الفرق = (a − b)(x − y) وكل عامل موجب.",
+      "src": "Exercise 4 (p. 32)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "If a > b and c > 0, then ac > bc.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Multiplying an inequality by a positive number keeps its direction, which is why (a − b)c > 0.",
+      "ar": "صح — الضرب في عدد موجب مابيغيّرش اتجاه المتباينة.",
+      "src": "Lesson text (p. 31)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain the method of proving an inequality by forming a difference, and use it to prove that if a > 1 and b > 1 then ab + 1 > a + b.",
+      "a": "To prove a statement P > Q we form the difference P − Q and show it is positive, usually by factorising it into terms whose signs are known from the given conditions. For ab + 1 > a + b, take the difference ab + 1 − a − b. Grouping, this is a(b − 1) − (b − 1) = (a − 1)(b − 1). Since a > 1 and b > 1, both factors are positive, so the product is positive and therefore ab + 1 > a + b. The same pattern proves the rearrangement result ax + by > ay + bx when a > b > x > y, because the difference factorises as (a − b)(x − y) > 0."
+    }
+  ]
+}

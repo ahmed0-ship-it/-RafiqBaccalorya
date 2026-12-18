@@ -1,0 +1,114 @@
+{
+  "id": "math-1-3",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المقادير النسبية",
+  "lang": "en",
+  "unitBook": "Lesson 1-3 — المقادير النسبية",
+  "title": "اختبر نفسك — المقادير النسبية",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 14–20",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Simplify (x² + 3x)/(x² − 9).",
+      "options": [
+        "x/(x − 3)",
+        "x/(x + 3)",
+        "3x/9",
+        "(x + 3)/(x − 3)"
+      ],
+      "answer": 0,
+      "explain": "x² + 3x = x(x + 3) and x² − 9 = (x + 3)(x − 3), so the common factor x + 3 cancels and we get x/(x − 3).",
+      "ar": "بعد التحليل والاختصار: x/(x − ٣).",
+      "src": "Exercise 1(c) (p. 18)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Simplify (x² + x − 2)/(x² − 5x + 4).",
+      "options": [
+        "(x + 2)/(x − 4)",
+        "(x − 1)/(x − 4)",
+        "(x + 2)/(x − 1)",
+        "(x − 2)/(x − 4)"
+      ],
+      "answer": 0,
+      "explain": "x² + x − 2 = (x + 2)(x − 1) and x² − 5x + 4 = (x − 4)(x − 1), so the answer is (x + 2)/(x − 4).",
+      "ar": "(x + ٢)(x − ١) / ((x − ٤)(x − ١)) = (x + ٢)/(x − ٤).",
+      "src": "Exercise 1(d) (p. 18)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Simplify (x³ − 1)/(x² + 2x − 3).",
+      "options": [
+        "(x² + x + 1)/(x + 3)",
+        "(x − 1)/(x + 3)",
+        "(x² + 1)/(x − 3)",
+        "(x² + x + 1)/(x − 3)"
+      ],
+      "answer": 0,
+      "explain": "x³ − 1 = (x − 1)(x² + x + 1) and x² + 2x − 3 = (x + 3)(x − 1), so the answer is (x² + x + 1)/(x + 3).",
+      "ar": "بعد التحليل: (x² + x + ١)/(x + ٣).",
+      "src": "Exercise 1(f) (p. 18)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Simplify (x² − 4)/(x + 1) + 3/(x + 1).",
+      "options": [
+        "x − 1",
+        "x + 1",
+        "(x² − 1)/(x + 1)²",
+        "x² − 1"
+      ],
+      "answer": 0,
+      "explain": "The denominators are equal, so add the numerators: (x² − 4 + 3)/(x + 1) = (x² − 1)/(x + 1) = (x − 1)(x + 1)/(x + 1) = x − 1.",
+      "ar": "(x² − ٤ + ٣)/(x + ١) = (x² − ١)/(x + ١) = x − ١.",
+      "src": "Exercise 1 (p. 20)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Simplify 1/(x + 2) + 1/(x − 2).",
+      "options": [
+        "2x/(x² − 4)",
+        "2/(x² − 4)",
+        "2x/(x² + 4)",
+        "(2x + 4)/(x² − 4)"
+      ],
+      "answer": 0,
+      "explain": "The common denominator is (x + 2)(x − 2) = x² − 4, and the numerator is (x − 2) + (x + 2) = 2x.",
+      "ar": "المقام المشترك x² − ٤ والبسط ٢x.",
+      "src": "Exercise 4 (p. 20)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "A rational expression can be simplified by cancelling a common factor from the numerator and the denominator.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct, but only common factors of the whole numerator and the whole denominator, which is why both must be factorised first.",
+      "ar": "صح، بس بعد تحليل البسط والمقام لازم يكون العامل مشترك في الكل.",
+      "src": "Lesson text (p. 14)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to simplify and to add rational expressions, and simplify (x² + x − 2)/(x² − 5x + 4) and 1/(x + 2) + 1/(x − 2).",
+      "a": "A rational expression is a quotient of two polynomials. To simplify, factorise the numerator and the denominator completely and cancel the factors they share, stating the values of x for which the original expression is undefined. So x² + x − 2 = (x + 2)(x − 1) and x² − 5x + 4 = (x − 4)(x − 1), giving (x + 2)/(x − 4) for x ≠ 1 and x ≠ 4. To add or subtract, write both over a common denominator: for 1/(x + 2) + 1/(x − 2) the common denominator is (x + 2)(x − 2) = x² − 4, and the numerator is (x − 2) + (x + 2) = 2x, so the sum is 2x/(x² − 4)."
+    }
+  ]
+}

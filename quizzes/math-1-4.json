@@ -1,0 +1,98 @@
+{
+  "id": "math-1-4",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المتطابقات والبراهين",
+  "lang": "en",
+  "unitBook": "Lesson 1-4 — المتطابقات والبراهين",
+  "title": "اختبر نفسك — المتطابقات والبراهين",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 21–27",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find a and b such that a(x + 1) − b(x + 5) = 8x is an identity in x.",
+      "options": [
+        "a = 10, b = 2",
+        "a = 2, b = 10",
+        "a = 8, b = 8",
+        "a = 10, b = −2"
+      ],
+      "answer": 0,
+      "explain": "Comparing coefficients: a − b = 8 (coefficient of x) and a − 5b = 0 (constant), so b = 2 and a = 10.",
+      "ar": "a − b = ٨ وa − ٥b = ٠، فـ b = ٢ وa = ١٠.",
+      "src": "Exercise 1 (p. 23)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find a and b such that (x + a)(b + 3) = 4x + 12 is an identity in x.",
+      "options": [
+        "a = 3, b = 1",
+        "a = 1, b = 3",
+        "a = 12, b = 1",
+        "a = 4, b = 0"
+      ],
+      "answer": 0,
+      "explain": "Expanding gives (b + 3)x + a(b + 3), so b + 3 = 4 giving b = 1, and a × 4 = 12 giving a = 3.",
+      "ar": "b + ٣ = ٤ فـ b = ١، و٤a = ١٢ فـ a = ٣.",
+      "src": "Exercise 2 (p. 23)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find a, b and c such that 2x² + 5x + 4 = (x + 1)(ax + b) + c.",
+      "options": [
+        "a = 2, b = 3, c = 1",
+        "a = 2, b = 1, c = 3",
+        "a = 2, b = 5, c = 4",
+        "a = 1, b = 3, c = 1"
+      ],
+      "answer": 0,
+      "explain": "Expanding: ax² + (a + b)x + (b + c). So a = 2, a + b = 5 gives b = 3, and b + c = 4 gives c = 1.",
+      "ar": "a = ٢، وa + b = ٥ فـ b = ٣، وb + c = ٤ فـ c = ١.",
+      "src": "Exercise 3 (p. 23)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find a, b and c such that 2x² − 7x + 8 = (x − 3)(ax + b) + c.",
+      "options": [
+        "a = 2, b = −1, c = 5",
+        "a = 2, b = 1, c = 5",
+        "a = 2, b = −1, c = −5",
+        "a = −2, b = 1, c = 5"
+      ],
+      "answer": 0,
+      "explain": "Expanding: ax² + (b − 3a)x + (−3b + c). So a = 2, b − 6 = −7 gives b = −1, and 3 + c = 8 gives c = 5.",
+      "ar": "a = ٢، b − ٦ = −٧ فـ b = −١، و٣ + c = ٨ فـ c = ٥.",
+      "src": "Exercise 5 (p. 23)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "An equation between two expressions is an identity when it holds for every value of the variable.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. An identity is true for all values in the domain, so comparing coefficients is a valid way to find unknown constants.",
+      "ar": "صح — المتطابقة صح لكل قيم المتغير، وعشان كده نقدر نساوي المعاملات.",
+      "src": "Lesson text (p. 21)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how to find unknown constants that make an equation an identity, and find a, b and c in 2x² − 7x + 8 = (x − 3)(ax + b) + c.",
+      "a": "If two polynomials are identical, their coefficients of each power of x are equal. Expand the right-hand side and compare. (x − 3)(ax + b) + c = ax² + (b − 3a)x + (−3b + c). Comparing with 2x² − 7x + 8 gives a = 2; b − 3a = −7 so b − 6 = −7 and b = −1; and −3b + c = 8 so 3 + c = 8 and c = 5. The check is to substitute a convenient value, for example x = 3 gives 18 − 21 + 8 = 5 = c."
+    }
+  ]
+}

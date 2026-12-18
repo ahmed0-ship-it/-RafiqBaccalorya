@@ -1,0 +1,98 @@
+{
+  "id": "math-1-2",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "قسمة كثيرات الحدود",
+  "lang": "en",
+  "unitBook": "Lesson 1-2 — قسمة كثيرات الحدود",
+  "title": "اختبر نفسك — قسمة كثيرات الحدود",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 10–13",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Divide A = x² − 5x + 1 by B = x − 2. What are the quotient and the remainder?",
+      "options": [
+        "x − 3 and −5",
+        "x − 3 and 1",
+        "x − 7 and 15",
+        "x + 3 and −5"
+      ],
+      "answer": 0,
+      "explain": "(x − 2)(x − 3) = x² − 5x + 6, and 1 − 6 = −5, so the quotient is x − 3 and the remainder is −5.",
+      "ar": "x² − ٥x + ١ = (x − ٢)(x − ٣) − ٥، فالباقي −٥.",
+      "src": "Exercise 1 (p. 11)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Divide A = x³ − 4x + 1 by B = x − 3. What are the quotient and the remainder?",
+      "options": [
+        "x² + 3x + 5 and 16",
+        "x² + 3x + 5 and −14",
+        "x² − 3x + 5 and 16",
+        "x² + x + 5 and 1"
+      ],
+      "answer": 0,
+      "explain": "(x − 3)(x² + 3x + 5) = x³ − 4x − 15, so the remainder is 1 + 15 = 16.",
+      "ar": "الباقي = ١ − (−١٥) = ١٦.",
+      "src": "Exercise 2 (p. 11)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Divide A = x³ − 7x + 6 by B = x² + 2x − 3. What are the quotient and the remainder?",
+      "options": [
+        "x − 2 and 0",
+        "x + 2 and 0",
+        "x − 2 and 6",
+        "x − 1 and 3"
+      ],
+      "answer": 0,
+      "explain": "(x² + 2x − 3)(x − 2) = x³ − 7x + 6 exactly, so the quotient is x − 2 and the remainder is zero.",
+      "ar": "(x² + ٢x − ٣)(x − ٢) = x³ − ٧x + ٦ بالظبط، فالباقي صفر.",
+      "src": "Exercise 5 (p. 11)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A cuboid has volume 4x³ + 4x² − 9x − 9 and base area 2x² − x − 3. What is its height in terms of x?",
+      "options": [
+        "2x + 3",
+        "2x − 3",
+        "x + 3",
+        "2x + 1"
+      ],
+      "answer": 0,
+      "explain": "(2x² − x − 3)(2x + 3) = 4x³ + 6x² − 2x² − 3x − 6x − 9 = 4x³ + 4x² − 9x − 9.",
+      "ar": "الارتفاع = الحجم ÷ مساحة القاعدة = ٢x + ٣.",
+      "src": "Challenge (p. 11)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "When a polynomial is divided by another, the remainder must have a lower degree than the divisor.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. If the remainder still had degree at least that of the divisor, the division could be continued, so the process stops only when the remainder's degree is smaller.",
+      "ar": "صح — لو الباقي درجته أكبر من أو تساوي المقسوم عليه يبقى القسمة تكمل.",
+      "src": "Reflect (p. 13)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain the division algorithm for polynomials and use it to find the quotient and remainder when x³ − 4x + 1 is divided by x − 3.",
+      "a": "For polynomials A and B with B not zero there are unique polynomials Q and R with A = BQ + R, where either R is zero or its degree is less than the degree of B. To divide x³ − 4x + 1 by x − 3: the leading term x³ ÷ x gives x², and subtracting x²(x − 3) = x³ − 3x² leaves 3x² − 4x + 1. Next 3x² ÷ x gives 3x, and subtracting 3x(x − 3) = 3x² − 9x leaves 5x + 1. Finally 5x ÷ x gives 5, and subtracting 5(x − 3) = 5x − 15 leaves 16. So the quotient is x² + 3x + 5 and the remainder is 16, which checks as (x − 3)(x² + 3x + 5) + 16 = x³ − 4x + 1."
+    }
+  ]
+}
