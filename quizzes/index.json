@@ -745,5 +745,27 @@
     "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/chemistry-1-11.json",
     "count": 5
+  },
+  {
+    "id": "chemistry-1-12",
+    "subject": "chemistry",
+    "unit": "1",
+    "lesson": "Structure of Metallic Crystals",
+    "lang": "en",
+    "unitBook": "Lesson 1-12 — Structure of Metallic Crystals",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-1-12.json",
+    "count": 5
+  },
+  {
+    "id": "chemistry-1-13",
+    "subject": "chemistry",
+    "unit": "1",
+    "lesson": "Structure of Ionic Crystals",
+    "lang": "en",
+    "unitBook": "Lesson 1-13 — Structure of Ionic Crystals",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-1-13.json",
+    "count": 5
   }
 ]
