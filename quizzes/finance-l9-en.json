@@ -1,0 +1,96 @@
+{
+  "id": "finance-l9-en",
+  "subject": "finance",
+  "unit": "9",
+  "lesson": "الموازنة وتخصيص الموارد",
+  "lang": "en",
+  "unitBook": "Lesson 9 — Budgeting and Resource Allocation",
+  "title": "اختبر نفسك — Budgeting and Resource Allocation",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 28–30",
+  "exercises": "End-of-lesson questions — p. 30",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The 50/30/20 rule divides income into:",
+      "options": [
+        "50% needs, 30% wants, 20% savings",
+        "50% savings, 30% needs, 20% wants",
+        "50% wants, 30% savings, 20% needs",
+        "50% needs, 30% savings, 20% wants"
+      ],
+      "answer": 0,
+      "explain": "The rule is 50% for needs, 30% for wants and 20% for savings. The lesson also asks about its benefits and limitations.",
+      "ar": "قاعدة ٥٠/٣٠/٢٠: نص الدخل للحاجات، ٣٠٪ للرغبات، ٢٠٪ للادخار.",
+      "src": "End-of-lesson questions — Q1(b), p. 30"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A basic mobile data plan needed for study is classified as:",
+      "options": [
+        "a need",
+        "a want",
+        "a luxury",
+        "an investment"
+      ],
+      "answer": 0,
+      "explain": "The lesson classifies each expense by its purpose, the availability of alternatives, urgency and affordability: a basic data plan needed for study serves a purpose and is hard to replace, so it is a need.",
+      "ar": "باقة بيانات أساسية للدراسة = حاجة، مش رغبة: ليها غرض ضروري ومش سهل تستغنى عنها.",
+      "src": "End-of-lesson questions — Q2(f), p. 30"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Budget: available 1,200 EGP; transportation 500; learning materials 250; mobile data 180; lunch on school days 220; savings goal 150. What is the problem?",
+      "options": [
+        "Total spending is 1,300 EGP, which is more than the 1,200 EGP available",
+        "There is a surplus of 100 EGP",
+        "The savings goal is too small",
+        "Transportation is a want"
+      ],
+      "answer": 0,
+      "explain": "500 + 250 + 180 + 220 + 150 = 1,300 EGP, while only 1,200 EGP is available, so the budget overspends by 100 EGP and needs a trade-off.",
+      "ar": "المجموع ١٣٠٠ جنيه والمتاح ١٢٠٠ — يعني الموازنة بتزيد ١٠٠ جنيه ومحتاجة مفاضلة.",
+      "src": "End-of-lesson questions — Q3(h), p. 30"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "A trade-off means that gaining one thing requires giving up something else.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson asks about the relationship a trade-off refers to: when resources are limited, choosing one use means giving up another.",
+      "ar": "صح — المفاضلة معناها إنك لما تختار حاجة بتتنازل عن حاجة تانية.",
+      "src": "End-of-lesson questions — Q3(g), p. 30"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Making a budget only restricts spending and brings no benefit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson asks for the benefits gained from making a budget: knowing where the money goes, controlling spending, planning and reaching savings goals.",
+      "ar": "غلط — الموازنة بتوريك فلوسك بتروح فين وبتساعدك تتحكم وتوصل لأهدافك.",
+      "src": "End-of-lesson questions — Q1(a), p. 30"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Revise the budget so that necessary expenses are covered while keeping a realistic amount of savings, and explain the trade-off in your revision.",
+      "a": "The budget overspends by 100 EGP (1,300 against 1,200). A revision keeps needs (transport 500, learning materials 250, mobile data 180, lunch 220) and reduces the savings goal from 150 to 50 EGP, so total spending becomes 1,200 EGP. The trade-off: a smaller saving this month in exchange for covering essential expenses; the alternative is cutting a need such as lunch or data."
+    }
+  ]
+}
