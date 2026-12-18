@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-2-4",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Electrochemical Cell (2) (Various Cells)",
+  "lang": "en",
+  "unitBook": "Lesson 2-4 — Electrochemical Cell (2) (Various Cells)",
+  "title": "اختبر نفسك — Electrochemical Cell (2) (Various Cells)",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 81–85",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What happens to the concentration of sulfuric acid during the discharge of a lead-acid battery?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays constant",
+        "It becomes zero at once"
+      ],
+      "answer": 0,
+      "explain": "Sulfuric acid is used up in the discharge reactions that form lead(II) sulfate, so its concentration falls.",
+      "ar": "حمض الكبريتيك بيتستهلك في التفريغ، فتركيزه يقل.",
+      "src": "Try — Q1 (p. 85)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "During discharge of a lead-acid battery, the mass of the electrodes:",
+      "options": [
+        "increases, because Pb and PbO₂ become PbSO₄",
+        "decreases, because the metals dissolve completely",
+        "stays exactly the same",
+        "becomes zero"
+      ],
+      "answer": 0,
+      "explain": "Lead and lead dioxide are converted to lead(II) sulfate, which has a larger formula mass, so the electrodes gain mass.",
+      "ar": "الرصاص وثاني أكسيد الرصاص بيتحولوا لكبريتات رصاص، فكتلة الأقطاب تزيد.",
+      "src": "Try (a)(i) (p. 85)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the anode reaction in a hydrogen-oxygen fuel cell?",
+      "options": [
+        "H₂ → 2H⁺ + 2e⁻",
+        "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+        "2H⁺ + 2e⁻ → H₂",
+        "2H₂O → O₂ + 4H⁺ + 4e⁻"
+      ],
+      "answer": 0,
+      "explain": "Hydrogen is oxidised at the anode, releasing electrons.",
+      "ar": "الهيدروجين بيتأكسد عند الأنود وبيفقد إلكترونات.",
+      "src": "Try (b)(ii) (p. 85)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the cathode reaction in that fuel cell?",
+      "options": [
+        "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+        "H₂ → 2H⁺ + 2e⁻",
+        "2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "Pb + SO₄²⁻ → PbSO₄ + 2e⁻"
+      ],
+      "answer": 0,
+      "explain": "Oxygen gains electrons and combines with hydrogen ions to form water at the cathode.",
+      "ar": "الأكسجين بيكتسب إلكترونات ويتحد بأيونات الهيدروجين ويكوّن ماء عند الكاثود.",
+      "src": "Try (b)(ii) (p. 85)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "During the charging of a lead-acid battery, the reactions of discharge run in reverse.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Charging drives the reverse reaction, converting lead(II) sulfate back to lead, lead dioxide and sulfuric acid.",
+      "ar": "صح — الشحن بيرجّع التفاعل بالعكس ويكوّن الرصاص وثاني أكسيده والحمض تاني.",
+      "src": "Try (a)(ii) (p. 85)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what happens in a lead-acid battery during discharge and during charging, and why the battery can be recharged.",
+      "a": "During discharge, lead at one electrode is oxidised and lead dioxide at the other is reduced, both forming lead(II) sulfate, while sulfuric acid is consumed and the electrodes gain mass; electrons flow through the external circuit and do work. Because the products stay on the electrodes and the reaction is reversible, passing a current in the opposite direction during charging drives the reverse reaction, turning the lead(II) sulfate back into lead, lead dioxide and sulfuric acid, so the battery can be used again."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-2-3",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Electrochemical Cell (1) (Daniell Cell)",
+  "lang": "en",
+  "unitBook": "Lesson 2-3 — Electrochemical Cell (1) (Daniell Cell)",
+  "title": "اختبر نفسك — Electrochemical Cell (1) (Daniell Cell)",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 76–80",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the Daniell cell, Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), which electrode is the anode?",
+      "options": [
+        "Zinc, where oxidation takes place",
+        "Copper, where oxidation takes place",
+        "Zinc, where reduction takes place",
+        "Copper, where reduction takes place"
+      ],
+      "answer": 0,
+      "explain": "Zinc is the more reactive metal, so it loses electrons and is oxidised: that is the anode.",
+      "ar": "الزنك هو الأنود لأنه بيتأكسد (بيفقد إلكترونات).",
+      "src": "Try (b) (p. 80)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the reaction at the copper electrode of the Daniell cell?",
+      "options": [
+        "Cu²⁺ + 2e⁻ → Cu",
+        "Cu → Cu²⁺ + 2e⁻",
+        "Zn → Zn²⁺ + 2e⁻",
+        "2H⁺ + 2e⁻ → H₂"
+      ],
+      "answer": 0,
+      "explain": "Copper ions gain electrons at the cathode and are deposited as copper metal.",
+      "ar": "أيونات النحاس بتكتسب إلكترونات وتترسب نحاس عند الكاثود.",
+      "src": "Try (c) (p. 80)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In which direction do electrons flow in the connecting wire of the Daniell cell?",
+      "options": [
+        "From zinc to copper",
+        "From copper to zinc",
+        "In both directions at once",
+        "They do not flow at all"
+      ],
+      "answer": 0,
+      "explain": "Electrons are released at the zinc anode and travel through the wire to the copper cathode.",
+      "ar": "الإلكترونات بتخرج من الزنك (الأنود) وتمشي في السلك للنحاس.",
+      "src": "Try (d) (p. 80)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which cell produces the higher EMF: Zn | Zn²⁺ || Cu²⁺ | Cu or Mg | Mg²⁺ || Cu²⁺ | Cu?",
+      "options": [
+        "The magnesium-copper cell, because magnesium is more reactive than zinc",
+        "The zinc-copper cell, because zinc is more reactive than magnesium",
+        "They are equal because both use copper",
+        "Neither, because both cells are dead"
+      ],
+      "answer": 0,
+      "explain": "The greater the difference in reactivity between the two metals, the larger the EMF, and magnesium is further from copper than zinc is.",
+      "ar": "كل ما الفرق في النشاط أكبر، القوة الدافعة الكهربية أكبر، والماغنيسيوم أبعد عن النحاس من الزنك.",
+      "src": "Problem-solving (p. 80)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "The salt bridge completes the circuit and keeps each solution electrically neutral.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Ions move through the salt bridge to balance the charge produced by the electrode reactions.",
+      "ar": "صح — أيونات الملح بتتحرك عشان تحافظ على التعادل الكهربي في المحلولين.",
+      "src": "Lesson text (pp. 76–78)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Write the reactions at the two electrodes of the Daniell cell and the overall cell reaction, and explain why the cell stops working after a long time.",
+      "a": "At the anode (zinc): Zn → Zn²⁺ + 2e⁻ (oxidation). At the cathode (copper): Cu²⁺ + 2e⁻ → Cu (reduction). The overall reaction is Zn + Cu²⁺ → Zn²⁺ + Cu. The cell stops when the zinc is used up, when the copper ions are depleted, or when the zinc solution becomes saturated and the ions can no longer be supplied, so the difference in potential disappears."
+    }
+  ]
+}
