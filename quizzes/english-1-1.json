@@ -1,0 +1,114 @@
+{
+  "id": "english-1-1",
+  "subject": "english",
+  "unit": "1.1",
+  "lesson": "Social Media and Self-Image",
+  "lang": "en",
+  "unitBook": "Lesson 1-1 — Social Media and Self-Image",
+  "title": "اختبر نفسك — Social Media and Self-Image",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 13–18",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the media-analysis table, “Everyone knows exercise is essential” is marked as biased. Why?",
+      "options": [
+        "It makes an absolute claim for everybody instead of reporting evidence",
+        "It uses too many numbers",
+        "It is written in the passive voice",
+        "It contains a rhetorical question"
+      ],
+      "answer": 0,
+      "explain": "The biased version speaks for everyone with no evidence; the revised version uses hedging: “Many studies suggest that regular exercise plays an important role…”.",
+      "ar": "الجملة بتتكلم باسم الكل من غير دليل، والنسخة المعدّلة بتقول «دراسات كتير بتشير».",
+      "src": "Language in Context (p. 17)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which revision turns “Social media makes all teenagers aggressive” into neutral, hedged language?",
+      "options": [
+        "Some research implies that certain types of social media content could influence aggressive behavior.",
+        "Everyone knows social media makes teenagers aggressive.",
+        "Social media always makes teenagers aggressive.",
+        "All teenagers become aggressive because of social media."
+      ],
+      "answer": 0,
+      "explain": "The book's revised column replaces “all” with “certain types” and “makes” with “could influence”, and adds “some research implies”.",
+      "ar": "النسخة المعدّلة: «بعض الأبحاث بتشير إن أنواع معينة من المحتوى ممكن تأثر».",
+      "src": "Language in Context (p. 17)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the effect of hedging language such as “may”, “could” and “suggests”?",
+      "options": [
+        "It avoids overgeneralisation and leaves room for the evidence to be incomplete",
+        "It makes the claim stronger and more certain",
+        "It removes the need for evidence",
+        "It turns a statement into a question"
+      ],
+      "answer": 0,
+      "explain": "Hedging marks a claim as provisional, so the writer does not overstate what the evidence supports.",
+      "ar": "الـ hedging بيخلي الكلام احتمالي مش قاطع.",
+      "src": "Language in Context (p. 17)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Social media completely destroys teenagers' confidence.” Which two features make this sentence biased?",
+      "options": [
+        "The absolute verb “destroys” and the intensifier “completely”",
+        "The passive voice and the plural noun",
+        "The rhetorical question and the simile",
+        "The numbers and the date"
+      ],
+      "answer": 0,
+      "explain": "The book's table pairs absolute verbs with intensifiers as the marks of a biased claim; the revision softens both: “may negatively affect some teenagers' self-esteem”.",
+      "ar": "الفعل المطلق «destroys» والـ intensifier «completely».",
+      "src": "Language in Context (p. 17)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the exercise you must find one rhetorical question and one intensifier in the social media post. What is a rhetorical question?",
+      "options": [
+        "A question asked for effect, not because the writer expects an answer",
+        "A question that must be answered in writing",
+        "A question used only in exams",
+        "A question with two possible answers"
+      ],
+      "answer": 0,
+      "explain": "A rhetorical question is asked to persuade or to stir the reader, not to get information.",
+      "ar": "سؤال بلاغي بيتسأل للتأثير مش لإجابة.",
+      "src": "Interactive Exercise (p. 17)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The book's revised version of “Social media is completely dangerous and should be banned for teenagers” keeps the ban as a certainty.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. The revision is “Social media presents certain risks that may warrant guidelines for teenagers”: it hedges both the risk and the response.",
+      "ar": "غلط — النسخة المعدّلة بتقول «مخاطر معينة قد تستدعي إرشادات».",
+      "src": "Language in Context (p. 17)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain the difference between biased and hedged (neutral) language, and rewrite this sentence in neutral, hedged language: “Social media destroys teenagers' confidence.”",
+      "a": "Biased language states an opinion as if it were established fact: it uses absolute words like all, everyone, always, completely and destroys, and it leaves no room for counter-evidence. Hedged or neutral language reports what the evidence supports and marks how strong that support is, using expressions such as some research suggests, may, could, certain types of, and tends to. A neutral rewrite of “Social media destroys teenagers' confidence” is: “Research indicates that excessive social media use may negatively affect some teenagers' self-esteem.” The claim is still critical, but it is limited to excessive use, to some teenagers, and to a possible effect, which is what the evidence can actually support."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "english-1-2",
+  "subject": "english",
+  "unit": "1.2",
+  "lesson": "Exploring Modern Lifestyles",
+  "lang": "en",
+  "unitBook": "Lesson 1-2 — Exploring Modern Lifestyles",
+  "title": "اختبر نفسك — Exploring Modern Lifestyles",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 19–25",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, which meaning matches “sedentary”?",
+      "options": [
+        "involving little physical movement",
+        "paying careful attention to the present moment",
+        "a state of being comfortable, healthy and happy",
+        "noticeable or able to be tracked"
+      ],
+      "answer": 0,
+      "explain": "The book's matching list gives sedentary = involving little physical movement.",
+      "ar": "sedentary = حركة جسمانية قليلة.",
+      "src": "Vocabulary (p. 24)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “paying careful attention to the present moment”?",
+      "options": [
+        "mindfulness",
+        "well-being",
+        "measurable",
+        "nutritionist"
+      ],
+      "answer": 0,
+      "explain": "In the matching task, mindfulness is defined as paying careful attention to the present moment.",
+      "ar": "mindfulness = الانتباه للحظة الحاضرة.",
+      "src": "Vocabulary (p. 24)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “processed food” mean in the book's list?",
+      "options": [
+        "Any food changed from its natural state, often by adding sugar, salt or chemicals to make it last longer",
+        "Food that is grown at home",
+        "Food eaten only at restaurants",
+        "Food with no sugar at all"
+      ],
+      "answer": 0,
+      "explain": "The book defines processed food as any food changed from its natural state, often by adding sugar, salt or chemicals to make it last longer.",
+      "ar": "processed food = أكل اتغيّر عن حالته الطبيعية بمواد حافظة أو سكر أو ملح.",
+      "src": "Vocabulary (p. 24)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence uses a participial phrase correctly?",
+      "options": [
+        "Exercising regularly, people reduce the risk of serious diseases.",
+        "Exercising regularly, the risk of serious diseases is reduced.",
+        "People exercising regularly, the risk is reduced.",
+        "Regularly, exercising people reduces risk."
+      ],
+      "answer": 0,
+      "explain": "A participial phrase begins with an -ing or -ed verb and adds detail to the main clause; the book's example is “Exercising regularly, people reduce the risk of serious diseases.”",
+      "ar": "الصيغة الصحيحة: Exercising regularly, people reduce…",
+      "src": "Grammar Focus (p. 24)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does a relative clause with who, which or that do?",
+      "options": [
+        "It gives more information about a noun, defining or adding evidence",
+        "It replaces the main verb",
+        "It turns the sentence into a question",
+        "It removes the need for a subject"
+      ],
+      "answer": 0,
+      "explain": "The book explains that a relative clause uses who, which or that to give more information about a noun, defining or clarifying it.",
+      "ar": "الـ relative clause بتدي معلومات أكتر عن الاسم.",
+      "src": "Grammar Focus (p. 24)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "A participial phrase lets you pack more information into one sentence without losing clarity.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The book's application note says participial phrases present evidence efficiently while keeping the main claim in the main clause.",
+      "ar": "صح — Participial phrase بتزود معلومات من غير ما تلخبط الجملة.",
+      "src": "Grammar Focus (p. 24)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Use the vocabulary from the lesson to describe a healthy modern lifestyle, and show how participial phrases and relative clauses can make your writing more precise.",
+      "a": "A healthy modern lifestyle depends on well-being, which the lesson defines as a state of being comfortable, healthy and happy. It means avoiding a sedentary routine that involves little physical movement, and practising mindfulness, which is paying careful attention to the present moment. It also means choosing fresh food over processed food, which has been changed from its natural state, often by adding sugar, salt or chemicals to make it last longer, and taking the advice of a nutritionist, a health expert who advises on what to eat. Participial phrases and relative clauses help to present this evidence efficiently: “Exercising regularly, people reduce the risk of serious diseases” packs the condition into a phrase before the main claim, and “a sedentary routine that involves little physical movement” defines the term inside the same sentence without a separate sentence."
+    }
+  ]
+}
