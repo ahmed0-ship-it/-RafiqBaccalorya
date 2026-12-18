@@ -2010,5 +2010,16 @@
     "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
     "file": "quizzes/french-1.json",
     "count": 20
+  },
+  {
+    "id": "french-6",
+    "subject": "french",
+    "unit": "",
+    "lesson": "Le look quotidien",
+    "lang": "fr",
+    "unitBook": "",
+    "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+    "file": "quizzes/french-6.json",
+    "count": 29
   }
 ]
