@@ -2176,6 +2176,7 @@ window.__CONTENT__ = {
   function setupList(opts) {
     var state = { subject: "all", q: "" };
     var list = document.getElementById(opts.listId);
+    if (!list) return;
     var chips = document.getElementById(opts.chipsId);
     var input = opts.searchId ? document.getElementById(opts.searchId) : null;
 
@@ -5015,10 +5016,6 @@ window.__CONTENT__ = {
     setupList({
       listId: "lectures-list", chipsId: "lectures-chips", searchId: "lectures-search",
       items: function () { return CONTENT.lectures; }, emptyText: "مفيش محاضرات هنا لسه."
-    });
-    setupList({
-      listId: "files-list", chipsId: "files-chips", searchId: "files-search",
-      items: function () { return CONTENT.files; }, emptyText: "مفيش ملفات هنا لسه.", folders: true
     });
     setupHomeSubjects();
     setupSummaries();
