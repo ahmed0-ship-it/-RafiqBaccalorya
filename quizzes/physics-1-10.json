@@ -1,0 +1,98 @@
+{
+  "id": "physics-1-10",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Uniform Circular Motion and Centripetal Force",
+  "lang": "en",
+  "unitBook": "Lesson 1-10 — Uniform Circular Motion and Centripetal Force",
+  "title": "اختبر نفسك — Uniform Circular Motion and Centripetal Force",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 56–61",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 0.50 kg ball on a 2.0 m thread moves in a circle with angular velocity 3.0 rad/s. What is its speed?",
+      "options": [
+        "6.0 m/s",
+        "1.5 m/s",
+        "3.0 m/s",
+        "18 m/s"
+      ],
+      "answer": 0,
+      "explain": "v = ωr = 3.0 × 2.0 = 6.0 m/s.",
+      "ar": "السرعة = ω × r = ٣ × ٢ = ٦ م/ث.",
+      "src": "Exercise (a)(i) (p. 61)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the centripetal acceleration of that ball?",
+      "options": [
+        "18 m/s²",
+        "9.0 m/s²",
+        "36 m/s²",
+        "4.5 m/s²"
+      ],
+      "answer": 0,
+      "explain": "a = ω²r = 9.0 × 2.0 = 18 m/s² (the same as v²/r = 36/2).",
+      "ar": "العجلة المركزية = ω²r = ١٨ م/ث².",
+      "src": "Exercise (a)(ii) (p. 61)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What force is needed to keep that ball in its circle?",
+      "options": [
+        "9.0 N",
+        "18 N",
+        "4.5 N",
+        "3.0 N"
+      ],
+      "answer": 0,
+      "explain": "F = ma = 0.50 × 18 = 9.0 N, directed towards the centre.",
+      "ar": "القوة = ٠.٥ × ١٨ = ٩ نيوتن ناحية المركز.",
+      "src": "Exercise (a)(iii) (p. 61)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 3.0 kg object moves in a circle of radius 2.0 m, completing one revolution in 4.0 s. What is its angular velocity? (π = 3.14)",
+      "options": [
+        "1.6 rad/s",
+        "0.79 rad/s",
+        "3.1 rad/s",
+        "12.6 rad/s"
+      ],
+      "answer": 0,
+      "explain": "ω = 2π / T = 6.28 / 4.0 ≈ 1.6 rad/s.",
+      "ar": "ω = ٢π ÷ ٤ ≈ ١.٦ راديان/ث.",
+      "src": "Exercise (b)(i) (p. 61)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "In uniform circular motion the speed is constant but the velocity changes, because the direction of motion keeps changing.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Velocity is a vector, so a changing direction means a changing velocity and therefore an acceleration towards the centre.",
+      "ar": "صح — الاتجاه بيتغير، فالسرعة المتجهة بتتغير وفيه عجلة ناحية المركز.",
+      "src": "Lesson text (p. 56)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what centripetal force is and why a body cannot move in a circle without it, using the ball on the thread as an example.",
+      "a": "A body in uniform circular motion keeps a constant speed but its velocity direction changes continuously, so it has an acceleration of magnitude v²/r (or ω²r) directed towards the centre. By Newton's second law a net force must act in that direction, and this is the centripetal force. For the ball on the thread the tension in the thread supplies it: F = mω²r = 0.50 × 9.0 × 2.0 = 9.0 N. If the thread is cut the centripetal force disappears, and the ball then moves in a straight line along the tangent, which shows that the force is needed only to keep changing the direction."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "physics-1-11",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "Circular Motion: Horizontal and Vertical",
+  "lang": "en",
+  "unitBook": "Lesson 1-11 — Circular Motion: Horizontal and Vertical",
+  "title": "اختبر نفسك — Circular Motion: Horizontal and Vertical",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 62–68",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "For a conical pendulum with thread length l and angle θ to the vertical, the tension in the thread is:",
+      "options": [
+        "mg / cos θ",
+        "mg cos θ",
+        "mg sin θ",
+        "mg tan θ"
+      ],
+      "answer": 0,
+      "explain": "The vertical component of the tension must balance the weight: T cos θ = mg, so T = mg / cos θ.",
+      "ar": "المركبة الرأسية للشد بتوازن الوزن: T cos θ = mg ⇒ T = mg/cos θ.",
+      "src": "Try (i) (p. 67)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The centripetal force for a conical pendulum is provided by:",
+      "options": [
+        "the horizontal component of the tension, T sin θ",
+        "the weight of the ball",
+        "the vertical component of the tension",
+        "the friction on the thread"
+      ],
+      "answer": 0,
+      "explain": "The horizontal component T sin θ points towards the centre of the circle and supplies the centripetal force.",
+      "ar": "المركبة الأفقية T sin θ هي اللي بتوفر القوة المركزية.",
+      "src": "Lesson text (p. 64)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The period of a conical pendulum is:",
+      "options": [
+        "2π√(l cos θ / g)",
+        "2π√(l / g)",
+        "2π√(g / l)",
+        "2π√(l sin θ / g)"
+      ],
+      "answer": 0,
+      "explain": "The radius of the circle is l sin θ, and combining T sin θ = mv²/r with T cos θ = mg gives T = 2π√(l cos θ / g).",
+      "ar": "الدورة = ٢π√(l cos θ / g).",
+      "src": "Try (ii) (p. 67)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "If the angle θ of a conical pendulum increases, the tension in the thread increases.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. T = mg / cos θ, and cos θ falls as θ grows, so the tension rises.",
+      "ar": "صح — كل ما θ تزيد، cos θ تقل والشد يزيد.",
+      "src": "Lesson text (p. 65)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "At the top of a vertical circle the minimum speed needed to keep the string taut satisfies mg = mv²/r.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. At the top the weight itself provides the centripetal force at the minimum speed, so the string just stays taut.",
+      "ar": "صح — عند أعلى نقطة الوزن نفسه بيوفر القوة المركزية عند أقل سرعة.",
+      "src": "Lesson text (p. 66)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how the tension and the period of a conical pendulum are found from the forces on the ball.",
+      "a": "Two forces act on the ball: its weight mg downwards and the tension T along the thread. Resolving the tension, its vertical component T cos θ balances the weight and its horizontal component T sin θ points to the centre of the circle and acts as the centripetal force: T sin θ = mv²/r. Dividing one equation by the other gives tan θ = v²/(rg), and with r = l sin θ and v = 2πr/T the period comes out as T = 2π√(l cos θ / g). So a longer thread or a smaller angle gives a longer period, and the tension is T = mg / cos θ."
+    }
+  ]
+}
