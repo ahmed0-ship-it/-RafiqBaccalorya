@@ -2021,5 +2021,16 @@
     "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
     "file": "quizzes/french-6.json",
     "count": 29
+  },
+  {
+    "id": "french-7",
+    "subject": "french",
+    "unit": "",
+    "lesson": "Mon temps libre",
+    "lang": "fr",
+    "unitBook": "",
+    "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+    "file": "quizzes/french-7.json",
+    "count": 30
   }
 ]
