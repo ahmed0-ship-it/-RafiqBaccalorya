@@ -1,0 +1,226 @@
+{
+  "id": "programming-5",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تقنيات التشفير والمصادقة",
+  "lang": "en",
+  "unitBook": "Lesson 2-1",
+  "title": "اختبر نفسك — تقنيات التشفير والمصادقة",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 34–41",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In HTTPS, what is public-key cryptography used for?",
+      "options": [
+        "Sharing a key safely",
+        "Sending all the data quickly",
+        "Storing the password",
+        "Checking the user's identity"
+      ],
+      "answer": 0,
+      "explain": "« Public-key cryptography is used to share keys safely, and common-key cryptography is used to exchange large amounts of data quickly. »",
+      "ar": "المفتاح العام لتوصيل المفتاح بأمان.",
+      "src": "HTTPS Communication Flow, p. 36"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In HTTPS, what is common-key cryptography used for?",
+      "options": [
+        "Exchanging large amounts of data quickly",
+        "Sharing the key safely",
+        "Proving the site is genuine",
+        "Blocking unauthorized logins"
+      ],
+      "answer": 0,
+      "explain": "Common-key (symmetric) cryptography protects the data that follows, because it is fast.",
+      "ar": "المفتاح المشترك لنقل البيانات بسرعة.",
+      "src": "p. 36"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why is common-key cryptography used for the data rather than public-key cryptography?",
+      "options": [
+        "Because exchanging all data with public-key cryptography would be slow",
+        "Because public-key cryptography is illegal",
+        "Because common-key cryptography proves identity",
+        "Because public keys cannot be shared"
+      ],
+      "answer": 0,
+      "explain": "Solution B: exchanging all data using public-key cryptography would be slow, so common-key is used for data.",
+      "ar": "المفتاح العام بطيء على البيانات الكتير.",
+      "src": "Worked Example, p. 38"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does a digital signature do?",
+      "options": [
+        "Detects tampering or impersonation and prevents the sender denying it later",
+        "Speeds up the communication",
+        "Stores the password safely",
+        "Blocks unauthorized logins"
+      ],
+      "answer": 0,
+      "explain": "Table: digital signature — detects data tampering or impersonation of the sender, and makes it impossible for the sender to deny having sent the data (non-repudiation).",
+      "ar": "التوقيع الرقمي: كشف التلاعب ومنع الإنكار.",
+      "src": "Table, p. 37"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does a digital certificate do?",
+      "options": [
+        "Verifies that the communication partner is authentic",
+        "Encrypts the data",
+        "Speeds up the connection",
+        "Replaces the password"
+      ],
+      "answer": 0,
+      "explain": "Table: digital certificate — verifies that the communication partner is authentic.",
+      "ar": "الشهادة الرقمية: تتأكد إن الطرف التاني حقيقي.",
+      "src": "Table, p. 37"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is multi-factor authentication?",
+      "options": [
+        "Combining two or more of the three factors: knowledge, possession, biometric",
+        "Using two different passwords",
+        "Changing your password every month",
+        "Using a longer password"
+      ],
+      "answer": 0,
+      "explain": "« Multi-factor authentication … two or more of the three factors of authentication (knowledge, possession, biometric) are combined. »",
+      "ar": "أكتر من عامل من: معرفة، حيازة، بصمة.",
+      "src": "p. 36"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is NOT multi-factor authentication?",
+      "options": [
+        "Password + secret question",
+        "Password + smartphone notification",
+        "Password + SMS authentication",
+        "Face recognition + smart card"
+      ],
+      "answer": 0,
+      "explain": "A password and a secret question are both « knowledge », so that combination is not multi-factor.",
+      "ar": "باسورد + سؤال سري = عامل واحد بس.",
+      "src": "Exercise, p. 41"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A password is leaked and an unauthorized login occurs. Which technology primarily addresses this threat?",
+      "options": [
+        "Multi-factor authentication",
+        "Encryption",
+        "Digital signature",
+        "Digital certificate"
+      ],
+      "answer": 0,
+      "explain": "Multi-factor authentication prevents unauthorized logins even when one factor is broken.",
+      "ar": "الحماية: مصادقة متعددة العوامل.",
+      "src": "Exercise, p. 41"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Data is altered during communication. Which technology primarily addresses this?",
+      "options": [
+        "Digital signature",
+        "Multi-factor authentication",
+        "Digital certificate",
+        "Firewall"
+      ],
+      "answer": 0,
+      "explain": "A digital signature detects data tampering.",
+      "ar": "التلاعب في البيانات → توقيع رقمي.",
+      "src": "Exercise, p. 41"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A user is led to a fake website. Which technology primarily addresses this?",
+      "options": [
+        "Digital certificate",
+        "Encryption",
+        "Digital signature",
+        "Multi-factor authentication"
+      ],
+      "answer": 0,
+      "explain": "A digital certificate verifies that the communication partner (the site) is authentic.",
+      "ar": "موقع مزيّف → شهادة رقمية.",
+      "src": "Exercise, p. 41"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Communication content is intercepted by a third party. Which technology primarily addresses this?",
+      "options": [
+        "Encryption",
+        "Digital signature",
+        "Multi-factor authentication",
+        "Digital certificate"
+      ],
+      "answer": 0,
+      "explain": "Encryption prevents communication content from being read by third parties.",
+      "ar": "التجسس على المحتوى → تشفير.",
+      "src": "Exercise, p. 41"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "en",
+      "q": "Setting two passwords constitutes multi-factor authentication.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — both passwords are « knowledge », so only one factor is used.",
+      "ar": "غلط — الاتنين عامل معرفة واحد.",
+      "src": "Solution, p. 38"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "en",
+      "q": "HTTPS uses public-key cryptography for key exchange and common-key cryptography for data communication.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — this division of roles gives both security and speed.",
+      "ar": "صح.",
+      "src": "Solution, p. 38"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how HTTPS keeps an online purchase secure. Refer to the TLS handshake, public-key and common-key cryptography, and at least one other technology from the lesson.",
+      "a": "When the browser connects to the shop, the TLS handshake first proves who the server is: the site presents a digital certificate, which verifies that the communication partner is authentic and stops a fake site from impersonating the shop. During the same handshake, public-key cryptography is used to share a session key safely, because a public key can be exchanged openly without revealing the secret. Once both sides hold the same session key, common-key cryptography takes over for the data itself, because it is fast enough to exchange large amounts of data — using public-key cryptography for everything would be slow. After that, the customer's login is protected by multi-factor authentication, so a leaked password alone is not enough, and a digital signature on the payment data detects tampering and prevents the sender denying the transaction later. Each technology covers a different threat, which is why they are combined."
+    }
+  ]
+}

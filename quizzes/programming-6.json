@@ -1,0 +1,194 @@
+{
+  "id": "programming-6",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تصميم أمان الشبكات",
+  "lang": "en",
+  "unitBook": "Lesson 2-2",
+  "title": "اختبر نفسك — تصميم أمان الشبكات",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 42–48",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a firewall?",
+      "options": [
+        "A system at the entry/exit point that allows or denies communication based on rules set in advance",
+        "A program that encrypts the hard disk",
+        "A server that stores backups",
+        "A device that speeds up the network"
+      ],
+      "answer": 0,
+      "explain": "« A firewall allows or denies communication based on rules set in advance. »",
+      "ar": "الفايروول: يسمح أو يمنع حسب قواعد.",
+      "src": "p. 45"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does a VPN provide?",
+      "options": [
+        "An encrypted virtual private line, which reduces the risk of eavesdropping even on public WiFi",
+        "A faster Internet connection",
+        "A larger storage space",
+        "A second password"
+      ],
+      "answer": 0,
+      "explain": "Table and solution: a VPN creates an encrypted virtual private line; using it can reduce the risk of eavesdropping even on public WiFi.",
+      "ar": "VPN: خط خاص مشفّر.",
+      "src": "p. 45–46"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a DMZ?",
+      "options": [
+        "An area where public-facing servers are isolated from the internal network",
+        "A firewall inside the database",
+        "A backup data centre",
+        "A type of password policy"
+      ],
+      "answer": 0,
+      "explain": "Solution: a DMZ is an area where public-facing servers are isolated.",
+      "ar": "DMZ: منطقة معزولة للسيرفرات العامة.",
+      "src": "p. 46"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is defense in depth?",
+      "options": [
+        "Layering multiple security measures so that if one is breached the next still protects the system",
+        "Using one very strong firewall",
+        "Storing several backups",
+        "Hiring more security staff"
+      ],
+      "answer": 0,
+      "explain": "« Defense in depth … the concept of layering multiple security measures so that, even if one measure is breached, the next can still protect the system. »",
+      "ar": "الدفاع المتعدد الطبقات.",
+      "src": "Point!, p. 44"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which measure belongs to Layer 1 (network entry)?",
+      "options": [
+        "A firewall",
+        "A VPN",
+        "A DMZ",
+        "Endpoint protection"
+      ],
+      "answer": 0,
+      "explain": "Layer 1 network entry: block unauthorized communication using a firewall.",
+      "ar": "الطبقة 1: فايروول.",
+      "src": "p. 44"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which measure belongs to Layer 2 (communication path)?",
+      "options": [
+        "A VPN",
+        "A firewall",
+        "A DMZ",
+        "Endpoint antivirus"
+      ],
+      "answer": 0,
+      "explain": "Layer 2 communication path: encrypt communication using a VPN.",
+      "ar": "الطبقة 2: VPN.",
+      "src": "p. 44"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which measure belongs to Layer 3 (server placement)?",
+      "options": [
+        "A DMZ separating public-facing servers from the internal network",
+        "A firewall at the entry point",
+        "A VPN on the communication path",
+        "Antivirus on each PC"
+      ],
+      "answer": 0,
+      "explain": "Layer 3 server placement: separate public-facing servers from the internal network (DMZ).",
+      "ar": "الطبقة 3: DMZ.",
+      "src": "p. 44"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does zero trust mean?",
+      "options": [
+        "Verify every access",
+        "Trust everyone inside the network",
+        "Trust nobody at all and shut the network",
+        "Use no firewall"
+      ],
+      "answer": 0,
+      "explain": "Key terms: zero trust — verify every access.",
+      "ar": "zero trust: تحقّق من كل دخول.",
+      "src": "Key Terms, p. 45"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "A DMZ is a system that exposes all servers to the outside.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — a DMZ isolates public-facing servers from the internal network, it does not expose everything.",
+      "ar": "غلط — DMZ بتعزل مش بتكشف الكل.",
+      "src": "Worked Example, p. 45"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "A single firewall is enough to protect an organization's network.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — a single lock is not enough; modern security layers several measures so that a breach of one is still caught by the next.",
+      "ar": "غلط — طبقة واحدة مش كفاية.",
+      "src": "Point!, p. 43"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why is it safer to place a public web server in a DMZ rather than inside the internal network?",
+      "options": [
+        "Because if the public server is breached, the internal network is still protected",
+        "Because the DMZ makes the server faster",
+        "Because the DMZ stores backups",
+        "Because the DMZ replaces the firewall"
+      ],
+      "answer": 0,
+      "explain": "The DMZ separates public-facing servers from confidential internal data, so a breach of the public server does not expose the internal network.",
+      "ar": "لو السيرفر العام اتاخد، الداخلي لسه محمي.",
+      "src": "Pause & Think, p. 44"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why layering several security measures (defense in depth) protects an organization better than relying on a firewall alone. Refer to what happens if one measure is breached and to zero trust.",
+      "a": "A firewall alone is a single lock: it filters traffic at the network entry according to rules, but if an attacker gets past it — through a stolen password, a phishing link or a laptop taken outside the network — nothing else stands in the way, and all the confidential data behind it is exposed. Defense in depth assumes that any one measure can fail and places the next one behind it: a firewall at the entry, a VPN so that traffic on public networks cannot be read, a DMZ so that a breached public web server does not touch the internal network, and endpoint protection on each device. Each layer covers a different attack path, so a breach of one is contained by the next. Zero trust completes the design by verifying every access instead of trusting anything inside the perimeter, which removes the assumption that a user or device is safe because of where it is."
+    }
+  ]
+}

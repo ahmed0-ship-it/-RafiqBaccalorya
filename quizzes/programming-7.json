@@ -1,0 +1,210 @@
+{
+  "id": "programming-7",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+  "lang": "en",
+  "unitBook": "Lesson 2-3",
+  "title": "اختبر نفسك — الاستجابة للحوادث وإدارة المخاطر",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 49–55",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a security incident?",
+      "options": [
+        "A situation in which actual damage occurs due to an information security problem",
+        "Any warning message on a computer",
+        "A software update",
+        "A slow Internet connection"
+      ],
+      "answer": 0,
+      "explain": "« A security incident … a situation in which actual damage occurs due to an information security problem. »",
+      "ar": "الحادث: ضرر فعلي بسبب مشكلة أمنية.",
+      "src": "p. 50"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which is the correct order of the six stages of incident response?",
+      "options": [
+        "Preparation → Detection → Containment → Eradication → Recovery → Prevention of recurrence",
+        "Detection → Eradication → Containment → Recovery → Preparation → Prevention",
+        "Preparation → Containment → Detection → Recovery → Eradication → Prevention",
+        "Detection → Containment → Recovery → Eradication → Preparation → Prevention"
+      ],
+      "answer": 0,
+      "explain": "The book's order is Preparation, Detection, Containment, Eradication, Recovery, and prevention of recurrence.",
+      "ar": "الترتيب: تحضير ← اكتشاف ← احتواء ← استئصال ← استعادة ← منع التكرار.",
+      "src": "p. 51; Exercise, p. 55"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why must containment come before eradication?",
+      "options": [
+        "Because the spread of damage must be stopped before the cause is removed",
+        "Because eradication is impossible",
+        "Because containment deletes the backups",
+        "Because eradication comes first in the book"
+      ],
+      "answer": 0,
+      "explain": "« In incident response, it is important to first prevent the spread of damage before removing the cause. »",
+      "ar": "نمنع الانتشار الأول وبعدين نشيل السبب.",
+      "src": "Worked Example, p. 52"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How is the size of a risk determined?",
+      "options": [
+        "Risk size = Impact × Likelihood",
+        "Risk size = Impact alone",
+        "Risk size = Likelihood alone",
+        "Risk size = Cost ÷ Time"
+      ],
+      "answer": 0,
+      "explain": "« Risk size = Impact × Likelihood ».",
+      "ar": "حجم الخطر = الأثر × الاحتمال.",
+      "src": "p. 51"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which risk has the highest priority? (impact, likelihood)",
+      "options": [
+        "Impact large (3), likelihood high (3)",
+        "Impact small (1), likelihood high (3)",
+        "Impact large (3), likelihood medium (2)",
+        "Impact small (1), likelihood low (1)"
+      ],
+      "answer": 0,
+      "explain": "3 × 3 = 9, the highest score in the exercise (the next is 3 × 2 = 6).",
+      "ar": "3×3=9 أعلى أولوية.",
+      "src": "Exercise, p. 55"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is NOT an example of a security incident?",
+      "options": [
+        "A software update performed to add new features",
+        "Data encrypted by ransomware",
+        "Customer information leaked through unauthorized access",
+        "A website knocked offline"
+      ],
+      "answer": 0,
+      "explain": "A feature update is normal operation, not damage.",
+      "ar": "تحديث بضيف ميزات مش حادث.",
+      "src": "Exercise, p. 53"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Disconnecting a malware-infected computer from the network belongs to which stage?",
+      "options": [
+        "Containment",
+        "Detection",
+        "Eradication",
+        "Recovery"
+      ],
+      "answer": 0,
+      "explain": "Disconnecting the infected machine limits the spread of damage, which is containment.",
+      "ar": "فصل الجهاز = احتواء.",
+      "src": "Worked Example, p. 52"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Removing the malware infection belongs to which stage?",
+      "options": [
+        "Eradication",
+        "Containment",
+        "Preparation",
+        "Recovery"
+      ],
+      "answer": 0,
+      "explain": "Eradication means removing the cause.",
+      "ar": "إزالة السبب = استئصال.",
+      "src": "Worked Example, p. 52"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Analysing the cause and taking measures so the same incident does not happen again belongs to which stage?",
+      "options": [
+        "Prevention of recurrence",
+        "Detection",
+        "Containment",
+        "Recovery"
+      ],
+      "answer": 0,
+      "explain": "The last stage is prevention of recurrence (post-incident measures).",
+      "ar": "منع التكرار.",
+      "src": "Worked Example, p. 52"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "The size of a risk can be determined by impact alone.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — risk size is impact × likelihood.",
+      "ar": "غلط — لازم الأثر والاحتمال.",
+      "src": "Worked Example, p. 52"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "The final stage of incident response is prevention of recurrence.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — after recovery, measures are taken so the same incident does not return.",
+      "ar": "صح.",
+      "src": "p. 52"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Establishing response procedures in advance, in preparation for incidents, belongs to which stage?",
+      "options": [
+        "Preparation",
+        "Detection",
+        "Recovery",
+        "Eradication"
+      ],
+      "answer": 0,
+      "explain": "Preparation is the first stage: procedures are set up before anything happens.",
+      "ar": "التحضير المسبق.",
+      "src": "Worked Example, p. 52"
+    }
+  ],
+  "essays": [
+    {
+      "q": "An online shop has just detected that customer data has been leaked. Using the six-stage response and risk assessment, name the next two stages it should carry out and why, and identify one risk it should prioritize afterward.",
+      "a": "Detection has just happened, so the next stage is containment: the shop must stop the spread of damage — isolate the affected server, block the entry point the attacker used, and preserve logs as evidence — because acting on the cause while the leak is still running only increases the exposure. The stage after that is eradication: remove the cause, for example close the vulnerability, remove any malware or unauthorized account, and patch the system. Only then should it recover clean systems from backup and finally take measures to prevent recurrence. For risk assessment it should score risks as impact × likelihood and prioritise the highest product: a repeat leak of the same customer database would have a large impact and, since the vulnerability was just exploited, a high likelihood, so it ranks above a smaller, less likely threat such as a brief website outage."
+    }
+  ]
+}
