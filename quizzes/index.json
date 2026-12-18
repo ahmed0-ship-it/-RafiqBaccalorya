@@ -2065,5 +2065,49 @@
     "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
     "file": "quizzes/italian-3.json",
     "count": 32
+  },
+  {
+    "id": "programming-1",
+    "subject": "programming",
+    "unit": "1",
+    "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+    "lang": "en",
+    "unitBook": "Lesson 1-1",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-1.json",
+    "count": 12
+  },
+  {
+    "id": "programming-2",
+    "subject": "programming",
+    "unit": "1",
+    "lesson": "كيف يعمل الذكاء الاصطناعي",
+    "lang": "en",
+    "unitBook": "Lesson 1-2",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-2.json",
+    "count": 12
+  },
+  {
+    "id": "programming-3",
+    "subject": "programming",
+    "unit": "1",
+    "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+    "lang": "en",
+    "unitBook": "Lesson 1-3",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-3.json",
+    "count": 11
+  },
+  {
+    "id": "programming-4",
+    "subject": "programming",
+    "unit": "1",
+    "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+    "lang": "en",
+    "unitBook": "Lesson 1-4",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-4.json",
+    "count": 11
   }
 ]
