@@ -987,5 +987,27 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-1-7.json",
     "count": 5
+  },
+  {
+    "id": "physics-1-8",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "The Law of Conservation of Momentum",
+    "lang": "en",
+    "unitBook": "Lesson 1-8 — The Law of Conservation of Momentum",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-8.json",
+    "count": 5
+  },
+  {
+    "id": "physics-1-9",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Momentum and Mechanical Energy",
+    "lang": "en",
+    "unitBook": "Lesson 1-9 — Momentum and Mechanical Energy",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-9.json",
+    "count": 5
   }
 ]
