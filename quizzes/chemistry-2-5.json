@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-2-5",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Electrolysis (1) (Reactions at Electrodes)",
+  "lang": "en",
+  "unitBook": "Lesson 2-5 — Electrolysis (1) (Reactions at Electrodes)",
+  "title": "اختبر نفسك — Electrolysis (1) (Reactions at Electrodes)",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 86–90",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "During the electrolysis of sodium chloride solution, sodium metal does not form at the cathode because:",
+      "options": [
+        "hydrogen ions are easier to reduce, so hydrogen gas is produced",
+        "sodium ions cannot reach the cathode",
+        "sodium metal dissolves at once in water",
+        "the cathode is made of platinum"
+      ],
+      "answer": 0,
+      "explain": "Sodium is more reactive than hydrogen, so the hydrogen ions are reduced preferentially and hydrogen gas is released.",
+      "ar": "الصوديوم أنشط من الهيدروجين، فأيونات الهيدروجين بتتختزل أولًا وينطلق هيدروجين.",
+      "src": "Think like a chemist (p. 90)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "During the electrolysis of copper(II) sulfate solution with platinum electrodes, what happens at the cathode?",
+      "options": [
+        "Cu²⁺ + 2e⁻ → Cu",
+        "2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "2H⁺ + 2e⁻ → H₂",
+        "Cu → Cu²⁺ + 2e⁻"
+      ],
+      "answer": 0,
+      "explain": "Copper ions are discharged at the cathode and deposited as copper metal.",
+      "ar": "أيونات النحاس بتترسب عند الكاثود.",
+      "src": "Try — Q1(c) (p. 90)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "During the electrolysis of dilute sulfuric acid with platinum electrodes, what happens at the anode?",
+      "options": [
+        "2H₂O → O₂ + 4H⁺ + 4e⁻",
+        "2H⁺ + 2e⁻ → H₂",
+        "Cu → Cu²⁺ + 2e⁻",
+        "2Cl⁻ → Cl₂ + 2e⁻"
+      ],
+      "answer": 0,
+      "explain": "Water is oxidised at the anode, giving off oxygen and releasing hydrogen ions.",
+      "ar": "الماء بيتأكسد عند الأنود وينطلق أكسجين.",
+      "src": "Try — Q1(a) (p. 90)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the ion-exchange membrane method for producing sodium hydroxide, what forms at the two electrodes?",
+      "options": [
+        "Chlorine at the anode and hydrogen at the cathode, leaving Na⁺ and OH⁻ to form NaOH",
+        "Oxygen at the anode and chlorine at the cathode",
+        "Sodium metal at the cathode and oxygen at the anode",
+        "Hydrogen at both electrodes"
+      ],
+      "answer": 0,
+      "explain": "Chloride ions are oxidised to chlorine at the anode, water is reduced to hydrogen at the cathode, and the sodium ions pass through the membrane to meet the hydroxide ions.",
+      "ar": "كلور عند الأنود وهيدروجين عند الكاثود، وأيونات الصوديوم بتعدي الغشاء وتتحد بالهيدروكسيد.",
+      "src": "Try — Q2 (p. 90)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "In any electrolytic cell, oxidation takes place at the anode.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The anode is where electrons are lost, whether the cell is galvanic or electrolytic.",
+      "ar": "صح — الأنود دايمًا مكان التأكسد.",
+      "src": "Lesson text (p. 86)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why sodium metal is not produced when sodium chloride solution is electrolysed, and describe what is produced at each electrode instead.",
+      "a": "Sodium is a very reactive metal, so its ions are harder to reduce than hydrogen ions from water. At the cathode the hydrogen ions are reduced instead: 2H₂O + 2e⁻ → H₂ + 2OH⁻, giving hydrogen gas and hydroxide ions, so sodium stays in solution as Na⁺. At the anode the chloride ions are oxidised to chlorine: 2Cl⁻ → Cl₂ + 2e⁻. The result is chlorine at the anode, hydrogen at the cathode, and sodium hydroxide left in the solution."
+    }
+  ]
+}

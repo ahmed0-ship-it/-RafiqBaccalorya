@@ -1,0 +1,100 @@
+{
+  "id": "chemistry-2-6",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "lang": "en",
+  "unitBook": "Lesson 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "title": "اختبر نفسك — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 91–96",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which equation directly relates current and time to the quantity of electricity?",
+      "options": [
+        "Q = It",
+        "PV = nRT",
+        "π = cRT",
+        "Δt = Km"
+      ],
+      "answer": 0,
+      "explain": "The charge passed equals the current multiplied by the time it flows.",
+      "ar": "الشحنة = شدة التيار × الزمن.",
+      "src": "Try — Q1 (p. 96)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In copper electrorefining, the impure copper acts as the:",
+      "options": [
+        "anode",
+        "cathode",
+        "electrolyte",
+        "salt bridge"
+      ],
+      "answer": 0,
+      "explain": "The impure copper is oxidised at the anode, and pure copper is deposited at the cathode.",
+      "ar": "النحاس غير النقي بيتأكسد عند الأنود، والنقي بيترسب عند الكاثود.",
+      "src": "Try — Q2 (p. 96)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A current of 10 A flows for 32 minutes and 10 seconds. How many moles of electrons pass? (F = 9.65 × 10⁴ C/mol)",
+      "options": [
+        "0.20 mol",
+        "0.10 mol",
+        "0.40 mol",
+        "2.0 mol"
+      ],
+      "answer": 0,
+      "explain": "t = 1930 s, so Q = 10 × 1930 = 19300 C, and n = 19300 / 9.65 × 10⁴ ≈ 0.20 mol.",
+      "ar": "الزمن ١٩٣٠ ثانية، والشحنة ١٩٣٠٠ كولوم، والمولات ≈ ٠.٢٠.",
+      "src": "Try — Q3(a) (p. 96)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In that experiment, electrode A is the cathode in copper(II) sulfate solution. What is its mass change? (Cu = 64)",
+      "options": [
+        "+6.4 g",
+        "−6.4 g",
+        "+12.8 g",
+        "±0 g"
+      ],
+      "answer": 0,
+      "explain": "0.20 mol of electrons deposits 0.10 mol of copper, and 0.10 × 64 = 6.4 g, so the cathode gains 6.4 g.",
+      "ar": "٠.٢ مول إلكترونات بترسّب ٠.١ مول نحاس = ٦.٤ جم زيادة.",
+      "src": "Try — Q3(c) (p. 96)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the second cell (sodium sulfate solution), what volume of gas is released at electrode C at 0 °C and 1.013 × 10⁵ Pa?",
+      "options": [
+        "1.12 L of oxygen",
+        "2.24 L of oxygen",
+        "1.12 L of hydrogen",
+        "2.24 L of chlorine"
+      ],
+      "answer": 0,
+      "explain": "0.20 mol of electrons gives 0.05 mol of O₂, and 0.05 × 22.4 = 1.12 L at standard conditions.",
+      "ar": "٠.٢ مول إلكترونات = ٠.٠٥ مول أكسجين، × ٢٢.٤ = ١.١٢ لتر.",
+      "src": "Try — Q3(d) (p. 96)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how the quantity of electricity is used to calculate the mass deposited at an electrode, using a current of 10 A for 1930 s in copper(II) sulfate solution. (F = 9.65 × 10⁴ C/mol, Cu = 64)",
+      "a": "First find the charge: Q = It = 10 × 1930 = 19300 C. Then the moles of electrons: n = Q/F = 19300 / 9.65 × 10⁴ ≈ 0.20 mol. The cathode reaction is Cu²⁺ + 2e⁻ → Cu, so two moles of electrons deposit one mole of copper: 0.20 mol of electrons gives 0.10 mol of copper, and 0.10 × 64 = 6.4 g of copper is deposited on the cathode."
+    }
+  ]
+}
