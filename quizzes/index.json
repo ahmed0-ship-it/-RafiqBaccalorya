@@ -1625,5 +1625,49 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-1-4.json",
     "count": 6
+  },
+  {
+    "id": "english-2-1",
+    "subject": "english",
+    "unit": "2.1",
+    "lesson": "Screen Time and Young People",
+    "lang": "en",
+    "unitBook": "Lesson 2-1 — Screen Time and Young People",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-2-1.json",
+    "count": 6
+  },
+  {
+    "id": "english-2-2",
+    "subject": "english",
+    "unit": "2.2",
+    "lesson": "Creative Arts as Leisure Activities",
+    "lang": "en",
+    "unitBook": "Lesson 2-2 — Creative Arts as Leisure Activities",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-2-2.json",
+    "count": 6
+  },
+  {
+    "id": "english-2-3",
+    "subject": "english",
+    "unit": "2.3",
+    "lesson": "Sport and Physical Activity as Leisure",
+    "lang": "en",
+    "unitBook": "Lesson 2-3 — Sport and Physical Activity as Leisure",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-2-3.json",
+    "count": 6
+  },
+  {
+    "id": "english-2-4",
+    "subject": "english",
+    "unit": "2.4",
+    "lesson": "Not Exactly a Relaxing Day",
+    "lang": "en",
+    "unitBook": "Lesson 2-4 — Not Exactly a Relaxing Day",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-2-4.json",
+    "count": 6
   }
 ]
