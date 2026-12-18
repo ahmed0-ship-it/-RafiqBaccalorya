@@ -1691,5 +1691,27 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-3-2.json",
     "count": 12
+  },
+  {
+    "id": "english-3-3",
+    "subject": "english",
+    "unit": "3.3",
+    "lesson": "The Viral Past",
+    "lang": "en",
+    "unitBook": "Lesson 3.3 — The Viral Past",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-3-3.json",
+    "count": 13
+  },
+  {
+    "id": "english-3-4",
+    "subject": "english",
+    "unit": "3.4",
+    "lesson": "Social Media and Historical Events",
+    "lang": "en",
+    "unitBook": "Lesson 3.4 — Social Media and Historical Events",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-3-4.json",
+    "count": 14
   }
 ]
