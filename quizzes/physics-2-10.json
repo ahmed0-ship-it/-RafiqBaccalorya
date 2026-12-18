@@ -1,0 +1,114 @@
+{
+  "id": "physics-2-10",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "Lenses and Images",
+  "lang": "en",
+  "unitBook": "Lesson 2-10 — Lenses and Images",
+  "title": "اختبر نفسك — Lenses and Images",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 134–141",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An object is placed 50 cm in front of a convex lens of focal length 30 cm. Where is the image, and what type is it?",
+      "options": [
+        "75 cm on the other side, real and inverted",
+        "75 cm on the same side, virtual and erect",
+        "30 cm on the other side, real and inverted",
+        "19 cm on the other side, real and inverted"
+      ],
+      "answer": 0,
+      "explain": "1/b = 1/f − 1/a = 1/30 − 1/50 = 2/150, so b = 75 cm. A positive image distance for a convex lens means a real image, and the magnification −b/a = −1.5 shows it is inverted.",
+      "ar": "١/b = ١/٣٠ − ١/٥٠ = ٢/١٥٠، فـ b = ٧٥ سم، وصورة حقيقية مقلوبة.",
+      "src": "Exercise 2(a)(i) (p. 141)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An object is placed 8.0 cm in front of a convex lens of focal length 10 cm. What are the image distance and the magnification?",
+      "options": [
+        "b = −40 cm, magnification 5.0",
+        "b = +40 cm, magnification 5.0",
+        "b = −4.4 cm, magnification 0.55",
+        "b = −18 cm, magnification 2.3"
+      ],
+      "answer": 0,
+      "explain": "1/b = 1/10 − 1/8.0 = −1/40, so b = −40 cm: a virtual, erect image, magnified by |b/a| = 40/8.0 = 5.0.",
+      "ar": "١/b = ١/١٠ − ١/٨ = −١/٤٠، فـ b = −٤٠ سم، صورة تقديرية معتدلة ومكبرة ٥ مرات.",
+      "src": "Exercise 2(a)(ii) (p. 141)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An object is placed 10 cm in front of a concave lens of focal length 15 cm. Where is the image and what type is it?",
+      "options": [
+        "6.0 cm on the same side, virtual and erect",
+        "30 cm on the other side, real and inverted",
+        "6.0 cm on the other side, real and erect",
+        "15 cm on the same side, virtual and erect"
+      ],
+      "answer": 0,
+      "explain": "1/b = −1/15 − 1/10 = −5/30, so b = −6.0 cm: a virtual, erect image on the same side as the object, diminished (magnification 0.60).",
+      "ar": "١/b = −١/١٥ − ١/١٠ = −٥/٣٠، فـ b = −٦ سم، صورة تقديرية معتدلة ومصغرة ٠.٦.",
+      "src": "Exercise 2(a)(iii) (p. 141)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A screen is 50 cm from an object and a convex lens of focal length 12 cm is moved between them. At which distances from the object is a clear image formed on the screen?",
+      "options": [
+        "20 cm and 30 cm",
+        "12 cm and 38 cm",
+        "25 cm only",
+        "10 cm and 40 cm"
+      ],
+      "answer": 0,
+      "explain": "A sharp image on the screen needs a + b = 50 with 1/a + 1/b = 1/12, so ab = 600. Solving a² − 50a + 600 = 0 gives a = 20 cm or a = 30 cm.",
+      "ar": "a + b = ٥٠ وab = ٦٠٠، فـ a = ٢٠ سم أو ٣٠ سم.",
+      "src": "Exercise 2(b) (p. 141)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "An object is placed 30 cm in front of a convex lens of focal length 12 cm. What is the image distance, with its sign, and is the image real or virtual?",
+      "options": [
+        "b = +20 cm, real",
+        "b = −20 cm, virtual",
+        "b = +8.6 cm, real",
+        "b = +18 cm, real"
+      ],
+      "answer": 0,
+      "explain": "1/b = 1/12 − 1/30 = (5 − 2)/60 = 3/60, so b = +20 cm. The positive sign means a real image, formed on the far side of the lens.",
+      "ar": "١/b = ١/١٢ − ١/٣٠ = ٣/٦٠، فـ b = +٢٠ سم، صورة حقيقية.",
+      "src": "Exam-style question (p. 141)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "A concave lens always forms a virtual, erect and diminished image of a real object.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. With a negative focal length, 1/b = 1/f − 1/a is always negative for a positive object distance, so the image is virtual, erect and smaller than the object.",
+      "ar": "صح — العدسة المقعرة بتكوّن صورة تقديرية معتدلة ومصغرة دايمًا.",
+      "src": "Lesson text (p. 136)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Using the thin-lens relation, find the image formed by a convex lens of focal length 12 cm when the object is 30 cm in front of it, and explain the meaning of the sign of the image distance.",
+      "a": "The thin-lens relation is 1/a + 1/b = 1/f, with the object distance a measured positive in front of the lens. Substituting a = 30 cm and f = 12 cm: 1/b = 1/12 − 1/30 = (5 − 2)/60 = 3/60, so b = +20 cm. A positive image distance means the image is formed on the opposite side of the lens from the object, where light really passes: a real image, which can be caught on a screen. Its magnification is −b/a = −20/30 = −0.67, the minus sign showing the image is inverted, and its size is two-thirds of the object. If b had come out negative, the image would be on the same side as the object: virtual, erect, and not projectable."
+    }
+  ]
+}

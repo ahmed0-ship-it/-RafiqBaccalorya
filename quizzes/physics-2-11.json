@@ -1,0 +1,114 @@
+{
+  "id": "physics-2-11",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "Young’s Double-Slit Experiment",
+  "lang": "en",
+  "unitBook": "Lesson 2-11 — Young’s Double-Slit Experiment",
+  "title": "اختبر نفسك — Young’s Double-Slit Experiment",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 142–147",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In a double-slit experiment the fringe spacing is 4.5 mm, the slit separation is 0.20 mm and the slit-to-screen distance is 1.5 m. What is the wavelength of the light?",
+      "options": [
+        "6.0 × 10⁻⁷ m",
+        "3.3 × 10⁻⁷ m",
+        "6.0 × 10⁻⁴ m",
+        "1.5 × 10⁻⁶ m"
+      ],
+      "answer": 0,
+      "explain": "λ = Δy d / D = (4.5 × 10⁻³ × 0.20 × 10⁻³)/1.5 = 6.0 × 10⁻⁷ m.",
+      "ar": "λ = Δy d/D = ٦.٠ × ١٠⁻⁷ م.",
+      "src": "Exercise (a)(i) (p. 147)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The space between the slits and the screen is then filled with water of refractive index 1.3. What is the new fringe spacing?",
+      "options": [
+        "3.5 mm",
+        "5.9 mm",
+        "4.5 mm",
+        "1.3 mm"
+      ],
+      "answer": 0,
+      "explain": "In water the wavelength becomes λ/n, so the spacing shrinks by the same factor: 4.5/1.3 ≈ 3.5 mm.",
+      "ar": "الطول الموجي بيبقى λ/n، فالمسافة بتقل: ٤.٥/١.٣ ≈ ٣.٥ مم.",
+      "src": "Exercise (a)(ii) (p. 147)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What happens to the spacing between adjacent bright fringes if the slit separation is increased?",
+      "options": [
+        "It becomes smaller",
+        "It becomes larger",
+        "It stays the same",
+        "It doubles"
+      ],
+      "answer": 0,
+      "explain": "Δy = λD/d, so the spacing is inversely proportional to the slit separation: a bigger d gives a smaller spacing.",
+      "ar": "Δy = λD/d، فلو d زادت المسافة بتقل.",
+      "src": "Exercise (b)(i) (p. 147)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What happens to that spacing if the screen is moved farther from the slits, and if the light is changed to a longer wavelength?",
+      "options": [
+        "Larger in both cases",
+        "Smaller in both cases",
+        "Larger then smaller",
+        "Smaller then larger"
+      ],
+      "answer": 0,
+      "explain": "Δy = λD/d grows with both the screen distance D and the wavelength λ.",
+      "ar": "Δy = λD/d بتزيد لو D زادت أو λ زادت.",
+      "src": "Exercise (b)(ii), (iii) (p. 147)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In a double-slit experiment d = 0.40 mm, D = 2.0 m and λ = 6.0 × 10⁻⁷ m. What is the spacing between adjacent bright fringes?",
+      "options": [
+        "3.0 mm",
+        "0.30 mm",
+        "1.2 mm",
+        "6.0 mm"
+      ],
+      "answer": 0,
+      "explain": "Δy = λD/d = (6.0 × 10⁻⁷ × 2.0)/(0.40 × 10⁻³) = 3.0 × 10⁻³ m = 3.0 mm.",
+      "ar": "Δy = λD/d = ٣.٠ مم.",
+      "src": "Exam-style question (p. 147)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "The central fringe of a double-slit pattern is bright because the path difference from the two slits to that point is zero.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Zero path difference means the two waves arrive in phase and reinforce, giving maximum brightness at the centre.",
+      "ar": "صح — فرق المسار صفر فالموجتين بيوصلوا متفقين في الطور.",
+      "src": "Lesson question answered (p. 147)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how Young's double-slit experiment produces bright and dark fringes, and use the fringe-spacing relation to find the wavelength when the spacing is 4.5 mm, the slits are 0.20 mm apart and the screen is 1.5 m away.",
+      "a": "The two slits are illuminated by the same light, so they act as coherent sources with a constant phase difference, and the waves from them overlap on the screen. At a point a distance x from the centre the path difference is Δ ≈ dx/D. Where Δ = nλ the waves arrive in phase and the fringe is bright; where Δ = (n + ½)λ they arrive in antiphase and the fringe is dark. Adjacent bright fringes are therefore separated by Δy = λD/d. Rearranging, λ = Δy d/D = (4.5 × 10⁻³ m × 0.20 × 10⁻³ m)/1.5 m = 6.0 × 10⁻⁷ m. Immersing the space in water shortens the wavelength to λ/n, so the fringes move closer together by the factor 1.3, to about 3.5 mm."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "physics-2-9",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "Refraction and Total Internal Reflection of Light",
+  "lang": "en",
+  "unitBook": "Lesson 2-9 — Refraction and Total Internal Reflection of Light",
+  "title": "اختبر نفسك — Refraction and Total Internal Reflection of Light",
+  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 128–133",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Light travels in a substance of refractive index 1.5. What is its speed there? (c = 3.0 × 10⁸ m/s)",
+      "options": [
+        "2.0 × 10⁸ m/s",
+        "4.5 × 10⁸ m/s",
+        "1.5 × 10⁸ m/s",
+        "3.0 × 10⁸ m/s"
+      ],
+      "answer": 0,
+      "explain": "n = c/v, so v = c/n = 3.0 × 10⁸/1.5 = 2.0 × 10⁸ m/s.",
+      "ar": "v = c/n = ٢.٠ × ١٠⁸ م/ث.",
+      "src": "Exercise (a)(i) (p. 133)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The wavelength of that light in the substance (n = 1.5) is 4.0 × 10⁻⁷ m. What is its wavelength in air?",
+      "options": [
+        "6.0 × 10⁻⁷ m",
+        "2.7 × 10⁻⁷ m",
+        "4.0 × 10⁻⁷ m",
+        "9.0 × 10⁻⁷ m"
+      ],
+      "answer": 0,
+      "explain": "The frequency does not change, so λ₀ = nλ = 1.5 × 4.0 × 10⁻⁷ = 6.0 × 10⁻⁷ m.",
+      "ar": "λ₀ = nλ = ٦.٠ × ١٠⁻⁷ م.",
+      "src": "Exercise (a)(ii) (p. 133)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "That light (n = 1.5) meets the substance–air boundary at 30°. What is sin r for the refracted ray?",
+      "options": [
+        "0.75",
+        "0.50",
+        "0.33",
+        "1.0"
+      ],
+      "answer": 0,
+      "explain": "n₁ sin θ₁ = n₂ sin θ₂: 1.5 × sin 30° = 1.0 × sin r, so sin r = 1.5 × 0.5 = 0.75.",
+      "ar": "١.٥ × sin ٣٠ = sin r، فـ sin r = ٠.٧٥.",
+      "src": "Exercise (a)(iii) (p. 133)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A point source is 0.20 m below a glass surface of refractive index 5/3. What is the minimum radius of a disk on the surface that stops the light from emerging into the air?",
+      "options": [
+        "0.15 m",
+        "0.20 m",
+        "0.11 m",
+        "0.25 m"
+      ],
+      "answer": 0,
+      "explain": "sin θ_c = n₂/n₁ = 1/(5/3) = 0.60, so tan θ_c = 0.60/0.80 = 0.75 and r = h tan θ_c = 0.20 × 0.75 = 0.15 m.",
+      "ar": "sin θ_c = ٠.٦ وtan θ_c = ٠.٧٥، فـ r = ٠.٢ × ٠.٧٥ = ٠.١٥ م.",
+      "src": "Exercise (b) (p. 133)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Light in a glass block of refractive index 1.5 reaches the glass–air surface. What is sin θ_c, and what happens to a ray meeting the surface at a greater angle of incidence?",
+      "options": [
+        "sin θ_c = 0.67, and the ray is totally reflected back into the glass",
+        "sin θ_c = 0.67, and the ray refracts along the surface",
+        "sin θ_c = 1.5, and the ray is totally reflected",
+        "sin θ_c = 0.44, and the ray escapes into the air"
+      ],
+      "answer": 0,
+      "explain": "sin θ_c = n₂/n₁ = 1.0/1.5 = 0.67. Beyond that angle there is no refracted ray at all: all the light is reflected back into the glass.",
+      "ar": "sin θ_c = ١/١.٥ = ٠.٦٧، وبعد الزاوية دي الضوء بيتعكس كله جوه الزجاج.",
+      "src": "Exam-style question (p. 133)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "Total internal reflection can happen when light travels from a denser medium to a rarer one, but not the other way round.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Only from the denser side does the refracted ray bend away from the normal, so only then can it reach 90° and disappear.",
+      "ar": "صح — لازم الضوء يجي من الوسط الأكثف للوسط الأقل عشان يحصل الانعكاس الكلي.",
+      "src": "Lesson question answered (p. 133)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what the critical angle is, derive sin θ_c = n₂/n₁, and use it to find the smallest disk that hides a point source 0.20 m under a glass surface of refractive index 5/3.",
+      "a": "Going from a denser medium into a rarer one the refracted ray bends away from the normal, and as the angle of incidence grows the refracted ray bends further until it grazes the surface at 90°. At that angle of incidence, the critical angle, sin θ_c = n₂/n₁; past it there is no refracted ray and all the light is reflected back, which is total internal reflection. For glass of index 5/3 into air, sin θ_c = 1/(5/3) = 0.60, so tan θ_c = 0.60/0.80 = 0.75. Light from a source at depth h escapes only within a cone of half-angle θ_c, which meets the surface in a circle of radius r = h tan θ_c = 0.20 × 0.75 = 0.15 m. A disk of that radius covers every escape path, so no light emerges into the air."
+    }
+  ]
+}
