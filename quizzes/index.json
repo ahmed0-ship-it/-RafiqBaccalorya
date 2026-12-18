@@ -344,5 +344,117 @@
     "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
     "file": "quizzes/finance-l14-ar.json",
     "count": 5
+  },
+  {
+    "id": "finance-l15-en",
+    "subject": "finance",
+    "unit": "15",
+    "lesson": "التكاليف والأرباح وإعادة الاستثمار",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 15 — Costs, Profits, and Reinvestment",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l15-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l15-ar",
+    "subject": "finance",
+    "unit": "15",
+    "lesson": "التكاليف والأرباح وإعادة الاستثمار",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الخامس عشر — التكاليف والأرباح وإعادة الاستثمار",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l15-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l17-en",
+    "subject": "finance",
+    "unit": "17",
+    "lesson": "ما الاستثمار؟",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 17 — What Is Investing?",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l17-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l17-ar",
+    "subject": "finance",
+    "unit": "17",
+    "lesson": "ما الاستثمار؟",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس السابع عشر — ما الاستثمار؟",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l17-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l18-en",
+    "subject": "finance",
+    "unit": "18",
+    "lesson": "ما الأسهم؟",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 18 — What Are Stocks?",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l18-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l18-ar",
+    "subject": "finance",
+    "unit": "18",
+    "lesson": "ما الأسهم؟",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس الثامن عشر — ما الأسهم؟",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l18-ar.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l19-en",
+    "subject": "finance",
+    "unit": "19",
+    "lesson": "التنويع وتقييم الشركة",
+    "lang": "en",
+    "sections": [
+      "lang"
+    ],
+    "unitBook": "Lesson 19 — Diversification and Company Evaluation",
+    "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+    "file": "quizzes/finance-l19-en.json",
+    "count": 5
+  },
+  {
+    "id": "finance-l19-ar",
+    "subject": "finance",
+    "unit": "19",
+    "lesson": "التنويع وتقييم الشركة",
+    "lang": "ar",
+    "sections": [
+      "ar"
+    ],
+    "unitBook": "الدرس التاسع عشر — التنويع وتقييم الشركة",
+    "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+    "file": "quizzes/finance-l19-ar.json",
+    "count": 5
   }
 ]

@@ -1,0 +1,96 @@
+{
+  "id": "finance-l19-en",
+  "subject": "finance",
+  "unit": "19",
+  "lesson": "التنويع وتقييم الشركة",
+  "lang": "en",
+  "unitBook": "Lesson 19 — Diversification and Company Evaluation",
+  "title": "اختبر نفسك — Diversification and Company Evaluation",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "pages": "pp. 58–60",
+  "exercises": "End-of-lesson questions — p. 60",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A company's stock price is 1,200 EGP per share and its earnings per share are 100 EGP. Its PER is:",
+      "options": [
+        "12",
+        "1.2",
+        "120",
+        "0.12"
+      ],
+      "answer": 0,
+      "explain": "PER = price per share ÷ earnings per share = 1,200 ÷ 100 = 12.",
+      "src": "End-of-lesson questions — Q2(c), p. 60",
+      "ar": "مكرر الربحية = ١٢٠٠ ÷ ١٠٠ = ١٢."
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A company's stock price is 800 EGP per share and its net assets per share are 1,000 EGP. Its PBR is:",
+      "options": [
+        "0.8",
+        "1.25",
+        "8",
+        "0.08"
+      ],
+      "answer": 0,
+      "explain": "PBR = price per share ÷ net assets per share = 800 ÷ 1,000 = 0.8.",
+      "src": "End-of-lesson questions — Q2(d), p. 60",
+      "ar": "مضاعف السعر إلى القيمة الدفترية = ٨٠٠ ÷ ١٠٠٠ = ٠.٨."
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A company's net profit is 5 million EGP and its equity is 50 million EGP. Its ROE is:",
+      "options": [
+        "10%",
+        "5%",
+        "50%",
+        "0.1%"
+      ],
+      "answer": 0,
+      "explain": "ROE = net profit ÷ equity = 5 ÷ 50 = 10%.",
+      "src": "End-of-lesson questions — Q2(e), p. 60",
+      "ar": "العائد على حقوق الملكية = ٥ ÷ ٥٠ = ١٠٪."
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Diversification removes the risk of loss completely.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson asks why diversification is advised and why it does not remove the risk of loss: it reduces the effect of one bad investment, it does not eliminate market risk.",
+      "src": "End-of-lesson questions — Q1(a), p. 60",
+      "ar": "غلط — التنويع بيقلل أثر استثمار وحش، لكنه مش بيشيل المخاطرة."
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "Indicators such as PER, PBR and ROE should not be used alone to evaluate a company.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explain": "Correct. The lesson asks why these indicators should not be used on their own: each shows one side of the picture, so they are read together with other information.",
+      "src": "End-of-lesson questions — Q2(f), p. 60",
+      "ar": "صح — كل مؤشر بيوري جانب واحد، فمينفعش يتقرأ لوحده."
+    }
+  ],
+  "essays": [
+    {
+      "q": "There are mainly three ways to diversify investments. State the name of each and explain it.",
+      "a": "Diversifying across asset types (for example stocks, bonds and real estate), diversifying within one type (different companies or sectors), and diversifying across time (investing gradually rather than all at once). Each reduces the effect of one bad choice on the whole portfolio."
+    }
+  ]
+}
