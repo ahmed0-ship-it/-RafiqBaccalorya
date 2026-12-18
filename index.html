@@ -5938,7 +5938,7 @@ window.__RAFIQ_MODULE_LOADED = true;
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
 import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile }
   from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, collection, query, orderBy, limit, getDocs }
+import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, collection, query, orderBy, limit, getDocs, getCountFromServer }
   from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
 /* إعدادات مشروع Firebase بتاع المستخدم */
@@ -6071,7 +6071,14 @@ function fbApi() {
           return snap.docs.map(function (d) { return Object.assign({ uid: d.id }, d.data()); });
         });
     },
-    countTeams() { return getDocs(collection(db, "teams")).then(function (s) { return s.size; }); },
+    countTeams() {
+      /* عدّاد بدل قراءة كل مستندات الفرق: قراءة واحدة لكل ١٠٠٠ مستند */
+      if (getCountFromServer) {
+        return getCountFromServer(collection(db, "teams")).then(function (s) { return s.data().count; })
+          .catch(function () { return getDocs(collection(db, "teams")).then(function (s) { return s.size; }); });
+      }
+      return getDocs(collection(db, "teams")).then(function (s) { return s.size; });
+    },
     patchUser(uid, patch) { return updateDoc(userRef(uid), patch); },
     listContent() {
       return getDoc(CATALOG_REF).then(function (s) {
