@@ -1339,5 +1339,38 @@
     "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/math-4-3.json",
     "count": 6
+  },
+  {
+    "id": "arabic-01-l1",
+    "subject": "arabic",
+    "unit": "01",
+    "lesson": "الدرس الأول العلم بين القانون والضمير",
+    "lang": "ar",
+    "unitBook": "الدرس الأول العلم بين القانون والضمير",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-01-l1.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-02-l1",
+    "subject": "arabic",
+    "unit": "02",
+    "lesson": "الدرس الثاني الخلق جوهر الفضيلة",
+    "lang": "ar",
+    "unitBook": "الدرس الثاني الخلق جوهر الفضيلة",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-02-l1.json",
+    "count": 6
+  },
+  {
+    "id": "arabic-03-l1",
+    "subject": "arabic",
+    "unit": "03",
+    "lesson": "الدرس الثالث العلم نور (نص شعري)",
+    "lang": "ar",
+    "unitBook": "الدرس الثالث العلم نور (نص شعري)",
+    "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+    "file": "quizzes/arabic-03-l1.json",
+    "count": 6
   }
 ]
