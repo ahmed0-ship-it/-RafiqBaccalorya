@@ -16,6 +16,24 @@
      الرقم ده بيوصل عليه طلبات الشهادات، وبيتغيّر في كل الأزرار مرة واحدة.
      ============================================================ -->
 <script>window.CERT_WHATSAPP = "201015820235";</script>
+<script>
+/* ===== أداة مشتركة: مفتاح الأسبوع (ISO week) =====
+   معرّفة مرة واحدة هنا عشان السكربت العادي (واجهة الطالب) والموديول (Firebase) يستخدموا نفس الدالة
+   بدل ما كل واحد يكون معرّفها في نطاق مختلف. */
+window.RAFIQ_WEEK = (function () {
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function weekKey(d) {
+    d = d || new Date();
+    var t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var day = t.getUTCDay() || 7;
+    t.setUTCDate(t.getUTCDate() + 4 - day);
+    var y0 = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+    var w = Math.ceil(((t - y0) / 86400000 + 1) / 7);
+    return t.getUTCFullYear() + "-W" + pad(w);
+  }
+  return { pad: pad, weekKey: weekKey };
+})();
+</script>
 <!-- ============================================================
      ★★★  المسارات وموادها  ★★★
      basics: المواد اللي كل المسارات بتاخدها.
@@ -781,6 +799,37 @@ button.tch-badge{cursor:pointer}
 .tch-times input{height:40px;border-radius:10px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;padding:0 10px}
 .tch-times .btn{padding:7px 12px;font-size:12.5px}
 .tch-times .small{font-size:12px;color:var(--muted)}
+/* ---------- أساتذتي: الطالب بيضيف أساتذته بنفسه ---------- */
+.mt-form{display:grid;gap:12px;border:1px solid var(--line-soft);background:var(--surface);border-radius:var(--radius);padding:16px;margin:0 0 18px}
+@media (min-width:720px){ .mt-form{grid-template-columns:1fr 1fr;align-items:end} }
+.mt-form .mt-form-title,.mt-form .mt-actions,.mt-form .form-msg{grid-column:1/-1}
+.mt-form-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mt-form-title b{font-size:16px}
+.mt-form-title .small{font-size:12px;color:var(--muted)}
+.mt-group-wrap{margin-bottom:18px}
+.mt-group{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:7px;margin-bottom:12px;border-bottom:1px solid var(--line-soft)}
+.mt-group b{font-size:15px}
+.mt-group .small{font-size:12px;color:var(--muted)}
+.mt-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.mt-card{border:1px solid var(--line-soft);background:var(--surface);border-radius:var(--radius);padding:14px 16px;min-width:0}
+.mt-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.mt-head b{font-size:16px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt-mode{font-size:11.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(201,162,39,.12);color:var(--accent);white-space:nowrap;flex:none}
+.mt-mode.center{border-color:var(--line-soft);background:var(--hover);color:var(--muted)}
+.mt-mode.private{color:var(--green);border-color:rgba(63,191,127,.35);background:var(--green-bg)}
+.mt-pos{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0 0}
+.mt-pos-txt{font-size:13px;color:var(--muted)}
+.mt-pos-txt b{color:var(--accent);font-size:17px;font-weight:700}
+.mt-pos-l{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted-2)}
+.mt-pos-l input{width:74px;height:42px;border-radius:11px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:15px;text-align:center;padding:0 6px}
+.mt-pos-l input:focus{outline:0;border-color:var(--line);box-shadow:0 0 0 3px rgba(201,162,39,.1)}
+.mt-bar{margin-top:10px}
+.mt-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.mt-foot .small{font-size:12px;color:var(--muted)}
+.mt-actions{display:flex;gap:8px;flex-wrap:wrap}
+.mt-actions .btn{padding:6px 12px;font-size:12.5px}
+.mt-note{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.8}
+.mt-legacy{border-style:dashed}
 .imp-card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px;background:linear-gradient(160deg,rgba(201,162,39,.10),var(--surface) 55%)}
 .imp-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .imp-top .small{font-size:12px;color:var(--muted)}
@@ -992,7 +1041,7 @@ button.tch-badge{cursor:pointer}
       <a class="tile" href="#teachers">
         <span class="tile-icon" data-icon="lectures"></span>
         <span class="tile-title">أساتذتي</span>
-        <span class="tile-sub">محاضرات أستاذك والمقفول</span>
+        <span class="tile-sub">ضيف أستاذك وتابع تقدمك</span>
       </a>
       <a class="tile" href="#cards">
         <span class="tile-icon" data-icon="questions"></span>
@@ -1212,7 +1261,7 @@ button.tch-badge{cursor:pointer}
   <section class="view" id="view-teachers" data-view="teachers" hidden>
     <div class="page-head">
       <h1>أساتذتي</h1>
-      <p>اختار أستاذك في كل مادة، وقول انت وصلت لمحاضرة رقم كام — والمنصة تعرف الباقي عليك، والمقفول يفضل مقفول.</p>
+      <p>ضيف أساتذتك بنفسك: الاسم والمادة ونوع الحصة، وقول واصل لمحاضرة رقم كام، والصفحة تحسبلك الباقي.</p>
     </div>
     <div id="tch-root"></div>
   </section>
@@ -1467,6 +1516,9 @@ window.__CONTENT__ = {
 /* ===== رفيق البكالوريا — app v2 ===== */
 (function () {
   "use strict";
+
+  /* مفتاح الأسبوع — نفس الدالة المشتركة اللي الموديول بيستخدمها (window.RAFIQ_WEEK) */
+  var weekKey = window.RAFIQ_WEEK.weekKey;
 
   /* رقم واتساب طلبات الشهادات متعرّف فوق في أول الملف — سطر CERT_WHATSAPP */
   var CERT_WHATSAPP = String(window.CERT_WHATSAPP || "").replace(/[^\d]/g, "");
@@ -2452,6 +2504,21 @@ window.__CONTENT__ = {
       renderTodayPlan();
     },
     onTeachersChange: null,
+    /* أساتذة الطالب نفسه */
+    getMyTeachers: function () { return MT.list || []; },
+    mergeMyTeachers: function (list, stamp) {
+      if (!(list instanceof Array)) return;
+      var remote = mtClean(list), rs = mtNum(stamp, 0);
+      if (rs > (MT.stamp || 0) || (!MT.list.length && remote.length)) {
+        MT.list = remote;
+        MT.stamp = rs;
+        mtWriteLocal();
+        renderTeachers();
+      } else if (MT.list.length && rs < (MT.stamp || 0) && window.RAFIQ.onMyTeachersChange) {
+        window.RAFIQ.onMyTeachersChange(MT.list, MT.stamp);
+      }
+    },
+    onMyTeachersChange: null,
     getPlan: function () { return PLAN.data || null; },
     mergePlan: function (p) {
       if (!p || !(p.days instanceof Array)) return;
@@ -3990,8 +4057,66 @@ window.__CONTENT__ = {
   });
 
   /* ================= أساتذتي ================= */
+  /* أستاذ المنصة اللي الطالب اختاره قبل كده (بيانات قديمة)، لسه بتتقرا وبتتعرض بلطف */
   var TCH_KEY = "rafiq.teachers.v1";
   var TCH = { sel: {} };
+  /* أساتذة الطالب اللي بيضيفهم بنفسه — بتتحفظ في مستند users/{uid} */
+  var MT_KEY = "rafiq.myteachers.v1";
+  var MT = { list: [], stamp: 0, edit: "", form: null, msg: "", err: false };
+
+  var MT_MODES = [["online", "أونلاين"], ["center", "سنتر"], ["private", "حصة خصوصي"]];
+
+  function mtModeLabel(m) {
+    for (var i = 0; i < MT_MODES.length; i++) if (MT_MODES[i][0] === m) return MT_MODES[i][1];
+    return MT_MODES[0][1];
+  }
+  function mtId() { return "mt" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5); }
+  function mtNum(v, def) { var n = parseInt(v, 10); return isFinite(n) ? n : def; }
+
+  /* تنضيف أي ليستة جاية من التخزين أو من السيرفر، أي شكل غلط بيتشال بدل ما يكسر الصفحة */
+  function mtClean(list) {
+    var out = [];
+    if (!(list instanceof Array)) return out;
+    list.forEach(function (t) {
+      if (!t || typeof t !== "object") return;
+      var name = String(t.name == null ? "" : t.name).trim();
+      if (!name) return;
+      var total = mtNum(t.total, 0); if (total < 0) total = 0; if (total > 999) total = 999;
+      var at = mtNum(t.at, 0); if (at < 0) at = 0; if (at > total) at = total;
+      var mode = MT_MODES[0][0];
+      MT_MODES.forEach(function (m) { if (m[0] === t.mode) mode = m[0]; });
+      out.push({
+        id: String(t.id || mtId()), name: name, subject: String(t.subject || ""),
+        mode: mode, total: total, at: at, updatedAt: mtNum(t.updatedAt, 0)
+      });
+    });
+    return out;
+  }
+
+  function mtWriteLocal() {
+    try { localStorage.setItem(MT_KEY, JSON.stringify({ list: MT.list, stamp: MT.stamp })); } catch (e) {}
+  }
+  function mtLoad() {
+    try {
+      var raw = localStorage.getItem(MT_KEY);
+      if (raw) {
+        var d = JSON.parse(raw);
+        if (d && d.list instanceof Array) { MT.list = mtClean(d.list); MT.stamp = mtNum(d.stamp, 0); }
+      }
+    } catch (e) { MT.list = []; MT.stamp = 0; }
+    MT.list = MT.list || [];
+  }
+  /* الحفظ: الجهاز أول، وبعدها مستند الطالب نفسه */
+  function mtSave() {
+    MT.stamp = Date.now();
+    mtWriteLocal();
+    if (window.RAFIQ && window.RAFIQ.onMyTeachersChange) window.RAFIQ.onMyTeachersChange(MT.list, MT.stamp);
+    renderTeachers();
+  }
+  function mtFind(id) {
+    for (var i = 0; i < MT.list.length; i++) if (MT.list[i].id === id) return MT.list[i];
+    return null;
+  }
 
   function tchStore() {
     try { localStorage.setItem(TCH_KEY, JSON.stringify(TCH.sel || {})); } catch (e) {}
@@ -4038,18 +4163,6 @@ window.__CONTENT__ = {
     var s = TCH.sel[sid];
     return s ? (parseInt(s.at, 10) || 0) : 0;
   }
-  function tchPick(sid, tid) {
-    var t = null;
-    teacherList(sid).forEach(function (x) { if (x.id === tid) t = x; });
-    var total = t ? teacherLectures(t).length : 0;
-    var keep = TCH.sel[sid] && TCH.sel[sid].tid === tid ? (parseInt(TCH.sel[sid].at, 10) || 0) : 0;
-    TCH.sel[sid] = { tid: tid, at: Math.min(keep, total) };
-    tchSave();
-    renderTeachers();
-    renderPlan();
-    renderTodayPlan();
-    toast("أستاذك في " + subjectName(sid) + ": " + (t ? t.name : ""));
-  }
   function tchSetPos(sid, n) {
     var t = myTeacher(sid);
     var total = t ? teacherLectures(t).length : 0;
@@ -4060,52 +4173,202 @@ window.__CONTENT__ = {
     renderPlan();
     renderTodayPlan();
   }
-
-  function tchRowHTML(l, at) {
-    var no = parseInt(l.no, 10) || 0;
-    var done = no <= at;
-    var locked = !!l.locked;
-    var badge = done ? '<span class="tch-badge done">خلصتها</span>'
-      : locked ? '<span class="tch-badge locked">مقفولة</span>'
-      : '<span class="tch-badge open">مفتوحة</span>';
-    return '<div class="tch-row' + (locked ? " locked" : "") + (done ? " done" : "") + '">' +
-      '<span class="tch-no">' + no + "</span>" +
-      '<span class="tch-title" dir="auto">' + esc(l.title || ("المحاضرة " + no)) + "</span>" +
-      badge + "</div>";
+  function tchClear(sid) {
+    var t = myTeacher(sid);
+    var nm = t ? t.name : "الأستاذ القديم";
+    if (!window.confirm("تمسح " + nm + " من أساتذتك؟")) return;
+    delete TCH.sel[sid];
+    tchSave();
+    MT.msg = "اتمسح " + nm + ".";
+    MT.err = false;
+    renderTeachers();
+    renderPlan();
+    renderTodayPlan();
+  }
+  /* أساتذة المنصة اللي الطالب كان مختارهم — بنعرضهم زي ما هما بدل ما نضيّعهم */
+  function legacyTeachers() {
+    var out = [];
+    Object.keys(TCH.sel || {}).forEach(function (sid) {
+      var sel = TCH.sel[sid];
+      if (!sel || !sel.tid) return;
+      var t = myTeacher(sid);
+      var total = t ? teacherLectures(t).length : 0;
+      var at = teacherPos(sid);
+      if (total && at > total) at = total;
+      out.push({
+        sid: sid, tid: sel.tid, name: t ? t.name : "", total: total, at: at,
+        times: t ? teacherTimes(t) : "", gone: !t
+      });
+    });
+    return out;
   }
 
-  function tchCardHTML(sid) {
-    var list = teacherList(sid);
-    var mine = myTeacher(sid);
-    var h = '<div class="tch-card"><div class="tch-head"><b>' + esc(subjectName(sid)) + "</b>";
-    if (mine) {
-      var lecs = teacherLectures(mine), at = teacherPos(sid);
-      var open = lecs.filter(function (l) { return !l.locked; }).length;
-      h += '<span class="small">' + esc(mine.name) + " · نزّل " + lecs.length + " محاضرة" +
-        (teacherTimes(mine) ? " · بتنزل " + esc(teacherTimes(mine)) : "") + "</span>";
-      h += "</div>";
-      h += '<div class="tch-pos">' +
-        '<label class="tch-pos-l">وصلت لمحاضرة رقم' +
-        '<input type="number" min="0" max="' + lecs.length + '" inputmode="numeric" class="tch-at" data-tch-at="' + esc(sid) + '" value="' + at + '"></label>' +
-        '<span class="small">من ' + lecs.length + " · مفتوح " + open + "</span></div>";
-      h += barHTML(at, lecs.length);
-      h += '<div class="tch-list">' + lecs.map(function (l) { return tchRowHTML(l, at); }).join("") + "</div>";
+  /* ---------- الفورم (إضافة / تعديل) ---------- */
+  function mtFormHTML() {
+    var subs = subjectsList();
+    var f = MT.form;
+    if (!f) f = { name: "", subject: (subs[0] || {}).id || "", mode: "online", total: "", at: "" };
+    if (subs.length && !subs.some(function (s) { return s.id === f.subject; })) f.subject = subs[0].id;
+    var editing = !!MT.edit;
+    var h = '<form class="mt-form" id="mt-form" novalidate>' +
+      '<div class="mt-form-title"><b>' + (editing ? "تعديل أستاذك" : "ضيف أستاذك") + "</b>" +
+      '<span class="small">' + (editing ? "عدّل اللي عايزه واضغط حفظ" : "بيتحفظ على حسابك، ومش بيظهر لحد تاني") + "</span></div>" +
+      '<label class="field"><span>اسم الأستاذ</span>' +
+        '<input id="mt-name" dir="auto" maxlength="60" autocomplete="off" placeholder="أ/ محمد عبد الله" value="' + esc(f.name) + '"></label>' +
+      '<label class="field"><span>المادة</span><select id="mt-subject">' + subs.map(function (s) {
+        return '<option value="' + esc(s.id) + '"' + (f.subject === s.id ? " selected" : "") + ">" + esc(s.name) + "</option>";
+      }).join("") + "</select></label>" +
+      '<label class="field"><span>نوع الحصة</span><select id="mt-mode">' + MT_MODES.map(function (m) {
+        return '<option value="' + m[0] + '"' + (f.mode === m[0] ? " selected" : "") + ">" + esc(m[1]) + "</option>";
+      }).join("") + "</select></label>" +
+      '<label class="field"><span>عدد المحاضرات اللي نزّلها</span>' +
+        '<input id="mt-total" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="12" value="' + esc(f.total) + '"></label>' +
+      '<label class="field"><span>واصل لمحاضرة رقم كام</span>' +
+        '<input id="mt-at" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="3" value="' + esc(f.at) + '"></label>' +
+      '<div class="form-actions mt-actions">' +
+        '<button type="submit" class="btn btn-gold" id="mt-save">' + (editing ? "احفظ التعديل" : "ضيف الأستاذ") + "</button>" +
+        (editing ? '<button type="button" class="btn btn-ghost" id="mt-cancel">إلغاء</button>' : "") +
+      "</div>" +
+      (MT.msg ? '<div class="form-msg ' + (MT.err ? "err" : "ok") + '">' + esc(MT.msg) + "</div>" : "") +
+      "</form>";
+    return h;
+  }
+
+  function mtReadForm() {
+    var box = document.getElementById("mt-form");
+    if (!box) return null;
+    var g = function (id) { var el = document.getElementById(id); return el ? el.value : ""; };
+    return {
+      name: String(g("mt-name") || "").trim(), subject: g("mt-subject"),
+      mode: g("mt-mode"), total: g("mt-total"), at: g("mt-at")
+    };
+  }
+
+  function mtSubmit() {
+    var f = mtReadForm();
+    if (!f) return;
+    MT.msg = "";
+    MT.err = false;
+    if (!f.name) { MT.err = true; MT.msg = "اكتب اسم الأستاذ الأول."; MT.form = f; renderTeachers(); return; }
+    if (f.name.length > 60) f.name = f.name.slice(0, 60);
+    var okSubj = subjectsList().some(function (s) { return s.id === f.subject; });
+    if (!okSubj) { MT.err = true; MT.msg = "اختار المادة من موادك."; MT.form = f; renderTeachers(); return; }
+    var total = mtNum(f.total, 0);
+    if (!(total >= 0)) total = 0;
+    if (total > 999) total = 999;
+    var at = mtNum(f.at, 0);
+    if (!(at >= 0)) at = 0;
+    var note = "";
+    if (at > total) { at = total; note = "خليتها «واصل لمحاضرة " + at + "» لأن عدد المحاضرات " + total + "."; }
+    var mode = MT_MODES[0][0];
+    MT_MODES.forEach(function (m) { if (m[0] === f.mode) mode = m[0]; });
+    var now = Date.now();
+    if (MT.edit) {
+      var t = mtFind(MT.edit);
+      if (!t) { MT.edit = ""; MT.form = null; MT.err = true; MT.msg = "مش لاقي الأستاذ ده — جرّب تحدّث الصفحة."; renderTeachers(); return; }
+      t.name = f.name; t.subject = f.subject; t.mode = mode; t.total = total; t.at = at; t.updatedAt = now;
+      MT.edit = "";
+      MT.form = null;
+      MT.msg = "اتحفظ تعديل " + f.name + " ✓" + (note ? " " + note : "");
+      mtSave();
+      toast("اتحفظ تعديل أستاذك ✓");
+      return;
+    }
+    MT.list.push({ id: mtId(), name: f.name, subject: f.subject, mode: mode, total: total, at: at, updatedAt: now });
+    MT.form = { name: "", subject: f.subject, mode: mode, total: "", at: "" };
+    MT.msg = "اتضاف " + f.name + " ✓" + (note ? " " + note : "");
+    mtSave();
+    toast("اتضاف " + f.name + " ✓");
+  }
+
+  function mtEditStart(id) {
+    var t = mtFind(id);
+    if (!t) return;
+    MT.edit = id;
+    MT.form = { name: t.name, subject: t.subject, mode: t.mode, total: t.total, at: t.at };
+    MT.msg = "";
+    MT.err = false;
+    renderTeachers();
+    var el = document.getElementById("mt-name");
+    if (el) { try { el.focus(); } catch (e) {} }
+    var box = document.getElementById("tch-root");
+    if (box && box.scrollIntoView) { try { box.scrollIntoView({ block: "start" }); } catch (e) {} }
+  }
+
+  function mtCancel() {
+    MT.edit = "";
+    MT.form = null;
+    MT.msg = "";
+    MT.err = false;
+    renderTeachers();
+  }
+
+  function mtDelete(id) {
+    var t = mtFind(id);
+    if (!t) return;
+    if (!window.confirm("تحذف " + t.name + " من أساتذتك؟")) return;
+    MT.list = MT.list.filter(function (x) { return x.id !== id; });
+    if (MT.edit === id) { MT.edit = ""; MT.form = null; }
+    MT.msg = "اتمسح " + t.name + ".";
+    MT.err = false;
+    mtSave();
+    toast("اتمسح " + t.name);
+  }
+
+  function mtSetAt(id, v) {
+    var t = mtFind(id);
+    if (!t) return;
+    var at = mtNum(v, 0);
+    if (!(at >= 0)) at = 0;
+    if (at > t.total) at = t.total;
+    if (at === t.at) return;
+    t.at = at;
+    t.updatedAt = Date.now();
+    mtSave();
+    toast("واصل لمحاضرة " + at + (t.total ? " من " + t.total : ""));
+  }
+
+  function mtPosText(t) {
+    return "واصل لمحاضرة <b>" + t.at + "</b>" + (t.total ? " من " + t.total : "");
+  }
+
+  function mtCardHTML(t) {
+    var pct = t.total ? Math.round((t.at / t.total) * 100) : 0;
+    return '<div class="mt-card">' +
+      '<div class="mt-head"><b dir="auto">' + esc(t.name) + "</b>" +
+        '<span class="mt-mode ' + esc(t.mode) + '">' + esc(mtModeLabel(t.mode)) + "</span></div>" +
+      '<div class="mt-pos"><span class="mt-pos-txt">' + mtPosText(t) + "</span>" +
+        '<label class="mt-pos-l">عدّل لـ' +
+        '<input type="number" inputmode="numeric" min="0" max="' + t.total + '" step="1" value="' + t.at +
+          '" data-mt-at="' + esc(t.id) + '" aria-label="واصل لمحاضرة رقم"></label></div>' +
+      '<div class="mt-bar">' + barHTML(t.at, t.total) + "</div>" +
+      '<div class="mt-foot"><span class="small">' +
+        (t.total ? "خلصت " + pct + "% من محاضراته" : "لسه محددتش عدد المحاضرات") + "</span>" +
+        '<span class="mt-actions">' +
+          '<button type="button" class="btn btn-ghost" data-mt-edit="' + esc(t.id) + '">تعديل</button>' +
+          '<button type="button" class="btn btn-ghost" data-mt-del="' + esc(t.id) + '">امسح</button>' +
+        "</span></div></div>";
+  }
+
+  function mtLegacyCardHTML(l) {
+    var h = '<div class="mt-card mt-legacy">' +
+      '<div class="mt-head"><b dir="auto">' + esc(l.name || "أستاذ من المنصة") + "</b>" +
+        '<span class="tag soft">من المنصة</span></div>';
+    if (l.total) {
+      h += '<div class="mt-pos"><span class="mt-pos-txt">واصل لمحاضرة <b>' + l.at + "</b> من " + l.total + "</span>" +
+        (l.gone ? "" : '<label class="mt-pos-l">عدّل لـ' +
+          '<input type="number" inputmode="numeric" min="0" max="' + l.total + '" step="1" value="' + l.at +
+          '" data-tch-at="' + esc(l.sid) + '" aria-label="واصل لمحاضرة رقم"></label>') + "</div>" +
+        '<div class="mt-bar">' + barHTML(l.at, l.total) + "</div>";
     } else {
-      h += "</div>";
-      if (!list.length) {
-        h += '<p class="plan-hint" style="margin:0">مفيش أساتذة متسجلين للمادة دي لسه.</p>';
-      } else {
-        h += '<p class="plan-hint" style="margin:0 0 10px">اختار أستاذك في المادة دي.</p>';
-      }
+      h += '<p class="mt-note">واصل لمحاضرة <b>' + l.at + "</b>" +
+        (l.times ? " · بتنزل " + esc(l.times) : "") + "</p>";
     }
-    if (list.length) {
-      h += '<div class="chips" style="margin-top:10px">' + list.map(function (t) {
-        var on = mine && mine.id === t.id;
-        return '<button type="button" class="chip' + (on ? " active" : "") + '" data-tch-pick="' + esc(t.id) + '" data-tch-subj="' + esc(sid) + '">' +
-          esc(t.name) + ' <span class="small">(' + teacherLectures(t).length + ")</span></button>";
-      }).join("") + "</div>";
-    }
-    h += "</div>";
+    h += '<div class="mt-foot"><span class="small">' +
+      (l.gone ? "الأستاذ ده مش متاح على المنصة دلوقتي، امسحه وضيف أستاذك." : "أستاذ اخترته قبل كده من أساتذة المنصة.") +
+      '</span><span class="mt-actions">' +
+        '<button type="button" class="btn btn-ghost" data-mt-legacy-del="' + esc(l.sid) + '">امسح</button>' +
+      "</span></div></div>";
     return h;
   }
 
@@ -4113,15 +4376,44 @@ window.__CONTENT__ = {
     var root = document.getElementById("tch-root");
     if (!root) return;
     var subs = subjectsList();
-    if (!subs.length) { root.innerHTML = '<div class="plan-empty">اختار مسارك الأول من حسابي.</div>'; return; }
-    var any = (CONTENT.teachers || []).length;
-    var h = "";
-    if (!any) h += '<div class="plan-empty" style="margin-bottom:14px">لسه مفيش أساتذة على المنصة — أول ما الإدارة تضيفهم هتلاقيهم هنا.</div>';
-    h += subs.map(function (s) { return tchCardHTML(s.id); }).join("");
+    if (!subs.length) {
+      root.innerHTML = '<div class="plan-empty">اختار مسارك الأول من «حسابي» عشان نعرف موادك.</div>';
+      return;
+    }
+    MT.list = mtClean(MT.list);
+    var legacy = legacyTeachers();
+    var order = [], extra = [];
+    subs.forEach(function (s) { order.push(s.id); });
+    MT.list.concat(legacy).forEach(function (t) {
+      var sid = t.subject || t.sid || "";
+      if (order.indexOf(sid) === -1 && extra.indexOf(sid) === -1) extra.push(sid);
+    });
+    var all = order.concat(extra);
+    var groups = "", empties = [], count = 0;
+    all.forEach(function (sid) {
+      var mine = MT.list.filter(function (t) { return t.subject === sid; });
+      var old = legacy.filter(function (l) { return l.sid === sid; });
+      var label = subjectName(sid) || "من غير مادة";
+      if (!mine.length && !old.length) {
+        if (order.indexOf(sid) !== -1) empties.push(label);
+        return;
+      }
+      count += mine.length + old.length;
+      groups += '<div class="mt-group-wrap"><div class="mt-group"><b>' + esc(label) + "</b>" +
+        '<span class="small">' + (mine.length + old.length) + " أستاذ</span></div>" +
+        '<div class="mt-grid">' + mine.map(mtCardHTML).join("") + old.map(mtLegacyCardHTML).join("") + "</div></div>";
+    });
+    var h = mtFormHTML();
+    if (!count) {
+      h += '<div class="plan-empty">لسه مضفتش أستاذ — اكتب اسم أستاذك فوق، واختار مادته ونوع الحصة، وهيتحفظ على حسابك.</div>';
+    } else {
+      h += groups;
+    }
+    if (empties.length) h += '<p class="mt-note">لسه مفيش أستاذ في: ' + esc(empties.join(" · ")) + "</p>";
     root.innerHTML = h;
   }
 
-  /* محاضرات الأستاذ = اللي الطالب لسه عليه من موقعه في المادة */
+  /* محاضرات أستاذ المنصة = اللي الطالب لسه عليه من موقعه في المادة */
   function teacherItems() {
     var out = [];
     (CONTENT.teachers || []).forEach(function (t) {
@@ -4141,16 +4433,39 @@ window.__CONTENT__ = {
     return out;
   }
 
+  document.addEventListener("submit", function (e) {
+    var f = e.target;
+    if (!f || f.id !== "mt-form") return;
+    e.preventDefault();
+    mtSubmit();
+  });
+
   document.addEventListener("click", function (e) {
-    var b = e.target && e.target.closest ? e.target.closest("[data-tch-pick]") : null;
-    if (!b) return;
-    tchPick(b.getAttribute("data-tch-subj"), b.getAttribute("data-tch-pick"));
+    var el = e.target && e.target.closest
+      ? e.target.closest("#mt-cancel,[data-mt-edit],[data-mt-del],[data-mt-legacy-del]") : null;
+    if (!el) return;
+    if (el.id === "mt-cancel") { mtCancel(); return; }
+    if (el.hasAttribute("data-mt-edit")) { mtEditStart(el.getAttribute("data-mt-edit")); return; }
+    if (el.hasAttribute("data-mt-del")) { mtDelete(el.getAttribute("data-mt-del")); return; }
+    if (el.hasAttribute("data-mt-legacy-del")) { tchClear(el.getAttribute("data-mt-legacy-del")); return; }
+  });
+
+  document.addEventListener("input", function (e) {
+    var el = e.target;
+    if (!el || !el.id || el.id.indexOf("mt-") !== 0) return;
+    if (!MT.form) MT.form = { name: "", subject: "", mode: "online", total: "", at: "" };
+    if (el.id === "mt-name") MT.form.name = el.value;
+    else if (el.id === "mt-subject") MT.form.subject = el.value;
+    else if (el.id === "mt-mode") MT.form.mode = el.value;
+    else if (el.id === "mt-total") MT.form.total = el.value;
+    else if (el.id === "mt-at") MT.form.at = el.value;
   });
 
   document.addEventListener("change", function (e) {
     var el = e.target;
-    if (!el || !el.hasAttribute || !el.hasAttribute("data-tch-at")) return;
-    tchSetPos(el.getAttribute("data-tch-at"), el.value);
+    if (!el || !el.getAttribute) return;
+    if (el.hasAttribute("data-mt-at")) { mtSetAt(el.getAttribute("data-mt-at"), el.value); return; }
+    if (el.hasAttribute("data-tch-at")) { tchSetPos(el.getAttribute("data-tch-at"), el.value); }
   });
 
   /* ================= أنا متأخر: توزيع اللي فات ================= */
@@ -4551,11 +4866,24 @@ window.__CONTENT__ = {
 
   function reviewFor(it) {
     var key = [it.subject, String(it.unit || ""), sumLessonTitle(it)].join("|");
-    var out = null;
+    var list = [], meta = null;
     (CONTENT.reviews || []).forEach(function (r) {
-      if ([r.subject, String(r.unit || ""), r.lesson || ""].join("|") === key) out = r;
+      if ([r.subject, String(r.unit || ""), r.lesson || ""].join("|") !== key) return;
+      if (r.questions && r.questions.length) {
+        r.questions.forEach(function (q) {
+          list.push({ q: q.q || "", options: q.options || [], answer: q.answer || 0, page: q.page || "", explain: q.explain || "" });
+        });
+        if (!meta) meta = r;
+      } else if (r.q) {
+        list.push({ q: r.q, options: r.options || [], answer: r.answer || 0, page: r.page || "", explain: r.explain || "" });
+        if (!meta) meta = r;
+      }
     });
-    return out;
+    if (!list.length) return null;
+    return {
+      id: (meta && meta.id) || "", subject: it.subject, unit: String(it.unit || ""),
+      lesson: sumLessonTitle(it), book: (meta && meta.book) || "", questions: list
+    };
   }
   function startLessonReview(it) {
     var r = reviewFor(it);
@@ -4722,6 +5050,7 @@ window.__CONTENT__ = {
     remTick();
     planLoad();
     tchLoad();
+    mtLoad();
     renderTodayPlan();
     setupPromoVideo();
     setupQuiz();
@@ -4832,17 +5161,8 @@ const icon = (window.RAFIQ && window.RAFIQ.icon) || function () { return ""; };
 const toast = function (m) { if (window.RAFIQ && window.RAFIQ.toast) window.RAFIQ.toast(m); };
 
 /* ---------- helpers ---------- */
-function pad(n) { return (n < 10 ? "0" : "") + n; }
-
-function weekKey(d) {
-  d = d || new Date();
-  const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
-  const day = t.getUTCDay() || 7;
-  t.setUTCDate(t.getUTCDate() + 4 - day);
-  const y0 = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
-  const w = Math.ceil(((t - y0) / 86400000 + 1) / 7);
-  return t.getUTCFullYear() + "-W" + pad(w);
-}
+/* مفتاح الأسبوع جاي من السكربت المشترك فوق — نفس الدالة اللي السكربت العادي بيستخدمها */
+const weekKey = window.RAFIQ_WEEK.weekKey;
 
 function randCode() {
   const abc = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
@@ -5059,6 +5379,7 @@ function handleUser(u) {
     if (d.mistakes && window.RAFIQ && window.RAFIQ.mergeMistakes) window.RAFIQ.mergeMistakes(d.mistakes);
     if (d.plan && window.RAFIQ && window.RAFIQ.mergePlan) window.RAFIQ.mergePlan(d.plan);
     if (d.teachers && window.RAFIQ && window.RAFIQ.mergeTeachers) window.RAFIQ.mergeTeachers(d.teachers);
+    if (d.myTeachers && window.RAFIQ && window.RAFIQ.mergeMyTeachers) window.RAFIQ.mergeMyTeachers(d.myTeachers, d.myTeachersAt || 0);
     if ((d.points || 0) > L.points && window.RAFIQ) window.RAFIQ.mergePoints(d.points);
     S.teamCode = d.teamCode || null;
     if (S.teamCode) return loadTeam(S.teamCode);
@@ -6911,6 +7232,11 @@ function bootModule() {
     window.RAFIQ.onTeachersChange = function (map) {
       if (!S.user) return;
       api.patchUser(S.user.uid, { teachers: map || {} }).catch(function () {});
+    };
+    window.RAFIQ.onMyTeachersChange = function (list, stamp) {
+      if (!S.user) return;
+      api.patchUser(S.user.uid, { myTeachers: list || [], myTeachersAt: stamp || Date.now() })
+        .catch(function () { toast("مش قادر أحفظ أساتذتك على السيرفر — اتحفظوا على الجهاز"); });
     };
     window.RAFIQ.onPlanChange = function (plan) {
       if (!S.user) return;
