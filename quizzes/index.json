@@ -1735,5 +1735,27 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-4-2.json",
     "count": 15
+  },
+  {
+    "id": "english-4-3",
+    "subject": "english",
+    "unit": "4.3",
+    "lesson": "Digital Consumption",
+    "lang": "en",
+    "unitBook": "Lesson 4.3 — Digital Consumption",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-4-3.json",
+    "count": 15
+  },
+  {
+    "id": "english-4-4",
+    "subject": "english",
+    "unit": "4.4",
+    "lesson": "Black Friday and Sales Culture",
+    "lang": "en",
+    "unitBook": "Lesson 4.4 — Black Friday and Sales Culture",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-4-4.json",
+    "count": 14
   }
 ]
