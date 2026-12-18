@@ -1240,5 +1240,27 @@
     "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/math-2-2.json",
     "count": 7
+  },
+  {
+    "id": "math-2-3",
+    "subject": "math",
+    "unit": "2",
+    "lesson": "التجميع",
+    "lang": "en",
+    "unitBook": "Lesson 2-3 — التجميع",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-2-3.json",
+    "count": 6
+  },
+  {
+    "id": "math-2-5",
+    "subject": "math",
+    "unit": "2",
+    "lesson": "علاقات التكرار والاستقراء",
+    "lang": "en",
+    "unitBook": "Lesson 2-5 — علاقات التكرار والاستقراء",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-2-5.json",
+    "count": 6
   }
 ]
