@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-1-6",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Total Pressure and Partial Pressure",
+  "lang": "en",
+  "unitBook": "Lesson 1-6 — Total Pressure and Partial Pressure",
+  "title": "اختبر نفسك — Total Pressure and Partial Pressure",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 26–30",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A sample of hydrogen is collected over water. The atmospheric pressure is 101 kPa and the water-vapour pressure is 3 kPa. What is the partial pressure of hydrogen?",
+      "options": [
+        "98 kPa",
+        "101 kPa",
+        "104 kPa",
+        "3 kPa"
+      ],
+      "answer": 0,
+      "explain": "Dalton's law: the total pressure equals the sum of the partial pressures, so p(H₂) = 101 − 3 = 98 kPa.",
+      "ar": "قانون دالتون: الضغط الكلي = مجموع الضغوط الجزئية، فالهيدروجين = ١٠١ − ٣ = ٩٨ كيلوباسكال.",
+      "src": "Exercise — Q1 (p. 29)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Nitrogen at 2.0 × 10⁵ Pa in a 3.0 L container is mixed with hydrogen at 1.0 × 10⁵ Pa in a 2.0 L container at constant temperature. What is the partial pressure of nitrogen in the 5.0 L mixture?",
+      "options": [
+        "1.2 × 10⁵ Pa",
+        "2.0 × 10⁵ Pa",
+        "6.0 × 10⁵ Pa",
+        "0.8 × 10⁵ Pa"
+      ],
+      "answer": 0,
+      "explain": "P₁V₁ = P₂V₂ for the nitrogen: 2.0 × 10⁵ × 3.0 = p × 5.0, so p = 1.2 × 10⁵ Pa.",
+      "ar": "٢.٠ × ١٠⁵ × ٣ ÷ ٥ = ١.٢ × ١٠⁵ باسكال.",
+      "src": "Try — Q1(a) (p. 29)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the same mixture, what is the total pressure?",
+      "options": [
+        "1.6 × 10⁵ Pa",
+        "3.0 × 10⁵ Pa",
+        "1.2 × 10⁵ Pa",
+        "8.0 × 10⁵ Pa"
+      ],
+      "answer": 0,
+      "explain": "p(H₂) = 1.0 × 10⁵ × 2.0 / 5.0 = 0.4 × 10⁵ Pa, so the total is 1.2 × 10⁵ + 0.4 × 10⁵ = 1.6 × 10⁵ Pa.",
+      "ar": "الهيدروجين ٠.٤ × ١٠⁵، والمجموع ١.٦ × ١٠⁵ باسكال.",
+      "src": "Try — Q1(b) (p. 29)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "In that mixture the mole fraction of nitrogen is 0.75.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The mole fraction equals the partial pressure over the total pressure: 1.2 / 1.6 = 0.75.",
+      "ar": "صح — الكسر المولي = ١.٢ ÷ ١.٦ = ٠.٧٥.",
+      "src": "Try — Q1(c) (p. 29)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the average relative molecular mass of that nitrogen-hydrogen mixture?",
+      "options": [
+        "About 21.5",
+        "About 15",
+        "About 28",
+        "About 30"
+      ],
+      "answer": 0,
+      "explain": "Average M = 0.75 × 28 + 0.25 × 2 = 21 + 0.5 = 21.5.",
+      "ar": "المتوسط = ٠.٧٥ × ٢٨ + ٠.٢٥ × ٢ = ٢١.٥.",
+      "src": "Try — Q1(d) (p. 29)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Hydrogen is collected over water and 498 mL is obtained at 27 °C and 1.04 × 10⁵ Pa when the water levels are equalised. Find the amount of hydrogen in mol, given that the vapour pressure of water at 27 °C is 4.0 × 10³ Pa and R = 8.3 × 10³ Pa·L/(K·mol).",
+      "a": "The gas collected is hydrogen plus water vapour, so the partial pressure of hydrogen is 1.04 × 10⁵ − 4.0 × 10³ = 1.00 × 10⁵ Pa. The volume is 0.498 L and the temperature 27 + 273 = 300 K. Then n = PV/RT = (1.00 × 10⁵ × 0.498) / (8.3 × 10³ × 300) ≈ 0.020 mol."
+    }
+  ]
+}

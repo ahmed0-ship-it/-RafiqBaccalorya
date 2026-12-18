@@ -1,0 +1,98 @@
+{
+  "id": "chemistry-1-5",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Ideal Gas Equation",
+  "lang": "en",
+  "unitBook": "Lesson 1-5 — Ideal Gas Equation",
+  "title": "اختبر نفسك — Ideal Gas Equation",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 22–25",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why is the value of the gas constant R the same for all ideal gases?",
+      "options": [
+        "Because all gases behave the same way under the same conditions.",
+        "Because all gases have the same colour under the same conditions.",
+        "Because all gases have the same mass under the same conditions.",
+        "Because all gases have the same density under the same conditions."
+      ],
+      "answer": 0,
+      "explain": "R comes from the ideal gas model, which treats every gas the same way: the same number of moles occupies the same volume at the same pressure and temperature.",
+      "ar": "R ثابت لكل الغازات لأن كل الغازات المثالية بتتصرف بنفس الطريقة عند نفس الظروف.",
+      "src": "Exercise — Q1 (p. 25)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A chemist measures the mass, pressure, volume and temperature of an unknown gas to calculate its molar mass. Which quantity is needed in addition to P, V and T?",
+      "options": [
+        "The mass of the gas sample",
+        "The atomic radius",
+        "The colour of the gas",
+        "The density of water"
+      ],
+      "answer": 0,
+      "explain": "Molar mass = mass ÷ number of moles, and the moles come from PV = nRT, so the mass of the sample is needed.",
+      "ar": "الكتلة المولية = الكتلة ÷ عدد المولات، فمحتاج كتلة العينة.",
+      "src": "Exercise — Q2 (p. 25)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "1.2 g of a volatile substance is completely vaporised to 1.2 L at 77 °C and 1.0 × 10⁵ Pa. What is its relative molecular mass? (R = 8.3 × 10³ Pa·L/(K·mol))",
+      "options": [
+        "About 29",
+        "About 12",
+        "About 44",
+        "About 60"
+      ],
+      "answer": 0,
+      "explain": "n = PV/RT = (1.0 × 10⁵ × 1.2) / (8.3 × 10³ × 350) ≈ 0.041 mol, so M = 1.2 / 0.041 ≈ 29.",
+      "ar": "n = PV/RT ≈ ٠.٠٤١ مول، والكتلة المولية ≈ ١.٢ ÷ ٠.٠٤١ ≈ ٢٩.",
+      "src": "Answer the following questions, Q2(a) (p. 25)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "In PV = nRT the temperature must be expressed in kelvin.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The equation uses absolute temperature, so Celsius must be converted (T = t + 273).",
+      "ar": "صح — لازم الحرارة بالكلفن، T = t + 273.",
+      "src": "Lesson text (p. 23)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A gas has a density of 2.4 g/L at 27 °C and 1.00 × 10⁵ Pa. What is its relative molecular mass?",
+      "options": [
+        "About 60",
+        "About 24",
+        "About 30",
+        "About 120"
+      ],
+      "answer": 0,
+      "explain": "M = dRT/P = (2.4 × 8.3 × 10³ × 300) / 1.00 × 10⁵ ≈ 60.",
+      "ar": "M = الكثافة × R × T ÷ الضغط ≈ ٦٠.",
+      "src": "Answer the following questions, Q2(c) (p. 25)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "A gas sample of mass 7.6 g occupies 4.15 L at 17 °C and 2.32 × 10⁵ Pa. Find its relative molecular mass. (R = 8.3 × 10³ Pa·L/(K·mol))",
+      "a": "Convert the temperature to kelvin: 17 + 273 = 290 K. From PV = nRT, n = (2.32 × 10⁵ × 4.15) / (8.3 × 10³ × 290) ≈ 0.40 mol. Then M = m/n = 7.6 / 0.40 = 19 g/mol, so the relative molecular mass is about 19."
+    }
+  ]
+}
