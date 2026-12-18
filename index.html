@@ -5265,7 +5265,8 @@ window.__CONTENT__ = {
     return "خطة النهاردة — رفيق البكالوريا\n" + lines.join("\n");
   }
   function shareWhatsApp() {
-    window.open("https://wa.me/?text=" + encodeURIComponent(todayPlanText()), "_blank");
+    var enc = "?text=" + encodeURIComponent(todayPlanText());
+    window.open(CERT_WHATSAPP ? "https://wa.me/" + CERT_WHATSAPP + enc : "https://wa.me/" + enc, "_blank");
   }
   function shareTelegram() {
     window.open("https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
