@@ -965,5 +965,27 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-1-5.json",
     "count": 5
+  },
+  {
+    "id": "physics-1-6",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Power and Efficiency",
+    "lang": "en",
+    "unitBook": "Lesson 1-6 — Power and Efficiency",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-6.json",
+    "count": 5
+  },
+  {
+    "id": "physics-1-7",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Momentum and Impulse",
+    "lang": "en",
+    "unitBook": "Lesson 1-7 — Momentum and Impulse",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-7.json",
+    "count": 5
   }
 ]
