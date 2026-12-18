@@ -1581,5 +1581,27 @@
     "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
     "file": "quizzes/arabic-s5.json",
     "count": 6
+  },
+  {
+    "id": "english-1-1",
+    "subject": "english",
+    "unit": "1.1",
+    "lesson": "Social Media and Self-Image",
+    "lang": "en",
+    "unitBook": "Lesson 1-1 — Social Media and Self-Image",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-1-1.json",
+    "count": 6
+  },
+  {
+    "id": "english-1-2",
+    "subject": "english",
+    "unit": "1.2",
+    "lesson": "Exploring Modern Lifestyles",
+    "lang": "en",
+    "unitBook": "Lesson 1-2 — Exploring Modern Lifestyles",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-1-2.json",
+    "count": 6
   }
 ]
