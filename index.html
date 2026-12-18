@@ -562,18 +562,6 @@ button.row{background:transparent;border:0;font:inherit;color:inherit;text-align
 .quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
 .quiz-done{text-align:center;padding:10px 0}
 .quiz-done b{display:block;font-size:22px;color:var(--accent);margin-bottom:6px}
-/* ---------- اختبر نفسك من الكتاب ---------- */
-.bq-badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--accent);background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.38);padding:3px 10px;border-radius:999px;margin-bottom:10px}
-.bq-src{font-size:11.5px;color:var(--muted-2);margin:-8px 0 14px}
-.bq-review{margin-top:14px;display:grid;gap:12px}
-.bq-rv{display:flex;gap:8px;font-size:13px;line-height:1.65;border-bottom:1px solid var(--line-soft);padding-bottom:10px}
-.bq-rv:last-child{border-bottom:0;padding-bottom:0}
-.bq-rv .ok{color:var(--green);font-weight:700}
-.bq-rv .no{color:var(--red);font-weight:700}
-.bq-essay{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--surface-2)}
-.bq-essay summary{cursor:pointer;font-weight:700;color:var(--accent);font-size:13.5px}
-.bq-essay .bq-rv{margin-top:12px}
-
 
 /* ---------- study timer ---------- */
 .timer-card{
@@ -1818,13 +1806,30 @@ window.__CONTENT__ = {
   function trackSection() {
     return (TRACK && TRACK.section) || null;
   }
-  /* القسم (عربي/لغات): أي عنصر من غير sections بيظهر للقسمين */
+  /* القسم (عربي/لغات): بنقبل كل الصيغ — ar/عربي/arabic و lang/لغات/languages/en */
+  function secNorm(v) {
+    var s = String(v == null ? "" : v).trim().toLowerCase();
+    if (!s) return "";
+    if (s === "lang" || s === "languages" || s === "language" || s === "en" || s === "english" ||
+        s === "لغات" || s === "لغة" || s === "لغه" || s === "أجنبي" || s === "اجنبي" || s === "أجنبية" || s === "اجنبية") return "lang";
+    if (s === "ar" || s === "arabic" || s === "arab" || s === "عربي" || s === "عربى" || s === "عربية") return "ar";
+    return "";
+  }
+  /* لستة الأقسام المفهومة؛ أي قيمة غريبة بتتشال، واللي مفيش له قسم بيظهر للقسمين */
+  function secList(v) {
+    if (v == null) return [];
+    if (typeof v === "string") v = v.split(/[,،|/]+/);
+    if (Object.prototype.toString.call(v) !== "[object Array]") return [];
+    var out = [];
+    for (var i = 0; i < v.length; i++) { var n = secNorm(v[i]); if (n && out.indexOf(n) === -1) out.push(n); }
+    return out;
+  }
+  try { window.SECN = secNorm; window.SECL = secList; } catch (e) {}
+  /* أي عنصر من غير sections (أو بقيمة مش مفهومة) بيظهر للقسمين */
   function sectionAllowed(it) {
-    var sec = trackSection();
+    var sec = secNorm(trackSection());
     if (!sec) return true;
-    var list = (it && (it.sections || it.section)) || null;
-    if (!list) return true;
-    if (typeof list === "string") list = [list];
+    var list = secList(it && (it.sections || it.section));
     if (!list.length) return true;
     return list.indexOf(sec) !== -1;
   }
@@ -3351,9 +3356,6 @@ window.__CONTENT__ = {
   function renderSummaries() {
     var root = document.getElementById("sum-root");
     if (!root) return;
-    if (!BOOKQ.idx && !BOOKQ.busy) {
-      bookqLoad().then(function () { if (current === "summaries") renderSummaries(); });
-    }
     renderSumProgress();
     if (SUM.q) { root.innerHTML = searchHTML(SUM.q); bindSearch(root); return; }
     if (SUM.open) { root.innerHTML = subjectHTML(SUM.open); bindSubject(root); return; }
@@ -3389,194 +3391,6 @@ window.__CONTENT__ = {
     return d > todayISO();
   }
 
-
-  /* ================= اختبر نفسك من الكتاب الوزاري =================
-     كل درس ليه ملف أسئلة JSON في مجلد quizzes، وفهرس quizzes/index.json
-     بيربط (المادة + الوحدة + اسم الدرس) بملف الأسئلة.
-     لو الدرس مالوش ملف، الزرار مش بيظهر — يعني مفيش أي تغيير في باقي الدروس. */
-  var BOOKQ = { idx: null, busy: false, cache: {} };
-  var BQ = { data: null, i: 0, picked: -1, score: 0, done: false, ans: [], subject: "", lesson: "" };
-
-  function bookqNorm(s) {
-    return String(s == null ? "" : s).replace(/[\u064B-\u0652\u0670\u0640]/g, "")
-      .replace(/[\u0660-\u0669]/g, function (d) {
-        return String("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d));
-      })
-      .replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
-      .replace(/\s+/g, " ").trim();
-  }
-
-  function bookqLoad() {
-    if (BOOKQ.idx) return Promise.resolve(BOOKQ.idx);
-    if (BOOKQ.busy) return Promise.resolve(null);
-    BOOKQ.busy = true;
-    return fetch("quizzes/index.json", { cache: "no-cache" })
-      .then(function (r) { return r.ok ? r.json() : []; })
-      .then(function (list) {
-        BOOKQ.idx = {};
-        (list || []).forEach(function (q) {
-          if (!q || !q.subject || !q.file) return;
-          BOOKQ.idx[bookqNorm(q.subject) + "|" + bookqNorm(q.unit) + "|" + bookqNorm(q.lesson)] = q;
-        });
-        BOOKQ.busy = false;
-        return BOOKQ.idx;
-      })
-      .catch(function () { BOOKQ.idx = {}; BOOKQ.busy = false; return BOOKQ.idx; });
-  }
-
-  function bookqFor(it) {
-    if (!BOOKQ.idx || !it) return null;
-    var sid = bookqNorm(it.subject || ""), unit = bookqNorm(it.unit == null ? "" : it.unit);
-    var les = bookqNorm(sumLessonTitle(it));
-    var hit = BOOKQ.idx[sid + "|" + unit + "|" + les];
-    if (hit) return hit;
-    var found = null;
-    Object.keys(BOOKQ.idx).forEach(function (k) {
-      if (found) return;
-      var q = BOOKQ.idx[k];
-      if (bookqNorm(q.subject) !== sid || bookqNorm(q.unit) !== unit) return;
-      var ql = bookqNorm(q.lesson);
-      if (ql && les && (les.indexOf(ql) !== -1 || ql.indexOf(les) !== -1)) found = q;
-    });
-    return found;
-  }
-
-  function bookqClose() {
-    var box = document.getElementById("sum-quiz");
-    if (box) box.innerHTML = "";
-    BQ = { data: null, i: 0, picked: -1, score: 0, done: false, ans: [], subject: "", lesson: "" };
-  }
-
-  function bookqOpen(it) {
-    var box = document.getElementById("sum-quiz");
-    var entry = bookqFor(it);
-    if (!box || !entry) return;
-    BQ = { data: null, i: 0, picked: -1, score: 0, done: false, ans: [],
-      subject: it.subject || "", lesson: sumLessonTitle(it), url: it.url || "" };
-    box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك من الكتاب</span>' +
-      '<button type="button" class="btn btn-ghost" id="bq-close">قفل</button></div>' +
-      '<div class="empty">بنجهّز أسئلة الدرس…</div></div>';
-    document.getElementById("bq-close").addEventListener("click", bookqClose);
-    box.scrollIntoView({ behavior: "smooth", block: "start" });
-    var url = String(entry.file);
-    var p = BOOKQ.cache[url] ? Promise.resolve(BOOKQ.cache[url])
-      : fetch(url, { cache: "no-cache" }).then(function (r) {
-          if (!r.ok) throw new Error("quiz file");
-          return r.json();
-        });
-    p.then(function (d) {
-      BOOKQ.cache[url] = d;
-      BQ.data = d; BQ.i = 0; BQ.picked = -1; BQ.score = 0; BQ.done = false; BQ.ans = [];
-      bookqDraw();
-    }).catch(function () {
-      box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك من الكتاب</span>' +
-        '<button type="button" class="btn btn-ghost" id="bq-close">قفل</button></div>' +
-        '<div class="empty">مش قادر أجيب أسئلة الدرس دلوقتي.<br><span class="small">اتأكد من النت وجرّب تاني.</span></div></div>';
-      document.getElementById("bq-close").addEventListener("click", bookqClose);
-    });
-  }
-
-  function bookqDraw() {
-    var box = document.getElementById("sum-quiz");
-    var d = BQ.data;
-    if (!box || !d) return;
-    var items = d.items || [];
-    if (!items.length) {
-      box.innerHTML = '<div class="quiz"><div class="empty">مفيش أسئلة في ملف الدرس ده.</div></div>';
-      return;
-    }
-    var total = items.length;
-
-    if (BQ.done) {
-      var pct = Math.round((BQ.score / total) * 100);
-      var msg = pct === 100 ? "كامل! كل الأسئلة صح."
-        : pct >= 50 ? "تمام، راجع الغلطات وارجع تاني." : "راجع الدرس وارجع تحل تاني.";
-      var rows = BQ.ans.map(function (a, k) {
-        var q = items[k];
-        return '<div class="bq-rv"><span class="' + (a.ok ? "ok" : "no") + '">' + (a.ok ? "✓" : "✕") + "</span>" +
-          '<span dir="auto">' + esc(q.q) +
-          (a.ok ? "" : '<br><span class="small">الصح: ' + esc((q.options || [])[q.answer] || "") + "</span>") +
-          "</span></div>";
-      }).join("");
-      var essays = (d.essays || []).map(function (e) {
-        return '<div class="bq-rv" style="display:block"><b dir="auto">' + esc(e.q) + "</b>" +
-          '<p class="small" dir="auto" style="margin:6px 0 0">' + esc(e.a) + "</p></div>";
-      }).join("");
-      box.innerHTML = '<div class="quiz">' +
-        '<div class="quiz-head"><span class="quiz-count">' + esc(d.title || "اختبر نفسك") + "</span>" +
-        '<span class="quiz-score" dir="ltr">' + pct + "%</span></div>" +
-        '<div class="quiz-done"><b dir="ltr">' + BQ.score + " / " + total + "</b><p>" + esc(msg) + "</p></div>" +
-        '<div class="bq-review">' + rows + "</div>" +
-        (essays ? '<details class="bq-essay"><summary>أسئلة الكتاب المقالية وإجابتها النموذجية</summary>' +
-          '<div class="bq-review">' + essays + "</div></details>" : "") +
-        '<div class="quiz-foot">' +
-          '<button type="button" class="btn btn-ghost" id="bq-close2">قفل</button>' +
-          '<button type="button" class="btn btn-gold" id="bq-again">حل تاني</button>' +
-        "</div></div>";
-      document.getElementById("bq-close2").addEventListener("click", bookqClose);
-      document.getElementById("bq-again").addEventListener("click", function () {
-        BQ.i = 0; BQ.picked = -1; BQ.score = 0; BQ.done = false; BQ.ans = [];
-        bookqDraw();
-      });
-      return;
-    }
-
-    var q = items[BQ.i];
-    var pctp = Math.round((BQ.i / total) * 100);
-    var opts = (q.options || []).map(function (o, idx) {
-      var cls = "opt";
-      if (BQ.picked !== -1) {
-        if (idx === q.answer) cls += " correct";
-        else if (idx === BQ.picked) cls += " wrong";
-      }
-      return '<button type="button" class="' + cls + '" data-bq-idx="' + idx + '"' +
-        (BQ.picked !== -1 ? " disabled" : "") + ">" +
-        '<span class="opt-key">' + ("أبجد"[idx] || String(idx + 1)) + "</span>" +
-        '<span dir="auto">' + esc(o) + "</span></button>";
-    }).join("");
-
-    box.innerHTML = '<div class="quiz">' +
-      '<div class="quiz-head"><span class="quiz-count">سؤال ' + (BQ.i + 1) + " من " + total +
-        (d.unitBook ? " · " + esc(d.unitBook) : "") + "</span>" +
-      '<span class="quiz-score">نتيجتك: ' + BQ.score + "</span></div>" +
-      '<div class="bar"><i style="width:' + pctp + '%"></i></div>' +
-      '<span class="bq-badge">' + (q.type === "tf" ? "صح أم خطأ؟" : "اختيار من متعدد") + "</span>" +
-      '<p class="quiz-q" dir="auto">' + esc(q.q) + "</p>" +
-      (q.src ? '<div class="bq-src">' + esc(q.src) + "</div>" : "") +
-      '<div class="opts">' + opts + "</div>" +
-      (BQ.picked !== -1 && q.explain ? '<div class="explain" dir="auto">' + esc(q.explain) + "</div>" : "") +
-      '<div class="quiz-foot">' +
-        '<button type="button" class="btn btn-ghost" id="bq-close3">قفل</button>' +
-        '<button type="button" class="btn btn-gold" id="bq-next"' +
-        (BQ.picked === -1 ? ' disabled style="opacity:.45"' : "") + ">" +
-        (BQ.i + 1 === total ? "النتيجة" : "السؤال اللي بعده") + "</button>" +
-      "</div></div>";
-
-    box.querySelectorAll("[data-bq-idx]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        if (BQ.picked !== -1) return;
-        var idx = parseInt(b.getAttribute("data-bq-idx"), 10);
-        BQ.picked = idx;
-        var ok = (idx === q.answer);
-        if (ok) BQ.score++;
-        BQ.ans.push({ ok: ok });
-        bookqDraw();
-      });
-    });
-    document.getElementById("bq-close3").addEventListener("click", bookqClose);
-    document.getElementById("bq-next").addEventListener("click", function () {
-      if (BQ.picked === -1) return;
-      if (BQ.i + 1 >= total) {
-        BQ.done = true;
-        recordScore(BQ.subject, Math.round((BQ.score / total) * 100));
-        commitResults();
-      } else {
-        BQ.i++; BQ.picked = -1;
-      }
-      bookqDraw();
-    });
-  }
-
   function sumLessonHTML(it) {
     var id = sumId(it), isDone = sumIsDone(it);
     if (sumLocked(it)) {
@@ -3597,7 +3411,6 @@ window.__CONTENT__ = {
         (it.audio ? '<button type="button" class="btn btn-ghost" data-audio="' + esc(it.audio) + '" data-audio-title="' + esc(sumLessonTitle(it)) + '">صوت الدرس</button>' : "") +
         (reviewFor(it) ? '<button type="button" class="btn btn-ghost" data-lesson-review="' + esc(id) + '">مراجعة الحصة اللي فاتت</button>' : "") +
         '<button type="button" class="btn btn-ghost" data-sum-quiz="' + esc(id) + '">اختبر نفسك</button>' +
-        (bookqFor(it) ? '<button type="button" class="btn btn-gold" data-book-quiz="' + esc(id) + '">اختبر نفسك من الكتاب</button>' : "") +
       "</span></div>";
   }
 
@@ -3690,14 +3503,6 @@ window.__CONTENT__ = {
         var it = null;
         sumList().forEach(function (x) { if (sumId(x) === id) it = x; });
         if (it) startQuickQuiz(it.subject, sumLessonTitle(it), it);
-      });
-    });
-    root.querySelectorAll("[data-book-quiz]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var id = b.getAttribute("data-book-quiz");
-        var it = null;
-        sumList().forEach(function (x) { if (sumId(x) === id) it = x; });
-        if (it) bookqOpen(it);
       });
     });
   }
@@ -6131,7 +5936,7 @@ function handleUser(u) {
     var _p = d.prefs || null;
     S.track = (_p && _p.track) || d.track || null;
     S.spec = (_p && _p.spec) || d.spec || null;
-    S.section = (_p && _p.section) || d.section || null;
+    S.section = secNorm((_p && _p.section) || d.section) || null;
     S.isAdmin = d.role === "admin";
     if (d.exams && window.RAFIQ && window.RAFIQ.mergeExams) window.RAFIQ.mergeExams(d.exams);
     if (d.done && window.RAFIQ && window.RAFIQ.mergeDone) window.RAFIQ.mergeDone(d.done);
@@ -6246,7 +6051,7 @@ function renderSetup() {
   const st = S.setup || (S.setup = { section: S.section || "", track: S.track || "", spec: S.spec || "" });
   let html = '<p class="step-label">١. قسمك</p><div class="chips big">';
   SECTIONS.forEach(function (s) {
-    html += '<button type="button" class="chip' + (st.section === s.id ? " active" : "") + '" data-section="' + esc(s.id) + '">' + esc(s.name) + '</button>';
+    html += '<button type="button" class="chip' + (secNorm(st.section) === s.id ? " active" : "") + '" data-section="' + esc(s.id) + '">' + esc(s.name) + '</button>';
   });
   html += "</div>";
   if (st.section) {
@@ -6306,12 +6111,12 @@ function applyTrack() {
   if (!hasTracks()) return;
   const cur = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
   const want = S.track
-    ? { track: S.track, spec: S.spec || "", section: S.section || "", subjects: studentSubjects(S.spec) }
+    ? { track: S.track, spec: S.spec || "", section: secNorm(S.section) || "", subjects: studentSubjects(S.spec) }
     : null;
   const same = function (a, b) {
     if (!a || !b) return a === b;
     return (a.track || "") === (b.track || "") && (a.spec || "") === (b.spec || "") &&
-      (a.section || "") === (b.section || "") &&
+      secNorm(a.section) === secNorm(b.section) &&
       JSON.stringify(a.subjects || []) === JSON.stringify(b.subjects || []);
   };
   if (same(cur, want)) return;
@@ -6343,7 +6148,7 @@ function renderAccount() {
       '<button type="button" class="btn btn-ghost" id="au-out">' + icon("logout") + ' خروج</button>' +
     '</div>' +
     (hasTracks() && (S.track || effTrack())
-      ? '<p class="rule">قسمك: <b>' + esc(sectionName((effTrack() && effTrack().section) || S.section) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
+      ? '<p class="rule">قسمك: <b>' + esc(sectionName(secNorm((effTrack() && effTrack().section) || S.section)) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
       : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
     (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a></p>' : "") +
@@ -6709,16 +6514,32 @@ function buildCache(docs) {
   return out;
 }
 
+/* --- القسم: مقارنة متسامحة لكل الصيغ (ar/عربي/arabic و lang/لغات/languages/en) --- */
+function _secNorm(v) {
+  const s = String(v == null ? "" : v).trim().toLowerCase();
+  if (!s) return "";
+  if (["lang", "languages", "language", "en", "english", "لغات", "لغة", "لغه", "أجنبي", "اجنبي", "أجنبية", "اجنبية"].indexOf(s) !== -1) return "lang";
+  if (["ar", "arabic", "arab", "عربي", "عربى", "عربية"].indexOf(s) !== -1) return "ar";
+  return "";
+}
+function _secList(v) {
+  if (v == null) return [];
+  let arr = (typeof v === "string") ? v.split(/[,،|/]+/) : v;
+  if (!(arr instanceof Array)) return [];
+  const out = [];
+  arr.forEach(function (x) { const n = _secNorm(x); if (n && out.indexOf(n) === -1) out.push(n); });
+  return out;
+}
+const secNorm = (typeof window !== "undefined" && window.SECN) ? window.SECN : _secNorm;
+const secList = (typeof window !== "undefined" && window.SECL) ? window.SECL : _secList;
+
 function filterByTrack(cache) {
-  const t = S.track, sec = S.section;
+  const t = S.track, sec = secNorm(S.section);
   const keep = function (it) {
     if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1) return false;
     if (sec) {
-      let sl = it.sections || it.section || null;
-      if (sl) {
-        if (typeof sl === "string") sl = [sl];
-        if (sl.length && sl.indexOf(sec) === -1) return false;
-      }
+      const sl = secList(it.sections || it.section);
+      if (sl.length && sl.indexOf(sec) === -1) return false;
     }
     return true;
   };
@@ -6776,7 +6597,7 @@ function tracksChips(sel) {
 }
 
 function sectionsChips(sel) {
-  const chosen = sel || [];
+  const chosen = secList(sel);
   let html = '<div class="chips">';
   SECTIONS.forEach(function (s) {
     html += '<button type="button" class="chip' + (chosen.indexOf(s.id) !== -1 ? " active" : "") +
@@ -6986,7 +6807,8 @@ function adminListHTML() {
       : it.type === "summary" ? (it.lesson || it.title || "")
       : (it.type === "teacher" ? (it.name || "") : (it.title || ""));
     const tr = (it.tracks && it.tracks.length) ? " · " + it.tracks.map(trackName).join("، ") : "";
-    const sc = (it.sections && it.sections.length) ? " · " + it.sections.map(sectionName).join("، ") : "";
+    const _sl = secList(it.sections);
+    const sc = _sl.length ? " · " + _sl.map(sectionName).join("، ") : "";
     const fold = String(it.folder || "").trim();
     return '<div class="lb-row' + (canFold && S.afoldSel[it.id] ? " sel" : "") + '">' +
         (canFold ? '<input type="checkbox" class="af-sel" data-afold-sel="' + esc(it.id) + '"' +
