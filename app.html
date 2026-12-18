@@ -3467,7 +3467,7 @@ window.__CONTENT__ = {
       '<div class="proj-title">' + esc(title) + "</div>" +
       (meta.length ? '<div class="sum-count">' + esc(meta.join(" · ")) + "</div>" : "") +
       (desc ? '<p class="small" dir="auto">' + esc(desc) + "</p>" : "") +
-      (url ? '<a class="btn btn-ghost" href="' + esc(url) + '" target="_blank" rel="noopener">افتح المشروع</a>' : "") +
+      (url ? '<button type="button" class="btn btn-gold" data-pdf="' + esc(url) + '" data-pdf-title="' + esc(title) + '">افتح المشروع</button>' : "") +
       "</div>";
   }
 
