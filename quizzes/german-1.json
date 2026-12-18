@@ -1,0 +1,245 @@
+{
+  "id": "german-1",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Sechs Freunde",
+  "lang": "de",
+  "unitBook": "Modul 5 — Lektion 13",
+  "title": "اختبر نفسك — Sechs Freunde",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 11–13",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was ist Bobbys Hobby im Lied?",
+      "options": [
+        "Fernsehen",
+        "Schach spielen",
+        "Karate",
+        "Reiten"
+      ],
+      "answer": 0,
+      "explain": "Bobby singt: „Fernsehen ist mein Hobby.“ Er geht aber noch lieber zum Shoppen in die Stadt.",
+      "ar": "بوبي بيحب التلفزيون، وبيفضّل يتمشى في المدينة.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Maren im Winter?",
+      "options": [
+        "Snowboard fahren",
+        "Rad fahren",
+        "Schwimmen",
+        "Klavier spielen"
+      ],
+      "answer": 0,
+      "explain": "Maren singt: „im Winter Snowboard fahren, im Sommer fahr’ ich Rad“.",
+      "ar": "مارن: تزلج على الجليد في الشتاء، وعجلة في الصيف.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Maren im Sommer?",
+      "options": [
+        "Rad fahren",
+        "Snowboard fahren",
+        "Surfen",
+        "Tanzen"
+      ],
+      "answer": 0,
+      "explain": "Im Sommer fährt Maren Rad.",
+      "ar": "في الصيف بتركب عجلة.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wer spielt sehr gern Tennis und macht sehr viel Sport?",
+      "options": [
+        "Denis",
+        "Tino",
+        "Steffen",
+        "Bobby"
+      ],
+      "answer": 0,
+      "explain": "Denis: „Ich spiele sehr gern Tennis. Schwimmen, Surfen, Skateboard fahren, ich mache sehr viel Sport.“",
+      "ar": "دينيس: تنس ورياضة كتير.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Beate gern?",
+      "options": [
+        "Karate und Klavier",
+        "Schach und Tennis",
+        "Reiten und Tanzen",
+        "Kino und Shoppen"
+      ],
+      "answer": 0,
+      "explain": "Beate: „ich mache gern Karate. Ich mache auch sehr gern Musik, ich spiele gern Klavier.“",
+      "ar": "بياتة: كاراتيه وبيانو.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was ist Steffens Lieblingshobby?",
+      "options": [
+        "Schach spielen",
+        "Freunde treffen",
+        "Ins Kino gehen",
+        "Snowboard fahren"
+      ],
+      "answer": 0,
+      "explain": "Steffen möchte Freunde treffen, aber „Noch lieber bleibe ich zu Hause und spiele Schach“.",
+      "ar": "شتيفن بيفضّل يقعد في البيت يلعب شطرنج.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wer geht gern ins Kino?",
+      "options": [
+        "Tino",
+        "Bobby",
+        "Denis",
+        "Beate"
+      ],
+      "answer": 0,
+      "explain": "Tino: „Ich gehe gern ins Kino. Ich bin gern am Computer und surfe im Internet.“",
+      "ar": "تينو بيحب السينما والكمبيوتر.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißen die vier Jahreszeiten auf Deutsch?",
+      "options": [
+        "Frühling, Sommer, Herbst, Winter",
+        "Frühling, Herbst, Sommer, Winter",
+        "Sommer, Frühling, Winter, Herbst",
+        "Herbst, Winter, Frühling, Sommer"
+      ],
+      "answer": 0,
+      "explain": "Übung 4 zeigt die Jahreszeiten: Frühling, Sommer, Herbst, Winter.",
+      "ar": "الفصول الأربعة: ربيع، صيف، خريف، شتاء.",
+      "src": "Übung 4, S. 13"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Nein, ich höre lieber Musik.“ — Was bedeutet „lieber“?",
+      "options": [
+        "eher / als Alternative bevorzugt",
+        "sehr gern",
+        "nicht gern",
+        "nie"
+      ],
+      "answer": 0,
+      "explain": "„lieber“ ist der Komparativ von „gern“: von zwei Möglichkeiten bevorzugt man eine.",
+      "ar": "lieber = يفضّل أكتر (مقارنة).",
+      "src": "Übung 6b, S. 13"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Frage fragt nach einer Vorliebe zwischen zwei Dingen?",
+      "options": [
+        "Was machst du lieber, lesen oder fernsehen?",
+        "Machst du gern Sport?",
+        "Was für ein Hobby hast du?",
+        "Wann machst du das?"
+      ],
+      "answer": 0,
+      "explain": "Die Struktur „Was machst du lieber, … oder …?“ vergleicht zwei Möglichkeiten.",
+      "ar": "السؤال بيقارن بين حاجتين بـ lieber.",
+      "src": "Übung 6d, S. 13"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meike hat ein Lieblingshobby: Malen. Wie sagt man das mit Genitiv-s?",
+      "options": [
+        "Meikes Lieblingshobby ist Malen.",
+        "Meike Lieblingshobby ist Malen.",
+        "Meikens Lieblingshobby ist Malen.",
+        "Von Meike Lieblingshobby ist Malen."
+      ],
+      "answer": 0,
+      "explain": "Bei Namen steht das Genitiv-s direkt am Namen: Meikes Lieblingshobby.",
+      "ar": "الاسم بياخد s: Meikes.",
+      "src": "Grammatik, S. 13"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "de",
+      "q": "Denis spielt sehr gern Tennis.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — das sagt Denis im Lied selbst.",
+      "ar": "صح.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Steffen geht lieber in die Stadt als zu Hause Schach zu spielen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — Steffen bleibt noch lieber zu Hause und spielt Schach.",
+      "ar": "غلط — هو بيفضّل الشطرنج.",
+      "src": "Lied, S. 11"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "de",
+      "q": "Beate macht gern Musik.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — sie spielt gern Klavier.",
+      "ar": "صح.",
+      "src": "Lied, S. 11"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib einen kurzen Artikel über eine Freundin oder einen Freund mit einem interessanten Hobby (Übung 6, S. 15). Benutze: „…s Hobby ist … Er/Sie … einmal/zweimal die Woche / jeden Tag. Er/Sie kann schon sehr gut …“",
+      "a": "Beispiel: Meines Freundes Hobby ist Reiten. Er geht zweimal die Woche in den Stall und reitet dort zwei Stunden. Er kann schon sehr gut reiten und hat im letzten Jahr an einem Turnier teilgenommen. Am Wochenende hilft er im Stall und putzt die Pferde. Reiten ist teuer, aber es macht ihm sehr viel Spaß, weil er dabei draußen ist und Tiere mag."
+    },
+    {
+      "q": "Antworte auf Deutsch: Was für ein Hobby hast du? Was machst du lieber, Sport machen oder Musik hören? Warum?",
+      "a": "Beispiel: Mein Hobby ist Fußball. Ich spiele dreimal die Woche mit meinen Freunden im Park. Ich mache lieber Sport als Musik zu hören, weil ich nach der Schule nicht still sitzen kann. Musik höre ich nur auf dem Weg zur Schule."
+    }
+  ]
+}

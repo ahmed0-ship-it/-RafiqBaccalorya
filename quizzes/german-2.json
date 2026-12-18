@@ -1,0 +1,242 @@
+{
+  "id": "german-2",
+  "subject": "german",
+  "unit": "",
+  "lesson": "So sind wir",
+  "lang": "de",
+  "unitBook": "Modul 5 — Lektion 14",
+  "title": "اختبر نفسك — So sind wir",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 14–16",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welches Adjektiv passt: Eine Person macht gern und viel Sport. Sie ist …",
+      "options": [
+        "sportlich",
+        "unsportlich",
+        "hübsch",
+        "schüchtern"
+      ],
+      "answer": 0,
+      "explain": "Übung 1 gibt die Gegensatzpaare: sportlich / unsportlich.",
+      "ar": "sportlich = رياضي.",
+      "src": "Übung 1, S. 14"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Er ist groß. Seine Haare sind braun.“ — Was bedeutet „seine“?",
+      "options": [
+        "his (Haare von ihm)",
+        "her (Haare von ihr)",
+        "their",
+        "your"
+      ],
+      "answer": 0,
+      "explain": "„seine“ gehört zu „er“: die Haare von ihm.",
+      "ar": "seine = بتاعه (هو).",
+      "src": "Possessivartikel, S. 14"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Sie ist klein. Ihre Haare sind blond.“ — Was bedeutet „ihre“?",
+      "options": [
+        "her (Haare von ihr)",
+        "his",
+        "our",
+        "my"
+      ],
+      "answer": 0,
+      "explain": "„ihre“ gehört zu „sie“: die Haare von ihr.",
+      "ar": "ihre = بتاعها (هي).",
+      "src": "Possessivartikel, S. 14"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "___ du gut tanzen?",
+      "options": [
+        "Kannst",
+        "Kann",
+        "Können",
+        "Könnt"
+      ],
+      "answer": 0,
+      "explain": "können: ich kann, du kannst, er/sie kann, wir können, ihr könnt, sie können.",
+      "ar": "du → kannst.",
+      "src": "Modalverb können, S. 15"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wir ___ gut Schach spielen.",
+      "options": [
+        "können",
+        "kann",
+        "kannst",
+        "könnt"
+      ],
+      "answer": 0,
+      "explain": "Bei „wir“ steht können.",
+      "ar": "wir → können.",
+      "src": "Modalverb können, S. 15"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ihr ___ sehr gut tanzen.",
+      "options": [
+        "könnt",
+        "können",
+        "kannst",
+        "kann"
+      ],
+      "answer": 0,
+      "explain": "Bei „ihr“ steht könnt.",
+      "ar": "ihr → könnt.",
+      "src": "Modalverb können, S. 15"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wann ist der Rock-’n’-Roll-Wettbewerb im Veranstaltungskalender?",
+      "options": [
+        "20. September",
+        "21. September",
+        "23. September",
+        "24. September"
+      ],
+      "answer": 0,
+      "explain": "Im Kalender: „20. September: Rock ’n’ Roll-Wettbewerb. Zu Live-Musik. Tanz in der Jugendkulturwerkstatt Sendling.“",
+      "ar": "20 سبتمبر: مسابقة روك أند رول.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ab wann dürfen Jugendliche beim Skateboard-Abend mitmachen?",
+      "options": [
+        "ab 12 Jahren",
+        "ab 14 Jahren",
+        "ab 16 Jahren",
+        "ab 18 Jahren"
+      ],
+      "answer": 0,
+      "explain": "„21. September: Skateboard am Abend … von 18.00 bis 20.00 Uhr für Jugendliche ab 12.“",
+      "ar": "من 12 سنة.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was bekommt der Sieger / die Siegerin beim Wettbewerb der Musikschule Erding?",
+      "options": [
+        "ein Stipendium an der Musikschule",
+        "ein Fahrrad",
+        "einen Gutschein für CDs",
+        "eine Gitarre"
+      ],
+      "answer": 0,
+      "explain": "Im Kalender: „Der Sieger/Die Siegerin bekommt ein Stipendium an der Musikschule.“",
+      "ar": "الفايز بياخد منحة في مدرسة الموسيقى.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was bietet der Jugendklub „Allotria“ an?",
+      "options": [
+        "einen Gratis-Tanzkurs (Discofox)",
+        "ein Schachturnier",
+        "einen Gitarrenkurs",
+        "einen Skateboard-Kurs"
+      ],
+      "answer": 0,
+      "explain": "„ab 23. September: Der Jugendklub ‚Allotria‘ bietet Gratis-Tanzkurs. Discofox für alle Jugendlichen ab 12! Jeden Freitag 16.00 Uhr.“",
+      "ar": "نادي ألوتريا: كورس رقص مجاني كل جمعة 4 العصر.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo meldet man sich für das Schachturnier an?",
+      "options": [
+        "beim Schach-Klub „Schwarz-Weiß“ in Ebersberg",
+        "in der Musikschule Erding",
+        "im Skatepark Moosach",
+        "im Jugendklub „Allotria“"
+      ],
+      "answer": 0,
+      "explain": "Im Kalender: „24. September: Schachturnier. Teilnahme ab 12 Jahren, Anmeldung bei Schach-Klub ‚Schwarz-Weiß‘ in Ebersberg.“",
+      "ar": "التسجيل في نادي الشطرنج في إيبرسبرغ.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Nora hat das Hobby Reiten. Wie sagt man das mit Genitiv-s?",
+      "options": [
+        "Noras Hobby ist Reiten.",
+        "Nora Hobby ist Reiten.",
+        "Noranens Hobby ist Reiten.",
+        "Von Nora Hobby ist Reiten."
+      ],
+      "answer": 0,
+      "explain": "Genitiv-s bei Namen: Noras Hobby.",
+      "ar": "زي Meikes: Noras.",
+      "src": "Übung 6, S. 16"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Beim Schachturnier darf man ab 12 Jahren teilnehmen.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — so steht es im Veranstaltungskalender.",
+      "ar": "صح.",
+      "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "de",
+      "q": "Der Skateboard-Abend ist vormittags.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — er ist von 18.00 bis 20.00 Uhr, also abends.",
+      "ar": "غلط — بالليل.",
+      "src": "Übung 4, S. 15"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Beschreib eine Mitschülerin oder einen Mitschüler auf Deutsch (5–6 Sätze): groß/klein, Haare, Augen, sympathisch, und was er/sie gut kann.",
+      "a": "Beispiel: Mein Freund Karim ist ziemlich groß und sportlich. Seine Haare sind schwarz und kurz, seine Augen sind braun. Er ist sehr sympathisch und hilft immer in der Klasse. Er kann sehr gut Fußball spielen und trainiert jeden Dienstag. Ich kann nicht so gut Fußball spielen, aber wir spielen oft zusammen im Park."
+    }
+  ]
+}

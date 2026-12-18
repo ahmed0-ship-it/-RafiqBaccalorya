@@ -1,0 +1,242 @@
+{
+  "id": "german-4",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Ein Geburtstagsgeschenk",
+  "lang": "de",
+  "unitBook": "Modul 6 — Lektion 16",
+  "title": "اختبر نفسك — Ein Geburtstagsgeschenk",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 25–28",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was möchte Klara zum Geburtstag?",
+      "options": [
+        "einen Hund oder eine Katze",
+        "nur ein Fahrrad",
+        "einen Computer",
+        "Comics und CDs"
+      ],
+      "answer": 0,
+      "explain": "Übung 1c: Klara möchte einen Hund oder eine Katze, einen Computer oder ein Tablet, ein Smartphone und eine Uhr, einen Ring und Ohrringe, ein Fahrrad und Jeans, T-Shirts, Bücher, CDs und Comics.",
+      "ar": "كلارا عايزة كلب أو قطة (وحاجات كتير).",
+      "src": "Übung 1c, S. 25"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich möchte ___ Tablet.“ (unbestimmter Artikel, Akkusativ)",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "eines"
+      ],
+      "answer": 0,
+      "explain": "Neutrum im Akkusativ bleibt „ein“: ein Tablet.",
+      "ar": "das Tablet → ein.",
+      "src": "Grammatik, S. 25"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich möchte ___ Uhr.“",
+      "options": [
+        "eine",
+        "einen",
+        "ein",
+        "einer"
+      ],
+      "answer": 0,
+      "explain": "Feminin im Akkusativ: eine Uhr.",
+      "ar": "die Uhr → eine.",
+      "src": "Grammatik, S. 25"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich möchte ___ Hund.“",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "explain": "Maskulin im Akkusativ: einen Hund.",
+      "ar": "der Hund → einen.",
+      "src": "Grammatik, S. 25"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Jonas sagt: „Ich habe noch einen Computer … Ich brauche ___ nicht mehr.“",
+      "options": [
+        "ihn",
+        "es",
+        "sie",
+        "er"
+      ],
+      "answer": 0,
+      "explain": "Der Computer (maskulin) wird im Akkusativ durch „ihn“ ersetzt.",
+      "ar": "der Computer → ihn.",
+      "src": "Übung 5, S. 26"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Das ist der Mann und ___ Katze.“",
+      "options": [
+        "seine",
+        "ihre",
+        "meine",
+        "deine"
+      ],
+      "answer": 0,
+      "explain": "Possessivartikel zu „der Mann“: seine Katze.",
+      "ar": "الراجل → seine.",
+      "src": "Übung 9, S. 28"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Frau Koch mag ___ Hund.“ (Akkusativ)",
+      "options": [
+        "ihren",
+        "seinen",
+        "meinen",
+        "deinen"
+      ],
+      "answer": 0,
+      "explain": "Possessiv zu „Frau Koch“ (sie) + Akkusativ maskulin: ihren Hund.",
+      "ar": "sie + Akkusativ → ihren.",
+      "src": "Übung 9, S. 28"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wann besucht Julia ihren Freund Jakob?",
+      "options": [
+        "am Dienstag",
+        "am Samstag",
+        "am Freitag",
+        "am Montag"
+      ],
+      "answer": 0,
+      "explain": "In der E-Mail: „Ich besuche meinen Freund immer am Dienstag.“",
+      "ar": "كل يوم ثلاثاء.",
+      "src": "Übung 10, S. 28"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was möchten die Freunde Klara schenken?",
+      "options": [
+        "ein T-Shirt",
+        "ein Fahrrad",
+        "einen Ring",
+        "ein Tablet"
+      ],
+      "answer": 0,
+      "explain": "„Wir möchten Klara vielleicht ein T-Shirt schenken.“",
+      "ar": "هيقدّموا لها تيشيرت.",
+      "src": "Übung 10, S. 28"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Warum ist das Geschenk schwierig für Julia?",
+      "options": [
+        "Ihr Taschengeld ist nicht so toll und Klara will immer nur das Beste.",
+        "Sie mag Klara nicht.",
+        "Klara hat schon alles.",
+        "Sie hat keine Zeit zum Einkaufen."
+      ],
+      "answer": 0,
+      "explain": "Julia schreibt: „Klara ist ein wenig schwierig. Immer nur das Beste! … Mein Taschengeld ist nicht so toll.“",
+      "ar": "كلارا صعبة ومصروفها قليل.",
+      "src": "Übung 10, S. 28"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Im Schülerforum: Bülent wünscht sich eine Katze, aber seine Eltern möchten einen Hund. Was rät Hanna?",
+      "options": [
+        "Wünsch dir doch einen Hund und eine Katze — ihre Katze hat Junge.",
+        "Sprich mit deinen Eltern über die Schule.",
+        "Bastle etwas für deine Eltern.",
+        "Warte bis nächstes Jahr."
+      ],
+      "answer": 0,
+      "explain": "Hannas Beitrag: „Wünsch dir doch einen Hund und eine Katze! Meine Katze hat Junge. Sie sind süß. Du kannst eine Katze haben.“",
+      "ar": "هانا بتقترح: اطلب الاتنين، عندها قطط صغيرة.",
+      "src": "Übung 7, S. 27"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Im Schülerforum: Otto darf nicht zum Geburtstag seines Freundes, weil er eine Sechs in Französisch hat. Was rät Tino?",
+      "options": [
+        "Sprich doch noch einmal mit deinen Eltern.",
+        "Kauf ein Geschenk im Kaufhaus.",
+        "Geh einfach ohne Erlaubnis.",
+        "Schreib deinem Freund eine E-Mail."
+      ],
+      "answer": 0,
+      "explain": "Tinos Antwort auf Ottos Beitrag: „Sprich doch noch einmal mit deinen Eltern. Vielleicht darfst du ja doch.“",
+      "ar": "تينو: كلّم أهلك تاني.",
+      "src": "Übung 7, S. 27"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Klara ist einfach zufrieden und wünscht sich wenig.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — die Freunde sagen: „Immer nur das Beste!“ Sie hat sehr viele Wünsche.",
+      "ar": "غلط — عندها طلبات كتير.",
+      "src": "Übung 5, S. 26"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "de",
+      "q": "Jonas geht in Julias Klasse.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — Julia schreibt: „Jonas geht in meine Klasse.“",
+      "ar": "صح.",
+      "src": "Übung 10, S. 28"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib die E-Mail von Jonas an seine Tante Lisa (Übung 10b, S. 28): Du bist bei Jakob, möchtest Klara ein Geschenk machen und fragst um Rat. Achte auf die Possessivartikel (mein/meine/meinen).",
+      "a": "Beispiel: Liebe Tante Lisa, heute bin ich bei Jakob. Das ist mein Freund. Ich besuche meinen Freund oft am Dienstag. Wir möchten Klara ein Geburtstagsgeschenk machen. Klara geht in meine Klasse und ist ein wenig schwierig: immer nur das Beste! Mein Taschengeld ist nicht so toll. Wir möchten ihr vielleicht ein T-Shirt schenken. Was meinst du? Liebe Grüße, Jonas."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "german-5",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Jakob und Julia",
+  "lang": "de",
+  "unitBook": "Modul 6 — Lektion 17",
+  "title": "اختبر نفسك — Jakob und Julia",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 29–33",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was kostet das Paket bei der Post?",
+      "options": [
+        "fünf Euro 20",
+        "zwei Euro 20",
+        "eins 80",
+        "zwölf Euro"
+      ],
+      "answer": 0,
+      "explain": "Im Dialog: „Was kostet das?“ — „Das kostet fünf Euro 20.“",
+      "ar": "الباكيت بـ 5.20 يورو.",
+      "src": "Übung 4, S. 30"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was kostet ein Kilo von den billigeren Äpfeln?",
+      "options": [
+        "eins 80 das Kilo",
+        "zwei 20 das Kilo",
+        "fünf Euro das Kilo",
+        "drei Euro das Kilo"
+      ],
+      "answer": 0,
+      "explain": "Im Marktdialog: „Eins 80 das Kilo“ — „Und die anderen?“ — „Zwei 20.“",
+      "ar": "الأرخص: 1.80 للكيلو.",
+      "src": "Übung 4, S. 30"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt der Plural von „das Buch“?",
+      "options": [
+        "die Bücher",
+        "die Bucher",
+        "die Böcher",
+        "die Buchs"
+      ],
+      "answer": 0,
+      "explain": "Plural mit Umlaut und -er: das Buch — die Bücher.",
+      "ar": "Buch → Bücher.",
+      "src": "Übung 8, S. 32"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt der Plural von „der Mantel“?",
+      "options": [
+        "die Mäntel",
+        "die Mantels",
+        "die Manteln",
+        "die Mänter"
+      ],
+      "answer": 0,
+      "explain": "Mantel — Mäntel (Umlaut, Endung -).",
+      "ar": "Mantel → Mäntel.",
+      "src": "Übung 8, S. 32"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„___ Ring?“ — „Diesen Ring.“",
+      "options": [
+        "Welchen",
+        "Welcher",
+        "Welches",
+        "Welche"
+      ],
+      "answer": 0,
+      "explain": "Frageartikel im Akkusativ maskulin: Welchen Ring? Antwort: Diesen Ring.",
+      "ar": "Akkusativ مذكر: Welchen.",
+      "src": "Grammatik, S. 33"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Wir suchen ___ Pullover, wir suchen ein T-Shirt.“",
+      "options": [
+        "keinen",
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "answer": 0,
+      "explain": "Negativartikel im Akkusativ maskulin: keinen Pullover.",
+      "ar": "مذكر أكوزاتيف: keinen.",
+      "src": "Übung 11, S. 33"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Wie findest du ___ Jacke?“",
+      "options": [
+        "diese",
+        "diesen",
+        "dieses",
+        "dieser"
+      ],
+      "answer": 0,
+      "explain": "Feminin im Akkusativ: diese Jacke.",
+      "ar": "مؤنث: diese.",
+      "src": "Übung 11, S. 33"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Auf dem Plakat im Kaufhaus: Wie viel kosten drei CDs im Set?",
+      "options": [
+        "12 Euro",
+        "25 Euro",
+        "40 Euro",
+        "5 Euro"
+      ],
+      "answer": 0,
+      "explain": "Plakat: „3 CDs im Set für 12 €“.",
+      "ar": "3 سيديهات بـ12 يورو.",
+      "src": "Übung 9, S. 32"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Auf dem Plakat: Was gilt für Ohrringe am Freitag und Samstag?",
+      "options": [
+        "Jedes Paar ist 5 Euro billiger.",
+        "Jedes Paar kostet 5 Euro.",
+        "Zwei Paar kosten 40 Euro.",
+        "Es gibt keine Ohrringe."
+      ],
+      "answer": 0,
+      "explain": "Plakat: „Freitag/Samstag: Jedes Paar Ohrringe 5 Euro billiger.“",
+      "ar": "خصم 5 يورو على كل زوج.",
+      "src": "Übung 9, S. 32"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo gibt es Uhren, Ringe und Ohrringe im Kaufhaus?",
+      "options": [
+        "im Erdgeschoss / im Schmuckbereich",
+        "im ersten Stock",
+        "im Sportgeschäft",
+        "in der Post"
+      ],
+      "answer": 0,
+      "explain": "Übung 6b fragt: „Uhren, Ringe, Ohrringe gibt es im …“ — im Erdgeschoss (Schmuck), Kleidung im ersten Stock.",
+      "ar": "المجوهرات في الدور الأرضي.",
+      "src": "Übung 6b, S. 31"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie beschreibt man den Weg?",
+      "options": [
+        "Julia geht geradeaus, dann nach rechts.",
+        "Julia geht nach Hause.",
+        "Julia kommt später.",
+        "Julia nimmt die Post."
+      ],
+      "answer": 0,
+      "explain": "Die Wendungen zur Wegbeschreibung: geradeaus, dann nach rechts/links, „Da ist …“.",
+      "ar": "وصف الطريق: على طول وبعدين يمين/شمال.",
+      "src": "Übung 3c, S. 29"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "de",
+      "q": "Zwei Pullover kosten 25 Euro.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — auf dem Plakat: 1 Pullover 25 Euro, 2 Pullover 40 Euro.",
+      "ar": "غلط — الاتنين بـ40.",
+      "src": "Übung 9, S. 32"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "de",
+      "q": "Die CDs im Kaufhaus sind teuer.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — das Plakat sagt „Billig!“: 3 CDs im Set für 12 Euro.",
+      "ar": "غلط — رخيصة.",
+      "src": "Übung 9, S. 32"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was macht Julia zuerst auf ihrem Weg?",
+      "options": [
+        "Sie geht zur Post und schickt ein Paket.",
+        "Sie geht in die Apotheke.",
+        "Sie geht auf den Markt.",
+        "Sie geht ins Kino."
+      ],
+      "answer": 0,
+      "explain": "In der Wegbeschreibung geht Julia zuerst zur Post (Paket), dann zur Apotheke und dann auf den Markt.",
+      "ar": "أول حاجة: البوسطة بالباكيت.",
+      "src": "Übung 3b, S. 29"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib einen kurzen Dialog im Kaufhaus auf Deutsch (Übung 4, S. 30): Du möchtest ein Kilo Äpfel kaufen und fragst nach dem Preis.",
+      "a": "Beispiel: Guten Tag. — Guten Tag, was möchtest du denn? — Bitte ein Kilo Äpfel. — Die da oder die? — Was kosten denn die Äpfel da? — Eins 80 das Kilo. — Und die anderen? — Zwei 20. — Gut, ich nehme die da. Was macht das? — Eins 80, bitte. — Danke schön!"
+    }
+  ]
+}

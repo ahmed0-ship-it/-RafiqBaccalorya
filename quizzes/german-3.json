@@ -1,0 +1,290 @@
+{
+  "id": "german-3",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Was machen wir heute?",
+  "lang": "de",
+  "unitBook": "Modul 5 — Lektion 15",
+  "title": "اختبر نفسك — Was machen wir heute?",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 17–20",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Wir fahren an den See. ___ du mitkommen?“",
+      "options": [
+        "Möchtest",
+        "Möchtet",
+        "Möchten",
+        "Möchtest du gern"
+      ],
+      "answer": 0,
+      "explain": "Höfliche Einladung mit möchten: „Möchtest du mitkommen?“",
+      "ar": "دعوة: Möchtest du mitkommen?",
+      "src": "Übung 1, S. 17"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie lehnt man eine Einladung höflich ab?",
+      "options": [
+        "Tut mir leid. Ich kann nicht.",
+        "Nein, ich will nicht.",
+        "Ich habe keine Ahnung.",
+        "Das ist doch doof."
+      ],
+      "answer": 0,
+      "explain": "Die Antworten 6–8 zeigen: „Tut mir leid. Mein Skateboard ist kaputt.“ / „Ja gern. Aber nicht um 3.“ / „Ich habe heute keine Lust.“",
+      "ar": "الرفض المؤدب: Tut mir leid, ich kann nicht.",
+      "src": "Übung 1b, S. 17"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir gehen ___ Schwimmbad.“",
+      "options": [
+        "ins",
+        "in den",
+        "in die",
+        "auf den"
+      ],
+      "answer": 0,
+      "explain": "Neutrum: ins Schwimmbad (in das).",
+      "ar": "das Schwimmbad → ins.",
+      "src": "Grammatik, S. 18"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir gehen ___ Spielplatz.“",
+      "options": [
+        "auf den",
+        "ins",
+        "in die",
+        "an den"
+      ],
+      "answer": 0,
+      "explain": "Maskulin mit „auf“: auf den Spielplatz.",
+      "ar": "der Spielplatz → auf den.",
+      "src": "Grammatik, S. 18"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir fahren ___ See.“",
+      "options": [
+        "an den",
+        "ins",
+        "in die",
+        "auf den"
+      ],
+      "answer": 0,
+      "explain": "Maskulin mit „an“: an den See.",
+      "ar": "der See → an den.",
+      "src": "Grammatik, S. 18"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wohin? „Wir gehen ___ Stadt.“",
+      "options": [
+        "in die",
+        "ins",
+        "in den",
+        "an die"
+      ],
+      "answer": 0,
+      "explain": "Feminin: in die Stadt.",
+      "ar": "die Stadt → in die.",
+      "src": "Grammatik, S. 18"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Kommst du mit?“ — „Nein, ich kann leider nicht ___.“",
+      "options": [
+        "mitkommen",
+        "kommen mit",
+        "kommen",
+        "mitkommt"
+      ],
+      "answer": 0,
+      "explain": "Trennbares Verb: im Hauptsatz trennt man, im Satz mit Modalverb steht der Infinitiv zusammen — „nicht mitkommen“.",
+      "ar": "مع modalverb الفعل ييجي كامل: mitkommen.",
+      "src": "Trennbare Verben, S. 18"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Ich gehe nicht ___.“ (hingehen)",
+      "options": [
+        "hin",
+        "gehen",
+        "hinzu",
+        "dort"
+      ],
+      "answer": 0,
+      "explain": "hingehen: trennbar — „Ich gehe nicht hin.“",
+      "ar": "hingehen بتتقسم: gehe … hin.",
+      "src": "Trennbare Verben, S. 18"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie fragt man nach dem Befinden?",
+      "options": [
+        "Wie geht’s dir?",
+        "Was kostet das?",
+        "Wohin gehst du?",
+        "Wie alt bist du?"
+      ],
+      "answer": 0,
+      "explain": "Übung 7 zeigt: „Wie geht’s dir?“ — „Ich bin krank.“",
+      "ar": "السؤال عن الحال: Wie geht’s dir?",
+      "src": "Übung 5, S. 19"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was sagt man, wenn man nicht aufstehen darf?",
+      "options": [
+        "Ich darf nicht aufstehen.",
+        "Ich kann nicht schlafen.",
+        "Ich habe keine Lust.",
+        "Ich gehe nicht hin."
+      ],
+      "answer": 0,
+      "explain": "In der Szene sagt Steffen: „Der Arzt sagt, ich darf nicht aufstehen.“",
+      "ar": "ممنوع أقوم: Ich darf nicht aufstehen.",
+      "src": "Übung 7, S. 19"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "de",
+      "q": "E-Mail an Tante Tanja: „Ich ___ so gern hingehen. Aber ich darf nicht!“",
+      "options": [
+        "möchte",
+        "kann",
+        "können",
+        "muss"
+      ],
+      "answer": 0,
+      "explain": "Der Lückentext verlangt: kann (3×), können, möchte — hier passt „möchte“ (Wunsch).",
+      "ar": "هنا التمني: möchte.",
+      "src": "Übung 8, S. 20"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "de",
+      "q": "E-Mail an Tante Tanja: „Hoffentlich ___ Maren und Bea mitgehen.“",
+      "options": [
+        "können",
+        "kann",
+        "könnt",
+        "möchte"
+      ],
+      "answer": 0,
+      "explain": "Bei zwei Personen (sie, Plural) steht können.",
+      "ar": "جمع → können.",
+      "src": "Übung 8, S. 20"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wann fand das Schachturnier statt?",
+      "options": [
+        "am 23. September",
+        "am 20. September",
+        "am 24. September",
+        "am 21. September"
+      ],
+      "answer": 0,
+      "explain": "Im Zeitungsbericht: „Das alljährliche Turnier des Schachclubs ‚Schwarz-Weiß‘ fand am 23. September in der Sporthalle in Ebersberg statt.“",
+      "ar": "23 سبتمبر في قاعة إيبرسبرغ.",
+      "src": "Übung 9, S. 20"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wer war der Sieger des Schachturniers?",
+      "options": [
+        "ein 14-jähriger Schüler aus München (Steffen Lose)",
+        "ein Lehrer aus Ebersberg",
+        "Bobby",
+        "ein Spieler aus Erding"
+      ],
+      "answer": 0,
+      "explain": "„Der Sieger ist ein 14-jähriger Schüler aus München. Er heißt Steffen Lose.“",
+      "ar": "الفايز: طالب 14 سنة من ميونخ.",
+      "src": "Übung 9, S. 20"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welcher Wunsch passt: Eine Freundin ist krank.",
+      "options": [
+        "Gute Besserung!",
+        "Frohe Ostern!",
+        "Herzlichen Glückwunsch!",
+        "Alles Gute zum Geburtstag!"
+      ],
+      "answer": 0,
+      "explain": "Die Glückwünsche in Übung 10: Herzlichen Glückwunsch! Alles Gute! Frohe Weihnachten! Frohe Ostern! Gute Besserung!",
+      "ar": "لو حد مريض: Gute Besserung.",
+      "src": "Übung 10, S. 20"
+    },
+    {
+      "n": 16,
+      "type": "tf",
+      "lang": "de",
+      "q": "Beim Schachturnier nahmen mehr als dreißig Spieler teil.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — „Mehr als dreißig Spieler nahmen teil.“",
+      "ar": "صح.",
+      "src": "Übung 9, S. 20"
+    },
+    {
+      "n": 17,
+      "type": "tf",
+      "lang": "de",
+      "q": "Bobby darf zum Turnier gehen, weil er gut in Mathe ist.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — er hat eine Sechs in Mathe und darf deshalb nicht gehen.",
+      "ar": "غلط — عنده درجة وحشة في الرياضيات.",
+      "src": "Übung 8, S. 20"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib eine E-Mail an eine Freundin auf Deutsch: Du möchtest am Samstag etwas machen, aber du kannst nicht. Lade sie ein und sage höflich ab (5–6 Sätze).",
+      "a": "Beispiel: Hallo Sara, wie geht’s dir? Am Samstag gehen wir ins Kino. Der Film beginnt um sechs Uhr. Möchtest du mitkommen? Leider kann ich nicht mitkommen, denn ich muss am Samstag für die Mathe-Prüfung lernen. Schade! Vielleicht können wir am Sonntag in den Park gehen. Liebe Grüße, Ahmed."
+    }
+  ]
+}

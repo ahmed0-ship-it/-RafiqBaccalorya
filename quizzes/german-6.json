@@ -1,0 +1,210 @@
+{
+  "id": "german-6",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Jonas",
+  "lang": "de",
+  "unitBook": "Modul 6 — Lektion 18",
+  "title": "اختبر نفسك — Jonas",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "pages": "S. 34–36",
+  "exercises": "Übungen im Buch",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Nummer hat der Bus, an dessen Haltestelle Jonas wartet?",
+      "options": [
+        "45",
+        "54",
+        "14",
+        "40"
+      ],
+      "answer": 0,
+      "explain": "Jonas denkt: „Hier ist doch die Bushaltestelle 45.“",
+      "ar": "الأتوبيس رقم 45.",
+      "src": "Übung 1, S. 34"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie heißt das Kaufhaus, in das Jonas allein geht?",
+      "options": [
+        "Extra",
+        "Mega",
+        "Allotria",
+        "Kaufhof"
+      ],
+      "answer": 0,
+      "explain": "„Ich gehe einfach allein ins Kaufhaus ‚Extra‘.“",
+      "ar": "اسم المحل: Extra.",
+      "src": "Übung 1, S. 34"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Warum kann Jonas Jakob und Julia nicht anrufen?",
+      "options": [
+        "Sein Handy ist zu Hause.",
+        "Er hat keine Nummer.",
+        "Das Handy ist kaputt.",
+        "Er hat kein Geld."
+      ],
+      "answer": 0,
+      "explain": "„Mist! Mein Handy ist zu Hause.“",
+      "ar": "تليفونه في البيت.",
+      "src": "Übung 1, S. 34"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Mit wem geht Jonas ins Kaufhaus?",
+      "options": [
+        "allein",
+        "mit Jakob",
+        "mit Julia",
+        "mit Klara"
+      ],
+      "answer": 0,
+      "explain": "„Ich gehe einfach allein ins Kaufhaus ‚Extra‘.“",
+      "ar": "لوحده.",
+      "src": "Übung 1, S. 34"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie bittet man höflich um Hilfe?",
+      "options": [
+        "Entschuldigen Sie bitte. Können Sie mir helfen?",
+        "Hilf mir!",
+        "Was machst du?",
+        "Wie geht’s dir?"
+      ],
+      "answer": 0,
+      "explain": "Die Wendungen in Übung 5c: Entschuldigen Sie bitte. / Können Sie mir helfen? / Ich habe eine Frage.",
+      "ar": "أسلوب مؤدب: Entschuldigen Sie bitte.",
+      "src": "Übung 5c, S. 35"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was schlägt die Frau Jonas zuerst vor?",
+      "options": [
+        "eine Bluse",
+        "ein T-Shirt",
+        "einen Pullover",
+        "eine Jacke"
+      ],
+      "answer": 0,
+      "explain": "Die Frau sagt: „Für dich? … Nimm doch eine Bluse!“ Jonas antwortet: „Nein, nein, ich brauche ein T-Shirt.“",
+      "ar": "الست اقترحت بلوزة الأول.",
+      "src": "Übung 5, S. 35"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie findet die Frau das T-Shirt?",
+      "options": [
+        "sehr hübsch",
+        "zu teuer",
+        "zu klein",
+        "nicht modern"
+      ],
+      "answer": 0,
+      "explain": "Sie sagt: „Also ich finde das T-Shirt sehr hübsch.“",
+      "ar": "قالت إنه جميل جدًا.",
+      "src": "Übung 5, S. 35"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Das ist doch Jonas! Ich kenne doch ___ Jacke und ___ Rucksack.“",
+      "options": [
+        "seine / seinen",
+        "ihre / ihren",
+        "meine / meinen",
+        "deine / deinen"
+      ],
+      "answer": 0,
+      "explain": "Possessiv zu „Jonas“ (er): seine Jacke (Nominativ/Akkusativ fem.? Jacke = fem.) und seinen Rucksack (mask. Akk.).",
+      "ar": "بتاعه: seine Jacke / seinen Rucksack.",
+      "src": "Übung 7, S. 36"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Höflichkeitsform: „___ Sie Kinder?“",
+      "options": [
+        "Haben",
+        "Habt",
+        "Hast",
+        "Hat"
+      ],
+      "answer": 0,
+      "explain": "Die Höflichkeitsform „Sie“ nimmt die Pluralform: Haben Sie Kinder?",
+      "ar": "مع Sie: Haben.",
+      "src": "Übung 5, S. 35"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Fragen stellt man in einem Interview mit der Deutschlehrerin? (Übung 6)",
+      "options": [
+        "Sind Sie verheiratet? Haben Sie Kinder? Wo wohnen Sie?",
+        "Wie heißt du? Wo wohnst du?",
+        "Was kostet das? Wo gibt es T-Shirts?",
+        "Wohin gehst du heute?"
+      ],
+      "answer": 0,
+      "explain": "Übung 6 zeigt die Höflichkeitsform: Sind Sie verheiratet? … Kinder? Wie alt …? Wo …? Welche Hobbys …? … Sport?",
+      "ar": "الأسئلة بـ Sie المؤدبة.",
+      "src": "Übung 6, S. 35"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "de",
+      "q": "Jonas ruft Jakob und Julia an.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 1,
+      "explain": "Falsch — er möchte anrufen, aber sein Handy ist zu Hause.",
+      "ar": "غلط — تليفونه مش معاه.",
+      "src": "Übung 1, S. 34"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "de",
+      "q": "Jonas kauft am Ende allein ein T-Shirt für Klara.",
+      "options": [
+        "richtig",
+        "falsch",
+        "nicht im Text"
+      ],
+      "answer": 0,
+      "explain": "Richtig — er geht allein ins Kaufhaus „Extra“ und kauft mit Hilfe einer Frau ein T-Shirt.",
+      "ar": "صح.",
+      "src": "Übung 5, S. 35"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Schreib eine kurze Wegbeschreibung auf Deutsch (4–5 Sätze): Von der Haltestelle zur Post, dann zur Apotheke und zum Markt. Benutze „geradeaus“, „nach rechts/links“, „Da ist …“.",
+      "a": "Beispiel: Du gehst von der Haltestelle geradeaus. Nach etwa hundert Metern gehst du nach rechts, da ist die Post. Dann gehst du wieder geradeaus und nach links — da ist die Apotheke. Der Markt ist gleich danach auf der rechten Seite. Der Weg dauert ungefähr zehn Minuten."
+    }
+  ]
+}
