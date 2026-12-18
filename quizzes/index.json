@@ -2109,5 +2109,38 @@
     "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
     "file": "quizzes/programming-4.json",
     "count": 11
+  },
+  {
+    "id": "programming-5",
+    "subject": "programming",
+    "unit": "2",
+    "lesson": "تقنيات التشفير والمصادقة",
+    "lang": "en",
+    "unitBook": "Lesson 2-1",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-5.json",
+    "count": 13
+  },
+  {
+    "id": "programming-6",
+    "subject": "programming",
+    "unit": "2",
+    "lesson": "تصميم أمان الشبكات",
+    "lang": "en",
+    "unitBook": "Lesson 2-2",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-6.json",
+    "count": 11
+  },
+  {
+    "id": "programming-7",
+    "subject": "programming",
+    "unit": "2",
+    "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+    "lang": "en",
+    "unitBook": "Lesson 2-3",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-7.json",
+    "count": 12
   }
 ]
