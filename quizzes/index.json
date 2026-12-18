@@ -1999,5 +1999,16 @@
     "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
     "file": "quizzes/french-5.json",
     "count": 16
+  },
+  {
+    "id": "french-1",
+    "subject": "french",
+    "unit": "",
+    "lesson": "Les repas et les habitudes alimentaires",
+    "lang": "fr",
+    "unitBook": "",
+    "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+    "file": "quizzes/french-1.json",
+    "count": 20
   }
 ]
