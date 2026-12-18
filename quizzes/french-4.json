@@ -1,0 +1,312 @@
+{
+  "id": "french-4",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Au supermarché",
+  "lang": "fr",
+  "unitBook": "Unité 1 — 1.3",
+  "title": "اختبر نفسك — Au supermarché",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "pages": "p. 27–35",
+  "exercises": "Activités du manuel",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quand Sara va-t-elle au supermarché ?",
+      "options": [
+        "dimanche après-midi",
+        "samedi matin",
+        "vendredi soir",
+        "lundi matin"
+      ],
+      "answer": 0,
+      "explain": "Le texte commence : « Dimanche après-midi, Sara va au supermarché avec sa mère pour faire les courses de la semaine. »",
+      "ar": "يوم الأحد بعد الضهر.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Avec qui Sara fait-elle les courses ?",
+      "options": [
+        "avec sa mère",
+        "avec son père",
+        "avec ses amies",
+        "toute seule"
+      ],
+      "answer": 0,
+      "explain": "« Sara va au supermarché avec sa mère ».",
+      "ar": "مع مامتها.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que veut acheter Sara au rayon des desserts ?",
+      "options": [
+        "du chocolat noir, des biscuits sucrés et du jus d'orange",
+        "du yaourt et du lait",
+        "du pain et du poulet",
+        "des légumes et des fruits"
+      ],
+      "answer": 0,
+      "explain": "« Elle veut acheter du chocolat noir, des biscuits sucrés et du jus d'orange. »",
+      "ar": "شوكولاتة سودة وبسكويت وعصير برتقان.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quels produits laitiers Sara achète-t-elle ?",
+      "options": [
+        "du yaourt à la fraise, du fromage blanc et du lait",
+        "du beurre et des œufs",
+        "du fromage et du poulet",
+        "du lait et du chocolat"
+      ],
+      "answer": 0,
+      "explain": "« Elle va au rayon des produits laitiers pour acheter du yaourt à la fraise, du fromage blanc et du lait. »",
+      "ar": "زبادي فراولة وجبنة بيضا ولبن.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que la mère de Sara préfère acheter ?",
+      "options": [
+        "des aliments sains : du pain, des légumes, des fruits frais, du poulet et de la viande",
+        "des biscuits et du chocolat",
+        "seulement des boissons",
+        "des produits pour la maison"
+      ],
+      "answer": 0,
+      "explain": "« Sa mère préfère acheter des aliments sains comme du pain, des légumes, des fruits frais, du poulet et de la viande, ce n'est pas cher. »",
+      "ar": "مامتها بتفضّل الأكل الصحي.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure Sara et sa mère rentrent-elles à la maison ?",
+      "options": [
+        "à 18 h",
+        "à 16 h",
+        "à 20 h",
+        "à midi"
+      ],
+      "answer": 0,
+      "explain": "« … Sara et sa mère paient les achats et rentrent à la maison à 18h. »",
+      "ar": "الساعة 6 بالليل.",
+      "src": "Activité 1, p. 27"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Le chocolat est … »",
+      "options": [
+        "noir",
+        "frais",
+        "blanc",
+        "sain"
+      ],
+      "answer": 0,
+      "explain": "Activité 1, question 3 : Le chocolat est noir.",
+      "ar": "الشوكولاتة سودة.",
+      "src": "Activité 1, p. 28"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Le fruit est … »",
+      "options": [
+        "frais",
+        "noir",
+        "blanc",
+        "sain"
+      ],
+      "answer": 0,
+      "explain": "« Le fruit est frais. »",
+      "ar": "الفاكهة طازة.",
+      "src": "Activité 1, p. 28"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « La mère préfère les aliments … »",
+      "options": [
+        "sains",
+        "noirs",
+        "frais",
+        "blancs"
+      ],
+      "answer": 0,
+      "explain": "« La mère préfère les aliments sains. »",
+      "ar": "الأكل الصحي: sains.",
+      "src": "Activité 1, p. 28"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Futur proche : « Je vais ___ une tarte aux pommes. »",
+      "options": [
+        "acheter",
+        "achète",
+        "achetez",
+        "achètes"
+      ],
+      "answer": 0,
+      "explain": "Le futur proche : aller (conjugué) + infinitif → je vais acheter.",
+      "ar": "aller + المصدر.",
+      "src": "Activité 3, p. 32"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« François va ___ la table. » (mettre)",
+      "options": [
+        "mettre",
+        "met",
+        "mets",
+        "mettent"
+      ],
+      "answer": 0,
+      "explain": "Après « va », on met l'infinitif : va mettre.",
+      "ar": "va + mettre.",
+      "src": "Activité 3, p. 32"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Mariam et Sara ___ demander le prix des produits. »",
+      "options": [
+        "vont",
+        "va",
+        "vas",
+        "allons"
+      ],
+      "answer": 0,
+      "explain": "aller au présent : ils/elles vont.",
+      "ar": "هم → vont.",
+      "src": "Activité 3, p. 32"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Nada préfère faire les achats ___ magasins. »",
+      "options": [
+        "aux",
+        "au",
+        "à la",
+        "à l'"
+      ],
+      "answer": 0,
+      "explain": "à + les = aux : aux magasins.",
+      "ar": "à + les = aux.",
+      "src": "Activité 3, p. 33"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Je vais ___ rayon du dessert pour acheter des gâteaux. »",
+      "options": [
+        "au",
+        "aux",
+        "à la",
+        "à l'"
+      ],
+      "answer": 0,
+      "explain": "à + le = au : au rayon du dessert.",
+      "ar": "à + le = au.",
+      "src": "Activité 3, p. 33"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Dans quel rayon se trouvent les lentilles et le riz ?",
+      "options": [
+        "les produits céréaliers / légumes secs",
+        "les produits laitiers",
+        "les fruits",
+        "les protéines"
+      ],
+      "answer": 0,
+      "explain": "La liste du livre : « Des produits céréaliers / légumes secs : le pain, les pâtes, le riz, les lentilles, le maïs et l'avoine. »",
+      "ar": "العدس والرز في قسم الحبوب.",
+      "src": "Activité 2, p. 31"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Dans quel rayon se trouvent la courgette et les petits pois ?",
+      "options": [
+        "les légumes",
+        "les fruits",
+        "les produits laitiers",
+        "les protéines"
+      ],
+      "answer": 0,
+      "explain": "La liste des légumes : la tomate, la pomme de terre, la courgette, la carotte et les petits pois.",
+      "ar": "الكوسة والبسلة خضار.",
+      "src": "Activité 2, p. 31"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel mot contient le son [ʒ] (comme « jupe ») ?",
+      "options": [
+        "garage",
+        "chocolat",
+        "chercher",
+        "marché"
+      ],
+      "answer": 0,
+      "explain": "Activité 4 : son [ʃ] comme cher (chocolat, chercher, marché) et son [ʒ] comme jupe (garage, plage, manger).",
+      "ar": "الصوت [ʒ] في garage.",
+      "src": "Activité 4, p. 34"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel aliment fait partie des protéines ?",
+      "options": [
+        "les œufs",
+        "la banane",
+        "le pain",
+        "le yaourt"
+      ],
+      "answer": 0,
+      "explain": "La liste : « Des protéines : la viande, les poissons, les œufs et le poulet. »",
+      "ar": "البيض بروتين.",
+      "src": "Activité 2, p. 31"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Vous allez faire les courses pour préparer un repas en famille : choisissez au moins huit produits, rédigez une liste d'achats équilibrée et expliquez votre choix (Activité 4, p. 35).",
+      "a": "Exemple : Pour un repas de famille, je vais acheter du poulet et du poisson comme protéines, du riz et du pain comme produits céréaliers, et des tomates, des courgettes et des carottes comme légumes. Je prends aussi des fruits frais (des pommes et des oranges) et des produits laitiers : du lait et du yaourt. Enfin, je prends de l'eau et du jus d'orange. J'ai choisi ces produits parce que le repas est équilibré : des protéines, des légumes, des féculents et des fruits, sans trop de sucre."
+    },
+    {
+      "q": "Pourquoi est-il important de choisir des aliments variés lors des courses ? Répondez en deux ou trois phrases (p. 28).",
+      "a": "Il est important de choisir des aliments variés parce que le corps a besoin de différents nutriments : des protéines pour les muscles, des fruits et des légumes pour les vitamines, et des féculents pour l'énergie. Un panier varié évite les carences et permet de préparer des repas équilibrés toute la semaine. De plus, varier les aliments coûte souvent moins cher, parce qu'on profite des produits de saison."
+    }
+  ]
+}

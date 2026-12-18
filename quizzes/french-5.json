@@ -1,0 +1,280 @@
+{
+  "id": "french-5",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Au restaurant",
+  "lang": "fr",
+  "unitBook": "Unité 1 — 1.4",
+  "title": "اختبر نفسك — Au restaurant",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "pages": "p. 37–45",
+  "exercises": "Activités du manuel",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Dans le dialogue d'évaluation, qu'est-ce que Sami commande ?",
+      "options": [
+        "une grande pizza aux légumes",
+        "une omelette avec des frites",
+        "du poulet rôti",
+        "une salade verte"
+      ],
+      "answer": 0,
+      "explain": "Sami : « Oui, je voudrais une grande pizza aux légumes s'il vous plaît. »",
+      "ar": "سامي طلب بيتزا خضار كبيرة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Youssef commande une omelette avec …",
+      "options": [
+        "des frites",
+        "du riz",
+        "des pâtes",
+        "du pain"
+      ],
+      "answer": 0,
+      "explain": "Youssef : « Et pour moi, une omelette avec des frites. »",
+      "ar": "أومليت مع بطاطس محمرة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson Sami prend-il ?",
+      "options": [
+        "du jus d'orange frais",
+        "de l'eau minérale",
+        "du coca",
+        "du thé glacé"
+      ],
+      "answer": 0,
+      "explain": "Sami : « Oui, je prends du jus d'orange frais. »",
+      "ar": "عصير برتقان طازة.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson Youssef prend-il ?",
+      "options": [
+        "de l'eau minérale",
+        "du jus d'orange",
+        "du café",
+        "de la limonade"
+      ],
+      "answer": 0,
+      "explain": "Youssef : « Pour moi, de l'eau minérale. »",
+      "ar": "مياه معدنية.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Où sont Youssef et Sami ?",
+      "options": [
+        "dans un restaurant",
+        "dans une école",
+        "dans un magasin de vêtements",
+        "au supermarché"
+      ],
+      "answer": 0,
+      "explain": "Le dialogue commence par « Le garçon : Bienvenue, vous avez choisi vos plats ? » — ils sont au restaurant.",
+      "ar": "في مطعم.",
+      "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson est une boisson chaude ?",
+      "options": [
+        "du chocolat chaud",
+        "du diabolo menthe",
+        "du thé glacé",
+        "de la limonade"
+      ],
+      "answer": 0,
+      "explain": "La liste des boissons chaudes : du café, du thé, du café au lait, du cappuccino, du vanille Latte, du chocolat chaud, de la menthe.",
+      "ar": "مشروب سخن: شوكولاتة سخنة.",
+      "src": "Activité 2, p. 39"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle boisson est une boisson froide ?",
+      "options": [
+        "du diabolo menthe",
+        "du cappuccino",
+        "du chocolat chaud",
+        "du café au lait"
+      ],
+      "answer": 0,
+      "explain": "La liste des boissons froides : du jus, du coca, du café glacé, du thé glacé, de la limonade, du chocolat froid, du diabolo menthe.",
+      "ar": "مشروب بارد: ديابولو نعناع.",
+      "src": "Activité 2, p. 39"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Je vais acheter des biscuits parce que j'ai … »",
+      "options": [
+        "faim",
+        "soif",
+        "froid",
+        "chaud"
+      ],
+      "answer": 0,
+      "explain": "Activité 3B : « Je vais acheter des biscuits parce que j'ai faim. »",
+      "ar": "لأني جعان: faim.",
+      "src": "Activité 3, p. 41"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Il a ___ , c'est pourquoi il va prendre de l'eau. »",
+      "options": [
+        "soif",
+        "faim",
+        "chaud",
+        "froid"
+      ],
+      "answer": 0,
+      "explain": "« Il a soif, c'est pourquoi il va prendre de l'eau. »",
+      "ar": "عطشان: soif.",
+      "src": "Activité 3, p. 41"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Nous avons ___ . Allons à la plage ! »",
+      "options": [
+        "chaud",
+        "froid",
+        "soif",
+        "faim"
+      ],
+      "answer": 0,
+      "explain": "« Nous avons chaud. Allons à la plage ? »",
+      "ar": "حرّانين: chaud.",
+      "src": "Activité 3, p. 41"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : « Elle va porter un pull car elle a ___ . »",
+      "options": [
+        "froid",
+        "chaud",
+        "soif",
+        "faim"
+      ],
+      "answer": 0,
+      "explain": "« Elle va porter un pull car elle a froid. »",
+      "ar": "بردانة: froid.",
+      "src": "Activité 3, p. 41"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ boisson préfères-tu ? »",
+      "options": [
+        "Quelle",
+        "Quel",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« boisson » est féminin singulier : Quelle boisson… ?",
+      "ar": "مؤنث مفرد: Quelle.",
+      "src": "Activité 3, p. 42"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ aliments achètes-tu au supermarché ? »",
+      "options": [
+        "Quels",
+        "Quel",
+        "Quelle",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« aliments » est masculin pluriel : Quels aliments… ?",
+      "ar": "مذكر جمع: Quels.",
+      "src": "Activité 3, p. 42"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle expression a la liaison en [z] ?",
+      "options": [
+        "les amis",
+        "le restaurant",
+        "les pommes",
+        "trois oranges ? non : les pommes"
+      ],
+      "answer": 0,
+      "explain": "Activité 4 : liaison en [z] avec les amis, trois oranges, des élèves, deux animaux ; pas de liaison avec le restaurant et les pommes.",
+      "ar": "liaison في les amis.",
+      "src": "Activité 4, p. 43"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelle expression n'a pas de liaison ?",
+      "options": [
+        "le restaurant",
+        "les amis",
+        "des élèves",
+        "deux animaux"
+      ],
+      "answer": 0,
+      "explain": "« le restaurant » ne fait pas de liaison en [z].",
+      "ar": "le restaurant بدون liaison.",
+      "src": "Activité 4, p. 43"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Comment demande-t-on poliment un plat au restaurant ?",
+      "options": [
+        "Je voudrais une grande pizza aux légumes, s'il vous plaît.",
+        "Donne-moi une pizza.",
+        "Je veux une pizza.",
+        "Une pizza !"
+      ],
+      "answer": 0,
+      "explain": "Le dialogue d'évaluation montre la forme polie : « je voudrais … s'il vous plaît ». Et le garçon demande « Que voulez-vous ? »",
+      "ar": "الطلب المؤدب: Je voudrais… s'il vous plaît.",
+      "src": "Évaluation, p. 45"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Vous êtes blogueur culinaire : présentez votre plat préféré, décrivez ses ingrédients et donnez votre avis en recommandant le restaurant (Activité 4, p. 44).",
+      "a": "Exemple : Hier soir, je suis allé dans un petit restaurant égyptien au centre-ville. J'ai commandé du koshari, mon plat préféré : il se compose de riz, de lentilles, de pâtes, de pois chiches et d'oignons frits, avec une sauce tomate épicée. C'était délicieux et pas cher : le plat coûte seulement quarante livres. J'ai pris aussi une salade verte et un jus de citron. Le service était rapide et les serveurs étaient très gentils. Je recommande ce restaurant à tous mes lecteurs !"
+    },
+    {
+      "q": "Vous invitez un ami français à un restaurant égyptien : décrivez en quelques phrases les ingrédients du koshari et du falafel (p. 40).",
+      "a": "Exemple : Le koshari se compose de riz, de lentilles, de pâtes, de pois chiches, d'oignons frits et de sauce tomate. On ajoute parfois du vinaigre et du piment. Le falafel se compose de fèves écrasées, d'oignons, d'ail, de persil et d'épices ; on forme des boules et on les fait frire. Les deux plats sont végétariens et pas chers, et on les mange souvent avec du pain et de la salade."
+    }
+  ]
+}
