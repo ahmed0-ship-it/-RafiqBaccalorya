@@ -3668,7 +3668,7 @@ window.__CONTENT__ = {
           (isDone ? "شيل العلامة" : "خلصت الدرس") + "</button>" +
         (it.audio ? '<button type="button" class="btn btn-ghost" data-audio="' + esc(it.audio) + '" data-audio-title="' + esc(sumLessonTitle(it)) + '">صوت الدرس</button>' : "") +
         (reviewFor(it) ? '<button type="button" class="btn btn-ghost" data-lesson-review="' + esc(id) + '">مراجعة الحصة اللي فاتت</button>' : "") +
-        '<button type="button" class="btn btn-ghost" data-sum-quiz="' + esc(id) + '">اختبر نفسك</button>' +
+        '<button type="button" class="btn btn-ghost" data-sum-quiz="' + esc(id) + '">اختبار سريع</button>' +
         (bookqFor(it) ? '<button type="button" class="btn btn-gold" data-book-quiz="' + esc(id) + '">اختبر نفسك</button>' : "") +
       "</span></div>";
   }
@@ -3815,7 +3815,7 @@ window.__CONTENT__ = {
     if (!box) return;
     var qs = quickQuestions(sid, 5);
     if (!qs.length) {
-      box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبر نفسك</span>' +
+      box.innerHTML = '<div class="quiz"><div class="quiz-head"><span class="quiz-count">اختبار سريع</span>' +
         '<button type="button" class="btn btn-ghost" id="qk-close">قفل</button></div>' +
         '<div class="empty">مفيش أسئلة للمادة دي لسه.<br><span class="small">أول ما تتضاف أسئلة في المادة هتلاقي هنا اختبار سريع.</span></div></div>';
       document.getElementById("qk-close").addEventListener("click", closeQuickQuiz);
