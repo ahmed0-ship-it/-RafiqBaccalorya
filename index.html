@@ -562,6 +562,10 @@ button.row{background:transparent;border:0;font:inherit;color:inherit;text-align
 .quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
 .quiz-done{text-align:center;padding:10px 0}
 .quiz-done b{display:block;font-size:22px;color:var(--accent);margin-bottom:6px}
+/* ---------- المشروعات ---------- */
+.proj-list{display:grid;gap:12px}
+.proj-card{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.proj-title{font-weight:800;font-size:16px}
 /* ---------- اختبر نفسك (أسئلة الدرس) ---------- */
 .bq-badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--accent);background:rgba(201,162,39,.14);border:1px solid rgba(201,162,39,.38);padding:3px 10px;border-radius:999px;margin-bottom:10px}
 .bq-review{margin-top:14px;display:grid;gap:12px}
@@ -1252,6 +1256,7 @@ button.tch-badge{cursor:pointer}
     <a href="#team" data-route="team">الفريق</a>
     <a href="#lectures" data-route="lectures">المحاضرات</a>
     <a href="#summaries" data-route="summaries">الملخصات</a>
+    <a href="#projects" data-route="projects">المشروعات</a>
     <a href="#questions" data-route="questions">الأسئلة</a>
     <a href="#certificate" data-route="certificate">الشهادة</a>
     <a href="#profile" data-route="profile">حسابي</a>
@@ -1477,6 +1482,15 @@ button.tch-badge{cursor:pointer}
     <div id="sum-quiz"></div>
   </section>
 
+  <!-- ============ المشروعات ============ -->
+  <section class="view" id="view-projects" data-view="projects" hidden>
+    <div class="page-head">
+      <h1>المشروعات</h1>
+      <p>مشروعات كل مادة في مكان واحد — اختار المادة تشوف مشروعاتها.</p>
+    </div>
+    <div id="proj-root"></div>
+  </section>
+
   <!-- ============ خطة المتراكم ============ -->
   <section class="view" id="view-plan" data-view="plan" hidden>
     <div class="page-head">
@@ -1651,6 +1665,7 @@ button.tch-badge{cursor:pointer}
   <a href="#exams" data-route="exams"><span data-icon="exam"></span><small>الامتحانات</small></a>
   <a href="#certificate" data-route="certificate"><span data-icon="certificate"></span><small>الشهادة</small></a>
   <a href="#summaries" data-route="summaries"><span data-icon="files"></span><small>الملخصات</small></a>
+  <a href="#projects" data-route="projects"><span data-icon="files"></span><small>المشروعات</small></a>
   <a href="#profile" data-route="profile"><span data-icon="profile"></span><small>حسابي</small></a>
 </nav>
 
@@ -1767,7 +1782,7 @@ window.__CONTENT__ = {
 
   var CONTENT = window.__CONTENT__ || {};
   var LS = "rafiq.bacalorya.v1";
-  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "team", "leaderboard", "lectures", "lecture", "summaries", "questions", "mistakes", "certificate", "profile", "admin"];
+  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "team", "leaderboard", "lectures", "lecture", "summaries", "projects", "questions", "mistakes", "certificate", "profile", "admin"];
   var SESSION_GOAL = 25 * 60; // 25 دقيقة
   var PASS_POINTS = 50;
 
@@ -1912,6 +1927,7 @@ window.__CONTENT__ = {
     if (!BASE_CONTENT) return;
     CONTENT.lectures = BASE_CONTENT.lectures.slice();
     CONTENT.summaries = BASE_CONTENT.summaries.slice();
+    CONTENT.projects = (BASE_CONTENT.projects || []).slice();
     CONTENT.files = BASE_CONTENT.files.slice();
     CONTENT.exams = BASE_CONTENT.exams.slice();
     CONTENT.questions = BASE_CONTENT.questions.slice();
@@ -1923,7 +1939,7 @@ window.__CONTENT__ = {
     if (!raw) return;
     var d = null;
     try { d = JSON.parse(raw); } catch (e) { return; }
-    ["lectures", "summaries", "files", "exams", "questions", "teachers", "cards", "reviews"].forEach(function (k) {
+    ["lectures", "summaries", "projects", "files", "exams", "questions", "teachers", "cards", "reviews"].forEach(function (k) {
       if (d && d[k] && d[k].length) CONTENT[k] = CONTENT[k].concat(d[k]);
     });
   }
@@ -2069,6 +2085,7 @@ window.__CONTENT__ = {
     if (view === "study") { paintTimer(); paintTask(); }
     if (view === "cards") renderCards();
     if (view === "summaries") renderSummaries();
+    if (view === "projects") renderProjects();
     if (view === "plan") renderPlan();
     if (view === "teachers") renderTeachers();
     if (view === "mistakes") renderMistakes();
@@ -2804,6 +2821,7 @@ window.__CONTENT__ = {
       renderLatest();
       renderTeachers();
       renderSummaries();
+      renderProjects();
       renderTodayPlan();
       renderPlan();
       renderExamList();
@@ -3204,7 +3222,7 @@ window.__CONTENT__ = {
   /* ---------- الملخصات: مادة ← وحدة ← درس ---------- */
   var SUM = { open: null, q: "", quiz: null };
 
-  function sumList() { return (CONTENT.summaries || []).filter(sectionAllowed).filter(function (it) { return subjAllowed(it.subject || ""); }); }
+  function sumList() { return (CONTENT.summaries || []).filter(function (it) { return (it.type || "") !== "project"; }).filter(sectionAllowed).filter(function (it) { return subjAllowed(it.subject || ""); }); }
   function sumId(it) { return it.id || (String(it.subject) + "|" + String(it.unit) + "|" + String(it.lesson || it.title || "")); }
   function sumIsDone(it) { return !!S.done[sumId(it)]; }
   function sumLessonTitle(it) { return it.lesson || it.title || "درس"; }
@@ -3393,6 +3411,95 @@ window.__CONTENT__ = {
       renderSumProgress();
       if (window.RAFIQ && window.RAFIQ.onResults) window.RAFIQ.onResults();
       toast("اتمسح سجل الغلطات");
+    });
+  }
+
+  /* ================= المشروعات =================
+     قسم المشروعات: كارت لكل مادة، وجوه كل مادة مشروعاتها.
+     المشروعات بتيجي من نفس مصدر محتوى المنصة (CONTENT.projects)،
+     وكل مشروع ليه subject + title (واختياري: desc/url/lesson). */
+  var PROJ = { open: null };
+
+  var PROJ_FALLBACK_SUBJECTS = [
+    { id: "arabic", name: "اللغة العربية" },
+    { id: "english", name: "اللغة الإنجليزية" },
+    { id: "french", name: "اللغة الفرنسية" },
+    { id: "german", name: "اللغة الألمانية" },
+    { id: "italian", name: "اللغة الإيطالية" },
+    { id: "history", name: "التاريخ" },
+    { id: "chemistry", name: "الكيمياء" },
+    { id: "physics", name: "الفيزياء" },
+    { id: "math", name: "الرياضيات" },
+    { id: "programming", name: "البرمجة" },
+    { id: "psychology", name: "علم النفس" },
+    { id: "finance", name: "الثقافة المالية" },
+    { id: "accounting", name: "المحاسبة" },
+    { id: "business", name: "إدارة الأعمال" }
+  ];
+
+  function projList() {
+    var typed = (CONTENT.summaries || []).filter(function (it) { return it && (it.type || "") === "project"; });
+    var all = (CONTENT.projects || []).concat(typed);
+    return all.filter(function (it) { return !!it; })
+      .filter(sectionAllowed)
+      .filter(function (it) { return subjAllowed(it.subject || ""); });
+  }
+
+  function projBySubject(sid) {
+    return projList().filter(function (it) { return (it.subject || "") === sid; });
+  }
+
+  function projSubjectCards() {
+    var subs = subjectsList();
+    if (!subs.length) subs = PROJ_FALLBACK_SUBJECTS;
+    return subs;
+  }
+
+  function projItemHTML(it) {
+    var title = it.title || it.name || "مشروع";
+    var desc = it.desc || it.description || it.note || "";
+    var url = it.url || it.link || "";
+    var meta = [];
+    if (it.unit) meta.push("وحدة " + it.unit);
+    if (it.lesson) meta.push(it.lesson);
+    if (it.date) meta.push(it.date);
+    return '<div class="card proj-card">' +
+      '<div class="proj-title">' + esc(title) + "</div>" +
+      (meta.length ? '<div class="sum-count">' + esc(meta.join(" · ")) + "</div>" : "") +
+      (desc ? '<p class="small" dir="auto">' + esc(desc) + "</p>" : "") +
+      (url ? '<a class="btn btn-ghost" href="' + esc(url) + '" target="_blank" rel="noopener">افتح المشروع</a>' : "") +
+      "</div>";
+  }
+
+  function renderProjects() {
+    var root = document.getElementById("proj-root");
+    if (!root) return;
+    if (PROJ.open) {
+      var sid = PROJ.open;
+      var items = projBySubject(sid);
+      var body = items.length
+        ? '<div class="proj-list">' + items.map(projItemHTML).join("") + "</div>"
+        : '<div class="empty">مفيش مشروعات في ' + esc(subjectName(sid)) + " لسه.</div>";
+      root.innerHTML =
+        '<div class="toolbar"><button type="button" class="btn btn-ghost" id="proj-back">رجوع للمواد</button></div>' +
+        '<div class="page-head"><h1>' + esc(subjectName(sid)) + "</h1><p>مشروعات المادة.</p></div>" + body;
+      var back = document.getElementById("proj-back");
+      if (back) back.addEventListener("click", function () { PROJ.open = null; renderProjects(); window.scrollTo(0, 0); });
+      return;
+    }
+    root.innerHTML = '<div class="sum-grid">' + projSubjectCards().map(function (s) {
+      var n = projBySubject(s.id).length;
+      return '<button type="button" class="sum-card" data-proj-open="' + esc(s.id) + '">' +
+        '<span class="sum-name">' + esc(s.name || subjectName(s.id)) + "</span>" +
+        '<span class="sum-count">' + (n ? n + " مشروع" : "لسه مفيش مشروعات") + "</span>" +
+        "</button>";
+    }).join("") + "</div>";
+    root.querySelectorAll("[data-proj-open]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        PROJ.open = b.getAttribute("data-proj-open");
+        renderProjects();
+        window.scrollTo(0, 0);
+      });
     });
   }
 
@@ -5825,6 +5932,7 @@ window.__CONTENT__ = {
     CONTENT.subjects = CONTENT.subjects || [];
     CONTENT.lectures = CONTENT.lectures || [];
     CONTENT.summaries = CONTENT.summaries || [];
+    CONTENT.projects = CONTENT.projects || [];
     CONTENT.files = CONTENT.files || [];
     CONTENT.questions = CONTENT.questions || [];
     CONTENT.exams = CONTENT.exams || [];
@@ -5832,7 +5940,7 @@ window.__CONTENT__ = {
     CONTENT.cards = CONTENT.cards || [];
     CONTENT.reviews = CONTENT.reviews || [];
     BASE_CONTENT = {
-      lectures: CONTENT.lectures.slice(), summaries: CONTENT.summaries.slice(), files: CONTENT.files.slice(),
+      lectures: CONTENT.lectures.slice(), summaries: CONTENT.summaries.slice(), projects: CONTENT.projects.slice(), files: CONTENT.files.slice(),
       exams: CONTENT.exams.slice(), questions: CONTENT.questions.slice(), teachers: CONTENT.teachers.slice(),
       cards: CONTENT.cards.slice(), reviews: CONTENT.reviews.slice()
     };
@@ -6759,7 +6867,7 @@ const CACHE_KEY = "rafiq.content.v1";
 const CONTENT_VER_KEY = "rafiq.content.ver";
 
 function buildCache(docs) {
-  const out = { lectures: [], summaries: [], files: [], exams: [], questions: [], teachers: [], cards: [], reviews: [] };
+  const out = { lectures: [], summaries: [], projects: [], files: [], exams: [], questions: [], teachers: [], cards: [], reviews: [] };
   (docs || []).forEach(function (d) {
     if (!d || !d.type) return;
     if (d.type === "summary") {
@@ -6767,6 +6875,13 @@ function buildCache(docs) {
         id: d.id, subject: d.subject || "", unit: d.unit == null ? "" : String(d.unit),
         lesson: d.lesson || d.title || "", url: d.url || "", folder: d.folder || "",
         audio: d.audio || "", openAt: d.openAt || "", tracks: d.tracks || []
+      });
+    } else if (d.type === "project") {
+      out.projects.push({
+        id: d.id, type: "project", subject: d.subject || "", title: d.title || d.lesson || "",
+        desc: d.desc || d.description || "", url: d.url || "", folder: d.folder || "",
+        unit: d.unit == null ? "" : String(d.unit), lesson: d.lesson || "",
+        date: d.date || "", tracks: d.tracks || [], sections: d.sections || d.section || ""
       });
     } else if (d.type === "lecture" || d.type === "file") {
       out[d.type === "lecture" ? "lectures" : "files"].push({
@@ -6874,6 +6989,7 @@ function filterByTrack(cache) {
   };
   return {
     lectures: cache.lectures.filter(keep), summaries: cache.summaries.filter(keep),
+    projects: (cache.projects || []).filter(keep),
     files: cache.files.filter(keep),
     exams: cache.exams.filter(keep), questions: cache.questions.filter(keep),
     teachers: cache.teachers.filter(keep),
@@ -7669,6 +7785,7 @@ function numOf(v) {
 function lessonCands(sid) {
   const seen = {}, out = [];
   (CONTENT.summaries || []).forEach(function (s) {
+    if ((s.type || "") === "project") return;
     if (sid && s.subject !== sid) return;
     const lesson = s.lesson || s.title || "";
     const unit = String(s.unit == null ? "" : s.unit);
