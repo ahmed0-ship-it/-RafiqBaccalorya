@@ -1,0 +1,240 @@
+{
+  "id": "english-3-4",
+  "subject": "english",
+  "unit": "3.4",
+  "lesson": "Social Media and Historical Events",
+  "lang": "en",
+  "unitBook": "Lesson 3-4 — Social Media and Historical Events",
+  "title": "اختبر نفسك — Social Media and Historical Events",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 94–98",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does it mean to document a historical event?",
+      "options": [
+        "To create a lasting record of an occurrence through primary evidence that can be analysed and verified by future generations",
+        "To post an opinion about the event",
+        "To delete old photographs",
+        "To write a novel about the past"
+      ],
+      "answer": 0,
+      "explain": "The lesson defines documenting as creating a lasting record of an occurrence through primary evidence — such as a text, a photograph or a video — that can be analysed and verified by future generations.",
+      "ar": "التوثيق = سجل دائم بأدلة أولية تتفحّصه الأجيال الجاية.",
+      "src": "Opening definition (p. 94)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Whose job was documentation traditionally, according to the lesson?",
+      "options": [
+        "“Official” gatekeepers such as government ministries, academic historians or professional news outlets",
+        "Any passer-by with a phone",
+        "School students",
+        "Social media influencers"
+      ],
+      "answer": 0,
+      "explain": "The text says this was traditionally the job of “official” gatekeepers like government ministries, academic historians, or professional news outlets.",
+      "ar": "زمان كان شغل جهات رسمية ومؤرخين ومؤسسات إعلامية.",
+      "src": "Opening definition (p. 94)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “citizen journalism” mean in the lesson's key concepts table?",
+      "options": [
+        "News reporting carried out by members of the public, not trained journalists",
+        "Journalism taught only at university",
+        "Government press releases",
+        "Reporting that is always false"
+      ],
+      "answer": 0,
+      "explain": "The table defines citizen journalism as news reporting carried out by members of the public, not trained journalists.",
+      "ar": "citizen journalism = تغطية من الجمهور مش صحفيين محترفين.",
+      "src": "Media Analysis: Key Concepts (p. 95)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is “real-time documentation”?",
+      "options": [
+        "Recording and sharing events as they happen, without delay",
+        "Recording events years later",
+        "Editing footage before sharing it",
+        "Archiving documents in a library"
+      ],
+      "answer": 0,
+      "explain": "The table defines real-time documentation as recording and sharing events as they happen, without delay.",
+      "ar": "real-time documentation = تسجيل ومشاركة الأحداث لحظة حدوثها.",
+      "src": "Key Concepts (p. 95)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does “selective framing” mean?",
+      "options": [
+        "Choosing which details to include or exclude to shape the audience's understanding",
+        "Using only black-and-white photographs",
+        "Posting about every detail equally",
+        "Translating a post into another language"
+      ],
+      "answer": 0,
+      "explain": "The table defines selective framing as choosing which details to include or exclude to shape the audience's understanding.",
+      "ar": "selective framing = اختيار تفاصيل وإغفال غيرها لتوجيه فهم الجمهور.",
+      "src": "Key Concepts (p. 95)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "According to Thread 1, which museum is described as the world's largest art museum, housing over 30,000 works in a former royal palace?",
+      "options": [
+        "The Louvre in Paris",
+        "The British Museum in London",
+        "The Grand Egyptian Museum",
+        "The Coptic Museum"
+      ],
+      "answer": 0,
+      "explain": "Thread 1 says the Louvre in Paris is the world's largest art museum, housing over 30,000 works of art in a former royal palace.",
+      "ar": "اللوفر أكبر متحف فني، وأكتر من 30 ألف عمل في قصر ملكي سابق.",
+      "src": "Thread 1 (p. 94)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which objects does Thread 2 list as on display at the British Museum?",
+      "options": [
+        "The Rosetta Stone, the Parthenon sculptures (the Elgin Marbles), and artifacts from every continent",
+        "The Mona Lisa and the Venus de Milo",
+        "Only Egyptian mummies",
+        "Modern paintings only"
+      ],
+      "answer": 0,
+      "explain": "Thread 2 lists the Rosetta Stone, the Parthenon sculptures (the Elgin Marbles) and artifacts from every continent.",
+      "ar": "المتحف البريطاني: حجر رشيد ومنحوتات البارثينون وقطع من كل القارات.",
+      "src": "Thread 2 (p. 95)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What question does Thread 2 raise about the British Museum's story of world cultures?",
+      "options": [
+        "“But who wrote that story? And who is left out?”",
+        "“How much is the entrance ticket?”",
+        "“When does the museum close?”",
+        "“Which shop sells the souvenirs?”"
+      ],
+      "answer": 0,
+      "explain": "Thread 2 quotes the museum's claim to trace the story of world cultures and then asks who wrote that story and who is left out.",
+      "ar": "السؤال: مين كتب الحكاية؟ ومين متشال منها؟",
+      "src": "Thread 2 (p. 95)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the news-report structure, what does the “lead” contain?",
+      "options": [
+        "What happened, where and when",
+        "The headline only",
+        "The writer's opinion",
+        "The list of sources at the end"
+      ],
+      "answer": 0,
+      "explain": "The structure table gives the lead as What + Where + When, e.g. “A royal tomb was discovered in Luxor this week.”",
+      "ar": "الـlead = إيه + فين + إمتى.",
+      "src": "How to Structure a news report (p. 98)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which voice does the news-report checklist ask you to use for formal reporting?",
+      "options": [
+        "The passive voice",
+        "The imperative",
+        "The future continuous",
+        "Direct speech only"
+      ],
+      "answer": 0,
+      "explain": "The checklist's last item reads: “I use the passive voice for formal reporting.”",
+      "ar": "التقرير الرسمي بيستخدم المبني للمجهول.",
+      "src": "News report Checklist 7 (p. 98)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “excavation” mean?",
+      "options": [
+        "the activity of digging to discover old objects or buildings",
+        "the state of being correct and free from mistakes",
+        "easily damaged or broken",
+        "covered or hidden under water"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives excavation = the activity of digging to discover old objects or buildings.",
+      "ar": "excavation = الحفر للتنقيب.",
+      "src": "Vocabulary 1 (p. 97)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “covered or hidden under water”?",
+      "options": [
+        "submerged",
+        "fragile",
+        "remarkable",
+        "documentation"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives submerged = covered or hidden under water.",
+      "ar": "submerged = مغمور تحت الماء.",
+      "src": "Vocabulary 3 (p. 97)"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "lang": "en",
+      "q": "The audio report presents social media as a complete replacement for careful academic documentation and preservation.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. The lesson's own discussion frames social media as a useful tool that cannot replace professional documentation.",
+      "ar": "خطأ — السوشيال ميديا أداة مش بديل عن التوثيق الأكاديمي.",
+      "src": "Listening B2 (p. 97)"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "lang": "en",
+      "q": "Instagram stories are available permanently and can always be accessed as part of a digital archive.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. Stories are temporary by design, which is why the lesson asks about deleted posts and short videos threatening the preservation of historical information.",
+      "ar": "خطأ — الستوريز مؤقتة وبتختفي.",
+      "src": "Listening B3 (p. 97)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "How has social media changed the way historical events are documented? Discuss citizen journalism, real-time sharing and the risks, and say whether a civilian's video is more or less reliable than a news broadcast.",
+      "a": "Documentation used to be the work of gatekeepers — government ministries, academic historians and professional news outlets — who created lasting records that could be analysed and verified later. Social media has shifted that power to the public: citizen journalism means reporting by people who are not trained journalists, and real-time documentation means recording and sharing events as they happen, without delay. The gains are speed, reach and the sheer number of perspectives; a discovery at a site can be shared at the very moment it is found. The risks are equally real: posts and stories disappear, so a digital archive is not automatically permanent; images and claims can be misunderstood or shared out of context; and selective framing, the choice of which details to include or exclude, shapes understanding before anyone has checked the facts. A civilian's video is therefore not automatically less reliable than a broadcast — it can be primary evidence of what was in front of the camera — but it carries no editorial checking, no attribution and no guarantee of context, so reliability depends on verification rather than on who held the camera. Museums show the same tension: the Louvre and the British Museum both tell stories, and the question “who wrote that story, and who is left out?” applies to institutions as much as to individual posts."
+    }
+  ]
+}

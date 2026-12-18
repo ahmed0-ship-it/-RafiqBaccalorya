@@ -1,0 +1,222 @@
+{
+  "id": "english-3-3",
+  "subject": "english",
+  "unit": "3.3",
+  "lesson": "The Viral Past",
+  "lang": "en",
+  "unitBook": "Lesson 3-3 — The Viral Past",
+  "title": "اختبر نفسك — The Viral Past",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 89–93",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does it mean for historical content to “go viral”, according to the lesson?",
+      "options": [
+        "To spread rapidly and widely online, often within 24 hours",
+        "To be published in a printed journal first",
+        "To be taught in schools for a year",
+        "To be translated into many languages"
+      ],
+      "answer": 0,
+      "explain": "The lesson defines going viral as spreading rapidly and widely online, often within twenty-four hours.",
+      "ar": "viral = ينتشر بسرعة وواسع أونلاين، غالبًا في 24 ساعة.",
+      "src": "Opening definition (p. 89)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What drives the spread of viral historical content?",
+      "options": [
+        "Emotional engagement such as surprise, pride or nostalgia rather than historical accuracy",
+        "Careful verification by historians",
+        "Peer review before posting",
+        "The length of the post"
+      ],
+      "answer": 0,
+      "explain": "The lesson says this spread is driven by emotional engagement (surprise, pride, or nostalgia) rather than historical accuracy or truth.",
+      "ar": "الانتشار بيحرّكه الانفعال مش الدقة.",
+      "src": "Opening definition (p. 89)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why do social media platforms increase the risk of false history?",
+      "options": [
+        "They are designed not to prioritize accuracy but to promote engagement",
+        "They ban all historical content",
+        "They only allow historians to post",
+        "They check every claim before posting"
+      ],
+      "answer": 0,
+      "explain": "The text says platforms are designed not to prioritize accuracy but to promote engagement, and research consistently shows engagement is driven by emotion.",
+      "ar": "المنصات هدفها التفاعل مش الدقة.",
+      "src": "The Algorithm and the Archive (p. 90)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which viral claim about the Great Pyramid does the writer use as an example?",
+      "options": [
+        "That it was built in a single decade by a team of fifty engineers",
+        "That it was built by the Romans",
+        "That it is the oldest building in the world",
+        "That it was never finished"
+      ],
+      "answer": 0,
+      "explain": "The text quotes the claim that the Great Pyramid was built in a single decade by a team of fifty engineers, and notes the real process unfolded over decades and involved tens of thousands of workers.",
+      "ar": "الخبر المنتشر: اتبنى في عشر سنين بخمسين مهندس — والحقيقة عقود وعشرات الآلاف.",
+      "src": "The Algorithm and the Archive (p. 90)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why does the writer say the viral spread of myths is especially serious in Egypt?",
+      "options": [
+        "Because the relationship between ancient heritage and national identity is particularly important there",
+        "Because Egyptians use social media more than anyone",
+        "Because Egyptian museums are closed",
+        "Because there are no Egyptian historians"
+      ],
+      "answer": 0,
+      "explain": "The text says that in Egypt, where the relationship between ancient heritage and national identity is particularly important, viral myths risk distorting the public's understanding of who they are and where they come from.",
+      "ar": "في مصر علاقة التراث بالهوية الوطنية مهمة جدًا، فالتشويه خطر أكبر.",
+      "src": "The Algorithm and the Archive (p. 90)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the writer say about the relationship between virality and accuracy?",
+      "options": [
+        "Rarely do virality and accuracy move in the same direction",
+        "They usually support each other",
+        "Virality guarantees accuracy",
+        "Accuracy always spreads faster than emotion"
+      ],
+      "answer": 0,
+      "explain": "The final paragraph states: “Rarely do virality and accuracy move in the same direction.”",
+      "ar": "الانتشار والدقة نادرًا ما يمشوا في نفس الاتجاه.",
+      "src": "Final paragraph (p. 90)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "How does the writer define “media literacy”?",
+      "options": [
+        "The developed habit of questioning sources, checking dates, and consulting multiple perspectives",
+        "The ability to make videos go viral",
+        "Reading newspapers every day",
+        "Memorising historical dates"
+      ],
+      "answer": 0,
+      "explain": "The text defines media literacy as the developed habit of questioning sources, checking dates, and consulting multiple perspectives.",
+      "ar": "media literacy = عادة سؤال المصادر ومراجعة التواريخ والرجوع لوجهات نظر متعددة.",
+      "src": "Final paragraph (p. 90)"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "The writer argues that social media has made historical knowledge more accessible and more accurate.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. The writer accepts the reach but argues that scale and speed have no real relationship to truth.",
+      "ar": "خطأ — الوصول زاد لكن الدقة لأ.",
+      "src": "Comprehension B1 (p. 91)"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "According to the essay, content that provokes emotion spreads more quickly than nuanced content.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "True. The text says content that causes surprise, pride, nostalgia or strong reaction spreads more rapidly than content that is measured, detailed or carefully qualified.",
+      "ar": "صح — المحتوى العاطفي أسرع من المتوازن المفصّل.",
+      "src": "Comprehension B2 (p. 91)"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "The essay gives the Great Pyramid as an example of accurate viral content.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 1,
+      "explain": "False. It is given as an example of a false viral claim that spread more widely than the accurate account.",
+      "ar": "خطأ — مثال على خبر غلط منتشر.",
+      "src": "Comprehension B4 (p. 91)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “to check or prove that something is true, correct or accurate”?",
+      "options": [
+        "verify",
+        "priorities",
+        "claims",
+        "significant"
+      ],
+      "answer": 0,
+      "explain": "The vocabulary list gives verify = to check or prove that something is true, correct, or accurate.",
+      "ar": "verify = تتحقق من صحة حاجة.",
+      "src": "Vocabulary 6 (p. 91)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the media-analysis table, which feature does “Share before this gets deleted!” illustrate?",
+      "options": [
+        "Urgency signals that create panic or secrecy",
+        "Selective evidence",
+        "Neutral reporting",
+        "Statistical data"
+      ],
+      "answer": 0,
+      "explain": "The reliability table lists urgency signals as language creating panic or secrecy, which is exactly what “Share before this gets deleted!” does.",
+      "ar": "عبارة زي دي = إشارة استعجال بتخلق ذعر.",
+      "src": "Media Analysis table (p. 92)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The post claims “Modern science is hiding the truth”. Which feature of unreliable content is this?",
+      "options": [
+        "Conspiracy framing that suggests official suppression of truth",
+        "Emotional language only",
+        "A verified source",
+        "Selective evidence"
+      ],
+      "answer": 0,
+      "explain": "The table defines conspiracy framing as suggesting official suppression of truth.",
+      "ar": "اتهام العلم بإخفاء الحقيقة = تأطير تآمري.",
+      "src": "Media Analysis table (p. 92)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Why is viral history not always true history? Explain the role of platforms and emotion, and evaluate whether media literacy is enough.",
+      "a": "Viral history is not automatically true history because the thing that makes content spread is emotion, not accuracy. Platforms are designed to promote engagement, and research consistently shows engagement is driven by surprise, pride, nostalgia or strong reaction, so a claim that the Great Pyramid was built in a single decade by fifty engineers travels further than the careful correction that it took decades and tens of thousands of workers. Scale and speed have no real relationship to truth, and in Egypt the damage is greater because ancient heritage is bound up with national identity: myths distort how people understand who they are and where they come from. The remedy the writer proposes is media literacy — the developed habit of questioning sources, checking dates and consulting multiple perspectives — which lets citizens separate the past that happened from the past that merely trends. It is necessary but probably not sufficient: literacy depends on time, education and the platforms' own incentives, so it needs to be paired with source-checking by institutions and by readers who slow down before sharing."
+    }
+  ]
+}
