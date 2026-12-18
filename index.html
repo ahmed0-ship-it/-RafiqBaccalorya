@@ -5725,6 +5725,8 @@ const CONTENT = window.__CONTENT__ || {};
 function tracksMap() { return (window.TRACKS && window.TRACKS.tracks) || {}; }
 /* أقسام المنصة: عربي ولا لغات */
 const SECTIONS = [{ id: "ar", name: "عربي" }, { id: "lang", name: "لغات" }];
+/* مواد اللغات: طالب قسم «لغات» بيشوفها مهما كان مساره */
+const LANG_SUBJECTS = ["french", "german", "italian"];
 function sectionName(k) {
   for (let i = 0; i < SECTIONS.length; i++) if (SECTIONS[i].id === k) return SECTIONS[i].name;
   return "";
@@ -5734,7 +5736,8 @@ function commonList() { return (window.TRACKS && window.TRACKS.common) || []; }
 /* المواد الأساسية + المواد المشتركة (الثقافة المالية) + مادة التخصص، من غير تكرار */
 function studentSubjects(spec) {
   const out = [];
-  basicsList().concat(commonList()).concat(spec ? [spec] : []).forEach(function (id) {
+  const sec = secNorm(S && S.section);
+  basicsList().concat(commonList()).concat(spec ? [spec] : []).concat(sec === "lang" ? LANG_SUBJECTS : []).forEach(function (id) {
     if (id && out.indexOf(id) === -1) out.push(id);
   });
   return out;
@@ -6568,7 +6571,9 @@ const secList = (typeof window !== "undefined" && window.SECL) ? window.SECL : _
 function filterByTrack(cache) {
   const t = S.track, sec = secNorm(S.section);
   const keep = function (it) {
-    if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1) return false;
+    /* مادة لغات متسجّلة لقسم لغات: القسم بيغلب فلترة المسار */
+    const langSubject = sec === "lang" && LANG_SUBJECTS.indexOf(String((it && it.subject) || "")) !== -1;
+    if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1 && !langSubject) return false;
     if (sec) {
       const sl = secList(it.sections || it.section);
       if (sl.length && sl.indexOf(sec) === -1) return false;
