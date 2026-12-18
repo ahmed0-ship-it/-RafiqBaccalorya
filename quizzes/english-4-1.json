@@ -1,0 +1,256 @@
+{
+  "id": "english-4-1",
+  "subject": "english",
+  "unit": "4.1",
+  "lesson": "Food Waste",
+  "lang": "en",
+  "unitBook": "Lesson 4.1 — Food Waste",
+  "title": "اختبر نفسك — Food Waste",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "pages": "pp. 105–110",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What are the three main causes of food waste the report names?",
+      "options": [
+        "Buying more food than a family can use, storing food incorrectly, and confusion about package dates",
+        "Restaurants serving large portions, transport delays, and bad weather",
+        "Poor soil, lack of water, and high prices",
+        "Government rules, import taxes, and export bans"
+      ],
+      "answer": 0,
+      "explain": "Findings (Causes) lists three: buying more food than a family can use, storing food incorrectly, and confusion about dates on food packages.",
+      "ar": "التلات أسباب: شراء أكتر من الحاجة، تخزين غلط، ولبس في تواريخ الصلاحية.",
+      "src": "Findings (Causes) (p. 106)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why can generosity during Ramadan lead to waste, according to the report?",
+      "options": [
+        "Poor planning can mean more food is prepared than is needed",
+        "Guests always bring their own food",
+        "Families stop cooking altogether",
+        "Shops close during Ramadan"
+      ],
+      "answer": 0,
+      "explain": "The report says generosity is a positive and valued tradition, but poor planning can sometimes lead to more food being prepared than needed, so some of the extra food may be wasted.",
+      "ar": "الكرم قيمة، بس التخطيط الضعيف بيخلي الأكل أكتر من اللازم.",
+      "src": "Findings, paragraph 1 (p. 106)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which food does the report single out as a major waste issue in Egypt?",
+      "options": [
+        "Bread",
+        "Rice",
+        "Fish",
+        "Dates"
+      ],
+      "answer": 0,
+      "explain": "The report says bread waste alone is a major issue in Egypt.",
+      "ar": "هدر العيش مشكلة كبيرة في مصر.",
+      "src": "Findings, paragraph 2 (p. 106)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does a “best before” date actually mean?",
+      "options": [
+        "The taste or quality might change after it, but the food is not necessarily unsafe",
+        "The food is unsafe to eat after it",
+        "The food must be sold before it",
+        "The food has already gone bad"
+      ],
+      "answer": 0,
+      "explain": "The report explains that “best before” only means the taste or quality might change; it does not mean the food is unsafe. The “use by” date is the one that tells you when food is no longer safe to eat.",
+      "ar": "best before = الطعم أو الجودة ممكن تتغير، مش بالضرورة خطر.",
+      "src": "Findings, paragraph 3 (p. 106)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which date tells you when food is no longer safe to eat?",
+      "options": [
+        "The “use by” date",
+        "The “best before” date",
+        "The production date",
+        "The price label"
+      ],
+      "answer": 0,
+      "explain": "The report states that the “use by” date is the one that tells you when food is no longer safe to eat.",
+      "ar": "use by = التاريخ اللي بعده الأكل مش آمن.",
+      "src": "Findings, paragraph 3 (p. 106)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which three recommendations does the report make?",
+      "options": [
+        "Schools should teach food shopping and storage, shops should give leftover food to food banks, and labels should be clearer",
+        "Families should stop cooking at home, shops should raise prices, and labels should be removed",
+        "Governments should build cold stores, farmers should grow less, and homes should buy more",
+        "Schools should sell food, shops should close early, and labels should be in English only"
+      ],
+      "answer": 0,
+      "explain": "Recommendations: first, schools teach students about food shopping and storage from an early age; second, shops are required to give leftover food to food banks; third, food labels should be clearer about “best before” and “use by”.",
+      "ar": "التوصيات: تعليم في المدارس، تبرع بالفايض لبنوك الطعام، ووضوح اللافتات.",
+      "src": "Recommendations (p. 106)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the conclusion say about the cost of solving food waste?",
+      "options": [
+        "The changes do not cost a lot of money",
+        "It would need huge government spending",
+        "Only rich families can afford it",
+        "The report gives no view on cost"
+      ],
+      "answer": 0,
+      "explain": "The conclusion says these changes do not cost a lot of money, and that if the recommendations are followed waste could go down significantly within a few years.",
+      "ar": "الحلول مش مكلفة ماديًا.",
+      "src": "Conclusion (p. 106)"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "The report says Egypt wastes more food than any other country in the Middle East.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 2,
+      "explain": "Not Given. The report calls food waste in Egypt a serious problem but never compares Egypt with other countries in the region.",
+      "ar": "غير مذكور — مفيش مقارنة مع دول تانية.",
+      "src": "Comprehension B1 (p. 107)"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "Buying too much food is named as the most common cause of food waste in Egypt.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 2,
+      "explain": "Not Given. The report calls it “one common cause”, not the most common one; it does not rank the causes.",
+      "ar": "غير مذكور — التقرير قال «سبب شايع» مش «الأكتر شيوعًا».",
+      "src": "Comprehension B2 (p. 107)"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "The report recommends that the government build new refrigeration facilities.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 1,
+      "explain": "False. The report notes that many homes do not have good refrigerators or dry storage, but its three recommendations are school education, food banks and clearer labels, not new government facilities.",
+      "ar": "خطأ — التوصيات مفيش فيها بناء ثلاجات حكومية.",
+      "src": "Comprehension B3 (p. 107)"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "The report says that reducing food waste does not require a lot of money.",
+      "options": [
+        "صح",
+        "خطأ",
+        "غير مذكور"
+      ],
+      "answer": 0,
+      "explain": "True. The conclusion says these changes do not cost a lot of money.",
+      "ar": "صح — التغييرات مش مكلفة.",
+      "src": "Comprehension B5 (p. 107)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the vocabulary task, what does “storage” mean?",
+      "options": [
+        "keeping things in a safe place until you need them",
+        "food remains that haven't been eaten after a meal",
+        "being kind and willing to give a lot to others",
+        "in an important or noticeable way"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives storage = keeping things in a safe place until you need them.",
+      "ar": "storage = حفظ الحاجات في مكان آمن لحد ما تحتاجها.",
+      "src": "Vocabulary 1 (p. 108)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word means “food remains that haven't been eaten after a meal”?",
+      "options": [
+        "leftover",
+        "generosity",
+        "confusion",
+        "recommendations"
+      ],
+      "answer": 0,
+      "explain": "The matching list gives leftover = food remains that haven't been eaten after a meal.",
+      "ar": "leftover = بواقي الأكل.",
+      "src": "Vocabulary 6 (p. 108)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is “fronting” in the Writing in Action box?",
+      "options": [
+        "Moving a word or phrase to the beginning of a sentence to give emphasis",
+        "Putting the verb first in every sentence",
+        "Writing the conclusion before the introduction",
+        "Repeating the main idea at the end of a paragraph"
+      ],
+      "answer": 0,
+      "explain": "The box defines fronting as moving a word or phrase to the beginning of a sentence to give emphasis; it is used in formal writing and reports to add emphasis and make sentences more varied.",
+      "ar": "fronting = تنقل كلمة أو عبارة لأول الجملة للتأكيد.",
+      "src": "Writing in Action: Fronting (p. 108)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“In Egypt, food waste is a serious problem.” Which type of fronting is this?",
+      "options": [
+        "Fronting a time/place phrase",
+        "Fronting a result or cause phrase",
+        "Fronting for contrast",
+        "Not fronting at all"
+      ],
+      "answer": 0,
+      "explain": "The table gives this exact sentence as the example of fronting a time/place phrase; the normal order is “Food waste is a serious problem in Egypt.”",
+      "ar": "عبارة مكان في الأول = fronting لعبارة زمان/مكان.",
+      "src": "Fronting table (p. 108)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Summarise the causes of food waste in Egyptian homes and the report's recommendations, then evaluate which recommendation would have the biggest impact and why.",
+      "a": "The formal report “The Causes of Food Waste in Egyptian Homes” finds three causes. First, families buy more food than they can use; during Ramadan the wish to show generosity is a valued tradition, but poor planning means more food is prepared than needed. Second, food is stored incorrectly, because many homes lack good refrigerators or dry storage, so bread, fruit and vegetables go bad faster, and bread waste alone is a major issue. Third, people are confused by package dates: “best before” only warns that taste or quality may change, while “use by” is the date after which food is no longer safe. The recommendations are that schools teach shopping and storage from an early age, that shops be required to give leftover food to food banks, and that labels make the difference between the two dates clear. The conclusion stresses that these changes do not cost a lot of money and could reduce waste significantly within a few years. In my view the education recommendation has the biggest impact, because habits learned at school travel home and last for life, whereas food banks and clearer labels only deal with waste after the buying decision has already been made."
+    }
+  ]
+}
