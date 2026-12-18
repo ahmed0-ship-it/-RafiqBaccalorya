@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-2-11",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Ionisation Equilibrium",
+  "lang": "en",
+  "unitBook": "Lesson 2-11 — Ionisation Equilibrium",
+  "title": "اختبر نفسك — Ionisation Equilibrium",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 119–123",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A 0.10 mol/L acetic acid solution has a degree of dissociation of 0.016. What is its pH?",
+      "options": [
+        "2.8",
+        "1.6",
+        "3.8",
+        "4.2"
+      ],
+      "answer": 0,
+      "explain": "[H⁺] = 0.10 × 0.016 = 1.6 × 10⁻³ mol/L, so pH = −log(1.6 × 10⁻³) = 2.8.",
+      "ar": "[H⁺] = ١.٦ × ١٠⁻³، فـ pH = ٢.٨.",
+      "src": "Worked example (a) (p. 123)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "For a weak acid with K = 1.8 × 10⁻⁵ mol/L at a concentration of 0.020 mol/L, the degree of dissociation α is:",
+      "options": [
+        "3.0 × 10⁻²",
+        "9.0 × 10⁻⁴",
+        "1.8 × 10⁻⁵",
+        "5.0 × 10⁻²"
+      ],
+      "answer": 0,
+      "explain": "α = √(K/C) = √(1.8 × 10⁻⁵ / 0.020) = √(9.0 × 10⁻⁴) = 3.0 × 10⁻².",
+      "ar": "α = √(K/C) = √(٩ × ١٠⁻⁴) = ٣ × ١٠⁻².",
+      "src": "Worked example (b)(i) (p. 123)"
+    },
+    {
+      "n": 3,
+      "type": "tf",
+      "lang": "en",
+      "q": "Diluting a weak acid increases its degree of dissociation.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. α = √(K/C), so lowering the concentration raises the fraction of molecules that ionise.",
+      "ar": "صح — كل ما التخفيف يزيد، درجة التفكك تزيد.",
+      "src": "Lesson text (p. 121)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "At 25 °C, a neutral aqueous solution has a pH of:",
+      "options": [
+        "7",
+        "0",
+        "14",
+        "1"
+      ],
+      "answer": 0,
+      "explain": "In pure water [H⁺] = [OH⁻] = 10⁻⁷ mol/L at 25 °C, so the pH is 7.",
+      "ar": "في الماء النقي عند ٢٥ °م pH = ٧.",
+      "src": "Lesson text (p. 120)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "pH is defined as the negative logarithm of the hydrogen ion concentration.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. pH = −log₁₀[H⁺], so each unit means a tenfold change in hydrogen ion concentration.",
+      "ar": "صح — pH = −log[H⁺]، وكل وحدة معناها تغير عشرة أضعاف.",
+      "src": "Lesson text (p. 120)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how the pH of a weak acid is calculated, using 0.10 mol/L acetic acid with K = 1.8 × 10⁻⁵ mol/L.",
+      "a": "For a weak acid the ionisation is only partial, so the degree of dissociation is found first: α = √(K/C) = √(1.8 × 10⁻⁵ / 0.10) ≈ 1.3 × 10⁻². Then [H⁺] = C × α = 0.10 × 1.3 × 10⁻² ≈ 1.3 × 10⁻³ mol/L, and pH = −log(1.3 × 10⁻³) ≈ 2.9. Because the acid is weak, this pH is higher than the pH of a strong acid of the same concentration."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-2-12",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "Salt and Aqueous Solution",
+  "lang": "en",
+  "unitBook": "Lesson 2-12 — Salt and Aqueous Solution",
+  "title": "اختبر نفسك — Salt and Aqueous Solution",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 124–129",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In a buffer made of acetic acid and sodium acetate, why does adding a little H⁺ hardly change the pH?",
+      "options": [
+        "The added H⁺ reacts with CH₃COO⁻ to form acetic acid molecules.",
+        "The added H⁺ reacts with water to form OH⁻.",
+        "The added H⁺ is neutralised by Na⁺ ions.",
+        "The buffer stops all ion movement."
+      ],
+      "answer": 0,
+      "explain": "The acetate ions mop up the added hydrogen ions, converting them into undissociated acetic acid, so [H⁺] barely rises.",
+      "ar": "أيونات الأسيتات بتتفاعل مع H⁺ المضاف وتكوّن حمض أسيتيك غير متأين، فتركيز H⁺ ما يزيدش.",
+      "src": "Worked example (i) (p. 128)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the same buffer, what happens when a little OH⁻ is added?",
+      "options": [
+        "It reacts with acetic acid molecules to form water and acetate ions.",
+        "It reacts with sodium ions to form sodium hydroxide.",
+        "It is stored unchanged in the solution.",
+        "It doubles the pH at once."
+      ],
+      "answer": 0,
+      "explain": "The acid in the buffer neutralises the added hydroxide: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O, so [OH⁻] hardly rises.",
+      "ar": "الحمض في المحلول المنظم بيعادل OH⁻ المضاف ويكوّن ماء وأسيتات.",
+      "src": "Worked example (ii) (p. 128)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A salt of a strong acid and a strong base, such as NaCl, dissolves to give:",
+      "options": [
+        "a neutral solution",
+        "an acidic solution",
+        "a basic solution",
+        "a buffer solution"
+      ],
+      "answer": 0,
+      "explain": "Neither ion hydrolyses appreciably, so the solution stays neutral.",
+      "ar": "لا الأيون الموجب ولا السالب بيتحلل مائيًا، فالمحلول متعادل.",
+      "src": "Lesson text (p. 125)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "A mixture of equimolar ammonia and ammonium chloride acts as a buffer.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The weak base and its conjugate acid pair resist changes in pH in the same way as an acid buffer.",
+      "ar": "صح — القاعدة الضعيفة وملحها بيعملوا محلول منظم.",
+      "src": "Worked example (p. 128)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A salt of a weak acid and a strong base gives a basic solution.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. The anion hydrolyses and produces hydroxide ions, so the solution is basic.",
+      "ar": "صح — الأنيون بيتحلل مائيًا وينتج أيونات هيدروكسيد، فالمحلول قاعدي.",
+      "src": "Lesson text (p. 126)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how an acidic buffer works, using a mixture of acetic acid and sodium acetate, and why it keeps the pH almost constant when small amounts of acid or base are added.",
+      "a": "The buffer contains a weak acid (CH₃COOH) and its conjugate base (CH₃COO⁻ from the salt) in comparable amounts. When a small amount of H⁺ is added, it reacts with the acetate ions: CH₃COO⁻ + H⁺ → CH₃COOH, so the hydrogen ion concentration hardly rises. When a small amount of OH⁻ is added, it reacts with the acetic acid molecules: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O, so the hydroxide concentration hardly rises. Because both species are present in reserve, the pH changes only very slightly."
+    }
+  ]
+}
