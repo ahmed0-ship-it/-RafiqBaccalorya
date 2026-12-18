@@ -1889,5 +1889,71 @@
     "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
     "file": "quizzes/german-6.json",
     "count": 12
+  },
+  {
+    "id": "german-7",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Viele Tiere",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-7.json",
+    "count": 14
+  },
+  {
+    "id": "german-8",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Fünf Tiere auf Probe",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-8.json",
+    "count": 13
+  },
+  {
+    "id": "german-9",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Wir und unsere Tiere",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-9.json",
+    "count": 12
+  },
+  {
+    "id": "german-10",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Bald sind Ferien",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-10.json",
+    "count": 10
+  },
+  {
+    "id": "german-11",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Wir fahren ab",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-11.json",
+    "count": 11
+  },
+  {
+    "id": "german-12",
+    "subject": "german",
+    "unit": "",
+    "lesson": "Neue Freunde",
+    "lang": "de",
+    "unitBook": "",
+    "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+    "file": "quizzes/german-12.json",
+    "count": 12
   }
 ]
