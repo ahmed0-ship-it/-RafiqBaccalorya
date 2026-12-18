@@ -943,5 +943,27 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-1-3.json",
     "count": 5
+  },
+  {
+    "id": "physics-1-4",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Moment of a Force",
+    "lang": "en",
+    "unitBook": "Lesson 1-4 — Moment of a Force",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-4.json",
+    "count": 5
+  },
+  {
+    "id": "physics-1-5",
+    "subject": "physics",
+    "unit": "1",
+    "lesson": "Equilibrium of Forces",
+    "lang": "en",
+    "unitBook": "Lesson 1-5 — Equilibrium of Forces",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-1-5.json",
+    "count": 5
   }
 ]
