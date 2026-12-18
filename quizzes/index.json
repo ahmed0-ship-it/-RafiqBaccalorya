@@ -1119,5 +1119,49 @@
     "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/physics-2-7.json",
     "count": 6
+  },
+  {
+    "id": "physics-2-8",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "The Doppler Effect",
+    "lang": "en",
+    "unitBook": "Lesson 2-8 — The Doppler Effect",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-8.json",
+    "count": 7
+  },
+  {
+    "id": "physics-2-9",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Refraction and Total Internal Reflection of Light",
+    "lang": "en",
+    "unitBook": "Lesson 2-9 — Refraction and Total Internal Reflection of Light",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-9.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-10",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Lenses and Images",
+    "lang": "en",
+    "unitBook": "Lesson 2-10 — Lenses and Images",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-10.json",
+    "count": 6
+  },
+  {
+    "id": "physics-2-11",
+    "subject": "physics",
+    "unit": "2",
+    "lesson": "Young’s Double-Slit Experiment",
+    "lang": "en",
+    "unitBook": "Lesson 2-11 — Young’s Double-Slit Experiment",
+    "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/physics-2-11.json",
+    "count": 6
   }
 ]
