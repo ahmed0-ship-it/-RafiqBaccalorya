@@ -4842,11 +4842,21 @@ window.__CONTENT__ = {
   /* ================= مراجعة الحصة اللي فاتت ================= */
   var LREV = { key: "", i: 0, show: false, list: [], meta: null };
 
+  function sumNormKey(subject, unit, lesson) {
+    var u = String(unit == null ? "" : unit).replace(/[\u0660-\u0669]/g, function (d) {
+      return String("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669".indexOf(d));
+    });
+    u = u.replace(/[^0-9]/g, "").replace(/^0+/, "");
+    var l = String(lesson || "").replace(/[\u064B-\u0652\u0670]/g, "").replace(/\s+/g, " ").trim();
+    l = l.replace(/^الدرس\s+(الأول|الاول|الثاني|الثالث|الرابع|الخامس|السادس|السابع|الثامن|التاسع|العاشر|الحادي عشر|الثاني عشر|الحادى عشر)\s+/, "").trim();
+    return [String(subject || ""), u, l].join("|");
+  }
+
   function reviewFor(it) {
-    var key = [it.subject, String(it.unit || ""), sumLessonTitle(it)].join("|");
+    var key = sumNormKey(it.subject, it.unit, sumLessonTitle(it));
     var list = [], meta = null;
     (CONTENT.reviews || []).forEach(function (r) {
-      if ([r.subject, String(r.unit || ""), r.lesson || ""].join("|") !== key) return;
+      if (sumNormKey(r.subject, r.unit, r.lesson) !== key) return;
       if (r.questions && r.questions.length) {
         r.questions.forEach(function (q) {
           list.push({ q: q.q || "", options: q.options || [], answer: q.answer || 0, page: q.page || "", explain: q.explain || "" });
