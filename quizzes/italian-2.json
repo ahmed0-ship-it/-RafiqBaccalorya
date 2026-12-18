@@ -1,0 +1,568 @@
+{
+  "id": "italian-2",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Tempo libero",
+  "lang": "it",
+  "unitBook": "Unità 2 — Lezioni 1–4 + Test Finale",
+  "title": "اختبر نفسك — Tempo libero",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 2)",
+  "pages": "p. 42–75",
+  "exercises": "Attività dell'Unità 2",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Qual è l'hobby preferito di Carla?",
+      "options": [
+        "ascoltare la musica e suonare la chitarra",
+        "giocare a calcio",
+        "guardare le partite",
+        "dipingere"
+      ],
+      "answer": 0,
+      "explain": "« … ma il suo hobby preferito è ascoltare la musica e suonare la chitarra. »",
+      "ar": "هوايتها المفضلة: الموسيقى والجيتار.",
+      "src": "Lezione 1, Attività 2, p. 47"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa fa Carla ogni pomeriggio quando torna a casa?",
+      "options": [
+        "ascolta le sue canzoni preferite",
+        "gioca al computer",
+        "va in palestra",
+        "legge un fumetto"
+      ],
+      "answer": 0,
+      "explain": "« Ogni pomeriggio, quando torna a casa, ascolta le sue canzoni preferite. »",
+      "ar": "كل بعد ضهر بتسمع أغانيها.",
+      "src": "Lezione 1, p. 47"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel tempo libero Carla …",
+      "options": [
+        "fa diverse attività",
+        "fa una sola attività",
+        "non fa niente",
+        "fa solo sport"
+      ],
+      "answer": 0,
+      "explain": "« Nel suo tempo libero fa molte attività ».",
+      "ar": "بتعمل أنشطة كتير.",
+      "src": "Lezione 1, p. 48"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quale verbo completa: « Per conoscere la storia antica andiamo a ___ i musei. »",
+      "options": [
+        "visitare",
+        "dipingere",
+        "giocare",
+        "cantare"
+      ],
+      "answer": 0,
+      "explain": "Visità i musei per conoscere la storia: andiamo a visitare i musei.",
+      "ar": "نزور المتاحف: visitare.",
+      "src": "Lezione 1, p. 49"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Nel mio tempo libero mi piace ___ a tennis. »",
+      "options": [
+        "giocare",
+        "sciare",
+        "visitare",
+        "leggere"
+      ],
+      "answer": 0,
+      "explain": "Giocare a tennis è l'espressione corretta per lo sport con la palla.",
+      "ar": "giocare a tennis.",
+      "src": "Lezione 1, p. 49"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« A mio fratello piace ___ i libri d'avventura. »",
+      "options": [
+        "leggere",
+        "guardare",
+        "cantare",
+        "nuotare"
+      ],
+      "answer": 0,
+      "explain": "Con i libri si usa leggere.",
+      "ar": "leggere = يقرأ.",
+      "src": "Lezione 1, p. 49"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Aggettivo possessivo: « Paolo, dove sono ___ chiavi? »",
+      "options": [
+        "le tue",
+        "i tuoi",
+        "la tua",
+        "il tuo"
+      ],
+      "answer": 0,
+      "explain": "« chiavi » è femminile plurale: le tue chiavi.",
+      "ar": "مؤنث جمع: le tue.",
+      "src": "Lezione 1, p. 50"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Signor Rossi, qual è ___ hobby preferito? »",
+      "options": [
+        "il Suo",
+        "il tuo",
+        "il mio",
+        "il nostro"
+      ],
+      "answer": 0,
+      "explain": "Con la forma di cortesia « Lei » si usa « il Suo ».",
+      "ar": "مع الاحترام: il Suo.",
+      "src": "Lezione 1, p. 50"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quale di questi è uno sport di squadra?",
+      "options": [
+        "la pallavolo",
+        "il nuoto",
+        "la corsa",
+        "il tennis"
+      ],
+      "answer": 0,
+      "explain": "Nell'immagine degli sport: sport di squadra = calcio, pallavolo, pallacanestro, pallamano, rugby, baseball.",
+      "ar": "الكرة الطايرة لعبة فريق.",
+      "src": "Lezione 2, Attività 1, p. 52"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove si gioca a calcio?",
+      "options": [
+        "nel campo da calcio",
+        "in piscina",
+        "in palestra",
+        "nel campo da tennis"
+      ],
+      "answer": 0,
+      "explain": "« Si gioca a calcio nel campo » (campo da calcio).",
+      "ar": "في ملعب الكورة.",
+      "src": "Lezione 2, p. 53"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove si pratica il nuoto?",
+      "options": [
+        "in piscina",
+        "nel campo da pallamano",
+        "nell'arena di pugilato",
+        "in palestra"
+      ],
+      "answer": 0,
+      "explain": "« Si pratica il nuoto in piscina. »",
+      "ar": "في حمام السباحة.",
+      "src": "Lezione 2, p. 53"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove si pratica il pugilato?",
+      "options": [
+        "nell'arena di pugilato",
+        "in piscina",
+        "nel campo da tennis",
+        "in biblioteca"
+      ],
+      "answer": 0,
+      "explain": "« Si pratica il pugilato nell'arena di pugilato. »",
+      "ar": "في حلبة الملاكمة.",
+      "src": "Lezione 2, p. 53"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che sport è il pattinaggio su ghiaccio secondo Martina?",
+      "options": [
+        "uno sport elegante e divertente",
+        "uno sport noioso",
+        "uno sport pericoloso",
+        "uno sport di squadra"
+      ],
+      "answer": 0,
+      "explain": "Martina: « Sì, è uno sport elegante e divertente. »",
+      "ar": "رياضة أنيقة وممتعة.",
+      "src": "Lezione 2, p. 54"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Perché Lorenzo ama la lotta?",
+      "options": [
+        "perché lo aiuta a essere forte e disciplinato",
+        "perché è facile",
+        "perché è uno sport di squadra",
+        "perché è economico"
+      ],
+      "answer": 0,
+      "explain": "Lorenzo: « Sì, ma mi aiuta a essere forte e disciplinato. »",
+      "ar": "بتخليه قوي ومنضبط.",
+      "src": "Lezione 2, p. 54"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Il fine settimana vado a trovare ___ nonni in campagna. »",
+      "options": [
+        "i miei",
+        "miei",
+        "le mie",
+        "il mio"
+      ],
+      "answer": 0,
+      "explain": "Con « nonni » (plurale) si usa l'articolo: i miei nonni.",
+      "ar": "جمع: i miei nonni.",
+      "src": "Lezione 2, Attività 3, p. 57"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Signora, come si chiama ___ marito? »",
+      "options": [
+        "Suo",
+        "il Suo",
+        "il suo",
+        "tuo"
+      ],
+      "answer": 0,
+      "explain": "Con i nomi di famiglia singolari si elimina l'articolo: Suo marito (forma di cortesia).",
+      "ar": "مع أسماء العيلة المفردة بنشيل الـ articolo: Suo marito.",
+      "src": "Lezione 2, p. 57"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove va Paolo in vacanza?",
+      "options": [
+        "in Egitto",
+        "in Francia",
+        "in Spagna",
+        "in Grecia"
+      ],
+      "answer": 0,
+      "explain": "Paolo: « Finalmente organizzo il mio viaggio in Egitto. »",
+      "ar": "مصر.",
+      "src": "Lezione 3, p. 60"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa visita Paolo al Cairo?",
+      "options": [
+        "le Piramidi di Giza e la Sfinge",
+        "la Torre di Pisa",
+        "il Colosseo",
+        "la Valle dei Re"
+      ],
+      "answer": 0,
+      "explain": "« Visito Il Cairo. Lì vedo le Piramidi di Giza e la Sfinge. »",
+      "ar": "الأهرامات وأبو الهول.",
+      "src": "Lezione 3, p. 60"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa visita Paolo a Luxor?",
+      "options": [
+        "la Valle dei Re e i Templi sul Nilo",
+        "il Museo Grande",
+        "le Piramidi",
+        "la Sfinge"
+      ],
+      "answer": 0,
+      "explain": "« Sì! vado a Luxor. Visito la Valle dei Re e i Templi sul Nilo. »",
+      "ar": "وادي الملوك والمعابد.",
+      "src": "Lezione 3, p. 60"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Come vanno al mare Carla, Alessio e i loro amici?",
+      "options": [
+        "in treno",
+        "in macchina",
+        "in autobus",
+        "a piedi"
+      ],
+      "answer": 0,
+      "explain": "« Carla e suo fratello Alessio vanno al mare vicino a Venezia in treno con i loro amici. »",
+      "ar": "بالقطر.",
+      "src": "Lezione 3, Attività 2, p. 61"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa fanno le ragazze al mare?",
+      "options": [
+        "fanno una lunga nuotata",
+        "giocano a pallavolo",
+        "corrono",
+        "preparano il pranzo"
+      ],
+      "answer": 0,
+      "explain": "« Le ragazze fanno una lunga nuotata. Alessio e Marco, invece, preferiscono giocare a pallavolo sulla sabbia. »",
+      "ar": "البنات بيعوموا.",
+      "src": "Lezione 3, p. 61"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa prendono gli amici dopo pranzo?",
+      "options": [
+        "il gelato",
+        "il caffè",
+        "il treno",
+        "il sole"
+      ],
+      "answer": 0,
+      "explain": "Dopo pranzo gli amici prendono il gelato.",
+      "ar": "آيس كريم.",
+      "src": "Lezione 3, p. 62"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Durante le vacanze mio fratello parte ___ America. »",
+      "options": [
+        "per l'",
+        "dal",
+        "dal'",
+        "in"
+      ],
+      "answer": 0,
+      "explain": "partire per + luogo: parte per l'America.",
+      "ar": "parte per l'America.",
+      "src": "Lezione 3, Attività 3, p. 63"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Carmen, da dove vieni? — Vengo ___ Brasile. »",
+      "options": [
+        "dal",
+        "al",
+        "per",
+        "nel"
+      ],
+      "answer": 0,
+      "explain": "venire da + il = dal Brasile.",
+      "ar": "dal Brasile.",
+      "src": "Lezione 3, p. 63"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A che ora apre il Museo Archeologico Nazionale secondo Marco?",
+      "options": [
+        "dalle nove del mattino alle cinque del pomeriggio",
+        "dalle otto alle quattro",
+        "dalle dieci alle sei",
+        "solo la mattina"
+      ],
+      "answer": 0,
+      "explain": "« Il museo apre tutti i giorni dalle nove del mattino alle cinque del pomeriggio, tranne il martedì. »",
+      "ar": "من 9 لـ5، ما عدا الثلاثاء.",
+      "src": "Lezione 4, Attività 1, p. 66"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quale giorno è chiuso il museo?",
+      "options": [
+        "il martedì",
+        "il lunedì",
+        "la domenica",
+        "il sabato"
+      ],
+      "answer": 0,
+      "explain": "« … tranne il martedì. »",
+      "ar": "مقفول يوم الثلاثاء.",
+      "src": "Lezione 4, p. 66"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Perché è meglio comprare i biglietti online?",
+      "options": [
+        "perché c'è sempre la fila all'ingresso",
+        "perché costano meno",
+        "perché il museo è chiuso",
+        "perché non c'è la biglietteria"
+      ],
+      "answer": 0,
+      "explain": "Marco: « Meglio comprare i biglietti online perché c'è sempre la fila all'ingresso. »",
+      "ar": "عشان الطابور دايماً طويل.",
+      "src": "Lezione 4, p. 66"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La domenica, che cosa fanno i genitori alle nove?",
+      "options": [
+        "fanno una passeggiata nel parco",
+        "vanno in bicicletta",
+        "vanno al cinema",
+        "fanno shopping"
+      ],
+      "answer": 0,
+      "explain": "« Alle nove i genitori fanno una passeggiata nel parco vicino a casa e i figli vanno in bicicletta. »",
+      "ar": "المامي والبابي بيتمشوا في الجنينة.",
+      "src": "Lezione 4, Attività 2, p. 67"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che tipo di film guardano al cinema?",
+      "options": [
+        "un film comico",
+        "un film drammatico",
+        "un documentario",
+        "un film d'amore"
+      ],
+      "answer": 0,
+      "explain": "« … poi vanno al cinema e guardano un film comico. »",
+      "ar": "فيلم كوميدي.",
+      "src": "Lezione 4, p. 67"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Ogni giorno mio fratello studia ___ sei alle dieci. »",
+      "options": [
+        "dalle",
+        "all'",
+        "alle",
+        "dal"
+      ],
+      "answer": 0,
+      "explain": "Un periodo di tempo: dalle sei alle dieci.",
+      "ar": "من 6 لـ10: dalle … alle.",
+      "src": "Lezione 4, p. 70"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« ___ quanto arriva l'aereo da Roma? »",
+      "options": [
+        "Fra",
+        "Per",
+        "A",
+        "Da"
+      ],
+      "answer": 0,
+      "explain": "Per chiedere quanto tempo manca si usa « fra quanto ».",
+      "ar": "بعد قد إيه: fra quanto.",
+      "src": "Lezione 4, p. 70"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel Test Finale, dove vogliono andare Mario e suo padre?",
+      "options": [
+        "al mare",
+        "in campagna",
+        "in montagna",
+        "in città"
+      ],
+      "answer": 0,
+      "explain": "« Mario e suo padre vogliono andare al mare. Anna, sua sorella, la mamma vogliono andare alla casa dei nonni in campagna. »",
+      "ar": "ماريو وباباه عايزين البحر.",
+      "src": "Test Finale, p. 75"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa è il Colosseo di Roma?",
+      "options": [
+        "l'anfiteatro più grande del mondo antico",
+        "una torre pendente",
+        "un museo di Napoli",
+        "un teatro moderno"
+      ],
+      "answer": 0,
+      "explain": "« Colosseo di Roma: simbolo imperiale e anfiteatro più grande del mondo antico. »",
+      "ar": "الكولوسيوم أكبر مدرج في العالم القديم.",
+      "src": "Occhiata all'Italia, p. 74"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Perché è famosa la Torre di Pisa?",
+      "options": [
+        "per la sua pendenza",
+        "per la sua altezza",
+        "per i suoi mosaici",
+        "per il suo giardino"
+      ],
+      "answer": 0,
+      "explain": "« Torre di Pisa: famosa per la sua inclinazione dovuta a fondamenta instabili su terreno argilloso. »",
+      "ar": "بسبب ميلها.",
+      "src": "Occhiata all'Italia, p. 74"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Scrivi un tema sul tuo sport preferito (Task finale, p. 58): preferisci uno sport di squadra o individuale, dove lo pratichi, con chi e perché ti piace.",
+      "a": "Esempio: Il mio sport preferito è il calcio, uno sport di squadra. Gioco con i miei amici tre volte alla settimana nel campo da calcio vicino a casa mia. Mi piace perché non è solo sport: impariamo a lavorare insieme e a rispettare gli altri. Il sabato guardo anche le partite in televisione con mio fratello. Preferisco gli sport di squadra a quelli individuali perché mi diverto di più con gli amici, anche se il nuoto mi piace molto in estate, quando vado in piscina con la famiglia."
+    },
+    {
+      "q": "Scrivi un tema sul momento della settimana che ti piace di più (Task finale, p. 51): qual è la tua passione, perché, e con chi passi il tempo libero.",
+      "a": "Esempio: Il momento della settimana che preferisco è il venerdì pomeriggio, perché la scuola finisce e ho tutto il fine settimana davanti. La mia passione è la musica: suono la chitarra da due anni e ascolto canzoni italiane ed egiziane. Il venerdì vado in biblioteca con il mio amico Omar a studiare, poi usciamo e prendiamo un gelato. La sera resto a casa con la mia famiglia: guardiamo un film comico e parliamo. Il sabato invece vado in palestra e gioco a pallavolo con la squadra della scuola."
+    }
+  ]
+}

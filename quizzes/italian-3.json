@@ -1,0 +1,536 @@
+{
+  "id": "italian-3",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Cosa mangiamo?",
+  "lang": "it",
+  "unitBook": "Unità 3 — Lezioni 1–4 + Test Finale",
+  "title": "اختبر نفسك — Cosa mangiamo?",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 3)",
+  "pages": "p. 76–111",
+  "exercises": "Attività dell'Unità 3",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "it",
+      "q": "In quale reparto si comprano detersivi e saponi?",
+      "options": [
+        "reparto igiene e pulizia",
+        "reparto ortofrutta",
+        "reparto panetteria",
+        "reparto generi alimentari"
+      ],
+      "answer": 0,
+      "explain": "Attività 1A: « Detersivi e saponi → reparto igiene e pulizia. »",
+      "ar": "قسم النظافة.",
+      "src": "Lezione 1, Attività 1, p. 78"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "it",
+      "q": "In quale reparto si comprano pane e biscotti?",
+      "options": [
+        "reparto panetteria e pasticceria",
+        "reparto ortofrutta",
+        "reparto igiene",
+        "reparto bevande"
+      ],
+      "answer": 0,
+      "explain": "« Pane e biscotti → reparto panetteria e pasticceria. »",
+      "ar": "قسم المخبوزات.",
+      "src": "Lezione 1, p. 78"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La pesca è …",
+      "options": [
+        "frutta",
+        "verdura",
+        "un dolce",
+        "una bevanda"
+      ],
+      "answer": 0,
+      "explain": "Nella colonna della frutta: pesca, fragola, albicocca, anguria, uva, arancia.",
+      "ar": "الخوخ فاكهة.",
+      "src": "Lezione 1, p. 79"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I broccoli sono …",
+      "options": [
+        "verdura",
+        "frutta",
+        "un primo piatto",
+        "un dolce"
+      ],
+      "answer": 0,
+      "explain": "Nella colonna della verdura: cipolla, carota, broccoli.",
+      "ar": "البروكلي خضار.",
+      "src": "Lezione 1, p. 79"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quanto paga il cliente alla cassa?",
+      "options": [
+        "venticinque euro",
+        "cinquanta euro",
+        "dodici euro",
+        "trenta euro"
+      ],
+      "answer": 0,
+      "explain": "« Sono venticinque euro. Con la carta o in contanti? »",
+      "ar": "25 يورو.",
+      "src": "Lezione 1, p. 79"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Come paga il cliente?",
+      "options": [
+        "con la carta",
+        "in contanti",
+        "con il telefono",
+        "con un assegno"
+      ],
+      "answer": 0,
+      "explain": "« Paghiamo con la carta. »",
+      "ar": "بالكارت.",
+      "src": "Lezione 1, p. 79"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi prende il carrello al supermercato?",
+      "options": [
+        "Carla",
+        "la mamma",
+        "il papà",
+        "Alessio"
+      ],
+      "answer": 0,
+      "explain": "« Carla prende il carrello e controlla la lista della spesa. »",
+      "ar": "كارلا بتاخد العربية.",
+      "src": "Lezione 1, Attività 2, p. 81"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa compra la mamma?",
+      "options": [
+        "frutta fresca, verdura e pasta",
+        "solo dolci",
+        "carne e pesce",
+        "bibite e detersivi"
+      ],
+      "answer": 0,
+      "explain": "« La mamma compra frutta fresca, verdura e pasta. »",
+      "ar": "فاكهة وخضار ومكرونة.",
+      "src": "Lezione 1, p. 81"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa vuole comprare Alessio?",
+      "options": [
+        "una torta al cioccolato",
+        "una torta di mele",
+        "un gelato",
+        "dei biscotti"
+      ],
+      "answer": 0,
+      "explain": "« Ad Alessio piace comprare una torta al cioccolato. »",
+      "ar": "تورتة شوكولاتة.",
+      "src": "Lezione 1, p. 81"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa preferisce il papà?",
+      "options": [
+        "i prodotti biologici, la carne e il pesce fresco",
+        "i prodotti in offerta",
+        "i dolci",
+        "la frutta secca"
+      ],
+      "answer": 0,
+      "explain": "« Al papà piacciono i prodotti biologici, perciò sceglie la carne e il pesce fresco. »",
+      "ar": "بيحب الأكل البيولوجي واللحمة والسمك الطازة.",
+      "src": "Lezione 1, p. 81"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Verbo piacere: « A me ___ fare la spesa con la famiglia. »",
+      "options": [
+        "piace",
+        "piacciono",
+        "piaci",
+        "piacere"
+      ],
+      "answer": 0,
+      "explain": "Con un verbo all'infinito (fare la spesa) si usa la terza persona singolare: piace.",
+      "ar": "مع المصدر: piace.",
+      "src": "Lezione 1, p. 83"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Ti ___ i prodotti italiani? »",
+      "options": [
+        "piacciono",
+        "piace",
+        "piaci",
+        "piacere"
+      ],
+      "answer": 0,
+      "explain": "Con un soggetto plurale (i prodotti) si usa piacciono.",
+      "ar": "جمع → piacciono.",
+      "src": "Lezione 1, p. 83"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« A Chiara non ___ molto le zucchine. »",
+      "options": [
+        "piacciono",
+        "piace",
+        "piaci",
+        "piacere"
+      ],
+      "answer": 0,
+      "explain": "« le zucchine » è plurale: piacciono.",
+      "ar": "جمع → piacciono.",
+      "src": "Lezione 1, p. 83"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« ___ mezzo chilo di formaggio, per favore. »",
+      "options": [
+        "Vorrei",
+        "Piace",
+        "Piacciono",
+        "Voglio avere"
+      ],
+      "answer": 0,
+      "explain": "Per esprimere un desiderio in modo cortese si usa il condizionale « vorrei ».",
+      "ar": "الطلب المؤدب: vorrei.",
+      "src": "Lezione 1, p. 84"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Qual è il primo pasto della giornata?",
+      "options": [
+        "la colazione",
+        "il pranzo",
+        "la cena",
+        "la merenda"
+      ],
+      "answer": 0,
+      "explain": "I pasti principali in Italia: colazione, pranzo, cena.",
+      "ar": "الفطار: la colazione.",
+      "src": "Lezione 2, Attività 1, p. 86"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Qual è il participio passato di « vedere »?",
+      "options": [
+        "visto",
+        "veduto che",
+        "vedato",
+        "vidente"
+      ],
+      "answer": 0,
+      "explain": "Il participio passato di vedere è irregolare: visto.",
+      "ar": "visto.",
+      "src": "Lezione 2, p. 91"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Ieri mio padre è ___ per Napoli. » (partire)",
+      "options": [
+        "partito",
+        "partire",
+        "partiva",
+        "partente"
+      ],
+      "answer": 0,
+      "explain": "Participio passato di partire: partito.",
+      "ar": "partito.",
+      "src": "Lezione 2, p. 91"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« L'anno scorso noi abbiamo ___ le vacanze a Roma. » (passare)",
+      "options": [
+        "passato",
+        "passare",
+        "passato che",
+        "passava"
+      ],
+      "answer": 0,
+      "explain": "Participio passato di passare: passato.",
+      "ar": "passato.",
+      "src": "Lezione 2, p. 91"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Ieri io e mio fratello ___ a casa dei nonni. » (andare)",
+      "options": [
+        "siamo andati",
+        "abbiamo andato",
+        "siamo andato",
+        "abbiamo andati"
+      ],
+      "answer": 0,
+      "explain": "Con andare si usa l'ausiliare essere e il participio si accorda: siamo andati.",
+      "ar": "andare مع essere: siamo andati.",
+      "src": "Lezione 2, p. 90"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« La nonna ___ una buona pizza. » (preparare)",
+      "options": [
+        "ha preparato",
+        "è preparato",
+        "ha preparata",
+        "è preparata"
+      ],
+      "answer": 0,
+      "explain": "Preparare vuole l'ausiliare avere: ha preparato.",
+      "ar": "ha preparato.",
+      "src": "Lezione 2, p. 90"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quale posata si usa per mangiare la minestra?",
+      "options": [
+        "il cucchiaio",
+        "la forchetta",
+        "il coltello",
+        "il bicchiere"
+      ],
+      "answer": 0,
+      "explain": "Le posate: la forchetta, il coltello, il cucchiaio, il piatto, il tovagliolo, il bicchiere. Per la minestra si usa il cucchiaio.",
+      "ar": "الشوربة بالملعقة.",
+      "src": "Lezione 3, Attività 1, p. 94"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Ieri io e Carla siamo andati al ristorante. Io ___ un piatto di pasta. »",
+      "options": [
+        "ho ordinato",
+        "sono ordinato",
+        "ho ordinare",
+        "è ordinato"
+      ],
+      "answer": 0,
+      "explain": "Ordinare vuole avere: ho ordinato.",
+      "ar": "ho ordinato.",
+      "src": "Lezione 3, p. 97"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Carla ___ una pizza margherita. » (scegliere)",
+      "options": [
+        "ha scelto",
+        "è scelta",
+        "ha scegliere",
+        "ha scelto che"
+      ],
+      "answer": 0,
+      "explain": "Participio passato irregolare di scegliere: scelto.",
+      "ar": "ha scelto.",
+      "src": "Lezione 3, p. 97"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "it",
+      "q": "« Dopo il pranzo noi ___ un giro in centro. » (fare)",
+      "options": [
+        "abbiamo fatto",
+        "siamo fatti",
+        "abbiamo fare",
+        "siamo fatto"
+      ],
+      "answer": 0,
+      "explain": "Fare vuole avere e il participio irregolare fatto: abbiamo fatto.",
+      "ar": "abbiamo fatto.",
+      "src": "Lezione 3, p. 97"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La pasta con molto condimento è …",
+      "options": [
+        "saporita",
+        "dolce",
+        "amara",
+        "acida"
+      ],
+      "answer": 0,
+      "explain": "Attività 1A: « La pasta con molto condimento è saporita. »",
+      "ar": "لذيذة/غنية الطعم: saporita.",
+      "src": "Lezione 4, Attività 1, p. 100"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Un piatto con peperoncini è …",
+      "options": [
+        "piccante",
+        "amaro",
+        "dolce",
+        "salato"
+      ],
+      "answer": 0,
+      "explain": "« Un piatto con peperoncini è piccante. »",
+      "ar": "حرّاق: piccante.",
+      "src": "Lezione 4, p. 100"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Le patatine con il sale sono …",
+      "options": [
+        "salate",
+        "amare",
+        "dolci",
+        "acide"
+      ],
+      "answer": 0,
+      "explain": "« Le patatine con il sale sono salate. »",
+      "ar": "مالحة: salate.",
+      "src": "Lezione 4, p. 100"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove è nata la pizza Margherita?",
+      "options": [
+        "a Napoli",
+        "a Roma",
+        "a Firenze",
+        "a Milano"
+      ],
+      "answer": 0,
+      "explain": "« La pizza Margherita è nata a Napoli ed è uno dei piatti italiani più conosciuti nel mondo. »",
+      "ar": "اتولدت في نابولي.",
+      "src": "Occhiata all'Italia, p. 109"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quali ingredienti ha la pizza Margherita?",
+      "options": [
+        "pomodoro, mozzarella e basilico",
+        "pomodoro, tonno e cipolla",
+        "mascarpone e caffè",
+        "pasta, aglio e olio"
+      ],
+      "answer": 0,
+      "explain": "« È preparata con pomodoro, mozzarella e basilico, i colori della bandiera italiana. »",
+      "ar": "طماطم وموتزاريلا وريحان.",
+      "src": "Occhiata all'Italia, p. 109"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Con quali ingredienti si prepara il tiramisù?",
+      "options": [
+        "mascarpone e caffè",
+        "pomodoro e basilico",
+        "farina e sale",
+        "riso e pesce"
+      ],
+      "answer": 0,
+      "explain": "« Il tiramisù … È preparato con mascarpone, caffè … »",
+      "ar": "ماسكاربوني وقهوة.",
+      "src": "Occhiata all'Italia, p. 109"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel Test Finale, che cosa prepara Carla per suo padre?",
+      "options": [
+        "la bistecca alla griglia",
+        "la lasagna",
+        "la pizza",
+        "il tiramisù"
+      ],
+      "answer": 0,
+      "explain": "« Ha pensato di preparare la bistecca alla griglia, il piatto preferito di suo padre, e la lasagna, il piatto preferito di sua madre e di suo fratello. »",
+      "ar": "ستيك مشوي لباباها.",
+      "src": "Test Finale, p. 110"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove trova Carla la ricetta?",
+      "options": [
+        "su Internet, su YouTube",
+        "in un libro di cucina",
+        "dalla nonna",
+        "al supermercato"
+      ],
+      "answer": 0,
+      "explain": "« Per questo motivo ha fatto una ricerca su Internet. Ha trovato la ricetta su YouTube … »",
+      "ar": "لقت الوصفة على يوتيوب.",
+      "src": "Test Finale, p. 110"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Scrivi un tema sui pasti (Task finale, p. 92): che tipo di cibo preferisci e perché, quanti pasti fai al giorno e che cosa mangi in ogni pasto.",
+      "a": "Esempio: Preferisco il cibo italiano e quello egiziano, perché sono semplici e saporiti. Faccio tre pasti al giorno. A colazione mangio pane, formaggio e un uovo, e bevo del tè con il latte. A pranzo mangio un primo piatto di pasta o di riso con la carne e la verdura, e bevo dell'acqua. La sera, a cena, preferisco qualcosa di leggero: una pizza margherita con gli amici o una minestra con il pane. Non mi piace il cibo troppo piccante, ma mi piacciono molto i dolci, soprattutto il tiramisù."
+    },
+    {
+      "q": "Scrivi un tema su una cena speciale (Task finale, p. 106): il luogo, i piatti e le persone.",
+      "a": "Esempio: L'anno scorso, per il compleanno di mia madre, abbiamo preparato una cena speciale a casa dei nonni. Eravamo dodici persone: i nonni, i miei genitori, i miei zii e i cugini. La nonna ha preparato il riso con il pesce e una grande lasagna; io ho preparato l'insalata e mio fratello ha comprato il dolce, una torta al cioccolato. Dopo cena abbiamo guardato le fotografie di famiglia e abbiamo cantato. È stata una serata bellissima: tutti erano contenti e abbiamo deciso di ripeterla ogni anno."
+    }
+  ]
+}
