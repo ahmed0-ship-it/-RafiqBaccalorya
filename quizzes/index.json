@@ -1669,5 +1669,27 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-2-4.json",
     "count": 6
+  },
+  {
+    "id": "english-3-1",
+    "subject": "english",
+    "unit": "3.1",
+    "lesson": "Sites of Memory",
+    "lang": "en",
+    "unitBook": "Lesson 3-1 — Sites of Memory",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-3-1.json",
+    "count": 14
+  },
+  {
+    "id": "english-3-2",
+    "subject": "english",
+    "unit": "3.2",
+    "lesson": "The Museum as a Storyteller",
+    "lang": "en",
+    "unitBook": "Lesson 3-2 — The Museum as a Storyteller",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-3-2.json",
+    "count": 12
   }
 ]
