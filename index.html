@@ -3772,16 +3772,47 @@ window.__CONTENT__ = {
     }
 
     var orderMode = planOpen() === "order" ? 1 : 0;
-    /* الخطة بتلتزم بالمدة اللي اختارها الطالب — مفيش تمديد تلقائي */
-    var out = fillDays(items, days.map(function (d) { return { date: d, items: [] }; }), orderMode);
+    /* ١) أيام الأسبوع اللي اختارها الطالب، من النهاردة لسنة قدام */
+    var wdSel = {};
+    days.forEach(function (d) { wdSel[dateOf(d).getDay()] = true; });
+    var all = [];
+    var t0 = new Date();
+    for (var g = 0; g < 400 && all.length < 400; g++) {
+      var dtD = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() + g);
+      if (wdSel[dtD.getDay()]) all.push(isoOf(dtD));
+    }
+    var baseN = Math.min(days.length, all.length);
+    var mk = function (n) { return all.slice(0, n).map(function (d) { return { date: d, items: [] }; }); };
+    /* ٢) الأول نوسّع دقايق اليوم لحد الحد الأقصى (بيت ١٨٠ / مدرسة ٩٠) */
+    var capSets = [{ h: cap, s: capSchool }, { h: 180, s: 90 }];
+    var used = capSets[0], out = null;
+    for (var ci = 0; ci < capSets.length; ci++) {
+      out = fillDays(items, mk(baseN), orderMode, capSets[ci]);
+      if (!out.leftover.length) { used = capSets[ci]; break; }
+    }
+    /* ٣) وبعدين نمدّد يوم بيوم بأقل قدر لحد ما كل حاجة تدخل */
+    var useN = baseN;
+    if (out.leftover.length) {
+      used = capSets[capSets.length - 1];
+      var prevLeft = out.leftover.length, stalls = 0;
+      while (out.leftover.length && useN < all.length) {
+        useN++;
+        out = fillDays(items, mk(useN), orderMode, used);
+        if (out.leftover.length >= prevLeft) { stalls++; if (stalls >= 7) break; }
+        else stalls = 0;
+        prevLeft = out.leftover.length;
+      }
+    }
     var buckets = out.days, left = out.leftover;
+    var grewDays = useN > baseN;
+    var raisedCap = used.h > cap || used.s > capSchool;
 
     PLAN.data = {
       v: 1,
       created: (PLAN.data && PLAN.data.created) || Date.now(),
       updated: Date.now(),
-      minutes: cap,
-      schoolMin: capSchool,
+      minutes: used.h,
+      schoolMin: used.s,
       horizon: planHorizon(),
       open: planOpen(),
       school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
@@ -3789,15 +3820,18 @@ window.__CONTENT__ = {
       fixed: fixedList().slice(),
       days: buckets,
       leftover: left,
-      extended: false,
+      extended: grewDays,
+      raised: raisedCap,
       over: left.length
     };
     planSave();
     renderPlan();
     renderTodayPlan();
     toast(left.length
-      ? ("اتحط " + (items.length - left.length) + " من " + items.length + " — والباقي " + left.length + " في قايمة الباقي")
-      : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم"));
+      ? ("اتحط " + (items.length - left.length) + " من " + items.length + " — والباقي " + left.length + " (مفيش وقت فاضي خالص)")
+      : (grewDays
+        ? ("كله دخل ✓ — المدة اللي اخترتها مش كفاية، فمدّينا لـ " + buckets.length + " يوم")
+        : ("الخطة اتعملت ✓ — " + items.length + " عنصر في " + buckets.length + " يوم")));
   }
 
   function planClear() {
@@ -3966,7 +4000,9 @@ window.__CONTENT__ = {
       return '<div class="plan-empty">لسه مفيش خطة. علّم اللي عليك، اختار الأيام، ودوس «اعمل الخطة».</div>';
     }
     var days = p.days, totalItems = 0, totalMin = 0, doneItems = 0, today = todayISO();
+    var fxTotal = 0;
     days.forEach(function (d) {
+      fxTotal += fixedFor(d.date).length;
       (d.items || []).forEach(function (it) {
         totalItems++;
         totalMin += (parseInt(it.minutes, 10) || 0);
@@ -3976,13 +4012,15 @@ window.__CONTENT__ = {
     var needAll = totalMin;
     (p.leftover || []).forEach(function (it) { needAll += (parseInt(it.minutes, 10) || 0); });
     var h = '<div class="plan-sum">' +
-      '<span class="tag">' + totalItems + " في الخطة</span>" +
+      '<span class="tag">' + (totalItems + fxTotal) + " في الخطة</span>" +
       '<span class="tag soft">' + minText(needAll) + " متراكم</span>" +
       '<span class="tag soft">خلصت ' + doneItems + " من " + totalItems + "</span>" +
       '<span class="tag soft">' + days.length + " يوم</span></div>";
     var freeD = 0, capSum = 0, capOne = -1, sameCap = true;
+    var capHome = Math.max(30, parseInt(p.minutes, 10) || 90);
+    var capSchool = Math.max(15, parseInt(p.schoolMin, 10) || 45);
     p.days.forEach(function (d) {
-      var c = dayCap(d.date) - fixedMinutes(d.date);
+      var c = (isSchoolDay(d.date) ? capSchool : capHome) - fixedMinutes(d.date);
       if (c <= 0) return;
       freeD++;
       capSum += c;
@@ -3993,12 +4031,17 @@ window.__CONTENT__ = {
       '<span class="tag soft">' + days.length + " يوم</span>" +
       '<span class="tag soft">متاح ' + minText(capSum) + "</span>");
     var leftN = (p.leftover || []).length;
-    var totalAll = totalItems + leftN;
-    h += '<p class="plan-hint">اتحط <b>' + totalItems + '</b> من <b>' + totalAll + '</b> في <b>' + days.length + '</b> يوم' +
-      (leftN
-        ? ' — الباقي <b>' + leftN + '</b>. لو عايز كله يدخل، اختار مدة أطول أو أيام أكتر.'
-        : ' — كل حاجة دخلت.') + '</p>';
-    if ((p.leftover || []).length) {
+    var placedAll = totalItems + fxTotal;
+    var totalAll = placedAll + leftN;
+    h += '<p class="plan-hint">اتحط <b>' + placedAll + '</b> من <b>' + totalAll + '</b> في <b>' + days.length + '</b> يوم' +
+      (leftN ? ' — الباقي <b>' + leftN + '</b> (مفيش وقت فاضي خالص).' : ' — كله دخل.') + '</p>';
+    if (p.extended && !leftN) {
+      h += '<p class="plan-hint">المدة اللي اخترتها مش كفاية لكل حاجة، فمدّينا لـ<b>' + days.length + '</b> يوم لحد ما كله دخل.</p>';
+    }
+    if (p.raised) {
+      h += '<p class="plan-hint">وسّعنا وقت المذاكرة في اليوم لـ<b>' + capHome + '</b> دقيقة (بيت) و<b>' + capSchool + '</b> دقيقة (مدرسة) عشان كله يدخل.</p>';
+    }
+    if (leftN && capSum === 0) {
       var capLine = (freeD && sameCap)
         ? "عندك " + freeD + " يوم فاضي × " + capOne + " دقيقة = " + capSum + " دقيقة"
         : "عندك " + freeD + " يوم فاضي فيهم " + capSum + " دقيقة متاحة";
@@ -4608,7 +4651,13 @@ window.__CONTENT__ = {
   });
 
   /* ================= أنا متأخر: توزيع اللي فات ================= */
-  function fillDays(items, buckets, maxPerDay) {
+  function fillDays(items, buckets, maxPerDay, caps) {
+    var capOf = function (date) {
+      if (!caps) return dayCap(date);
+      var home = Math.max(30, parseInt(caps.h, 10) || 90);
+      var school = Math.max(15, parseInt(caps.s, 10) || 45);
+      return isSchoolDay(date) ? school : home;
+    };
     var queues = {}, subs = [];
     items.forEach(function (it) {
       var s = it.subject || "—";
@@ -4618,7 +4667,7 @@ window.__CONTENT__ = {
     var left = [];
     buckets.forEach(function (b) {
       /* المواعيد الثابتة بتحتل وقتها من اليوم، والمتراكم بيتوزع على الباقي */
-      var capLeft = dayCap(b.date) - fixedMinutes(b.date);
+      var capLeft = capOf(b.date) - fixedMinutes(b.date);
       if (capLeft <= 0) return;
       var guard = 0;
       while (guard++ < 60) {
