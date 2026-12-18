@@ -1757,5 +1757,27 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-4-4.json",
     "count": 14
+  },
+  {
+    "id": "english-5-1",
+    "subject": "english",
+    "unit": "5.1",
+    "lesson": "The Climate Crisis",
+    "lang": "en",
+    "unitBook": "Lesson 5.1 — The Climate Crisis",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-5-1.json",
+    "count": 26
+  },
+  {
+    "id": "english-5-2",
+    "subject": "english",
+    "unit": "5.2",
+    "lesson": "Renewable Energy - Powering a Sustainable Future",
+    "lang": "en",
+    "unitBook": "Lesson 5.2 — Renewable Energy - Powering a Sustainable Future",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-5-2.json",
+    "count": 21
   }
 ]
