@@ -1,0 +1,504 @@
+{
+  "id": "french-7",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Mon temps libre",
+  "lang": "fr",
+  "unitBook": "Unité 3 — vue d'ensemble (3.1–3.4)",
+  "title": "اختبر نفسك — Mon temps libre",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 3)",
+  "pages": "p. 91–126",
+  "exercises": "Activités de l'unité 3",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Que fait Paul après l'école ?",
+      "options": [
+        "il écoute de la musique et regarde des vidéos sur Internet",
+        "il joue au football au club",
+        "il lit des romans policiers",
+        "il fait ses devoirs à la bibliothèque"
+      ],
+      "answer": 0,
+      "explain": "« Après l'école, il écoute souvent de la musique et regarde des vidéos sur Internet. »",
+      "ar": "بعد المدرسة: موسيقى وفيديوهات.",
+      "src": "3.1 Activité 1, p. 91"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Où Paul joue-t-il au football le week-end ?",
+      "options": [
+        "au club sportif",
+        "à l'école",
+        "au parc",
+        "à la plage"
+      ],
+      "answer": 0,
+      "explain": "« Le week-end, il joue au football avec ses amis au club sportif. »",
+      "ar": "في النادي الرياضي.",
+      "src": "3.1 Activité 1, p. 91"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que Paul adore lire ?",
+      "options": [
+        "des bandes dessinées",
+        "des romans policiers",
+        "des magazines de mode",
+        "des journaux sportifs"
+      ],
+      "answer": 0,
+      "explain": "« Paul adore aussi lire des bandes dessinées et dessiner dans sa chambre. »",
+      "ar": "قصص مصورة (كوميكس).",
+      "src": "3.1 Activité 1, p. 91"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Combien de temps Paul joue-t-il aux jeux vidéo ?",
+      "options": [
+        "pendant une heure",
+        "pendant deux heures",
+        "toute la journée",
+        "une demi-heure"
+      ],
+      "answer": 0,
+      "explain": "« … puis il joue aux jeux vidéo pendant une heure. »",
+      "ar": "ساعة واحدة.",
+      "src": "3.1 Activité 1, p. 91"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qu'est-ce que Clara déteste ?",
+      "options": [
+        "regarder la télévision",
+        "lire des romans policiers",
+        "faire du sport",
+        "écouter de la musique"
+      ],
+      "answer": 0,
+      "explain": "« Clara aime lire les romans policiers, elle déteste regarder la télévision. »",
+      "ar": "كلارا بتكره التليفزيون.",
+      "src": "3.1 Activité 3, p. 96"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Tu regardes toujours la télévision ? — Non, je ne regarde ___ la télévision. »",
+      "options": [
+        "jamais",
+        "pas",
+        "plus",
+        "rien"
+      ],
+      "answer": 0,
+      "explain": "À « toujours » on répond par la négation « ne … jamais ».",
+      "ar": "عكس toujours هو jamais.",
+      "src": "3.1 Activité 3, p. 96"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Il joue encore aux jeux vidéo ? — Non, il ne joue ___ aux jeux vidéo. »",
+      "options": [
+        "plus",
+        "jamais",
+        "pas",
+        "personne"
+      ],
+      "answer": 0,
+      "explain": "À « encore » on répond par « ne … plus ».",
+      "ar": "عكس encore هو plus.",
+      "src": "3.1 Activité 3, p. 96"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Vous allez faire du vélo ? — Non, nous n'allons ___ faire du vélo. »",
+      "options": [
+        "plus",
+        "jamais",
+        "pas",
+        "rien"
+      ],
+      "answer": 0,
+      "explain": "L'action est finie : ne … plus faire du vélo.",
+      "ar": "ne … plus.",
+      "src": "3.1 Activité 3, p. 96"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel sport Ahmed aime-t-il surtout ?",
+      "options": [
+        "le football",
+        "la natation",
+        "le tennis",
+        "le basket"
+      ],
+      "answer": 0,
+      "explain": "« J'aime beaucoup le sport, surtout le football. »",
+      "ar": "خاصة كرة القدم.",
+      "src": "3.2 Activité 1, p. 101"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Qui est le joueur préféré d'Ahmed ?",
+      "options": [
+        "Mohamed Salah",
+        "Kylian Mbappé",
+        "un joueur serbe",
+        "Tom"
+      ],
+      "answer": 0,
+      "explain": "« Mon joueur préféré est Mohamed Salah. C'est un grand joueur égyptien. »",
+      "ar": "محمد صلاح.",
+      "src": "3.2 Activité 1, p. 101"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Préfères-tu jouer ___ football ? »",
+      "options": [
+        "au",
+        "à la",
+        "du",
+        "le"
+      ],
+      "answer": 0,
+      "explain": "jouer + à + le = au football.",
+      "ar": "jouer au football.",
+      "src": "3.2 Activité 3, p. 104"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Chaque semaine, elle fait ___ judo. »",
+      "options": [
+        "du",
+        "de",
+        "le",
+        "de la"
+      ],
+      "answer": 0,
+      "explain": "faire + de + le = du judo.",
+      "ar": "faire du judo.",
+      "src": "3.2 Activité 3, p. 104"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Nous pratiquons ___ sport pour être en forme. »",
+      "options": [
+        "le",
+        "du",
+        "au",
+        "de"
+      ],
+      "answer": 0,
+      "explain": "pratiquer + article défini : pratiquer le sport, pratiquer le tennis.",
+      "ar": "pratiquer le sport.",
+      "src": "3.2 Activité 3, p. 104"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "De quel équipement a-t-on besoin pour la natation ?",
+      "options": [
+        "un bonnet et des lunettes",
+        "une raquette",
+        "un ballon",
+        "un casque et un vélo"
+      ],
+      "answer": 0,
+      "explain": "« Pour la natation, il faut un bonnet et des lunettes. »",
+      "ar": "بونيه ونضارة سباحة.",
+      "src": "3.2 Activité 2, p. 103"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "De quel équipement a-t-on besoin pour le tennis ?",
+      "options": [
+        "une raquette",
+        "un ballon",
+        "un kimono",
+        "des gants"
+      ],
+      "answer": 0,
+      "explain": "« Pour le tennis, il faut une raquette. »",
+      "ar": "مضرب تنس.",
+      "src": "3.2 Activité 2, p. 103"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "De quel équipement a-t-on besoin pour le cyclisme ?",
+      "options": [
+        "un casque et un vélo",
+        "un maillot de bain",
+        "un kimono",
+        "une raquette"
+      ],
+      "answer": 0,
+      "explain": "« Pour le cyclisme, il faut un casque et un vélo. »",
+      "ar": "خوذة وعجلة.",
+      "src": "3.2 Activité 2, p. 103"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel moyen de transport roule sur des rails sous terre ?",
+      "options": [
+        "le métro",
+        "le bus",
+        "le vélo",
+        "l'avion"
+      ],
+      "answer": 0,
+      "explain": "Activité 2 : « Le métro roule sur des rails sous terre. »",
+      "ar": "المترو.",
+      "src": "3.3 Activité 2, p. 112"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel moyen de transport est très écologique ?",
+      "options": [
+        "le vélo",
+        "la voiture",
+        "l'avion",
+        "le bus"
+      ],
+      "answer": 0,
+      "explain": "Activité 2 : « Le vélo est très écologique. »",
+      "ar": "العجلة صديقة للبيئة.",
+      "src": "3.3 Activité 2, p. 112"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pour voyager très loin rapidement, on prend …",
+      "options": [
+        "l'avion",
+        "le vélo",
+        "le métro",
+        "le train"
+      ],
+      "answer": 0,
+      "explain": "« Pour voyager très loin rapidement, nous prenons l'avion. »",
+      "ar": "الطايرة.",
+      "src": "3.3 Activité 2, p. 112"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Il ___ de boire du café. » (venir de + infinitif)",
+      "options": [
+        "vient",
+        "viens",
+        "viennent",
+        "venir"
+      ],
+      "answer": 0,
+      "explain": "venir au présent : il vient. Venir de + infinitif exprime le passé récent.",
+      "ar": "il → vient.",
+      "src": "3.3 Activité 3, p. 114"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Je viens d'___ un livre. »",
+      "options": [
+        "acheter",
+        "achète",
+        "achètes",
+        "acheté"
+      ],
+      "answer": 0,
+      "explain": "Après « venir de », on met l'infinitif : je viens d'acheter.",
+      "ar": "de + المصدر.",
+      "src": "3.3 Activité 3, p. 114"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Pour jouer au tennis, je vais ___ club. »",
+      "options": [
+        "au",
+        "à la",
+        "aux",
+        "à l'"
+      ],
+      "answer": 0,
+      "explain": "à + le = au club.",
+      "ar": "à + le = au.",
+      "src": "3.3 Activité 3, p. 113"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure Mariam se réveille-t-elle ?",
+      "options": [
+        "à six heures et demie",
+        "à sept heures",
+        "à six heures",
+        "à trois heures"
+      ],
+      "answer": 0,
+      "explain": "« Chaque jour, je me réveille à six heures et demie. »",
+      "ar": "6:30.",
+      "src": "3.4 Activité 1, p. 118"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Comment Mariam va-t-elle à l'école ?",
+      "options": [
+        "en bus",
+        "à pied",
+        "en métro",
+        "en voiture"
+      ],
+      "answer": 0,
+      "explain": "« Je prends mon petit-déjeuner puis je vais à l'école en bus. »",
+      "ar": "بالأتوبيس.",
+      "src": "3.4 Activité 1, p. 118"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À quelle heure rentre-t-elle à la maison ?",
+      "options": [
+        "à trois heures",
+        "à six heures",
+        "à midi",
+        "à cinq heures"
+      ],
+      "answer": 0,
+      "explain": "« Après les cours, je rentre à la maison à trois heures. »",
+      "ar": "الساعة 3.",
+      "src": "3.4 Activité 1, p. 118"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quelles tâches ménagères fait Mariam ?",
+      "options": [
+        "elle range sa chambre, met la table et lave la vaisselle",
+        "elle balaie le sol et fait la cuisine",
+        "elle passe l'aspirateur et repasse",
+        "elle fait le marché"
+      ],
+      "answer": 0,
+      "explain": "« Je range ma chambre, je mets la table et parfois je lave la vaisselle. » Sa sœur Rana balaie le sol.",
+      "ar": "ترتب أوضتها وتحط السفرة وتغسل المواعين.",
+      "src": "3.4 Activité 1, p. 118"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Verbe pronominal : « Je ___ à 7h du matin. » (se lever)",
+      "options": [
+        "me lève",
+        "me lèves",
+        "se lève",
+        "me lever"
+      ],
+      "answer": 0,
+      "explain": "se lever : je me lève, tu te lèves, il/elle se lève.",
+      "ar": "je me lève.",
+      "src": "3.4 Activité 3, p. 122"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« Ils ___ à 22h. » (se coucher)",
+      "options": [
+        "se couchent",
+        "se couche",
+        "me couche",
+        "se couchez"
+      ],
+      "answer": 0,
+      "explain": "se coucher : ils/elles se couchent.",
+      "ar": "ils → se couchent.",
+      "src": "3.4 Activité 3, p. 122"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ passes-tu ton temps libre ? » (interrogatif)",
+      "options": [
+        "Comment",
+        "Qui",
+        "Quoi",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "L'activité 3 propose « Comment passes-tu ton temps libre ? » — on demande la manière.",
+      "ar": "السؤال بـ Comment.",
+      "src": "3.4 Activité 3, p. 123"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "« ___ tâches ménagères aimez-vous ? »",
+      "options": [
+        "Quelles",
+        "Quels",
+        "Quel",
+        "Que"
+      ],
+      "answer": 0,
+      "explain": "« tâches » est féminin pluriel : Quelles tâches…",
+      "ar": "مؤنث جمع: Quelles.",
+      "src": "3.4 Activité 3, p. 123"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Vous participez à un forum des jeunes sur Internet : présentez vos loisirs préférés (nom, âge, loisirs, ce que vous aimez ou n'aimez pas faire, quand vous les pratiquez) — 6 à 8 phrases (3.1, Activité 4).",
+      "a": "Exemple : Je m'appelle Ahmed, j'ai seize ans et j'habite au Caire. Pendant mon temps libre, j'aime jouer au football avec mes amis et regarder des vidéos sur Internet. Le week-end, je joue au football au club sportif et, le soir, je lis des bandes dessinées. Je n'aime pas jouer aux jeux vidéo : je ne joue jamais plus d'une demi-heure. Je fais mes loisirs surtout après l'école et le vendredi. En été, je voyage avec ma famille, et là, je nage et je fais du vélo."
+    },
+    {
+      "q": "Un correspondant français veut connaître votre journée : réalisez votre emploi du temps quotidien (les heures, les activités, les moments de la journée) — 6 à 8 phrases (3.4, Activité 4).",
+      "a": "Exemple : Le matin, je me réveille à six heures et demie. Je me lève, je me lave et je me brosse les dents, puis je prends mon petit-déjeuner. À sept heures et quart, je vais à l'école en bus. Après les cours, je rentre à la maison à trois heures et je déjeune avec ma famille. L'après-midi, je fais mes devoirs et j'aide ma mère : je range ma chambre et je mets la table. Le soir, je me repose un peu, je dîne à huit heures et je me couche à vingt-deux heures."
+    }
+  ]
+}
