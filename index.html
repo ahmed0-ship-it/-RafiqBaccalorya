@@ -5355,7 +5355,9 @@ function handleUser(u) {
       return api.setUser(u.uid, Object.assign({ name: S.user.name, email: S.user.email, createdAt: Date.now() }, S.doc));
     }
     S.doc = d;
-    S.track = d.track || null; S.spec = d.spec || null;
+    var _p = d.prefs || null;
+    S.track = (_p && _p.track) || d.track || null;
+    S.spec = (_p && _p.spec) || d.spec || null;
     S.isAdmin = d.role === "admin";
     if (d.exams && window.RAFIQ && window.RAFIQ.mergeExams) window.RAFIQ.mergeExams(d.exams);
     if (d.done && window.RAFIQ && window.RAFIQ.mergeDone) window.RAFIQ.mergeDone(d.done);
@@ -5506,20 +5508,18 @@ function saveSetup() {
   S.track = st.track; S.spec = st.spec;
   const cache = { track: st.track, spec: st.spec, subjects: subs };
   S.doc = Object.assign({}, S.doc || {}, { track: st.track, spec: st.spec });
-  cache.local = true;
-  cache.at = Date.now();
   if (window.RAFIQ && window.RAFIQ.setTrack) window.RAFIQ.setTrack(cache);
   const box = document.getElementById("setup");
   if (box) box.hidden = true;
-  api.setUser(S.user.uid, { track: st.track, spec: st.spec }).catch(function () {});
-  location.reload();
+  api.setUser(S.user.uid, { prefs: { track: st.track, spec: st.spec } })
+    .catch(function () {})
+    .then(function () { location.reload(); });
 }
 
 /* بيظبط فلتر المواد على الجهاز حسب مسار الحساب */
 function applyTrack() {
   if (!hasTracks()) return;
   const cur = (window.RAFIQ && window.RAFIQ.getTrack) ? window.RAFIQ.getTrack() : null;
-  if (cur && cur.local) return;
   const want = S.track
     ? { track: S.track, spec: S.spec || "", subjects: basicsList().concat(S.spec ? [S.spec] : []) }
     : null;
