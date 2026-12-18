@@ -712,5 +712,16 @@
     "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/chemistry-1-8.json",
     "count": 5
+  },
+  {
+    "id": "chemistry-1-9",
+    "subject": "chemistry",
+    "unit": "1",
+    "lesson": "Boiling Point Elevation and Freezing Point Depression",
+    "lang": "en",
+    "unitBook": "Lesson 1-9 — Boiling Point Elevation and Freezing Point Depression",
+    "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/chemistry-1-9.json",
+    "count": 5
   }
 ]
