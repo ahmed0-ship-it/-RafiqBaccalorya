@@ -1,0 +1,96 @@
+{
+  "id": "chemistry-1-10",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "Osmotic Pressure",
+  "lang": "en",
+  "unitBook": "Lesson 1-10 — Osmotic Pressure",
+  "title": "اختبر نفسك — Osmotic Pressure",
+  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 49–52",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A U-tube is divided by a semipermeable membrane: pure water on side A, glucose solution on side B. What happens?",
+      "options": [
+        "Water molecules pass from A to B, and the level in B rises.",
+        "Water molecules pass from B to A, and the level in A rises.",
+        "Glucose molecules pass from B to A, and the level in A rises.",
+        "Nothing moves because the levels are equal at the start."
+      ],
+      "answer": 0,
+      "explain": "A semipermeable membrane lets water through but not the glucose, and water moves to the more concentrated side, so side B rises.",
+      "ar": "المية بتعدي من A لـB والمستوى في B يعلى، لأن المية بتتحرك ناحية المحلول الأكثر تركيزًا.",
+      "src": "Try (a) (p. 52)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "1.8 g of glucose (C₆H₁₂O₆, M = 180) is dissolved to make 300 mL of solution at 27 °C. What is its osmotic pressure? (R = 8.3 × 10³ Pa·L/(K·mol))",
+      "options": [
+        "8.3 × 10⁴ Pa",
+        "8.3 × 10³ Pa",
+        "1.7 × 10⁵ Pa",
+        "2.5 × 10⁴ Pa"
+      ],
+      "answer": 0,
+      "explain": "n = 1.8 / 180 = 0.010 mol; π = nRT/V = (0.010 × 8.3 × 10³ × 300) / 0.300 ≈ 8.3 × 10⁴ Pa.",
+      "ar": "n = ٠.٠١ مول، وπ = nRT/V ≈ ٨.٣ × ١٠⁴ باسكال.",
+      "src": "Try (b) (p. 52)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Osmotic pressure is:",
+      "options": [
+        "the pressure that must be applied to the solution to stop the net flow of solvent through the membrane",
+        "the pressure of the vapour above the solution",
+        "the pressure needed to boil the solution",
+        "the pressure inside the solute particles"
+      ],
+      "answer": 0,
+      "explain": "It is the extra pressure on the solution side that just stops the solvent from crossing the membrane.",
+      "ar": "هو الضغط اللازم على المحلول عشان توقف مرور المذيب من خلال الغشاء.",
+      "src": "Lesson text (p. 49)"
+    },
+    {
+      "n": 4,
+      "type": "tf",
+      "lang": "en",
+      "q": "Osmotic pressure depends on the number of solute particles, not on their kind.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. It is a colligative property: what counts is how many particles are in solution.",
+      "ar": "صح — بيعتمد على عدد الجزيئات المذابة مش نوعها.",
+      "src": "Lesson text (p. 50)"
+    },
+    {
+      "n": 5,
+      "type": "tf",
+      "lang": "en",
+      "q": "A semipermeable membrane lets solvent molecules pass through but not the solute particles.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. That selectivity is what produces osmosis and osmotic pressure.",
+      "ar": "صح — الغشاء شبه المنفذ بيعدي المذيب مش المذاب.",
+      "src": "Lesson text (p. 49)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain what happens in the U-tube experiment and why the liquid level rises on the solution side, then state how the osmotic pressure of the glucose solution is calculated.",
+      "a": "The membrane lets water pass but not glucose. Because the solution on side B has a lower water concentration, water molecules move from A to B by osmosis and the level in B rises until the extra pressure of the raised column balances the tendency of water to flow in. That balancing pressure is the osmotic pressure, and it is calculated with π = nRT/V: with 1.8 g of glucose (0.010 mol) in 0.300 L at 300 K, π = (0.010 × 8.3 × 10³ × 300)/0.300 ≈ 8.3 × 10⁴ Pa."
+    }
+  ]
+}
