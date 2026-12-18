@@ -1262,5 +1262,38 @@
     "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
     "file": "quizzes/math-2-5.json",
     "count": 6
+  },
+  {
+    "id": "math-2-4",
+    "subject": "math",
+    "unit": "2",
+    "lesson": "متتابعات متقدّمة",
+    "lang": "en",
+    "unitBook": "Lesson 2-4 — متتابعات متقدّمة",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-2-4.json",
+    "count": 5
+  },
+  {
+    "id": "math-3-1",
+    "subject": "math",
+    "unit": "3",
+    "lesson": "العدد المركّب",
+    "lang": "en",
+    "unitBook": "Lesson 3-1 — العدد المركّب",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-3-1.json",
+    "count": 6
+  },
+  {
+    "id": "math-3-2",
+    "subject": "math",
+    "unit": "3",
+    "lesson": "المعادلات التربيعية",
+    "lang": "en",
+    "unitBook": "Lesson 3-2 — المعادلات التربيعية",
+    "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+    "file": "quizzes/math-3-2.json",
+    "count": 7
   }
 ]
