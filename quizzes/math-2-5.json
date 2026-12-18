@@ -1,0 +1,114 @@
+{
+  "id": "math-2-5",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "علاقات التكرار والاستقراء",
+  "lang": "en",
+  "unitBook": "Lesson 2-5 — علاقات التكرار والاستقراء",
+  "title": "اختبر نفسك — علاقات التكرار والاستقراء",
+  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
+  "pages": "pp. 91–105",
+  "exercises": "End-of-lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A sequence is given by a₁ = 1 and aₙ₊₁ = −2aₙ + 5. What are a₂, a₃ and a₄?",
+      "options": [
+        "3, −1, 7",
+        "3, 1, −3",
+        "−2, 5, −5",
+        "3, −1, −7"
+      ],
+      "answer": 0,
+      "explain": "a₂ = −2(1) + 5 = 3, a₃ = −2(3) + 5 = −1, a₄ = −2(−1) + 5 = 7.",
+      "ar": "a₂ = ٣، a₃ = −١، a₄ = ٧.",
+      "src": "Exercise 1(a) (p. 93)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A sequence is given by a₁ = 3 and aₙ₊₁ = 3aₙ − n. What is a₄?",
+      "options": [
+        "63",
+        "66",
+        "21",
+        "60"
+      ],
+      "answer": 0,
+      "explain": "a₂ = 9 − 1 = 8, a₃ = 24 − 2 = 22, a₄ = 66 − 3 = 63.",
+      "ar": "a₂ = ٨، a₃ = ٢٢، a₄ = ٦٣.",
+      "src": "Exercise 1(c) (p. 93)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the general term of the sequence with a₁ = 1 and aₙ₊₁ = aₙ + 6.",
+      "options": [
+        "aₙ = 6n − 5",
+        "aₙ = 6n + 1",
+        "aₙ = n + 6",
+        "aₙ = 6n"
+      ],
+      "answer": 0,
+      "explain": "Each step adds 6, so the sequence is arithmetic with a = 1 and d = 6: aₙ = 1 + 6(n − 1) = 6n − 5.",
+      "ar": "متتابعة حسابية a = ١ وd = ٦، فـ aₙ = ٦n − ٥.",
+      "src": "Exercise 2(a) (p. 93)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the general term of the sequence with a₁ = 4 and aₙ₊₁ = 3aₙ.",
+      "options": [
+        "aₙ = 4 × 3ⁿ⁻¹",
+        "aₙ = 3 × 4ⁿ⁻¹",
+        "aₙ = 4 × 3ⁿ",
+        "aₙ = 4 + 3(n − 1)"
+      ],
+      "answer": 0,
+      "explain": "Each term is 3 times the one before, so the sequence is geometric with a = 4 and r = 3: aₙ = 4 × 3ⁿ⁻¹.",
+      "ar": "متتابعة هندسية a = ٤ وr = ٣، فـ aₙ = ٤ × ٣ⁿ⁻¹.",
+      "src": "Exercise 2(c) (p. 93)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Find the general term of the sequence with a₁ = −2 and aₙ₊₁ = −4aₙ.",
+      "options": [
+        "aₙ = −2 × (−4)ⁿ⁻¹",
+        "aₙ = −4 × (−2)ⁿ⁻¹",
+        "aₙ = −2 × 4ⁿ⁻¹",
+        "aₙ = 2 × (−4)ⁿ⁻¹"
+      ],
+      "answer": 0,
+      "explain": "Geometric with a = −2 and r = −4, so aₙ = −2 × (−4)ⁿ⁻¹.",
+      "ar": "a = −٢ وr = −٤، فـ aₙ = −٢ × (−٤)ⁿ⁻¹.",
+      "src": "Exercise 2(h) (p. 93)"
+    },
+    {
+      "n": 6,
+      "type": "tf",
+      "lang": "en",
+      "q": "To prove by induction that 1 + 10 + 10² + … + 10ⁿ = (10ⁿ⁺¹ − 1)/9, the first step is to check the statement for n = 0.",
+      "options": [
+        "صح",
+        "خطأ"
+      ],
+      "answer": 0,
+      "explain": "Correct. Induction starts from the base case: for n = 0 the left side is 1 and the right side is (10 − 1)/9 = 1, then the inductive step adds the next power of 10.",
+      "ar": "صح — الاستقراء يبدأ بحالة الأساس n = ٠، والطرفين بيساووا ١.",
+      "src": "Exercise (d) (p. 99)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how a recurrence relation defines a sequence and how mathematical induction proves a formula for it, using the equality 1 + 10 + 10² + … + 10ⁿ = (10ⁿ⁺¹ − 1)/9.",
+      "a": "A recurrence relation gives each term in terms of earlier ones together with starting values, so the terms can be built one after another: from a₁ = 1 and aₙ₊₁ = aₙ + 6 we get 1, 7, 13, …, an arithmetic sequence with general term 6n − 5. Mathematical induction then proves a claimed formula in two steps. Base case: for n = 0 the sum is 1 and (10¹ − 1)/9 = 1, so the claim holds. Inductive step: assume it holds for n, so the sum to 10ⁿ equals (10ⁿ⁺¹ − 1)/9. Adding 10ⁿ⁺¹ gives (10ⁿ⁺¹ − 1)/9 + 10ⁿ⁺¹ = (10ⁿ⁺¹ − 1 + 9 × 10ⁿ⁺¹)/9 = (10ⁿ⁺² − 1)/9, which is the formula for n + 1. By induction the formula holds for every n ≥ 0."
+    }
+  ]
+}
