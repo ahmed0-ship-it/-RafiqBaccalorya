@@ -1848,6 +1848,32 @@ window.__CONTENT__ = {
   /* اسم الطالب اللي بيدخل المنصة (بيتبعت من سكربت الحساب) */
   var ME_NAME = "";
 
+  /* ---------- حالة المحتوى الجاي من السيرفر ---------- */
+  var CONTENT_STATE = { state: "idle", detail: "" };
+  function contentWarnEl() {
+    var el = document.getElementById("content-warn");
+    if (el) return el;
+    el = document.createElement("div");
+    el.id = "content-warn";
+    el.setAttribute("role", "status");
+    el.style.cssText = "position:fixed;inset-inline:10px;top:64px;z-index:900;display:none;gap:10px;align-items:center;justify-content:space-between;" +
+      "padding:10px 12px;border-radius:14px;background:#2a1416;border:1px solid rgba(226,88,91,.45);color:#ffd9da;" +
+      "font-size:12.5px;line-height:1.7;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:start";
+    document.body.appendChild(el);
+    return el;
+  }
+  function paintContentWarn() {
+    var el = contentWarnEl();
+    if (CONTENT_STATE.state !== "error") { el.style.display = "none"; el.innerHTML = ""; return; }
+    el.innerHTML = '<span>' + esc(CONTENT_STATE.detail || "المحتوى مش بيتحمّل دلوقتي.") + '</span>' +
+      '<button type="button" class="btn btn-ghost" id="content-retry" style="flex:none;padding:6px 10px;font-size:12px">جرّب تاني</button>';
+    el.style.display = "flex";
+    var b = el.querySelector("#content-retry");
+    if (b) b.addEventListener("click", function () {
+      if (window.RAFIQ && window.RAFIQ.retryContent) window.RAFIQ.retryContent();
+    });
+  }
+
   /* ---------- ترتيب الدروس على خطة المنهج ---------- */
   var CURR_MAP = null;
   function currMap() {
@@ -2755,6 +2781,10 @@ window.__CONTENT__ = {
       Object.keys(map || {}).forEach(function (id) { if (map[id]) S.done[id] = 1; });
       save();
       renderSummaries(); renderTodayPlan();
+    },
+    setContentState: function (state, detail) {
+      CONTENT_STATE = { state: state || "idle", detail: detail || "" };
+      paintContentWarn();
     },
     reloadContent: function () {
       applyRemoteContent();
@@ -6438,6 +6468,7 @@ document.addEventListener("submit", function (e) {
 
 /* ---------- المحتوى + لوحة التحكم ---------- */
 const CACHE_KEY = "rafiq.content.v1";
+const CONTENT_VER_KEY = "rafiq.content.ver";
 
 function buildCache(docs) {
   const out = { lectures: [], summaries: [], files: [], exams: [], questions: [], teachers: [], cards: [], reviews: [] };
@@ -6557,21 +6588,49 @@ function writeCache(cache) {
   try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) {}
 }
 
+/* بصمة المحتوى من السيرفر: بتتغيّر أول ما أي مستند يتضاف أو يتعدّل */
+function contentVersion(docs) {
+  let n = 0, maxAt = 0;
+  (docs || []).forEach(function (d) {
+    n++;
+    const t = Number(d && (d.updatedAt || d.createdAt) || 0);
+    if (t > maxAt) maxAt = t;
+  });
+  return n + "|" + maxAt;
+}
+function contentErrMsg(e) {
+  const code = String((e && (e.code || e.status)) || "");
+  const m = String((e && e.message) || "");
+  if (code === "resource-exhausted" || code === "429" || /quota/i.test(m)) {
+    return "المحتوى مش بيتحمّل دلوقتي — حصة قراءة قاعدة البيانات خلصت. اللي ظاهر نسخة محفوظة على جهازك وممكن تكون ناقصة.";
+  }
+  if (code === "permission-denied" || code === "403" || /permission/i.test(m)) {
+    return "المحتوى مش بيتحمّل — صلاحيات قاعدة البيانات مرفوضة. اللي ظاهر نسخة محفوظة على جهازك وممكن تكون ناقصة.";
+  }
+  return "المحتوى مش بيتحمّل دلوقتي. اللي ظاهر نسخة محفوظة على جهازك وممكن تكون ناقصة.";
+}
 function refreshContent(silent) {
   return api.listContent().then(function (docs) {
     S.adminItems = docs || [];
+    const ver = contentVersion(S.adminItems);
+    let prevVer = null;
+    try { prevVer = localStorage.getItem(CONTENT_VER_KEY); } catch (e) {}
     const cache = filterByTrack(buildCache(S.adminItems));
     const json = JSON.stringify(cache);
     let prev = null;
     try { prev = localStorage.getItem(CACHE_KEY); } catch (e) {}
-    if (prev !== json) {
+    if (prev !== json || prevVer !== ver) {
       writeCache(cache);
+      try { localStorage.setItem(CONTENT_VER_KEY, ver); } catch (e) {}
       if (window.RAFIQ && window.RAFIQ.reloadContent) window.RAFIQ.reloadContent();
     }
+    if (window.RAFIQ && window.RAFIQ.setContentState) window.RAFIQ.setContentState("ok", "");
     renderAdmin();
-  }).catch(function () {
+  }).catch(function (e) {
+    const msg = contentErrMsg(e);
+    if (window.RAFIQ && window.RAFIQ.setContentState) window.RAFIQ.setContentState("error", msg);
     if (!silent) {
-      S.adminMsg = "مش قادر أجيب المحتوى — اتأكد إن الـ Rules الجديدة ملزوقة.";
+      S.adminMsg = msg;
       S.adminErr = true;
       renderAdmin();
     }
@@ -7868,6 +7927,10 @@ function bootModule() {
       }
     };
     window.RAFIQ.syncNow = syncNow;
+    window.RAFIQ.retryContent = function () {
+      if (window.RAFIQ && window.RAFIQ.setContentState) window.RAFIQ.setContentState("loading", "");
+      return refreshContent(false);
+    };
     window.RAFIQ.onTeachersChange = function (map) {
       if (!S.user) return;
       api.patchUser(S.user.uid, { teachers: map || {} }).catch(function () {});
