@@ -1603,5 +1603,27 @@
     "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
     "file": "quizzes/english-1-2.json",
     "count": 6
+  },
+  {
+    "id": "english-1-3",
+    "subject": "english",
+    "unit": "1.3",
+    "lesson": "Whose Responsibility Is It",
+    "lang": "en",
+    "unitBook": "Lesson 1-3 — Whose Responsibility Is It",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-1-3.json",
+    "count": 6
+  },
+  {
+    "id": "english-1-4",
+    "subject": "english",
+    "unit": "1.4",
+    "lesson": "Understanding Mental Health",
+    "lang": "en",
+    "unitBook": "Lesson 1-4 — Understanding Mental Health",
+    "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+    "file": "quizzes/english-1-4.json",
+    "count": 6
   }
 ]
