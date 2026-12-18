@@ -799,6 +799,13 @@ button.tch-badge{cursor:pointer}
 .tch-times input{height:40px;border-radius:10px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;padding:0 10px}
 .tch-times .btn{padding:7px 12px;font-size:12.5px}
 .tch-times .small{font-size:12px;color:var(--muted)}
+.day-cell{display:flex;flex-direction:column;gap:4px}
+.day-type{font-size:10.5px;padding:3px 6px;border-radius:8px;border:1px solid var(--line-soft);background:var(--surface-2);color:var(--muted);font-family:inherit;cursor:pointer;transition:.15s}
+.day-type:hover{border-color:var(--line);color:var(--text)}
+.day-type.school{color:var(--accent);border-color:var(--line);background:rgba(201,162,39,.12);font-weight:700}
+.horizon-custom{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
+.horizon-custom input{width:66px;height:36px;border-radius:10px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:13px;text-align:center;padding:0 6px}
+.horizon-custom input:focus{outline:0;border-color:var(--line)}
 /* ---------- أساتذتي: الطالب بيضيف أساتذته بنفسه ---------- */
 .mt-form{display:grid;gap:12px;border:1px solid var(--line-soft);background:var(--surface);border-radius:var(--radius);padding:16px;margin:0 0 18px}
 @media (min-width:720px){ .mt-form{grid-template-columns:1fr 1fr;align-items:end} }
@@ -3239,7 +3246,7 @@ window.__CONTENT__ = {
       h += '<p class="rule" style="margin:0 0 8px">مواعيدك الثابتة النهاردة</p>';
       h += '<div class="list">' + fx.map(function (x) {
         return '<div class="row"><span class="row-ico">' + svg("timer") + "</span>" +
-          '<span class="row-main"><b dir="auto">' + esc(x.title) + "</b><span>" + esc(x.time) + " · " + minText(x.mins) + "</span></span>" +
+          '<span class="row-main"><b dir="auto">' + esc(fxLabel(x)) + "</b><span>موعد أسبوعي ثابت" + (x.time ? " · " + esc(x.time) : "") + "</span></span>" +
           '<span class="row-end">ثابت</span></div>';
       }).join("") + "</div>";
       shown = true;
@@ -3383,8 +3390,8 @@ window.__CONTENT__ = {
   var MONS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
 
   var PLAN = {
-    data: null, pick: {}, subj: "all", days: {}, minutes: 90, schoolMin: 45, school: {}, hydrated: false,
-    fixed: { day: 1, time: "18:00", mins: 90, title: "", subject: "" }
+    data: null, pick: {}, subj: "all", days: {}, minutes: 90, schoolMin: 45, school: {}, dayType: {}, horizon: 14, hydrated: false,
+    fixed: { day: 1, subject: "", kind: "lecture" }
   };
 
   /* ---------- تواريخ ---------- */
@@ -3407,12 +3414,24 @@ window.__CONTENT__ = {
     var h = Math.floor(m / 60), r = m % 60;
     return h + (r ? " س " + r + " د" : " س");
   }
+  function planHorizon() { return Math.max(3, Math.min(60, parseInt(PLAN.horizon, 10) || 14)); }
   function planDays() {
-    var out = [], base = new Date();
-    for (var i = 0; i < 14; i++) out.push(isoOf(new Date(base.getFullYear(), base.getMonth(), base.getDate() + i)));
+    var out = [], base = new Date(), n = planHorizon();
+    for (var i = 0; i < n; i++) out.push(isoOf(new Date(base.getFullYear(), base.getMonth(), base.getDate() + i)));
     return out;
   }
-  function isSchoolDay(iso) { return !!PLAN.school[dateOf(iso).getDay()]; }
+  function fxKind(k) { return k === "homework" ? "واجب" : (k === "quiz" ? "تقييم" : "محاضرة"); }
+  function fxLabel(x) {
+    if (!x) return "";
+    var subj = x.subject ? subjectName(x.subject) : "";
+    if (!subj) return x.title || fxKind(x.kind);
+    return fxKind(x.kind) + " " + subj;
+  }
+  function isSchoolDay(iso) {
+    var o = PLAN.dayType && PLAN.dayType[iso];
+    if (o) return o === "school";
+    return !!PLAN.school[dateOf(iso).getDay()];
+  }
   function dayCap(iso) {
     var home = Math.max(30, parseInt(PLAN.minutes, 10) || 90);
     if (!isSchoolDay(iso)) return home;
@@ -3503,8 +3522,11 @@ window.__CONTENT__ = {
     if (!p) return;
     PLAN.minutes = parseInt(p.minutes, 10) || 90;
     PLAN.schoolMin = parseInt(p.schoolMin, 10) || 45;
+    PLAN.horizon = parseInt(p.horizon, 10) || 14;
     PLAN.school = {};
     (p.school || []).forEach(function (d) { PLAN.school[d] = true; });
+    PLAN.dayType = {};
+    Object.keys(p.dayType || {}).forEach(function (k) { if (p.dayType[k]) PLAN.dayType[k] = p.dayType[k]; });
     PLAN.days = {};
     PLAN.pick = {};
     (p.days || []).forEach(function (d) {
@@ -3527,22 +3549,17 @@ window.__CONTENT__ = {
     return m;
   }
   function fixedAdd() {
-    var f = PLAN.fixed, title = String(f.title || "").trim();
-    if (!title) { toast("اكتب اسم المحاضرة أو الحصة"); return; }
-    if (!/^\d{1,2}:\d{2}$/.test(String(f.time || ""))) { toast("اكتب الوقت زي 18:00"); return; }
+    var f = PLAN.fixed;
+    if (!f.subject) { toast("اختار المادة الأول"); return; }
     if (!PLAN.data) PLAN.data = { v: 1, created: Date.now(), updated: Date.now(), minutes: PLAN.minutes, days: [], fixed: [] };
     PLAN.data.fixed = fixedList().slice();
-    PLAN.data.fixed.push({
-      id: "fx" + Date.now().toString(36) + Math.random().toString(36).slice(2, 4),
-      day: parseInt(f.day, 10) || 0, time: f.time, mins: Math.max(15, parseInt(f.mins, 10) || 90),
-      title: title, subject: f.subject || ""
-    });
+    var item = { id: "fx" + Date.now().toString(36) + Math.random().toString(36).slice(2, 4), day: parseInt(f.day, 10) || 0, subject: f.subject, kind: f.kind || "lecture" };
+    PLAN.data.fixed.push(item);
     PLAN.data.updated = Date.now();
-    PLAN.fixed = { day: f.day, time: f.time, mins: f.mins, title: "", subject: f.subject };
     planSave();
     renderPlan();
     renderTodayPlan();
-    toast("اتضاف في المواعيد الثابتة");
+    toast("اتضاف: " + WD[item.day] + " · " + fxLabel(item));
   }
   function fixedDel(id) {
     if (!PLAN.data) return;
@@ -3588,7 +3605,9 @@ window.__CONTENT__ = {
       updated: Date.now(),
       minutes: cap,
       schoolMin: capSchool,
+      horizon: planHorizon(),
       school: Object.keys(PLAN.school).filter(function (k) { return PLAN.school[k]; }).map(Number),
+      dayType: PLAN.dayType || {},
       fixed: fixedList().slice(),
       exams: planExams().slice(),
       days: buckets,
@@ -3733,8 +3752,13 @@ window.__CONTENT__ = {
   }
 
   function planDayHTML() {
-    var days = planDays(), nSel = 0;
-    var h = '<p class="plan-hint" style="margin:0 0 8px">بتعمل إيه في الأسبوع؟ اختار أيام المدرسة — والباقي بيت.</p>';
+    var days = planDays(), nSel = 0, hz = planHorizon();
+    var h = '<p class="plan-hint" style="margin:0 0 8px">عايز تخلص المتراكم في قد إيه؟</p>';
+    h += '<div class="chips">' + [[7, "أسبوع"], [14, "أسبوعين"], [21, "٣ أسابيع"]].map(function (o) {
+      return '<button type="button" class="chip' + (hz === o[0] ? " active" : "") + '" data-horizon="' + o[0] + '">' + o[1] + "</button>";
+    }).join("") +
+      '<label class="horizon-custom">أو <input type="number" id="plan-horizon" min="3" max="60" value="' + hz + '"> يوم</label></div>';
+    h += '<p class="plan-hint" style="margin:14px 0 8px">أيام المدرسة في الأسبوع (الباقي بيت) — وتقدر تغيّر أي يوم لوحده من تحت.</p>';
     h += '<div class="chips">' + WD.map(function (w, i) {
       var on = !!PLAN.school[i];
       return '<button type="button" class="chip' + (on ? " active" : "") + '" data-school-day="' + i + '" aria-pressed="' + (on ? "true" : "false") + '">' + w + "</button>";
@@ -3747,7 +3771,7 @@ window.__CONTENT__ = {
     h += '<div class="chips">' + [30, 45, 60].map(function (m) {
       return '<button type="button" class="chip' + (PLAN.schoolMin === m ? " active" : "") + '" data-plan-smin="' + m + '">' + m + " دقيقة</button>";
     }).join("") + "</div>";
-    h += '<p class="plan-hint" style="margin:14px 0 6px">أنهي أيام هتذاكر فيها فعلًا؟</p>';
+    h += '<p class="plan-hint" style="margin:14px 0 6px">أنهي أيام هتذاكر فيها فعلًا؟ (تحت كل يوم: مدرسة ولا بيت — دوس عليها تبدّلها)</p>';
     h += '<div class="chips">' +
       '<button type="button" class="chip" data-days-quick="all">كل الأيام</button>' +
       '<button type="button" class="chip" data-days-quick="week">الأحد للخميس</button>' +
@@ -3755,42 +3779,42 @@ window.__CONTENT__ = {
     h += '<div class="day-grid">' + days.map(function (d) {
       var dt = dateOf(d), on = !!PLAN.days[d], fx = fixedFor(d).length;
       if (on) nSel++;
-      var tag = isSchoolDay(d) ? "مدرسة" : "بيت";
-      return '<button type="button" class="day-btn' + (on ? " on" : "") + '" data-day="' + d + '" aria-pressed="' + (on ? "true" : "false") + '">' +
+      var sch = isSchoolDay(d);
+      return '<div class="day-cell">' +
+        '<button type="button" class="day-btn' + (on ? " on" : "") + '" data-day="' + d + '" aria-pressed="' + (on ? "true" : "false") + '">' +
         "<span>" + WD[dt.getDay()] + "</span>" +
         "<b>" + dt.getDate() + "/" + (dt.getMonth() + 1) + "</b>" +
-        "<small>" + tag + (fx ? " · " + fx + " ثابت" : "") + "</small></button>";
+        "<small>" + (fx ? "ثابت " + fx : "&nbsp;") + "</small></button>" +
+        '<button type="button" class="day-type' + (sch ? " school" : "") + '" data-daytype="' + d + '" title="بدّل مدرسة/بيت">' +
+        (sch ? "مدرسة" : "بيت") + "</button></div>";
     }).join("") + "</div>";
-    h += '<p class="plan-hint" style="margin:12px 0 0">اخترت ' + nSel + " يوم من ١٤.</p>";
+    h += '<p class="plan-hint" style="margin:12px 0 0">اخترت ' + nSel + " يوم من " + days.length + " · الخطة بتوصل لحد " + dayLong(days[days.length - 1]) + ".</p>";
     return h;
   }
 
   function planFixedHTML() {
-    var list = fixedList().slice().sort(function (a, b) {
-      return (parseInt(a.day, 10) - parseInt(b.day, 10)) || String(a.time || "").localeCompare(String(b.time || ""));
-    });
     var f = PLAN.fixed;
-    var h = '<div class="form-grid" id="fx-form">' +
-      '<label class="field"><span>اليوم</span><select id="fx-day">' + WD.map(function (w, i) {
-        return '<option value="' + i + '"' + (parseInt(f.day, 10) === i ? " selected" : "") + ">" + w + "</option>";
-      }).join("") + "</select></label>" +
-      '<label class="field"><span>الوقت</span><input id="fx-time" type="time" value="' + esc(f.time) + '"></label>' +
-      '<label class="field"><span>المدة (دقيقة)</span><input id="fx-mins" type="number" min="15" step="15" value="' + (parseInt(f.mins, 10) || 90) + '"></label>' +
-      '<label class="field"><span>اسمها</span><input id="fx-title" placeholder="محاضرة البرمجة" value="' + esc(f.title) + '"></label>' +
-      '<label class="field"><span>المادة</span><select id="fx-subject"><option value="">بدون مادة</option>' +
-        (CONTENT.subjects || []).map(function (s) {
-          return '<option value="' + esc(s.id) + '"' + (f.subject === s.id ? " selected" : "") + ">" + esc(s.name) + "</option>";
-        }).join("") + "</select></label>" +
-      '<div class="form-actions"><button type="button" class="btn btn-gold" id="fx-add">ضيف الموعد</button></div></div>';
+    var list = fixedList().slice().sort(function (a, b) { return (parseInt(a.day, 10) || 0) - (parseInt(b.day, 10) || 0); });
+    var h = '<p class="plan-hint" style="margin:0 0 8px">أي يوم فيه إيه كل أسبوع؟ اختار اليوم والمادة والنوع، وضيفه.</p>';
+    h += '<div class="chips">' + WD.map(function (w, i) {
+      return '<button type="button" class="chip' + (parseInt(f.day, 10) === i ? " active" : "") + '" data-fx-day="' + i + '">' + w + "</button>";
+    }).join("") + "</div>";
+    h += '<div class="chips" style="margin-top:8px">' + (CONTENT.subjects || []).map(function (sb) {
+      return '<button type="button" class="chip' + (f.subject === sb.id ? " active" : "") + '" data-fx-subject="' + esc(sb.id) + '">' + esc(sb.name) + "</button>";
+    }).join("") + "</div>";
+    h += '<div class="chips" style="margin-top:8px">' + [["lecture", "محاضرة"], ["homework", "واجب"], ["quiz", "تقييم"]].map(function (k) {
+      return '<button type="button" class="chip' + ((f.kind || "lecture") === k[0] ? " active" : "") + '" data-fx-kind="' + k[0] + '">' + k[1] + "</button>";
+    }).join("") + '<button type="button" class="btn btn-gold pick-all" id="fx-add">ضيف للمواعيد</button></div>';
     if (list.length) {
       h += '<div class="list" style="margin-top:12px">' + list.map(function (x) {
         return '<div class="row"><span class="row-ico">' + svg("timer") + "</span>" +
-          '<span class="row-main"><b dir="auto">' + esc(x.title) + "</b><span>" + WD[parseInt(x.day, 10) || 0] +
-            " · " + esc(x.time) + " · " + minText(x.mins) + (x.subject ? " · " + esc(subjectName(x.subject)) : "") + "</span></span>" +
+          '<span class="row-main"><b dir="auto">' + esc(fxLabel(x)) + "</b><span>" + WD[parseInt(x.day, 10) || 0] +
+            (x.time ? " · " + esc(x.time) : "") + "</span></span>" +
           '<span class="row-end"><button type="button" class="btn btn-ghost pick-all" data-fx-del="' + esc(x.id) + '">امسح</button></span></div>';
       }).join("") + "</div>";
+      h += '<p class="plan-hint" style="margin-top:10px">الأيام اللي فيها مواعيد ثابتة بتتحسب لوحدها — الخطة مش بتحط فيها دروس متراكمة.</p>';
     } else {
-      h += '<p class="plan-hint" style="margin-top:12px">مفيش مواعيد ثابتة. لو عندك محاضرة أو حصة في يوم معين كل أسبوع، ضيفها هنا وهتفضل مكانها في الجدول.</p>';
+      h += '<p class="plan-hint" style="margin-top:12px">مفيش مواعيد ثابتة لسه. ضيف محاضرة إنجليزي الاثنين والخميس، أو واجب تاريخ الخميس، وهكذا.</p>';
     }
     return h;
   }
@@ -3839,23 +3863,14 @@ window.__CONTENT__ = {
       fx.forEach(function (x) { sum += (parseInt(x.mins, 10) || 0); });
       h += '<div class="plan-day"><div class="plan-day-head"><b>' + dayLong(d.date) +
         (d.date === today ? " · النهاردة" : "") + "</b>" +
-        '<span class="small">' + (examSoon(d.date) ? "مراجعة — امتحان " + esc(subjectName(examSoon(d.date).subject)) : (isSchoolDay(d.date) ? "يوم مدرسة" : "يوم بيت")) + " · " +
-        (items.length ? items.length + " للمتراكم · " : "") + minText(sum) + "</span></div>";
-      var exT = examToday(d.date), exR = examSoon(d.date);
-      if (exT) {
-        h += '<div class="plan-item fixed"><span class="tag">امتحان</span>' +
-          '<span class="pi-main"><b dir="auto">امتحان ' + esc(subjectName(exT.subject)) + '</b><span>يوم الامتحان — مفيش دروس جديدة</span></span></div>';
-      } else if (exR) {
-        h += '<div class="plan-item fixed"><span class="tag">مراجعة</span>' +
-          '<span class="pi-main"><b dir="auto">مراجعة لامتحان ' + esc(subjectName(exR.subject)) + '</b>' +
-          '<span>راجع ملخصات المادة والغلطات قبل الامتحان</span></span>' +
-          '<span class="pi-actions"><button type="button" class="btn btn-ghost pi-btn" data-plan-go="' + esc(exR.subject) + '">راجع</button></span></div>';
-      }
-      if (!items.length && !fx.length && !exT && !exR) h += '<div class="plan-item"><span class="pi-main"><b style="font-weight:500;color:var(--muted)">يوم فاضي</b></span></div>';
+        '<span class="small">' + (fx.length ? "مواعيد ثابتة" : (isSchoolDay(d.date) ? "يوم مدرسة" : "يوم بيت")) +
+        (items.length ? " · " + items.length + " للمتراكم · " + minText(sum) : "") +
+        (fx.length ? " · " + (fx.length === 1 ? "موعد واحد" : (fx.length === 2 ? "موعدين" : fx.length + " مواعيد")) : "") + "</span></div>";
+      if (!items.length && !fx.length) h += '<div class="plan-item"><span class="pi-main"><b style="font-weight:500;color:var(--muted)">يوم فاضي</b></span></div>';
       fx.forEach(function (x) {
         h += '<div class="plan-item fixed"><span class="tag">ثابت</span>' +
-          '<span class="pi-main"><b dir="auto">' + esc(x.title) + "</b><span>" + esc(x.time) + " · " + minText(x.mins) +
-          (x.subject ? " · " + esc(subjectName(x.subject)) : "") + "</span></span></div>";
+          '<span class="pi-main"><b dir="auto">' + esc(fxLabel(x)) + "</b><span>" +
+          (x.time ? esc(x.time) + " · " : "") + "موعد أسبوعي ثابت</span></span></div>";
       });
       items.forEach(function (it) { h += planItemHTML(it, d.date); });
       h += "</div>";
@@ -3890,13 +3905,8 @@ window.__CONTENT__ = {
 
     h += '<div class="plan-step">' +
       '<div class="plan-step-head"><span class="plan-num">٣</span><h2>مواعيدك الثابتة</h2></div>' +
-      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. بتتحسب من وقت اليوم، وبتفضل مكانها — مش بتتأجل.</p>' +
+      '<p class="plan-hint">محاضراتك أو حصصك اللي في نفس اليوم كل أسبوع. الأيام دي بتتحسب لوحدها — الخطة مش بتحط فيها دروس متراكمة.</p>' +
       planFixedHTML() + "</div>";
-
-    h += '<div class="plan-step">' +
-      '<div class="plan-step-head"><span class="plan-num">٤</span><h2>امتحاناتك</h2></div>' +
-      '<p class="plan-hint">ضيف مواعيد امتحاناتك، والخطة بتحجز الـ٣ أيام اللي قبل كل امتحان للمراجعة.</p>' +
-      planExamHTML() + "</div>";
 
     h += '<div class="form-actions" style="margin:16px 0">' +
       '<button type="button" class="btn btn-gold" id="plan-gen"' + (nSel && nDays ? "" : " disabled") + ">" +
@@ -3929,7 +3939,7 @@ window.__CONTENT__ = {
   /* ---------- أحداث ---------- */
   document.addEventListener("click", function (e) {
     var t = e.target && e.target.closest
-      ? e.target.closest("[data-plan-subj],[data-pick],[data-pick-all],[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],#plan-gen,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
+      ? e.target.closest("[data-plan-subj],[data-pick],[data-pick-all],[data-day],[data-days-quick],[data-plan-min],[data-plan-smin],[data-school-day],[data-daytype],[data-horizon],[data-fx-day],[data-fx-subject],[data-fx-kind],#plan-gen,#plan-clear,[data-plan-done],[data-plan-later],[data-plan-drop],[data-plan-go],[data-plan-teacher],[data-plan-study],[data-fx-del],#fx-add,#plan-late,#ex-add,[data-ex-del]")
       : null;
     if (!t) return;
 
@@ -3973,6 +3983,16 @@ window.__CONTENT__ = {
       return;
     }
 
+    if (t.hasAttribute("data-daytype")) {
+      var dd = t.getAttribute("data-daytype");
+      PLAN.dayType[dd] = isSchoolDay(dd) ? "home" : "school";
+      renderPlan();
+      return;
+    }
+    if (t.hasAttribute("data-horizon")) { PLAN.horizon = parseInt(t.getAttribute("data-horizon"), 10) || 14; renderPlan(); return; }
+    if (t.hasAttribute("data-fx-day")) { PLAN.fixed.day = parseInt(t.getAttribute("data-fx-day"), 10) || 0; renderPlan(); return; }
+    if (t.hasAttribute("data-fx-subject")) { PLAN.fixed.subject = t.getAttribute("data-fx-subject"); renderPlan(); return; }
+    if (t.hasAttribute("data-fx-kind")) { PLAN.fixed.kind = t.getAttribute("data-fx-kind"); renderPlan(); return; }
     if (t.hasAttribute("data-plan-min")) { PLAN.minutes = parseInt(t.getAttribute("data-plan-min"), 10) || 90; renderPlan(); return; }
     if (t.hasAttribute("data-plan-smin")) { PLAN.schoolMin = parseInt(t.getAttribute("data-plan-smin"), 10) || 45; renderPlan(); return; }
     if (t.hasAttribute("data-school-day")) {
@@ -4025,6 +4045,11 @@ window.__CONTENT__ = {
 
   document.addEventListener("change", function (e) {
     var id = e.target && e.target.id;
+    if (id === "plan-horizon") {
+      PLAN.horizon = Math.max(3, Math.min(60, parseInt(e.target.value, 10) || 14));
+      renderPlan();
+      return;
+    }
     if (!id || id.indexOf("fx-") !== 0) return;
     var v = e.target.value;
     if (id === "fx-day") PLAN.fixed.day = parseInt(v, 10) || 0;
@@ -4456,8 +4481,8 @@ window.__CONTENT__ = {
     });
     var left = [];
     buckets.forEach(function (b) {
-      var capLeft = dayCap(b.date) - fixedMinutes(b.date);
-      if (examSoon(b.date) || examToday(b.date)) capLeft = 0;
+      if (fixedFor(b.date).length) return;
+      var capLeft = dayCap(b.date);
       var guard = 0;
       while (guard++ < 60) {
         var pick = null;
