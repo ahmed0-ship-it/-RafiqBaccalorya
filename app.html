@@ -9003,6 +9003,224 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   renderAll();
 })();
 </script>
+<style>/* RB-BP-V2 */ .rb-bp2-quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px} .rb-bp2-quick button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer} #rb-bp2-end{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit} .rb-bp2-early{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13px}</style>
+<script>/* RB-BP-V2 */
+(function () {
+  var KEY = 'rafiq.backlog.v2';
+  var NL = String.fromCharCode(10);
+  var box = document.getElementById('rb-bp');
+  if (!box) return;
+  box.textContent = '';
+  var SUBJECTS = ['اللغة العربية', 'English', 'التاريخ', 'الثقافة المالية', 'البرمجة', 'الرياضيات', 'الفيزياء', 'الكيمياء', 'علم النفس', 'المحاسبة', 'إدارة أعمال', 'لغة تانية'];
+
+  function load() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) { var o = JSON.parse(raw); if (o && o.v === 2 && o.subjects instanceof Array) { o.skipped = parseInt(o.skipped, 10) || 0; return o; } }
+    } catch (e) {}
+    return { v: 2, subjects: [], end: '', skipped: 0 };
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
+  function lectWord(n) { if (n === 1) return 'محاضرة واحدة'; if (n === 2) return 'محاضرتين'; if (n >= 3 && n <= 10) return n + ' محاضرات'; return n + ' محاضرة'; }
+  function daysWord(n) { if (n === 1) return 'يوم واحد'; if (n === 2) return 'يومين'; if (n >= 3 && n <= 10) return n + ' أيام'; return n + ' يوم'; }
+  function hoursWord(n) { if (n === 1) return 'ساعة واحدة'; if (n === 2) return 'ساعتين'; if (n >= 3 && n <= 10) return n + ' ساعات'; return n + ' ساعة'; }
+  function iso(d) { var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (dd < 10 ? '0' + dd : dd); }
+  function dt(s) { var p = String(s).split('-'); return new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)); }
+  function addDays(s, n) { var d = dt(s); d.setDate(d.getDate() + n); return iso(d); }
+  function diffDays(a, b) { return Math.round((dt(b).getTime() - dt(a).getTime()) / 86400000); }
+  function todayISO() { var d = new Date(); d.setHours(0, 0, 0, 0); return iso(d); }
+  function fmtDay(s) { try { return dt(s).toLocaleDateString('ar-EG', { weekday: 'long' }); } catch (e) { return ''; } }
+  function fmtDate(s) { try { return dt(s).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' }); } catch (e) { return s; } }
+  function normNum(s) { var map = '٠١٢٣٤٥٦٧٨٩', out = ''; for (var i = 0; i < s.length; i++) { var k = map.indexOf(s.charAt(i)); out += k >= 0 ? String(k) : s.charAt(i); } return out; }
+  function parseLectures(v) {
+    var s = normNum(String(v || '').replace(/،/g, ',')).trim();
+    if (!s) return [];
+    if (/^[0-9]+$/.test(s)) { var n = parseInt(s, 10) || 0, a = []; for (var i = 1; i <= n; i++) a.push('محاضرة ' + i); return a; }
+    var parts = s.split(NL).join(',').split(','), out = [];
+    for (var j = 0; j < parts.length; j++) { var p = parts[j].trim(); if (p) out.push(p); }
+    return out;
+  }
+  function allLectures() {
+    var q = [];
+    for (var i = 0; i < state.subjects.length; i++) {
+      var s = state.subjects[i];
+      for (var j = 0; j < s.lectures.length; j++) q.push({ subject: s.name, name: s.lectures[j] });
+    }
+    return q;
+  }
+
+  var state = load();
+  if (!state.end) state.end = addDays(todayISO(), 7);
+
+  function makePlan() {
+    var queue = allLectures();
+    var start = addDays(todayISO(), state.skipped);
+    var wanted = addDays(state.end, state.skipped);
+    var past = false;
+    if (diffDays(start, wanted) < 0) { past = true; wanted = start; }
+    var D = diffDays(start, wanted) + 1;
+    var rows = [], qi = 0;
+    if (queue.length) {
+      var base = Math.floor(queue.length / D), rem = queue.length % D;
+      for (var i = 0; i < D; i++) {
+        var n = base + (i < rem ? 1 : 0);
+        if (n <= 0) continue;
+        var items = queue.slice(qi, qi + n); qi += n;
+        rows.push({ iso: addDays(start, i), items: items, hours: items.length });
+      }
+    }
+    return { rows: rows, total: queue.length, days: D, start: start, end: wanted, past: past };
+  }
+
+  function msg(t) {
+    var m = document.getElementById('rb-bp2-msg');
+    if (!m) return;
+    m.textContent = t; m.style.display = 'block';
+    setTimeout(function () { m.style.display = 'none'; }, 4000);
+  }
+
+  function renderSubjects() {
+    var wrap = document.getElementById('rb-bp2-subs');
+    if (!wrap) return;
+    wrap.textContent = '';
+    if (!state.subjects.length) { wrap.appendChild(el('p', 'rb-bp-note', 'لسه مفيش مواد. اكتب المادة وعدد محاضراتها فوق.')); return; }
+    state.subjects.forEach(function (s, i) {
+      var row = el('div', 'rb-bp-chip');
+      var t = el('div', null);
+      t.appendChild(el('b', null, s.name));
+      t.appendChild(document.createTextNode(' — ' + lectWord(s.lectures.length)));
+      row.appendChild(t);
+      var b = el('button', 'rb-bp-x', 'شيل');
+      b.type = 'button';
+      b.addEventListener('click', function () { state.subjects.splice(i, 1); save(); renderAll(); });
+      row.appendChild(b);
+      wrap.appendChild(row);
+    });
+  }
+
+  function renderOut() {
+    var out = document.getElementById('rb-bp2-out');
+    if (!out) return;
+    out.textContent = '';
+    var plan = makePlan();
+    if (!plan.total) { out.appendChild(el('p', 'rb-bp-note', 'ضيف موادك ومحاضراتها الأول، وحدد تاريخ النهاية اللي عايزه.')); return; }
+    if (plan.past) {
+      var e = el('div', 'rb-bp2-early');
+      e.textContent = 'التاريخ اللي اخترته فات — أقرب تاريخ ممكن هو ' + fmtDay(plan.start) + ' ' + fmtDate(plan.start) + '، وبنيت الخطة عليه.';
+      out.appendChild(e);
+    }
+    var last = plan.rows.length ? plan.rows[plan.rows.length - 1].iso : plan.start;
+    var maxH = 0, maxD = '';
+    plan.rows.forEach(function (r) { if (r.hours > maxH) { maxH = r.hours; maxD = r.iso; } });
+    var sum = el('div', 'rb-bp-sum');
+    sum.appendChild(document.createTextNode('عندك ' + lectWord(plan.total) + ' — الخطة على ' + daysWord(plan.days) + ' من ' + fmtDate(plan.start) + '، وتخلص '));
+    sum.appendChild(el('b', null, fmtDay(last) + ' ' + fmtDate(last)));
+    out.appendChild(sum);
+    if (maxH) {
+      var load = el('div', 'rb-bp-note');
+      load.textContent = 'أكبر حمل في يوم: ' + hoursWord(maxH) + ' (' + fmtDate(maxD) + ') — لو تقيل، مدّد تاريخ النهاية وهو هيتوزّع أرحم.';
+      out.appendChild(load);
+    }
+    var tbl = el('table', 'rb-bp-table');
+    var thead = el('thead'), trh = el('tr');
+    ['التاريخ', 'اليوم', 'المحاضرات', 'الساعات'].forEach(function (h) { trh.appendChild(el('th', null, h)); });
+    thead.appendChild(trh); tbl.appendChild(thead);
+    var tb = el('tbody');
+    plan.rows.forEach(function (r) {
+      var tr = el('tr');
+      tr.appendChild(el('td', 'rb-bp-h', fmtDate(r.iso)));
+      tr.appendChild(el('td', null, fmtDay(r.iso)));
+      var cell = el('td'), wrap = el('div');
+      r.items.forEach(function (it) {
+        var line = el('span', 'rb-bp-lect');
+        line.appendChild(el('i', null, it.subject + ': '));
+        line.appendChild(document.createTextNode(it.name));
+        wrap.appendChild(line);
+      });
+      cell.appendChild(wrap); tr.appendChild(cell);
+      tr.appendChild(el('td', null, hoursWord(r.hours)));
+      tb.appendChild(tr);
+    });
+    tbl.appendChild(tb);
+    out.appendChild(tbl);
+    out.appendChild(el('p', 'rb-bp-note', 'كل محاضرة بساعة، والجدول محفوظ على جهازك بس.'));
+  }
+
+  function renderAll() { renderSubjects(); var e = document.getElementById('rb-bp2-end'); if (e) e.value = state.end; renderOut(); }
+
+  function build() {
+    var sIn = document.getElementById('rb-bp2-subj'), lIn = document.getElementById('rb-bp2-lect');
+    var name = sIn ? sIn.value.trim() : '';
+    var lecs = parseLectures(lIn ? lIn.value : '');
+    if (!name || !lecs.length) { msg('اكتب اسم المادة وعدد المحاضرات أو أسماءها.'); return; }
+    state.subjects.push({ name: name, lectures: lecs });
+    sIn.value = ''; lIn.value = '';
+    save(); renderAll();
+  }
+
+  var step1 = el('div', 'rb-bp-step');
+  step1.appendChild(el('h2', null, '١) موادك ومحاضراتك'));
+  step1.appendChild(el('p', 'rb-bp-note', 'اكتب اسم المادة، وبعدها عدد المحاضرات (زي 5) أو أسماءها (سطر أو فاصلة بين كل واحدة). كل محاضرة بساعة.'));
+  var row1 = el('div', 'rb-bp-row');
+  var sIn = el('input'); sIn.id = 'rb-bp2-subj'; sIn.placeholder = 'اسم المادة'; sIn.setAttribute('list', 'rb-bp2-subjects');
+  var dl = el('datalist'); dl.id = 'rb-bp2-subjects';
+  SUBJECTS.forEach(function (s) { var o = el('option'); o.value = s; dl.appendChild(o); });
+  var lIn = el('input'); lIn.id = 'rb-bp2-lect'; lIn.placeholder = 'مثال: 5   أو   أسماء المحاضرات';
+  var addB = el('button', 'btn btn-gold', 'أضف مادة'); addB.type = 'button'; addB.id = 'rb-bp2-add';
+  addB.addEventListener('click', build);
+  row1.appendChild(sIn); row1.appendChild(lIn); row1.appendChild(addB);
+  step1.appendChild(row1); step1.appendChild(dl);
+  var subs = el('div'); subs.id = 'rb-bp2-subs'; step1.appendChild(subs);
+  box.appendChild(step1);
+
+  var step2 = el('div', 'rb-bp-step');
+  step2.appendChild(el('h2', null, '٢) عايز تخلص امتى؟'));
+  step2.appendChild(el('p', 'rb-bp-note', 'اختار تاريخ النهاية اللي يناسبك، والخطة هتتضغط على قد طلبك — من غير حد أقصى للساعات، إحنا بنوضّح الحمل اليومي بس.'));
+  var row2 = el('div', 'rb-bp-row');
+  var endIn = el('input'); endIn.type = 'date'; endIn.id = 'rb-bp2-end'; endIn.value = state.end;
+  endIn.addEventListener('change', function () { state.end = endIn.value || addDays(todayISO(), 7); save(); renderOut(); });
+  row2.appendChild(endIn);
+  var quick = el('div', 'rb-bp2-quick');
+  [['أسبوع', 7], ['١٠ أيام', 10], ['أسبوعين', 14], ['شهر', 30]].forEach(function (p) {
+    var b = el('button', null, p[0]); b.type = 'button';
+    b.addEventListener('click', function () { state.end = addDays(todayISO(), p[1]); save(); renderAll(); });
+    quick.appendChild(b);
+  });
+  row2.appendChild(quick);
+  step2.appendChild(row2);
+  box.appendChild(step2);
+
+  var acts = el('div', 'rb-bp-actions');
+  var printB = el('button', 'btn btn-gold', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp2-print';
+  var shiftB = el('button', 'btn btn-ghost', 'قدّم الأيام'); shiftB.type = 'button'; shiftB.id = 'rb-bp2-shift';
+  var clearB = el('button', 'btn btn-ghost', 'امسح الخطة'); clearB.type = 'button'; clearB.id = 'rb-bp2-clear';
+  acts.appendChild(printB); acts.appendChild(shiftB); acts.appendChild(clearB);
+  box.appendChild(acts);
+  var msgBox = el('div', 'rb-bp-warn'); msgBox.id = 'rb-bp2-msg'; msgBox.style.display = 'none'; box.appendChild(msgBox);
+
+  var out = el('div'); out.id = 'rb-bp2-out'; box.appendChild(out);
+
+  printB.addEventListener('click', function () {
+    document.body.classList.add('rb-bp-printing');
+    var done = function () { document.body.classList.remove('rb-bp-printing'); window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    setTimeout(function () { window.print(); setTimeout(done, 1500); }, 60);
+  });
+  shiftB.addEventListener('click', function () {
+    if (!allLectures().length) { msg('ضيف محاضراتك الأول.'); return; }
+    state.skipped = (parseInt(state.skipped, 10) || 0) + 1;
+    save(); renderAll();
+    msg('اتقدّمت يوم — النهاية بقت ' + fmtDate(addDays(state.end, state.skipped)) + '.');
+  });
+  clearB.addEventListener('click', function () {
+    state = { v: 2, subjects: [], end: addDays(todayISO(), 7), skipped: 0 };
+    save(); renderAll();
+  });
+
+  renderAll();
+})();
+</script>
 <script>/* rb-cert-end */
 })();
 </script>
