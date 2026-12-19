@@ -1,6 +1,6 @@
 /* ===== رفيق البكالوريا — Service Worker =====
    بيحفظ هيكل الموقع عشان يفتح من غير نت، وبيجيب أي نسخة جديدة أول ما النت يرجع. */
-const VERSION = "rafiq-shell-v1";
+const VERSION = "rafiq-shell-v4";
 const SHELL = [
   "./",
   "./index.html",
@@ -37,7 +37,7 @@ self.addEventListener("fetch", function (e) {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;   /* Firebase وجوجل بره الكاش */
+  if (url.origin !== self.location.origin) return;   /* Appwrite وجوجل بره الكاش */
 
   /* صفحات: نت الأول (عشان النسخة الجديدة تبان)، ولو مفيش نت نرجع للكاش */
   if (req.mode === "navigate") {

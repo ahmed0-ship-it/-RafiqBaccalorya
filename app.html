@@ -24,7 +24,7 @@
 <script>window.CERT_WHATSAPP = "";</script>
 <script>
 /* ===== أداة مشتركة: مفتاح الأسبوع (ISO week) =====
-   معرّفة مرة واحدة هنا عشان السكربت العادي (واجهة الطالب) والموديول (Firebase) يستخدموا نفس الدالة
+   معرّفة مرة واحدة هنا عشان السكربت العادي (واجهة الطالب) والموديول (Appwrite) يستخدموا نفس الدالة
    بدل ما كل واحد يكون معرّفها في نطاق مختلف. */
 window.RAFIQ_WEEK = (function () {
   function pad(n) { return (n < 10 ? "0" : "") + n; }
@@ -1957,7 +1957,7 @@ window.__CONTENT__ = {
     var k = norm(title || "");
     return (m[k] === undefined) ? 9999 : m[k];
   }
-  /* ---------- المحتوى الجاي من لوحة التحكم (Firestore) ---------- */
+  /* ---------- المحتوى الجاي من لوحة التحكم (Appwrite) ---------- */
   var BASE_CONTENT = null;
   function applyRemoteContent() {
     if (!BASE_CONTENT) return;
@@ -6078,29 +6078,24 @@ window.__CONTENT__ = {
   v.src = "promo.mp4";
 })();
 </script>
-<!-- إعدادات Firebase: تقدر تحط القيم في الملف ده بدل ما تكون جوه الصفحة -->
-<script src="firebase-config.js"></script>
+<!-- إعدادات Appwrite: تقدر تحط القيم في الملف ده بدل ما تكون جوه الصفحة -->
+<script src="appwrite-config.js?v=4"></script>
 <script type="module">
-/* ===== رفيق البكالوريا — الحسابات والفرق (Firebase) ===== */
+/* ===== رفيق البكالوريا — الحسابات والفرق (Appwrite) ===== */
 window.__RAFIQ_MODULE_LOADED = true;
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, EmailAuthProvider, linkWithCredential, updatePassword }
-  from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
-import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, collection, query, orderBy, limit, getDocs, getCountFromServer }
-  from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+import { Client, Account, TablesDB, Teams, ID, Query, Permission, Role }
+  from "./appwrite-sdk.js?v=4";
 
-/* إعدادات مشروع Firebase بتاع المستخدم.
-   القيم الافتراضية هنا، وتقدر تحطها في firebase-config.js لو حبيت تفصلها عن الكود. */
-const CFG = window.RAFIQ_FIREBASE_CONFIG || {
-  apiKey: "AIzaSyAE2zuT-wlzSqJNoYGLyziZnyjTm1bvshc",
-  authDomain: "rafiq-9054b.firebaseapp.com",
-  projectId: "rafiq-9054b",
-  messagingSenderId: "363426868684",
-  appId: "1:363426868684:web:baaa6115fbee633cab8169",
-  measurementId: "G-0K5RK9MF4C"
+/* إعدادات مشروع Appwrite بتاع المستخدم.
+   القيم الافتراضية هنا، وتقدر تحطها في appwrite-config.js لو حبيت تفصلها عن الكود. */
+const CFG = window.RAFIQ_APPWRITE_CONFIG || {
+  endpoint: "https://fra.cloud.appwrite.io/v1",
+  projectId: "6b26e63900092135eea6",
+  databaseId: "rafiq",
+  tables: { users: "users", publicProfiles: "public_profiles", teams: "teams", content: "content", emails: "emails" }
 };
-/* لو الإعدادات ناقصة: منعملش initializeApp خالص، والباب بيقول للمستخدم يظبط الملف */
-const CFG_READY = !!(CFG.apiKey && CFG.projectId && CFG.authDomain);
+/* لو الإعدادات ناقصة: منعملش أي اتصال، والباب بيقول للمستخدم يظبط الملف */
+const CFG_READY = !!(CFG.endpoint && CFG.projectId && CFG.databaseId);
 /* بيئات مش بتحافظ على بيانات المتصفح بين الصفحة وجوجل: التطبيق (WebView) أو الموقع مفتوح كتطبيق مثبّت */
 const NO_REDIRECT_ENV = !!window.RafiqApp ||
   /;\s*wv\)/.test(navigator.userAgent || "") ||
@@ -6164,164 +6159,394 @@ function randCode() {
 
 function authMsg(err) {
   const c = (err && err.code) || "";
+  const type = (err && err.type) || "";
+  const msg = String((err && err.message) || "");
   if (c === "rafiq/redirect-unsafe") return "جوجل مش بيتفتح من جوه التطبيق. افتح المنصة في كروم، وسجّل دخولك من هناك.";
-  if (c === "auth/missing-initial-state" || /missing initial state/i.test((err && err.message) || "")) return "الدخول بجوجل اتقطع في النص. جرّب تاني، ولو حصل تاني افتح المنصة في كروم.";
+  if (c === "rafiq/oauth-failed" || /missing initial state/i.test(msg)) return "الدخول بجوجل اتقطع في النص. جرّب تاني، ولو حصل تاني افتح المنصة في كروم.";
   if (c === "rafiq/email-taken") return EMAIL_TAKEN_MSG;
   if (c === "rafiq/no-email") return "حساب جوجل ده مش فيه إيميل — جرّب حساب تاني.";
-  if (c === "rafiq/no-config") return "إعدادات Firebase لسه مش متظبطة — املا ملف firebase-config.js بقيم مشروعك.";
-  if (c === "auth/popup-closed-by-user" || c === "auth/cancelled-popup-request") return "قفلت نافذة جوجل قبل ما تختار حساب — جرّب تاني.";
-  if (c === "auth/popup-blocked") return "المتصفح منع نافذة جوجل — اسمح بالنوافذ المنبثقة وجرّب تاني.";
-  if (c === "auth/unauthorized-domain") return "الدومين ده مش مضاف في Authorized domains في Firebase.";
-  if (c === "auth/account-exists-with-different-credential") return "الإيميل ده متسجل قبل كده بالإيميل وكلمة السر — ادخل بيهم من التبويب اللي تحت.";
-  if (c === "auth/invalid-api-key" || c === "auth/api-key-not-valid" || c === "auth/configuration-not-found") return "مفاتيح Firebase مش مظبوطة — راجع الإعدادات.";
-  if (c === "auth/email-already-in-use") return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول."; if (c === "auth/credential-already-in-use") return "الإيميل ده عليه كلمة سر لحساب تاني — ادخل بجوجل وحدد كلمة سر من حسابي."; if (c === "auth/provider-already-linked") return "الحساب ده عنده كلمة سر بالفعل."; if (c === "auth/requires-recent-login") return "لأمان الحساب: اخرج وادخل تاني بجوجل، وبعدها حدد كلمة السر.";
-  if (c === "auth/invalid-email") return "الإيميل مش مظبوط.";
-  if (c === "auth/weak-password") return "كلمة السر لازم ٦ حروف على الأقل.";
-  if (c === "auth/wrong-password" || c === "auth/invalid-credential" || c === "auth/invalid-login-credentials") return "الإيميل أو كلمة السر غلط.";
-  if (c === "auth/user-not-found") return "مفيش حساب بالإيميل ده.";
-  if (c === "auth/too-many-requests") return "محاولات كتير — استنى شوية وجرّب تاني.";
-  if (c === "auth/network-request-failed") return "مفيش نت — اتأكد من الاتصال.";
-  if (c === "auth/operation-not-allowed") return "تسجيل الدخول بالإيميل مش مفعّل في Firebase.";
-  if (c === "permission-denied" || (err && /permission/i.test(err.message || ""))) return "مش مسموح — اتأكد إنك لصقت الـ Rules في Firestore.";
-  return "حصلت مشكلة: " + ((err && (err.code || err.message)) || "حاول تاني");
+  if (c === "rafiq/no-config") return "إعدادات Appwrite لسه مش متظبطة — املا ملف appwrite-config.js بقيم مشروعك.";
+  if (type === "user_already_exists" || /already exists/i.test(msg)) return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول.";
+  if (type === "user_password_mismatch" || /old password/i.test(msg)) return "كلمة السر الحالية غلط.";
+  if (type === "user_password_length" || type === "user_password_recently_used" || /password.*(least|length)/i.test(msg)) return "كلمة السر قصيرة — لازم ٨ حروف على الأقل.";
+  if (type === "user_invalid_credentials" || type === "user_unauthorized") return "الإيميل أو كلمة السر غلط.";
+  if (type === "user_invalid_email" || /invalid email/i.test(msg)) return "الإيميل مش مظبوط.";
+  if (type === "general_argument_invalid" || /invalid `?email/i.test(msg)) return "الإيميل مش مظبوط.";
+  if (c === 429 || type === "general_rate_limit_exceeded") return "محاولات كتير — استنى شوية وجرّب تاني.";
+  if (type === "user_session_already_exists") return "انت داخل بالفعل — حدّث الصفحة.";
+  if (type === "user_oauth2_provider_not_configured" || type === "general_unauthorized_scope") return "الدخول بجوجل مش مفعّل على السيرفر — كلّم الأدمن.";
+  if (c === 403 || /permission|unauthorized/i.test(msg)) return "مش مسموح — صلاحيات قاعدة البيانات مرفوضة.";
+  if (c === 0 || /network|failed to fetch|load failed/i.test(msg)) return "مفيش نت — اتأكد من الاتصال.";
+  if (c === 401) return "الإيميل أو كلمة السر غلط.";
+  return "حصلت مشكلة: " + ((err && (type || msg || c)) || "حاول تاني");
 }
 
 /* ---------- data layer ---------- */
-function fbApi() {
-  const app = initializeApp(CFG);
-  const auth = getAuth(app);
-  const db = getFirestore(app);
-  const teamRef = (code) => doc(db, "teams", code);
-  const userRef = (uid) => doc(db, "users", uid);
-  /* قيد الإيميل: مستند واحد لكل إيميل، معرّفه هو الإيميل نفسه */
-  const emailRef = (key) => doc(db, "emails", key);
-  /* كتالوج المحتوى: مستند واحد فيه فهرس كل المحتوى بدل قراءة كل مستند في كل فتحة صفحة */
-  const CATALOG_ID = "catalog_index_v1";
-  const CATALOG_REF = doc(db, "content", CATALOG_ID);
-  function readContentCollection() {
-    return getDocs(collection(db, "content")).then(function (snap) {
-      return snap.docs
-        .filter(function (d) { return d.id !== CATALOG_ID; })
-        .map(function (d) { return Object.assign({ id: d.id }, d.data()); });
+function awApi() {
+  const client = new Client().setEndpoint(CFG.endpoint).setProject(CFG.projectId);
+  const account = new Account(client);
+  const db = new TablesDB(client);
+  const teamsApi = new Teams(client);
+  const DB = CFG.databaseId;
+  const T = CFG.tables || {};
+  const T_USERS = T.users || "users", T_PUB = T.publicProfiles || "public_profiles",
+        T_TEAMS = T.teams || "teams", T_CONTENT = T.content || "content", T_EMAILS = T.emails || "emails";
+
+  /* الأعمدة الحقيقية في الجداول — أي حقل تاني بيتخزن JSON في عمود extra */
+  const COLS = {
+    users: ["name", "email", "emailKey", "points", "minutes", "sessions", "weekKey", "weekBase", "teamCode", "createdAt", "plan", "teachers", "myTeachers", "myTeachersAt", "exams", "prefs"],
+    public_profiles: ["name", "points", "track", "updatedAt"],
+    teams: ["name", "code", "ownerUid", "createdAt", "weekKey", "members"],
+    content: ["type", "title", "subject", "unit", "lesson", "name", "description", "url", "file", "folder", "tracks", "lectures", "times", "spec", "section", "updatedAt", "createdBy"]
+  };
+  /* الأعمدة اللي بتتخزن نص JSON (المابات واللستات) */
+  const JSON_COLS = {
+    users: ["plan", "teachers", "exams", "prefs", "myTeachers"],
+    public_profiles: [],
+    teams: ["members"],
+    content: ["tracks", "lectures", "times"]
+  };
+  /* أعمدة نصية: الأرقام لازم تتحول لنص قبل ما تتبعت */
+  const TEXT_COLS = {
+    users: ["name", "email", "emailKey", "weekKey", "teamCode"],
+    public_profiles: ["name", "track"],
+    teams: ["name", "code", "ownerUid", "weekKey"],
+    content: ["type", "title", "subject", "unit", "lesson", "name", "url", "file", "folder", "spec", "section"]
+  };
+  const list = (a) => a || [];
+  const has = (t, k, map) => list(map[t]).indexOf(k) !== -1;
+
+  /* ---------- تحويل بين مستند التطبيق وصف الجدول ---------- */
+  function decode(t, row) {
+    if (!row) return null;
+    const out = { id: row.$id };
+    Object.keys(row).forEach(function (k) {
+      if (k.charAt(0) === "$" || k === "extra") return;
+      let v = row[k];
+      if (has(t, k, JSON_COLS) && typeof v === "string" && v) {
+        try { v = JSON.parse(v); } catch (e) { v = null; }
+      }
+      out[k] = v;
+    });
+    if (row.extra) {
+      try {
+        const ex = JSON.parse(row.extra);
+        if (ex && typeof ex === "object") Object.keys(ex).forEach(function (k) { out[k] = ex[k]; });
+      } catch (e) {}
+    }
+    return out;
+  }
+  function split(t, data) {
+    const out = {}, extra = {};
+    Object.keys(data || {}).forEach(function (k) {
+      const v = data[k];
+      if (v === undefined) return;
+      if (has(t, k, COLS)) {
+        if (has(t, k, JSON_COLS)) out[k] = (v === null) ? null : JSON.stringify(v);
+        else if (v !== null && has(t, k, TEXT_COLS)) out[k] = String(v);
+        else out[k] = v;
+      } else extra[k] = v;
+    });
+    return { out: out, extra: extra };
+  }
+
+  /* ---------- قراءة/كتابة صف واحد ---------- */
+  function readRow(t, id) {
+    return db.getRow({ databaseId: DB, tableId: t, rowId: id }).catch(function (e) {
+      if (e && e.code === 404) return null;
+      throw e;
     });
   }
-  function writeCatalog(items) {
-    return setDoc(CATALOG_REF, { items: items, count: items.length, updatedAt: Date.now() }).catch(function () {});
-  }
-  function syncCatalogItem(id, removed) {
-    return getDoc(CATALOG_REF).then(function (s) {
-      const d = s.exists() ? s.data() : null;
-      if (!d || !Array.isArray(d.items) || !d.items.length) return null;
-      const items = d.items.filter(function (x) { return x.id !== id; });
-      if (removed) return writeCatalog(items);
-      return getDoc(doc(db, "content", id)).then(function (cs) {
-        if (cs.exists()) items.push(Object.assign({ id: id }, cs.data()));
-        return writeCatalog(items);
+  /* كتابة بدمج (زي setDoc merge:true): بتحدّث الموجود وتعمل الصف لو مش موجود */
+  function writeRow(t, id, data, perms) {
+    const s = split(t, data);
+    const extraKeys = Object.keys(s.extra);
+    const send = function (baseExtra) {
+      const payload = Object.assign({}, s.out);
+      if (extraKeys.length) payload.extra = JSON.stringify(Object.assign({}, baseExtra || {}, s.extra));
+      const opts = { databaseId: DB, tableId: t, rowId: id, data: payload };
+      if (perms) opts.permissions = perms;
+      return db.updateRow(opts).catch(function (e) {
+        if (e && e.code === 404) {
+          const createOpts = { databaseId: DB, tableId: t, rowId: id, data: payload };
+          if (perms) createOpts.permissions = perms;
+          return db.createRow(createOpts).catch(function (e2) {
+            if (e2 && e2.code === 409) return db.updateRow(opts);
+            throw e2;
+          });
+        }
+        throw e;
       });
-    }).catch(function () { return null; });
+    };
+    if (!extraKeys.length) return send(null);
+    return readRow(t, id).then(function (row) {
+      let base = {};
+      if (row && row.extra) { try { base = JSON.parse(row.extra) || {}; } catch (e) {} }
+      return send(base);
+    });
   }
-  return {
-    onChange(cb) { onAuthStateChanged(auth, cb); },
-    signUp(name, email, pass) {
-      return createUserWithEmailAndPassword(auth, email, pass)
-        .then((cred) => updateProfile(cred.user, { displayName: name }).then(() => cred.user));
-    },
-    signIn(email, pass) { return signInWithEmailAndPassword(auth, email, pass).then((c) => c.user); }, currentUser() { return auth.currentUser; }, hasPassword() { const u0 = auth.currentUser; return !!(u0 && (u0.providerData || []).some(function (p) { return p.providerId === "password"; })); }, setPassword(pass) { const u0 = auth.currentUser; if (!u0) return Promise.reject({ code: "auth/requires-recent-login" }); const has = (u0.providerData || []).some(function (p) { return p.providerId === "password"; }); if (has) return updatePassword(u0, pass); if (!u0.email) return Promise.reject({ code: "rafiq/no-email" }); return linkWithCredential(u0, EmailAuthProvider.credential(u0.email, pass)).then(function () { return true; }); },
-    /* الدخول بحساب جوجل: popup الأول، ولو المتصفح رفضه نكمّل بـ redirect */
-    signInGoogle() {
-      const provider = new GoogleAuthProvider();
-      provider.setCustomParameters({ prompt: "select_account" });
-      return signInWithPopup(auth, provider).then(function (res) { return res.user; })
-        .catch(function (err) {
-          const c = (err && err.code) || "";
-          if (c === "auth/popup-blocked" || c === "auth/operation-not-supported-in-this-environment") {
-            if (NO_REDIRECT_ENV) throw { code: "rafiq/redirect-unsafe" };
-            return signInWithRedirect(auth, provider).then(function () { return null; });
-          }
-          throw err;
+  /* تعديل جزئي، مع دعم المسارات بنقطة زي "exams.lesson1" */
+  function patchRow(t, id, patch) {
+    const dotted = {}, plain = {};
+    Object.keys(patch || {}).forEach(function (k) {
+      const i = k.indexOf(".");
+      if (i > 0) {
+        const base = k.slice(0, i);
+        if (!dotted[base]) dotted[base] = {};
+        dotted[base][k.slice(i + 1)] = patch[k];
+      } else plain[k] = patch[k];
+    });
+    const bases = Object.keys(dotted);
+    if (!bases.length) return writeRow(t, id, plain);
+    return readRow(t, id).then(function (row) {
+      const cur = decode(t, row) || {};
+      bases.forEach(function (b) {
+        const m = Object.assign({}, (cur[b] && typeof cur[b] === "object") ? cur[b] : {});
+        Object.keys(dotted[b]).forEach(function (k2) { m[k2] = dotted[b][k2]; });
+        plain[b] = m;
+      });
+      return writeRow(t, id, plain);
+    });
+  }
+  /* قراءة كل الصفوف على صفحات (حد الصفحة ١٠٠) */
+  function pageAll(t, max) {
+    const out = [];
+    const step = 100;
+    const cap = max || 100000;
+    const next = function (offset) {
+      return db.listRows({ databaseId: DB, tableId: t, queries: [Query.limit(step), Query.offset(offset)] })
+        .then(function (res) {
+          const rows = res.rows || [];
+          rows.forEach(function (r) { out.push(r); });
+          if (rows.length === step && out.length < cap) return next(offset + step);
+          return out.slice(0, cap);
         });
+    };
+    return next(0);
+  }
+
+  /* ---------- الجلسة ---------- */
+  let current = null, lastKey = null, listeners = [];
+  function mapUser(u) {
+    return { uid: u.$id, displayName: u.name || "", email: u.email || "", hasPassword: !!(u.passwordUpdate && String(u.passwordUpdate).length) };
+  }
+  function refreshSession() {
+    adminCache = null;
+    return account.get().then(function (u) { current = mapUser(u); return current; })
+      .catch(function () { current = null; return null; });
+  }
+  function notify(u) {
+    const k = u ? u.uid : null;
+    lastKey = k;
+    listeners.forEach(function (f) { try { f(u); } catch (e) {} });
+  }
+  function afterSession() {
+    return refreshSession().then(function (u) { notify(u); return u; });
+  }
+
+  /* مفتاح قيد الإيميل: معرّف الصف في جدول emails (الإيميل نفسه فيه @ ومينفعش يبقى معرّف) */
+  function emailRowId(key) {
+    const bytes = new TextEncoder().encode(key);
+    return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+      const a = new Uint8Array(buf);
+      let hex = "";
+      for (let i = 0; i < 16; i++) hex += ("0" + a[i].toString(16)).slice(-2);
+      return "e" + hex;
+    });
+  }
+
+  /* صلاحيات الصف اللي التطبيق بيحطها بنفسه. الأدمن بياخد قراءة/حذف من صلاحيات الجدول
+     (read/delete team:admins) لأن Appwrite مش بيسمح للمستخدم يمنح صلاحية لمش شايلها. */
+  const userPerms = function (uid) {
+    return [Permission.read(Role.user(uid)), Permission.update(Role.user(uid)), Permission.delete(Role.user(uid))];
+  };
+  const pubPerms = function (uid) {
+    return [Permission.read(Role.users()), Permission.update(Role.user(uid)), Permission.delete(Role.user(uid))];
+  };
+  /* هل المستخدم عضو في فريق الأدمن؟ */
+  let adminCache = null;
+  function isAdminMember() {
+    if (adminCache !== null) return Promise.resolve(adminCache);
+    return teamsApi.list().then(function (res) {
+      adminCache = (res.teams || []).some(function (t) { return t.$id === "admins"; });
+      return adminCache;
+    }).catch(function () { adminCache = false; return false; });
+  }
+
+  return {
+    onChange(cb) {
+      listeners.push(cb);
+      refreshSession().then(function (u) { lastKey = u ? u.uid : null; cb(u); });
+      /* فحص الجلسة كل دقيقة: لو انتهت أو المستخدم خرج من جهاز تاني */
+      const timer = setInterval(function () {
+        if (document.hidden) return;
+        refreshSession().then(function (u) { if ((u ? u.uid : null) !== lastKey) notify(u); });
+      }, 60000);
+      return function () { clearInterval(timer); };
     },
-    redirectResult() { return getRedirectResult(auth); },
-    /* قيد الإيميل: بيمنع حسابين بنفس الإيميل.
-       لو الـ Rules مش سامحة بكتابة القيد، الدخول بيكمّل عادي — القيد مش شرط للدخول. */
+    signUp(name, email, pass) {
+      /* في Appwrite 2.x إنشاء الحساب مش بيعمل جلسة — بنعمل الجلسة بعدها على طول */
+      return account.create({ userId: ID.unique(), email: email, password: pass, name: name })
+        .then(function () { return account.createEmailPasswordSession({ email: email, password: pass }); })
+        .then(afterSession);
+    },
+    signIn(email, pass) {
+      return account.createEmailPasswordSession({ email: email, password: pass }).then(afterSession);
+    },
+    currentUser() { return current; },
+    hasPassword() { return !!(current && current.hasPassword); },
+    setPassword(pass) {
+      if (!current) return Promise.reject({ code: "auth/requires-recent-login" });
+      return account.updatePassword({ password: pass }).then(function (u) { current = mapUser(u); return true; });
+    },
+    /* الدخول بجوجل: Appwrite بيعمل redirect للصفحة نفسها وبعدها الجلسة بتبقى موجودة */
+    signInGoogle() {
+      const here = location.origin + location.pathname;
+      const base = String(CFG.endpoint || "").replace(/\/+$/, "");
+      const url = base + "/account/sessions/oauth2/google?project=" + encodeURIComponent(CFG.projectId) +
+        "&success=" + encodeURIComponent(here) + "&failure=" + encodeURIComponent(here);
+      let opened = null;
+      try { opened = window.open(url, "_blank"); } catch (e) { opened = null; }
+      if (!opened) { try { location.href = url; } catch (e) {} }
+      setTimeout(function () { showOAuthFallback(url); }, 1600);
+      return new Promise(function () {});
+    },
+    /* رجوع من جوجل: Appwrite بيرجّع userId و secret في الرابط */
+    redirectResult() {
+      const q = new URLSearchParams(location.search);
+      const tokenId = q.get("tokenId") || q.get("userId") || "";
+      const secret = q.get("secret") || "";
+      const back = !!(tokenId || secret || q.get("error"));
+      if (!back) return Promise.resolve(null);
+      try { history.replaceState(null, "", location.pathname + (location.hash || "")); } catch (e) {}
+      if (q.get("error")) return Promise.reject({ code: "rafiq/oauth-failed", message: q.get("error_description") || q.get("error") || "" });
+      const settle = function () {
+        return account.get().then(function (u) { current = mapUser(u); return { user: current }; })
+          .catch(function (e) {
+            throw { code: "rafiq/session-failed", message: "الجلسة اتعملت بس الحساب مش راجع (" + ((e && (e.message || e.code)) || "unknown") + ")" };
+          });
+      };
+      /* Appwrite بيرجّع tokenId (أو userId في النسخ الأقدم) + secret. لازم نبدّلهم بجلسة بنفسنا
+         لأن كوكي الجلسة ممكن يتوه في متصفحات الموبايل. */
+      if (tokenId && secret) {
+        return account.createSession({ userId: tokenId, secret: secret }).then(settle).catch(function (err) {
+          const msg = (err && (err.message || err.code)) || "unknown";
+          throw { code: "rafiq/session-failed", message: "تبديل توكن جوجل فشل: " + msg };
+        });
+      }
+      return settle();
+    },
+    /* قيد الإيميل: صف واحد لكل إيميل — معرّفه بصمة الإيميل، فالتكرار بيترفض من السيرفر */
     claimEmail(u) {
       const key = emailKeyOf(u && u.email);
       if (!key) return Promise.resolve(false);
-      const eref = emailRef(key);
-      return getDoc(eref).then(function (snap) {
-        if (snap.exists()) {
-          if (snap.data().uid === u.uid) return true;
+      const uid = u.uid;
+      return emailRowId(key).then(function (rid) {
+        return readRow(T_EMAILS, rid).then(function (row) {
+          if (!row || row.uid === uid) {
+            if (row) return true;
+            return db.createRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid, data: { uid: uid, email: key, createdAt: Date.now() } })
+              .then(function () { return true; })
+              .catch(function () {
+                /* خسر السباق: حد تاني خد نفس الإيميل في نفس اللحظة */
+                return readRow(T_EMAILS, rid).then(function (r2) {
+                  if (r2 && r2.uid !== uid) throw { code: "rafiq/email-taken" };
+                  return true;
+                });
+              });
+          }
           throw { code: "rafiq/email-taken" };
-        }
-        return setDoc(eref, { uid: u.uid, email: key, createdAt: Date.now() })
-          .then(function () { return true; })
-          .catch(function () {
-            /* خسر السباق: حد تاني خد نفس الإيميل في نفس اللحظة */
-            return getDoc(eref).then(function (s2) {
-              if (s2.exists() && s2.data().uid !== u.uid) throw { code: "rafiq/email-taken" };
-              return true;
-            }).catch(function () { return true; });
-          });
-      }).catch(function (e) {
-        if (e && e.code === "rafiq/email-taken") throw e;
-        return true;   /* مش قادرين نقرا القيد — منوقفش الدخول */
+        }).catch(function (e) {
+          if (e && e.code === "rafiq/email-taken") throw e;
+          return true;   /* مش قادرين نقرا القيد — منوقفش الدخول */
+        });
       });
     },
-    /* حذف حساب: المستند، البروفايل العام، وبعدهم قيد الإيميل (الترتيب مقصود) */
+    /* حذف حساب: الصف، البروفايل العام، وبعدهم قيد الإيميل (الترتيب مقصود) */
     deleteUserAccount(uid, mail) {
       const key = emailKeyOf(mail);
-      return deleteDoc(userRef(uid))
-        .then(function () { return deleteDoc(doc(db, "public_profiles", uid)).catch(function () {}); })
-        .then(function () { return key ? deleteDoc(emailRef(key)).catch(function () {}) : null; });
-    },
-    signOutNow() { return signOut(auth); },
-    getUser(uid) { return getDoc(userRef(uid)).then((s) => (s.exists() ? s.data() : null)); },
-    setUser(uid, data) { return setDoc(userRef(uid), data, { merge: true }); },
-    setPublic(uid, data) { return setDoc(doc(db, "public_profiles", uid), data, { merge: true }); },
-    listPublic(max) {
-      return getDocs(query(collection(db, "public_profiles"), orderBy("points", "desc"), limit(max || 50)))
-        .then(function (snap) {
-          return snap.docs.map(function (d) { return Object.assign({ uid: d.id }, d.data()); });
+      return db.deleteRow({ databaseId: DB, tableId: T_USERS, rowId: uid }).catch(function () {})
+        .then(function () { return db.deleteRow({ databaseId: DB, tableId: T_PUB, rowId: uid }).catch(function () {}); })
+        .then(function () {
+          if (!key) return null;
+          return emailRowId(key).then(function (rid) {
+            return db.deleteRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid }).catch(function () {});
+          });
         });
+    },
+    signOutNow() {
+      return account.deleteSession({ sessionId: "current" }).catch(function () {}).then(function () {
+        current = null;
+        notify(null);
+      });
+    },
+    getUser(uid) {
+      return readRow(T_USERS, uid).then(function (r) {
+        const d = decode(T_USERS, r);
+        if (!d) return d;
+        return isAdminMember().then(function (a) { if (a) d.role = "admin"; return d; });
+      });
+    },
+    setUser(uid, data) { return writeRow(T_USERS, uid, data, userPerms(uid)); },
+    setPublic(uid, data) { return writeRow(T_PUB, uid, data, pubPerms(uid)); },
+    listPublic(max) {
+      const cap = max || 50;
+      return pageAll(T_PUB, cap).then(function (rows) {
+        const out = rows.map(function (r) { return Object.assign({ uid: r.$id }, decode(T_PUB, r)); });
+        out.sort(function (a, b) { return (b.points || 0) - (a.points || 0); });
+        return out.slice(0, cap);
+      });
     },
     listUsers(max) {
-      return getDocs(query(collection(db, "users"), orderBy("points", "desc"), limit(max || 50)))
-        .then(function (snap) {
-          return snap.docs.map(function (d) { return Object.assign({ uid: d.id }, d.data()); });
-        });
+      const cap = max || 50;
+      return pageAll(T_USERS, cap).then(function (rows) {
+        const out = rows.map(function (r) { return Object.assign({ uid: r.$id }, decode(T_USERS, r)); });
+        out.sort(function (a, b) { return (b.points || 0) - (a.points || 0); });
+        return out.slice(0, cap);
+      });
     },
     countTeams() {
-      /* عدّاد بدل قراءة كل مستندات الفرق: قراءة واحدة لكل ١٠٠٠ مستند */
-      if (getCountFromServer) {
-        return getCountFromServer(collection(db, "teams")).then(function (s) { return s.data().count; })
-          .catch(function () { return getDocs(collection(db, "teams")).then(function (s) { return s.size; }); });
-      }
-      return getDocs(collection(db, "teams")).then(function (s) { return s.size; });
+      return db.listRows({ databaseId: DB, tableId: T_TEAMS, queries: [Query.limit(1)], total: true })
+        .then(function (res) { return res.total || 0; })
+        .catch(function () { return pageAll(T_TEAMS, 100000).then(function (rows) { return rows.length; }); });
     },
-    patchUser(uid, patch) { return updateDoc(userRef(uid), patch); },
+    patchUser(uid, patch) { return patchRow(T_USERS, uid, patch); },
     listContent() {
-      return getDoc(CATALOG_REF).then(function (s) {
-        const d = s.exists() ? s.data() : null;
-        if (d && Array.isArray(d.items) && d.items.length) return d.items;
-        return readContentCollection().then(function (items) { writeCatalog(items); return items; });
-      }).catch(function () { return readContentCollection(); });
-    },
-    saveContent(id, data) {
-      return setDoc(doc(db, "content", id), data, { merge: true }).then(function () {
-        return syncCatalogItem(id, false).then(function () { return null; });
+      return pageAll(T_CONTENT, 100000).then(function (rows) {
+        return rows.map(function (r) { return decode(T_CONTENT, r); });
       });
     },
-    removeContent(id) {
-      return deleteDoc(doc(db, "content", id)).then(function () {
-        return syncCatalogItem(id, true).then(function () { return null; });
+    saveContent(id, data) { return writeRow(T_CONTENT, id, data, null); },
+    removeContent(id) { return db.deleteRow({ databaseId: DB, tableId: T_CONTENT, rowId: id }); },
+    getTeam(code) { return readRow(T_TEAMS, code).then(function (r) { return decode(T_TEAMS, r); }); },
+    createTeam(code, data) {
+      const s = split(T_TEAMS, data);
+      const payload = Object.assign({}, s.out);
+      if (Object.keys(s.extra).length) payload.extra = JSON.stringify(s.extra);
+      return db.createRow({
+        databaseId: DB, tableId: T_TEAMS, rowId: code, data: payload,
+        permissions: [Permission.read(Role.users()), Permission.update(Role.users()),
+                      Permission.delete(Role.user((data && data.ownerUid) || "none"))]
       });
     },
-    getTeam(code) { return getDoc(teamRef(code)).then((s) => (s.exists() ? s.data() : null)); },
-    createTeam(code, data) { return setDoc(teamRef(code), data); },
-    setMember(code, uid, member) { return updateDoc(teamRef(code), { ["members." + uid]: member }); },
-    removeMember(code, uid) { return updateDoc(teamRef(code), { ["members." + uid]: deleteField() }); },
-    patchTeam(code, patch) { return updateDoc(teamRef(code), patch); },
-    deleteTeam(code) { return deleteDoc(teamRef(code)); }
+    setMember(code, uid, member) {
+      return readRow(T_TEAMS, code).then(function (row) {
+        const t = decode(T_TEAMS, row) || {};
+        const members = Object.assign({}, t.members || {});
+        members[uid] = member;
+        return writeRow(T_TEAMS, code, { members: members });
+      });
+    },
+    removeMember(code, uid) {
+      return readRow(T_TEAMS, code).then(function (row) {
+        const t = decode(T_TEAMS, row) || {};
+        const members = Object.assign({}, t.members || {});
+        delete members[uid];
+        return writeRow(T_TEAMS, code, { members: members });
+      });
+    },
+    patchTeam(code, patch) { return patchRow(T_TEAMS, code, patch); },
+    deleteTeam(code) { return db.deleteRow({ databaseId: DB, tableId: T_TEAMS, rowId: code }); }
   };
 }
 
@@ -6396,7 +6621,7 @@ function mockApi() {
   };
 }
 
-const api = MOCK ? mockApi() : fbApi();
+const api = MOCK ? mockApi() : awApi();
 
 /* ---------- state ---------- */
 const S = { user: null, doc: null, team: null, teamCode: null, busy: false, tab: "in", err: "", ok: "",
@@ -6808,7 +7033,7 @@ function loadBoard() {
   renderBoard();
   return api.listPublic(50)
     .then(function (list) { S.board = list || []; renderBoard(); })
-    .catch(function () { S.boardErr = "مش قادر أجيب الترتيب — اتأكد إن الـ Rules في Firestore بتسمح بالقراءة."; renderBoard(); });
+    .catch(function () { S.boardErr = "مش قادر أجيب الترتيب — اتأكد إن صلاحيات قاعدة البيانات بتسمح بالقراءة."; renderBoard(); });
 }
 
 function renderBoard() {
@@ -6877,6 +7102,35 @@ function doAuth(f) {
   const p = S.tab === "up" ? api.signUp(name, email, pass) : api.signIn(email, pass);
   p.then(() => { S.ok = S.tab === "up" ? "اتعمل حسابك ✓" : "أهلاً بيك ✓"; setBusy(false); renderAll(); })
    .catch((err) => { S.err = authMsg(err); setBusy(false); refreshAuth(); });
+}
+
+/* لو جوجل مش بيفتح (متصفح جوه تطبيق أو WebView): بديل واضح بدل زرار ميت */
+function showOAuthFallback(url) {
+  if (document.visibilityState === "hidden") return;
+  if (document.getElementById("oauth-fb")) return;
+  try { setBusy(false); } catch (e) {}
+  const intent = "intent://" + location.host + location.pathname + "#Intent;scheme=https;package=com.android.chrome;end";
+  const d = document.createElement("div");
+  d.id = "oauth-fb";
+  d.setAttribute("dir", "rtl");
+  d.style.cssText = "position:fixed;inset:0;z-index:9999;background:rgba(8,8,10,.86);display:flex;align-items:center;justify-content:center;padding:18px";
+  d.innerHTML = '<div style="max-width:360px;width:100%;background:#141417;border:1px solid #2a2a30;border-radius:18px;padding:22px;text-align:center;color:#f2efe8;font-family:Tajawal,Segoe UI,Tahoma,sans-serif">' +
+    '<div style="font-size:34px;margin-bottom:8px">\ud83d\udcf1</div>' +
+    '<h3 style="margin:0 0 8px;font-size:18px">\u062c\u0648\u062c\u0644 \u0645\u0634 \u0628\u064a\u062a\u0641\u062a\u062d \u0645\u0646 \u0647\u0646\u0627</h3>' +
+    '<p style="margin:0 0 16px;color:#a9a39a;font-size:14px;line-height:1.7">\u0625\u0646\u062a \u0641\u0627\u062a\u062d \u0627\u0644\u0645\u0646\u0635\u0629 \u0645\u0646 \u062c\u0648\u0647 \u0645\u062a\u0635\u0641\u062d \u062a\u0637\u0628\u064a\u0642 \u062a\u0627\u0646\u064a\u060c \u0648\u062c\u0648\u062c\u0644 \u0628\u064a\u0631\u0641\u0636 \u0627\u0644\u062f\u062e\u0648\u0644 \u0641\u064a \u0627\u0644\u062d\u0627\u0644\u0629 \u062f\u064a. \u0627\u0641\u062a\u062d\u0647\u0627 \u0641\u064a \u0643\u0631\u0648\u0645 \u0648\u0647\u062a\u0634\u062a\u063a\u0644 \u0639\u0627\u062f\u064a.</p>' +
+    '<a href="' + intent + '" style="display:block;text-decoration:none;padding:12px 16px;border-radius:12px;font-weight:700;background:linear-gradient(180deg,#e7c877,#c9a24a);color:#1a1408;margin-bottom:8px">\u0627\u0641\u062a\u062d \u0641\u064a \u0643\u0631\u0648\u0645</a>' +
+    '<button type="button" id="oauth-copy" style="width:100%;padding:11px 16px;border-radius:12px;background:transparent;border:1px solid #2a2a30;color:#f2efe8;font-weight:600;margin-bottom:8px;font-family:inherit">\u0627\u0646\u0633\u062e \u0644\u064a\u0646\u0643 \u0627\u0644\u0645\u0646\u0635\u0629</button>' +
+    '<button type="button" id="oauth-close" style="width:100%;padding:11px 16px;border-radius:12px;background:transparent;border:1px solid #2a2a30;color:#a9a39a;font-weight:600;font-family:inherit">\u0625\u063a\u0644\u0627\u0642</button>' +
+    '</div>';
+  document.body.appendChild(d);
+  const cp = d.querySelector("#oauth-copy");
+  cp.addEventListener("click", function () {
+    const link = location.origin + location.pathname;
+    const done = function () { cp.textContent = "\u0627\u062a\u0646\u0633\u062e \u2713"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(done).catch(function () { cp.textContent = link; });
+    else cp.textContent = link;
+  });
+  d.querySelector("#oauth-close").addEventListener("click", function () { d.remove(); });
 }
 
 function doGoogle() {
@@ -7615,7 +7869,7 @@ function saveAdminForm(f) {
     S.adminEditId = null;
     return refreshContent(true);
   }).catch(function () {
-    adminErr("مش قادر أحفظ — اتأكد إن الـ Rules الجديدة ملزوقة.");
+    adminErr("مش قادر أحفظ — اتأكد إن حسابك في فريق الأدمن وصلاحيات الحفظ مظبوطة.");
   });
 }
 
@@ -7626,7 +7880,7 @@ function deleteAdminItem(id) {
     S.adminEditId = null;
     return refreshContent(true);
   }).catch(function () {
-    adminErr("مش قادر أحذف — اتأكد إن الـ Rules الجديدة ملزوقة.");
+    adminErr("مش قادر أحذف — اتأكد إن حسابك في فريق الأدمن وصلاحيات الحذف مظبوطة.");
   });
 }
 
@@ -7700,7 +7954,7 @@ function loadAdminUsers() {
     S.ausers = (list || []).slice().sort(function (a, b) { return (b.createdAt || 0) - (a.createdAt || 0); });
     renderAdminUsers();
   }).catch(function () {
-    S.ausErr = "مش قادر أجيب الحسابات — اتأكد إن الـ Rules بتسمح للأدمن يقرا users.";
+    S.ausErr = "مش قادر أجيب الحسابات — اتأكد إن حسابك أدمن وصلاحيات القراءة مظبوطة.";
     renderAdminUsers();
   });
 }
@@ -7710,7 +7964,7 @@ function ausDelete(uid, mail, name) {
   if (S.user && uid === S.user.uid) { toast("مش هتقدر تحذف حسابك انت."); return; }
   const ok = window.confirm("هتحذف حساب " + (name || "الطالب") + "؟\n\n" +
     "هيتشال: بياناته ونقاطه وبروفايله العام وقيد الإيميل. مفيش رجوع.\n" +
-    "ملاحظة: حساب الدخول نفسه في Firebase بيفضل موجود (مش بنقدر نمسحه من المتصفح)، فلو دخل تاني هيبدأ من الأول.");
+    "ملاحظة: حساب الدخول نفسه على السيرفر بيفضل موجود (مش بنقدر نمسحه من المتصفح)، فلو دخل تاني هيبدأ من الأول.");
   if (!ok) return;
   const btn = document.querySelector('[data-ausdel="' + uid + '"]');
   if (btn) { btn.disabled = true; btn.textContent = "بيتحذف…"; }
@@ -7722,7 +7976,7 @@ function ausDelete(uid, mail, name) {
   }).catch(function (e) {
     if (btn) { btn.disabled = false; btn.textContent = "حذف"; }
     S.ausErr = "مش قادر أكمّل الحذف: " + ((e && (e.code || e.message)) || "حاول تاني") +
-      " — لو الحساب اتشال وقيد الإيميل فضل، راجع صلاحيات الحذف في الـ Rules.";
+      " — لو الحساب اتشال وقيد الإيميل فضل، راجع صلاحيات الحذف في قاعدة البيانات.";
     renderAdminUsers();
   });
 }
@@ -7806,7 +8060,7 @@ function renderStats() {
           '<span class="lb-pts" style="font-size:12.5px;font-weight:600;color:var(--muted)">' + esc(relTime(u.updatedAt)) + "</span></div>";
       }).join("") + "</div>"
     : '<p class="rule" style="text-align:center">مفيش نشاط لسه.</p>';
-  h += '<p class="rule" style="text-align:center">الأرقام من مستندات الطلاب في Firestore. مفيش تسجيل لدقايق كل مادة، فمفيش «أكتر مادة».</p>';
+  h += '<p class="rule" style="text-align:center">الأرقام من صفوف الطلاب في قاعدة البيانات. مفيش تسجيل لدقايق كل مادة، فمفيش «أكتر مادة».</p>';
   root.innerHTML = h;
 }
 
@@ -7844,7 +8098,7 @@ function loadStats() {
     };
     renderStats();
   }).catch(function () {
-    S.statsErr = "مش قادر أجيب الأرقام — اتأكد إن الـ Rules الجديدة ملزوقة (محتاجة list للفرق للأدمن).";
+    S.statsErr = "مش قادر أجيب الأرقام — اتأكد إن حسابك أدمن وصلاحيات قراءة الفرق مظبوطة.";
     renderStats();
   });
 }
@@ -8518,7 +8772,7 @@ function addTeacher() {
     S.tSubj = subj;
     S.tOpen = id;
     return refreshContent(true);
-  }).catch(function () { adminErr("مش قادر أحفظ — اتأكد إن الـ Rules ملزوقة."); });
+  }).catch(function () { adminErr("مش قادر أحفظ — اتأكد إن صلاحيات الحفظ مظبوطة."); });
 }
 
 function addTeacherLecture(tid) {
@@ -8635,7 +8889,9 @@ function bootModule() {
     }).catch(function (err) {
       const c = (err && err.code) || "";
       if (c === "auth/popup-closed-by-user" || c === "auth/cancelled-popup-request") return;
-      S.err = authMsg(err); renderGate();
+      const m = (err && err.message) ? err.message : authMsg(err);
+      S.err = m; renderGate();
+      setTimeout(function () { try { toast(m); } catch (e) {} }, 60);
     });
   }
   api.onChange(handleUser);
@@ -8704,7 +8960,7 @@ bootModule();
 
 </script>
 <script>
-/* لو مكتبة Firebase مجابتش (مفيش نت) بعد 12 ثانية — رسالة واضحة بدل ما يقف مستني */
+/* لو مكتبة Appwrite مجابتش (مفيش نت) بعد 12 ثانية — رسالة واضحة بدل ما يقف مستني */
 setTimeout(function () {
   if (window.__RAFIQ_GATE_READY) return;
   var b = document.getElementById('gate-body');
