@@ -3644,7 +3644,7 @@ window.__CONTENT__ = {
     var found = [];
     Object.keys(BOOKQ.idx).forEach(function (k) {
       BOOKQ.idx[k].forEach(function (q) {
-        if (bookqNorm(q.subject) !== sid || bookqNorm(q.unit) !== unit) return;
+        if (bookqNorm(q.subject) !== sid) return;
         var ql = bookqNorm(q.lesson);
         if (ql && les && (les.indexOf(ql) !== -1 || ql.indexOf(les) !== -1)) found = found.concat([q]);
       });
