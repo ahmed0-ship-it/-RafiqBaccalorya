@@ -8782,6 +8782,8 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
+  function lectWord(n) { if (n === 1) return 'محاضرة واحدة'; if (n === 2) return 'محاضرتين'; if (n >= 3 && n <= 10) return n + ' محاضرات'; return n + ' محاضرة'; }
+  function daysWord(n) { if (n === 1) return 'يوم واحد'; if (n === 2) return 'يومين'; if (n >= 3 && n <= 10) return n + ' أيام'; return n + ' يوم'; }
   function iso(d) { var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (dd < 10 ? '0' + dd : dd); }
   function dt(s) { var p = s.split('-'); return new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)); }
   function fmtDay(s) { try { return dt(s).toLocaleDateString('ar-EG', { weekday: 'long' }); } catch (e) { return ''; } }
@@ -8827,7 +8829,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
       var row = el('div', 'rb-bp-chip');
       var t = el('div', null);
       t.appendChild(el('b', null, s.name));
-      t.appendChild(document.createTextNode(' — ' + s.lectures.length + ' محاضرة'));
+      t.appendChild(document.createTextNode(' — ' + lectWord(s.lectures.length)));
       row.appendChild(t);
       var b = el('button', 'rb-bp-x', 'شيل');
       b.type = 'button';
@@ -8878,7 +8880,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     if (!sch.rows.length) { out.appendChild(el('p', 'rb-bp-note', 'مفيش أيام مختارة.')); return; }
     var last = sch.rows[sch.rows.length - 1].iso;
     var sum = el('div', 'rb-bp-sum');
-    sum.appendChild(document.createTextNode('عندك ' + sch.total + ' محاضرة — اتوزّع ' + sch.placed + ' على ' + sch.rows.length + ' يوم، وتخلص '));
+    sum.appendChild(document.createTextNode('عندك ' + lectWord(sch.total) + ' — اتوزّعت ' + sch.placed + ' على ' + daysWord(sch.rows.length) + '، وتخلص '));
     sum.appendChild(el('b', null, fmtDay(last) + ' ' + fmtDate(last)));
     out.appendChild(sum);
     var tbl = el('table', 'rb-bp-table');
@@ -8905,7 +8907,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     out.appendChild(tbl);
     if (sch.left > 0) {
       var w = el('div', 'rb-bp-warn');
-      w.textContent = 'فاضل ' + sch.left + ' محاضرة مش داخلة في الأيام المختارة — زوّد أيام أو ساعات.';
+      w.textContent = 'فاضل ' + lectWord(sch.left) + ' مش داخلة في الأيام المختارة — زوّد أيام أو ساعات.';
       out.appendChild(w);
     }
     out.appendChild(el('p', 'rb-bp-note', 'كل محاضرة بساعة، وأقصى ' + MAXH + ' ساعات في اليوم. الجدول محفوظ على جهازك بس.'));
