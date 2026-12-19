@@ -2142,5 +2142,38 @@
     "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
     "file": "quizzes/programming-7.json",
     "count": 12
+  },
+  {
+    "id": "programming-8",
+    "subject": "programming",
+    "unit": "3",
+    "lesson": "البنية العامة لتطبيقات الويب",
+    "lang": "en",
+    "unitBook": "Lesson 3-1",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-8.json",
+    "count": 12
+  },
+  {
+    "id": "programming-9",
+    "subject": "programming",
+    "unit": "3",
+    "lesson": "طرق الاتصال في تطبيقات الويب",
+    "lang": "en",
+    "unitBook": "Lesson 3-2",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-9.json",
+    "count": 11
+  },
+  {
+    "id": "programming-10",
+    "subject": "programming",
+    "unit": "3",
+    "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+    "lang": "en",
+    "unitBook": "Lesson 3-3",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-10.json",
+    "count": 12
   }
 ]
