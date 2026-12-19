@@ -8819,7 +8819,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
       for (var j = 0; j < rows.length && qi < queue.length; j++) {
         while (rows[j].items.length < caps[j] && qi < queue.length) { rows[j].items.push(queue[qi]); qi++; }
       }
-      perDay = rows.map(function (r) { return r.items.length; });
+      { perDay = rows.map(function (r) { return r.items.length; });
     }
     }
     var kept = rows.filter(function (r) { return r.items.length; });
