@@ -6099,6 +6099,11 @@ const CFG = window.RAFIQ_FIREBASE_CONFIG || {
 };
 /* لو الإعدادات ناقصة: منعملش initializeApp خالص، والباب بيقول للمستخدم يظبط الملف */
 const CFG_READY = !!(CFG.apiKey && CFG.projectId && CFG.authDomain);
+/* بيئات مش بتحافظ على بيانات المتصفح بين الصفحة وجوجل: التطبيق (WebView) أو الموقع مفتوح كتطبيق مثبّت */
+const NO_REDIRECT_ENV = !!window.RafiqApp ||
+  /;\s*wv\)/.test(navigator.userAgent || "") ||
+  (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+  navigator.standalone === true;
 /* رسالة الإيميل المكرر — نصها ثابت */
 const EMAIL_TAKEN_MSG = "الإيميل ده مربوط بحساب تاني على المنصة — ادخل بحسابك، أو كلّم الأدمن لو الحساب التاني مش بتاعك.";
 /* مفتاح الإيميل: حروف صغيرة من غير مسافات — ده معرّف مستند القيد */
@@ -6157,6 +6162,8 @@ function randCode() {
 
 function authMsg(err) {
   const c = (err && err.code) || "";
+  if (c === "rafiq/redirect-unsafe") return "جوجل مش بيتفتح من جوه التطبيق. افتح المنصة في كروم، وسجّل دخولك من هناك.";
+  if (c === "auth/missing-initial-state" || /missing initial state/i.test((err && err.message) || "")) return "الدخول بجوجل اتقطع في النص. جرّب تاني، ولو حصل تاني افتح المنصة في كروم.";
   if (c === "rafiq/email-taken") return EMAIL_TAKEN_MSG;
   if (c === "rafiq/no-email") return "حساب جوجل ده مش فيه إيميل — جرّب حساب تاني.";
   if (c === "rafiq/no-config") return "إعدادات Firebase لسه مش متظبطة — املا ملف firebase-config.js بقيم مشروعك.";
@@ -6226,6 +6233,7 @@ function fbApi() {
         .catch(function (err) {
           const c = (err && err.code) || "";
           if (c === "auth/popup-blocked" || c === "auth/operation-not-supported-in-this-environment") {
+            if (NO_REDIRECT_ENV) throw { code: "rafiq/redirect-unsafe" };
             return signInWithRedirect(auth, provider).then(function () { return null; });
           }
           throw err;
@@ -8713,4 +8721,29 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 </style>
 <script>
 (function(){function g(){if(location.hash.indexOf("#lecture")===0){location.hash="#home";}}window.addEventListener("hashchange",g);g();})();
+</script>
+<style>
+/* RB-GOOGLE-ONLY */
+#gate-body form,#gate-body .tabs{display:none!important}
+</style>
+<script>
+(function(){
+  var busy=false;
+  function clean(){
+    if(busy) return; busy=true;
+    try{
+      var b=document.getElementById('gate-body');
+      if(b){
+        b.querySelectorAll('form,.tabs').forEach(function(n){n.remove();});
+        Array.prototype.forEach.call(b.querySelectorAll('*'),function(n){
+          if(n.childElementCount===0 && (n.textContent||'').trim()==='أو'){ n.remove(); }
+        });
+      }
+    }catch(e){}
+    busy=false;
+  }
+  clean();
+  document.addEventListener('DOMContentLoaded',clean);
+  new MutationObserver(function(){ setTimeout(clean,50); }).observe(document.documentElement,{childList:true,subtree:true});
+})();
 </script>
