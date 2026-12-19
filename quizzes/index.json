@@ -461,7 +461,7 @@
     "id": "finance-l21-en",
     "subject": "finance",
     "unit": "21",
-    "lesson": "شركات الذكاء الاصطناعي ونماذج الأعمال",
+    "lesson": "شركات الذكاء الاصطناعي ونماذج عملها",
     "lang": "en",
     "sections": [
       "lang"
@@ -475,7 +475,7 @@
     "id": "finance-l21-ar",
     "subject": "finance",
     "unit": "21",
-    "lesson": "شركات الذكاء الاصطناعي ونماذج الأعمال",
+    "lesson": "شركات الذكاء الاصطناعي ونماذج عملها",
     "lang": "ar",
     "sections": [
       "ar"
@@ -517,7 +517,7 @@
     "id": "finance-l8-en",
     "subject": "finance",
     "unit": "8",
-    "lesson": "ابحث عن شركة حولك",
+    "lesson": "توسّع: ابحث عن شركة تعرفها",
     "lang": "en",
     "sections": [
       "lang"
@@ -531,7 +531,7 @@
     "id": "finance-l8-ar",
     "subject": "finance",
     "unit": "8",
-    "lesson": "ابحث عن شركة حولك",
+    "lesson": "توسّع: ابحث عن شركة تعرفها",
     "lang": "ar",
     "sections": [
       "ar"
@@ -545,7 +545,7 @@
     "id": "finance-l12-en",
     "subject": "finance",
     "unit": "12",
-    "lesson": "استخدم جدول بيانات لإدارة مصروفك",
+    "lesson": "توسّع: جدول بيانات لإدارة المصروف",
     "lang": "en",
     "sections": [
       "lang"
@@ -559,7 +559,7 @@
     "id": "finance-l12-ar",
     "subject": "finance",
     "unit": "12",
-    "lesson": "استخدم جدول بيانات لإدارة مصروفك",
+    "lesson": "توسّع: جدول بيانات لإدارة المصروف",
     "lang": "ar",
     "sections": [
       "ar"
@@ -573,7 +573,7 @@
     "id": "finance-l16-en",
     "subject": "finance",
     "unit": "16",
-    "lesson": "اعمل خطة عمل",
+    "lesson": "توسّع: أنشئ خطة عمل",
     "lang": "en",
     "sections": [
       "lang"
@@ -587,7 +587,7 @@
     "id": "finance-l16-ar",
     "subject": "finance",
     "unit": "16",
-    "lesson": "اعمل خطة عمل",
+    "lesson": "توسّع: أنشئ خطة عمل",
     "lang": "ar",
     "sections": [
       "ar"
@@ -601,7 +601,7 @@
     "id": "finance-l20-en",
     "subject": "finance",
     "unit": "20",
-    "lesson": "استثمر في الشركة اللي عملتها في الدرس ١٦",
+    "lesson": "توسّع: استثمر في شركتك",
     "lang": "en",
     "sections": [
       "lang"
@@ -615,7 +615,7 @@
     "id": "finance-l20-ar",
     "subject": "finance",
     "unit": "20",
-    "lesson": "استثمر في الشركة اللي عملتها في الدرس ١٦",
+    "lesson": "توسّع: استثمر في شركتك",
     "lang": "ar",
     "sections": [
       "ar"
