@@ -6076,6 +6076,8 @@ window.__CONTENT__ = {
   v.src = "promo.mp4";
 })();
 </script>
+<!-- إعدادات Firebase: تقدر تحط القيم في الملف ده بدل ما تكون جوه الصفحة -->
+<script src="firebase-config.js"></script>
 <script type="module">
 /* ===== رفيق البكالوريا — الحسابات والفرق (Firebase) ===== */
 window.__RAFIQ_MODULE_LOADED = true;
@@ -6161,7 +6163,7 @@ function authMsg(err) {
   if (c === "auth/popup-closed-by-user" || c === "auth/cancelled-popup-request") return "قفلت نافذة جوجل قبل ما تختار حساب — جرّب تاني.";
   if (c === "auth/popup-blocked") return "المتصفح منع نافذة جوجل — اسمح بالنوافذ المنبثقة وجرّب تاني.";
   if (c === "auth/unauthorized-domain") return "الدومين ده مش مضاف في Authorized domains في Firebase.";
-  if (c === "auth/account-exists-with-different-credential") return "الإيميل ده متسجل بطريقة تانية — جرّب بحساب جوجل تاني.";
+  if (c === "auth/account-exists-with-different-credential") return "الإيميل ده متسجل قبل كده بالإيميل وكلمة السر — ادخل بيهم من التبويب اللي تحت.";
   if (c === "auth/invalid-api-key" || c === "auth/api-key-not-valid" || c === "auth/configuration-not-found") return "مفاتيح Firebase مش مظبوطة — راجع الإعدادات.";
   if (c === "auth/email-already-in-use") return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول.";
   if (c === "auth/invalid-email") return "الإيميل مش مظبوط.";
