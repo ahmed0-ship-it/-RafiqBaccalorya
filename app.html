@@ -8731,12 +8731,12 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 </script>
 <style>
 /* RB-GOOGLE-ONLY */
-#gate-body form,#gate-body .tabs{display:none!important}
+/* RB-GOOGLE-ONLY: اتشالت — الفورم رجع للبوابة */
 </style>
 <script>
 (function(){
   var busy=false;
-  function clean(){
+  function clean(){ return;
     if(busy) return; busy=true;
     try{
       var b=document.getElementById('gate-body');
