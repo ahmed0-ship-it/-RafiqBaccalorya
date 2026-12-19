@@ -278,7 +278,7 @@ window.TRACKS = {
   /* الثقافة المالية مادة مستقلة متاحة لكل التخصصات */
   common: ["finance"],
   tracks: {
-    med:      { name: "طب وعلوم الحياة",    specialties: ["physics", "math"] },
+    med:      { name: "طب وعلوم الحياة",    specialties: ["chemistry", "math"] },
     eng:      { name: "هندسة وعلوم الحاسب", specialties: ["chemistry", "programming"] },
     business: { name: "الأعمال",            specialties: ["accounting", "business"] },
     arts:     { name: "الآداب والفنون",     specialties: ["psychology", "french", "german", "italian"] }
@@ -1896,7 +1896,7 @@ window.__CONTENT__ = {
     if (!list.length) return true;
     return list.indexOf(sec) !== -1;
   }
-  function subjAllowed(id) {
+  function subjAllowed(id) { if (typeof S !== "undefined" && S && S.isAdmin && S.showAll) return true;
     if (window.__RAFIQ_ADMIN) return true;
     var t = trackSubjects();
     if (t && id && t.indexOf(id) === -1) return false;
@@ -2126,7 +2126,7 @@ window.__CONTENT__ = {
     if (view === "teachers") renderTeachers();
     if (view === "mistakes") renderMistakes();
     if (view === "lecture") renderLecture(); else stopMarkMove();
-    if (view === "home") renderTodayPlan();
+    if (view === "home") { renderTodayPlan(); noTrackBanner(); } function noTrackBanner() { var v = document.getElementById("view-home"); if (!v) return; var old = document.getElementById("ntb"); if (old) old.remove(); if (effTrack()) return; var d = document.createElement("div"); d.id = "ntb"; d.className = "rule"; d.style.cssText = "margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-align:center"; d.innerHTML = "اختار مسارك عشان تشوف موادك بس. <button type=\"button\" class=\"btn btn-ghost\" id=\"ntb-go\" style=\"margin-inline-start:8px;padding:6px 12px;font-size:12.5px\">اختار مسارك</button>"; v.insertBefore(d, v.firstChild); var b = d.querySelector("#ntb-go"); if (b) b.addEventListener("click", function () { showSetup(true); }); }
     if (view === "exams") examRoute(); if (view === "assess") renderAssess();
     if (view === "profile") paintProfile();
     if (window.RAFIQ && typeof window.RAFIQ.onRoute === "function") window.RAFIQ.onRoute(view);
@@ -2347,7 +2347,7 @@ window.__CONTENT__ = {
     rebuild();
   }
 
-  var ASS = { filter: "all" };  function assessList() { var l = (CONTENT.exams || []).filter(function (e) { return (e.kind || "") === "weekly"; }); return l.sort(function (a, b) { var wa = parseInt(a.week, 10) || 0, wb = parseInt(b.week, 10) || 0; if (wa !== wb) return wa - wb; return (a.order || 0) - (b.order || 0); }); }  function renderAssess() { var root = document.getElementById("assess-root"); var chips = document.getElementById("assess-chips"); if (!root) return; var all = assessList(); if (!all.length) { root.innerHTML = '<div class="empty">مفيش تقييمات لسه.<br><span class="small">أول ما تضيف تقييم أسبوعي من ملف المحتوى هيظهر هنا.</span></div>'; if (chips && chips.parentNode) chips.parentNode.style.display = "none"; return; } var st = ASS.filter || "all"; function draw() {  var items = all.filter(function (e) { return st === "all" || e.subject === st; });  var doneN = items.filter(function (e) { return S.assessDone && S.assessDone[e.id]; }).length;  root.innerHTML = '<p class="rule">' + (doneN ? ("خلصت " + doneN + " من " + items.length) : ("عندك " + items.length + " تقييم")) + '</p><div class="cards">' + items.map(function (e) {   var isDone = !!(S.assessDone && S.assessDone[e.id]);   var meta = []; if (e.weekLabel) meta.push(e.weekLabel); if (e.periodLabel) meta.push(e.periodLabel); if (e.model) meta.push("نموذج " + e.model);   return '<article class="card"><div class="card-top"><span class="tag">' + esc(subjectName(e.subject)) + "</span>" + (isDone ? '<span class="tag">محلول ✓</span>' : '<span class="tag soft">لسه</span>') + "</div>" + "<h3>" + esc(e.title) + "</h3>" + (meta.length ? '<p>' + esc(meta.join(" · ")) + "</p>" : "") + '<div class="card-actions">' + (e.url ? '<button type="button" class="btn btn-gold" data-pdf="' + esc(e.url) + '" data-pdf-title="' + esc(e.title) + '">افتح التقييم</button>' : '<span class="tag soft">الملف مش مرفوع لسه</span>') + '<button type="button" class="btn btn-ghost" data-assess-done="' + esc(e.id) + '">' + (isDone ? "شيل علامة محلول" : "علّمه محلول") + "</button></div></article>";  }).join("") + "</div>";  root.querySelectorAll("[data-assess-done]").forEach(function (b) { b.addEventListener("click", function () { S.assessDone = S.assessDone || {}; var id = b.getAttribute("data-assess-done"); if (S.assessDone[id]) delete S.assessDone[id]; else S.assessDone[id] = Date.now(); save(); draw(); }); }); } if (chips && chips.parentNode) { chips.parentNode.style.display = ""; buildChips(chips, st, function (s) { st = s; ASS.filter = s; draw(); }); } draw();  }  function startExam(id) {
+  function assessList() { var l = (CONTENT.exams || []).filter(function (e) { return (e.kind || "") === "weekly" && subjAllowed(e.subject || ""); });
     var ex = null;
     examList().forEach(function (e) { if (e.id === id) ex = e; });
     if (!ex || !ex.questions || !ex.questions.length) return;
@@ -5777,7 +5777,7 @@ window.__CONTENT__ = {
 
   function cardList() {
     var all = CONTENT.cards || [];
-    return CARD.subj === "all" ? all : all.filter(function (c) { return c.subject === CARD.subj; });
+    return all.filter(function (c) { return subjAllowed(c.subject || ""); }).filter(function (c) { return CARD.subj === "all" || c.subject === CARD.subj; });
   }
   function renderCards() {
     var root = document.getElementById("cards-root");
@@ -6706,13 +6706,13 @@ function renderAccount() {
       ? '<p class="rule">قسمك: <b>' + esc(sectionName(secNorm((effTrack() && effTrack().section) || S.section)) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
       : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
-    (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a></p>' : "") +
+    (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a> <button type="button" class="btn btn-ghost" id="show-all-toggle" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">' + (S.showAll ? "رجّع فلترة مساري" : "عرض كل المواد") + '</button></p>' : "") +
     '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' +
     '<div style="display:flex;gap:8px;align-items:center;margin:10px 0">' +
       '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
       '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0"><input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (api.hasPassword && api.hasPassword() ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (api.hasPassword && api.hasPassword() ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (api.hasPassword && api.hasPassword() ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
     '</div>' + msgBox();
-  var rnBtn = box.querySelector('#rn-save'); var rpBtn = box.querySelector('#rn-pass-save'); if (rpBtn) rpBtn.addEventListener('click', function () { var pin = box.querySelector('#rn-pass'); var pv = ((pin && pin.value) || ''); S.err = ''; S.ok = ''; if (pv.length < 6) { S.err = 'كلمة السر لازم ٦ حروف على الأقل.'; renderAccount(); return; } if (!api.setPassword) { S.err = 'مش متاح دلوقتي — حدّث الصفحة وجرّب تاني.'; renderAccount(); return; } api.setPassword(pv).then(function () { S.ok = 'اتحددت كلمة السر ✓ تقدر تدخل بالإيميل وكلمة السر.'; renderAccount(); }).catch(function (err) { S.err = authMsg(err); renderAccount(); }); });
+  var rnBtn = box.querySelector('#rn-save'); var saBtn = box.querySelector('#show-all-toggle'); if (saBtn) saBtn.addEventListener("click", function () { S.showAll = !S.showAll; save(); location.reload(); });
   if (rnBtn) rnBtn.addEventListener('click', function () {
     var inp = box.querySelector('#rn-name');
     var nm = ((inp && inp.value) || '').trim();
