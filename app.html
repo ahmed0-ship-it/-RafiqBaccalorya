@@ -1214,7 +1214,7 @@ button.tch-badge{cursor:pointer}
   <div class="gate-card">
     <svg class="gate-logo" viewBox="0 0 512 512" role="img" aria-label="شعار رفيق البكالوريا"><use href="#logoMark" xlink:href="#logoMark"></use></svg>
     <h1>رفيق <span class="gold">البكالوريا</span></h1>
-    <p class="gate-sub">المنصة للطلاب المسجلين بس. ادخل بحساب جوجل، وبعدها تلاقي كل حاجة جاهزة.</p>
+    <p class="gate-sub">المنصة للطلاب المسجلين بس. ادخل بجوجل أو بالإيميل وكلمة السر، وبعدها تلاقي كل حاجة جاهزة.</p>
     <div class="gate-video" id="gate-video" hidden>
       <video id="gate-video-el" muted loop playsinline preload="metadata" width="1280" height="720" aria-label="فيديو تعريفي برفيق البكالوريا"></video>
       <button class="gate-sound" type="button" id="gate-sound" aria-label="تشغيل الصوت" aria-pressed="false">
@@ -6082,7 +6082,7 @@ window.__CONTENT__ = {
 /* ===== رفيق البكالوريا — الحسابات والفرق (Firebase) ===== */
 window.__RAFIQ_MODULE_LOADED = true;
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
-import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult }
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, EmailAuthProvider, linkWithCredential, updatePassword }
   from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
 import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, collection, query, orderBy, limit, getDocs, getCountFromServer }
   from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
@@ -6172,7 +6172,7 @@ function authMsg(err) {
   if (c === "auth/unauthorized-domain") return "الدومين ده مش مضاف في Authorized domains في Firebase.";
   if (c === "auth/account-exists-with-different-credential") return "الإيميل ده متسجل قبل كده بالإيميل وكلمة السر — ادخل بيهم من التبويب اللي تحت.";
   if (c === "auth/invalid-api-key" || c === "auth/api-key-not-valid" || c === "auth/configuration-not-found") return "مفاتيح Firebase مش مظبوطة — راجع الإعدادات.";
-  if (c === "auth/email-already-in-use") return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول.";
+  if (c === "auth/email-already-in-use") return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول."; if (c === "auth/credential-already-in-use") return "الإيميل ده عليه كلمة سر لحساب تاني — ادخل بجوجل وحدد كلمة سر من حسابي."; if (c === "auth/provider-already-linked") return "الحساب ده عنده كلمة سر بالفعل."; if (c === "auth/requires-recent-login") return "لأمان الحساب: اخرج وادخل تاني بجوجل، وبعدها حدد كلمة السر.";
   if (c === "auth/invalid-email") return "الإيميل مش مظبوط.";
   if (c === "auth/weak-password") return "كلمة السر لازم ٦ حروف على الأقل.";
   if (c === "auth/wrong-password" || c === "auth/invalid-credential" || c === "auth/invalid-login-credentials") return "الإيميل أو كلمة السر غلط.";
@@ -6224,7 +6224,7 @@ function fbApi() {
       return createUserWithEmailAndPassword(auth, email, pass)
         .then((cred) => updateProfile(cred.user, { displayName: name }).then(() => cred.user));
     },
-    signIn(email, pass) { return signInWithEmailAndPassword(auth, email, pass).then((c) => c.user); },
+    signIn(email, pass) { return signInWithEmailAndPassword(auth, email, pass).then((c) => c.user); }, currentUser() { return auth.currentUser; }, hasPassword() { const u0 = auth.currentUser; return !!(u0 && (u0.providerData || []).some(function (p) { return p.providerId === "password"; })); }, setPassword(pass) { const u0 = auth.currentUser; if (!u0) return Promise.reject({ code: "auth/requires-recent-login" }); const has = (u0.providerData || []).some(function (p) { return p.providerId === "password"; }); if (has) return updatePassword(u0, pass); if (!u0.email) return Promise.reject({ code: "rafiq/no-email" }); return linkWithCredential(u0, EmailAuthProvider.credential(u0.email, pass)).then(function () { return true; }); },
     /* الدخول بحساب جوجل: popup الأول، ولو المتصفح رفضه نكمّل بـ redirect */
     signInGoogle() {
       const provider = new GoogleAuthProvider();
@@ -6572,7 +6572,7 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
 function authFormHTML() {
   return '<div class="gsi">' +
       '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
-      '<p class="gsi-note">الدخول بحساب جوجل — مفيش كلمة سر للمنصة.</p>' +
+      '<p class="gsi-note">لو حسابك بجوجل، دوس الدخول بحساب جوجل أو حدد كلمة سر من حسابي.</p>' + '<div class="tabs" style="margin:14px auto 12px"><button type="button" data-tab="in" class="' + (S.tab === "up" ? "" : "active") + '">دخول</button><button type="button" data-tab="up" class="' + (S.tab === "up" ? "active" : "") + '">حساب جديد</button></div>' + '<form class="form-grid single" id="gate-form" autocomplete="on">' + (S.tab === "up" ? '<label class="field"><span>اسمك</span><input id="au-name" type="text" maxlength="40" autocomplete="name" placeholder="اسمك على المنصة"></label>' : "") + '<label class="field"><span>الإيميل</span><input id="au-email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></label>' + '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="' + (S.tab === "up" ? "new-password" : "current-password") + '" placeholder="٦ حروف على الأقل"></label>' + '<button class="btn btn-gold" type="submit">' + (S.tab === "up" ? "اعمل حساب" : "دخول") + '</button></form>' +
     '</div>' + msgBox();
 }
 
@@ -6706,9 +6706,9 @@ function renderAccount() {
     '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' +
     '<div style="display:flex;gap:8px;align-items:center;margin:10px 0">' +
       '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
-      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' +
+      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0"><input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (api.hasPassword && api.hasPassword() ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (api.hasPassword && api.hasPassword() ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (api.hasPassword && api.hasPassword() ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
     '</div>' + msgBox();
-  var rnBtn = box.querySelector('#rn-save');
+  var rnBtn = box.querySelector('#rn-save'); var rpBtn = box.querySelector('#rn-pass-save'); if (rpBtn) rpBtn.addEventListener('click', function () { var pin = box.querySelector('#rn-pass'); var pv = ((pin && pin.value) || ''); S.err = ''; S.ok = ''; if (pv.length < 6) { S.err = 'كلمة السر لازم ٦ حروف على الأقل.'; renderAccount(); return; } if (!api.setPassword) { S.err = 'مش متاح دلوقتي — حدّث الصفحة وجرّب تاني.'; renderAccount(); return; } api.setPassword(pv).then(function () { S.ok = 'اتحددت كلمة السر ✓ تقدر تدخل بالإيميل وكلمة السر.'; renderAccount(); }).catch(function (err) { S.err = authMsg(err); renderAccount(); }); });
   if (rnBtn) rnBtn.addEventListener('click', function () {
     var inp = box.querySelector('#rn-name');
     var nm = ((inp && inp.value) || '').trim();
