@@ -8705,3 +8705,12 @@ if ("serviceWorker" in navigator) {
 </script>
 </body>
 </html>
+<style>
+/* RB-HIDE-LECTURES */
+a[href="#lectures"],a[href="#lecture"]{display:none!important}
+#view-lectures,#view-lecture{display:none!important}
+#admin-root button[data-atype="lecture"]{display:none!important}
+</style>
+<script>
+(function(){function g(){if(location.hash.indexOf("#lecture")===0){location.hash="#home";}}window.addEventListener("hashchange",g);g();})();
+</script>
