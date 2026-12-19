@@ -1889,6 +1889,7 @@ window.__CONTENT__ = {
   try { window.SECN = secNorm; window.SECL = secList; } catch (e) {}
   /* أي عنصر من غير sections (أو بقيمة مش مفهومة) بيظهر للقسمين */
   function sectionAllowed(it) {
+    if (window.__RAFIQ_ADMIN) return true;
     var sec = secNorm(trackSection());
     if (!sec) return true;
     var list = secList(it && (it.sections || it.section));
@@ -1896,6 +1897,7 @@ window.__CONTENT__ = {
     return list.indexOf(sec) !== -1;
   }
   function subjAllowed(id) {
+    if (window.__RAFIQ_ADMIN) return true;
     var t = trackSubjects();
     if (t && id && t.indexOf(id) === -1) return false;
     if (!id) return true;
@@ -6453,6 +6455,7 @@ function handleUser(u) {
     S.track = null; S.spec = null; S.section = null; S.setup = null; S.editing = false;
     if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe("");
     S.isAdmin = false; S.adminItems = []; S.adminEditId = null;
+    try { window.__RAFIQ_ADMIN = false; } catch (e) {}
     const sbox = document.getElementById("setup");
     if (sbox) sbox.hidden = true;
     setGate(true); renderAll(); renderGate();
@@ -6479,6 +6482,7 @@ function handleUser(u) {
     S.spec = (_p && _p.spec) || d.spec || null;
     S.section = secNorm((_p && _p.section) || d.section) || null;
     S.isAdmin = d.role === "admin";
+    try { window.__RAFIQ_ADMIN = !!S.isAdmin; } catch (e) {}
     if (d.exams && window.RAFIQ && window.RAFIQ.mergeExams) window.RAFIQ.mergeExams(d.exams);
     if (d.done && window.RAFIQ && window.RAFIQ.mergeDone) window.RAFIQ.mergeDone(d.done);
     if (d.scores && window.RAFIQ && window.RAFIQ.mergeScores) window.RAFIQ.mergeScores(d.scores);
@@ -7161,6 +7165,8 @@ const secNorm = (typeof window !== "undefined" && window.SECN) ? window.SECN : _
 const secList = (typeof window !== "undefined" && window.SECL) ? window.SECL : _secList;
 
 function filterByTrack(cache) {
+  /* الأدمن بيشوف كل المحتوى — من غير فلترة قسم أو مسار أو تخصص */
+  if (S.isAdmin) return cache;
   const t = S.track, sec = secNorm(S.section), sp = String(S.spec || "").trim();
   const keep = function (it) {
     if (t && it.tracks && it.tracks.length && it.tracks.indexOf(t) === -1) return false;
