@@ -8808,14 +8808,22 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   function buildSchedule() {
     var queue = allLectures();
     var days = state.days.slice().sort(function (a, b) { return a.iso < b.iso ? -1 : (a.iso > b.iso ? 1 : 0); });
-    var rows = [], qi = 0;
-    for (var i = 0; i < days.length && qi < queue.length; i++) {
-      var cap = Math.min(MAXH, Math.max(1, parseInt(days[i].hours, 10) || 1));
+    var pref = state.pref instanceof Array && state.pref.length === days.length ? state.pref : null; var rows = [], caps = [], perDay = [], qi = 0;
+    for (var i = 0; i < days.length; i++) {
+      var cap = Math.min(MAXH, Math.max(1, parseInt(days[i].hours, 10) || 1)); var want = pref ? Math.min(pref[i] || 0, cap) : cap;
       var items = [];
-      while (cap >= 1 && qi < queue.length) { items.push(queue[qi]); qi++; cap--; }
-      if (items.length) rows.push({ iso: days[i].iso, items: items, hours: items.length });
+      while (items.length < want && qi < queue.length) { items.push(queue[qi]); qi++; }
+      rows.push({ iso: days[i].iso, items: items, hours: items.length }); caps.push(cap); perDay.push(items.length);
     }
-    return { rows: rows, total: queue.length, placed: qi, left: queue.length - qi };
+    if (qi < queue.length) {
+      for (var j = 0; j < rows.length && qi < queue.length; j++) {
+        while (rows[j].items.length < caps[j] && qi < queue.length) { rows[j].items.push(queue[qi]); qi++; }
+      }
+      perDay = rows.map(function (r) { return r.items.length; });
+    }
+    }
+    var kept = rows.filter(function (r) { return r.items.length; });
+    return { rows: kept, perDay: perDay, total: queue.length, placed: qi, left: queue.length - qi };
   }
 
   var state = load();
@@ -8862,6 +8870,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
             n.value = String(h);
             if (idx >= 0) state.days[idx].hours = h; else state.days.push({ iso: k, hours: h });
           } else if (idx >= 0) state.days.splice(idx, 1);
+          state.pref = null;
           save();
         }
         c.addEventListener('change', function () { sync(); renderOut(); });
@@ -8925,6 +8934,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     var name = sIn ? sIn.value.trim() : '';
     var lecs = parseLectures(lIn ? lIn.value : '');
     if (!name || !lecs.length) { msg('اكتب اسم المادة وعدد المحاضرات أو أسماءها.'); return; }
+    state.pref = null;
     state.subjects.push({ name: name, lectures: lecs });
     sIn.value = ''; lIn.value = '';
     save(); renderAll();
@@ -8971,7 +8981,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   shiftB.addEventListener('click', function () {
     var sch = buildSchedule();
     if (!sch.rows.length) { msg('مفيش جدول بعد — اختار أيام الأول.'); return; }
-    var lost = sch.rows[0];
+    var lost = sch.rows[0]; var loads = (sch.perDay || []).slice();
     var keep = [], lostHours = 2;
     for (var i = 0; i < state.days.length; i++) {
       if (state.days[i].iso === lost.iso) { lostHours = state.days[i].hours; }
@@ -8982,6 +8992,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     var nd = dt(lastIso); nd.setDate(nd.getDate() + 1);
     keep.push({ iso: iso(nd), hours: lostHours });
     state.days = keep;
+    state.pref = loads;
     save(); renderAll();
   });
   clearB.addEventListener('click', function () {
