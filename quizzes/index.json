@@ -2219,5 +2219,16 @@
     "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
     "file": "quizzes/programming-14.json",
     "count": 10
+  },
+  {
+    "id": "history-u1-l1",
+    "subject": "history",
+    "unit": "1",
+    "lesson": "بناء الدولة المصرية واستمرارها عبر التاريخ",
+    "lang": "ar",
+    "unitBook": "الوحدة الأولى — الدرس الأول",
+    "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+    "file": "quizzes/history-u1-l1.json",
+    "count": 18
   }
 ]
