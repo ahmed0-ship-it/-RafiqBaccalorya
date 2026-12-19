@@ -2863,6 +2863,7 @@ window.__CONTENT__ = {
       renderExamList();
       Object.keys(LISTS).forEach(function (k) { if (LISTS[k].rebuild) LISTS[k].rebuild(); });
       if (window.__QUIZ_REBUILD) window.__QUIZ_REBUILD();
+      if (typeof renderAssess === "function") renderAssess();
     },
     getTrack: function () { return TRACK; },
     getExams: function () { return S.exams; },
