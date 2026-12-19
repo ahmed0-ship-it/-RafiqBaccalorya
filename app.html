@@ -1529,9 +1529,9 @@ button.tch-badge{cursor:pointer}
   <section class="view" id="view-plan" data-view="plan" hidden>
     <div class="page-head">
       <h1>خطة المتراكم</h1>
-      <p>قول لأستاذك نازل كام محاضرة وانت في الكام، اختار الأيام اللي فاضي فيها، والمنصة توزّع المتراكم والجديد يوم بيوم حوالين مواعيدك الثابتة.</p>
+<p>اكتب محاضراتك في كل مادة، علّم الأيام اللي فاضي فيها وحدد ساعاتك، والمنصة تبني الجدول يوم بيوم — محاضرة ورا محاضرة، وبحد أقصى 3 ساعات في اليوم.</p>
     </div>
-    <div id="plan-root"></div>
+<div id="plan-root"></div><div id="rb-bp"></div>
   </section>
 
   <!-- ============ كروت المراجعة ============ -->
@@ -8761,6 +8761,235 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 </script>
 <style>/* RB-CERT-V2 */ #view-certificate .request-card,#view-certificate .note,#pf-cert{display:none!important} #rb-cert-form{display:grid;gap:10px;max-width:420px;margin:0 auto 16px;text-align:right} #rb-cert-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)} #rb-cert-form input,#rb-cert-form select{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;font-size:14px} #rb-cert-card{display:none;margin:18px auto;width:100%;max-width:640px;min-height:440px;background:#0b0b0c;color:#f5f1e6;border:2px solid #c9a227;border-radius:14px;padding:28px;text-align:center;position:relative;box-shadow:0 18px 40px -24px #000} #rb-cert-card.on{display:block} #rb-cert-card .c-logo{width:64px;height:64px;margin:0 auto 6px;display:block} #rb-cert-card .c-brand{font-size:13px;color:#c9a227;letter-spacing:1px} #rb-cert-card h2{font-size:25px;margin:10px 0 6px;color:#f0d98c} #rb-cert-card .c-line{font-size:14px;line-height:2;margin:6px 0;color:#efe9dc} #rb-cert-card .c-name{font-size:23px;font-weight:800;color:#fff;margin:10px 0;border-bottom:1px solid rgba(201,162,39,.45);display:inline-block;padding:0 18px 6px} #rb-cert-card .c-meta{font-size:13px;color:#c9c2b4;margin-top:10px} #rb-cert-card .c-seal{position:absolute;inset-inline-start:26px;bottom:22px;width:74px;height:74px;border:2px solid #c9a227;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;color:#c9a227;line-height:1.5;text-align:center;padding:6px} #rb-cert-card .c-date{position:absolute;inset-inline-end:26px;bottom:26px;font-size:12px;color:#c9c2b4} @media print{body *{visibility:hidden!important}#rb-cert-card,#rb-cert-card *{visibility:visible!important}#rb-cert-card{position:fixed;inset:0;margin:auto;box-shadow:none;border-radius:0;max-width:none;width:100%;height:100%;min-height:0;padding:48px}}</style>
 <script>/* RB-CERT-V2 */(function(){var v=document.getElementById("view-certificate");if(!v)return;var rc0=v.querySelector(".request-card");if(rc0)rc0.remove();if(document.getElementById("rb-cert-form"))return;var head=v.querySelector(".page-head p");if(head)head.textContent="اكتب اسمك واختار اليوم والمادة، والشهادة تطلع لك على طول — تقدر تطبعها أو تنزّلها PDF.";var SUBS=[["arabic","اللغة العربية"],["english","English"],["history","التاريخ"],["finance","الثقافة المالية"],["programming","البرمجة"],["chemistry","الكيمياء"],["physics","الفيزياء"],["math","الرياضيات"],["accounting","المحاسبة"],["business","إدارة الأعمال"],["psychology","علم النفس"],["french","الفرنساوي"],["german","الألماني"],["italian","الإيطالي"]];var wrap=document.createElement("div");wrap.className="rule";wrap.style.cssText="max-width:640px;margin:0 auto";var opts=SUBS.map(function(s){return '<option value="'+s[1]+'">'+s[1]+"</option>";}).join("");var today=new Date().toISOString().slice(0,10);wrap.innerHTML='<div id="rb-cert-form"><label>اسمك على الشهادة<input id="rb-c-name" type="text" maxlength="40" placeholder="اكتب اسمك زي ما تحب يطلع في الشهادة"></label><label>اليوم<input id="rb-c-date" type="date" value="'+today+'"></label><label>المادة<select id="rb-c-subj">'+opts+'</select></label><button type="button" class="btn btn-gold" id="rb-c-go">اطلع الشهادة</button></div><div id="rb-cert-card"><svg class="c-logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logoMark" xlink:href="#logoMark"></use></svg><div class="c-brand">منصة رفيق البكالوريا</div><h2>شهادة تقدير</h2><div class="c-line">تشهد منصة رفيق البكالوريا بأن</div><div class="c-name" id="rb-c-out-name">—</div><div class="c-line">قد أتمّ دراسة مادة <b id="rb-c-out-subj">—</b> باجتهاد ومثابرة، وأظهر التزامًا واضحًا في المذاكرة والمراجعة.</div><div class="c-line">نتمنى له دوام التوفيق والنجاح في خطواته القادمة.</div><div class="c-meta">شهادة صادرة من منصة رفيق البكالوريا</div><div class="c-seal">ختم<br>المنصة</div><div class="c-date" id="rb-c-out-date">—</div></div><p style="text-align:center;margin-top:12px" id="rb-c-print-wrap" hidden><button type="button" class="btn btn-gold" id="rb-c-print">اطبع أو نزّل PDF</button></p>';v.appendChild(wrap);var AR=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];function fmt(d){var p=String(d||"").split("-");if(p.length!==3)return d||"";return parseInt(p[2],10)+" "+AR[parseInt(p[1],10)-1]+" "+p[0];}document.getElementById("rb-c-go").addEventListener("click",function(){var nm=(document.getElementById("rb-c-name").value||"").trim();var dt=document.getElementById("rb-c-date").value;var sj=document.getElementById("rb-c-subj").value;if(nm.length<2){document.getElementById("rb-c-name").focus();return;}document.getElementById("rb-c-out-name").textContent=nm;document.getElementById("rb-c-out-subj").textContent=sj;document.getElementById("rb-c-out-date").textContent=fmt(dt);document.getElementById("rb-cert-card").classList.add("on");document.getElementById("rb-c-print-wrap").hidden=false;document.getElementById("rb-cert-card").scrollIntoView({behavior:"smooth",block:"center"});});document.getElementById("rb-c-print").addEventListener("click",function(){window.print();});})();</script>
+<style>/* RB-BP-V1 */ #view-plan #plan-root{display:none!important} #rb-bp{display:block} .rb-bp-step{border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 14px;background:rgba(255,255,255,.02)} .rb-bp-step h2{font-size:15px;margin:0 0 6px} .rb-bp-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .rb-bp-row input,.rb-bp-row select,#rb-bp-days input[type=number]{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;min-width:0} #rb-bp-subj{flex:1 1 180px} #rb-bp-lect{flex:2 1 260px} .rb-bp-chip{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-top:8px} .rb-bp-chip b{font-weight:600} .rb-bp-x{border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;font-size:12px} #rb-bp-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:10px} .rb-bp-day{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:13px} .rb-bp-day span{flex:1} .rb-bp-day input[type=number]{width:56px;text-align:center} .rb-bp-actions{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px} .rb-bp-sum{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13.5px} .rb-bp-sum b{color:#E9C46A} .rb-bp-table{width:100%;border-collapse:collapse;font-size:13.5px} .rb-bp-table th,.rb-bp-table td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top} .rb-bp-table th{background:rgba(233,196,106,.10);font-weight:600} .rb-bp-table td.rb-bp-h{color:#E9C46A;font-weight:600;white-space:nowrap} .rb-bp-lect{display:block;line-height:1.9} .rb-bp-lect i{font-style:normal;color:#E9C46A} .rb-bp-note{font-size:12.5px;color:var(--muted);margin-top:8px} .rb-bp-warn{border:1px solid #E9C46A;border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px} @media print{body.rb-bp-printing{background:#fff!important} body.rb-bp-printing .nav,body.rb-bp-printing .topbar,body.rb-bp-printing footer,body.rb-bp-printing .page-head p,body.rb-bp-printing .rb-bp-step,body.rb-bp-printing .rb-bp-actions,body.rb-bp-printing .rb-bp-note{display:none!important} body.rb-bp-printing #view-plan[hidden]{display:block!important} body.rb-bp-printing .page-head h1,body.rb-bp-printing .rb-bp-sum{color:#000!important} body.rb-bp-printing .rb-bp-table th{background:#f2e3b6!important;color:#000!important} body.rb-bp-printing .rb-bp-table th,body.rb-bp-printing .rb-bp-table td{border:1px solid #999!important;color:#000!important} body.rb-bp-printing .rb-bp-table td.rb-bp-h,body.rb-bp-printing .rb-bp-lect i{color:#8a6d1f!important} body.rb-bp-printing .rb-bp-sum{border-color:#999!important}}</style>
+<script>/* RB-BP-V1 */
+(function () {
+  var KEY = 'rafiq.backlog.v1';
+  var NL = String.fromCharCode(10);
+  var MAXH = 3;
+  var host = document.getElementById('view-plan');
+  if (!host) return;
+  var box = document.getElementById('rb-bp');
+  if (!box) { box = document.createElement('div'); box.id = 'rb-bp'; host.appendChild(box); }
+  var SUBJECTS = ['اللغة العربية', 'English', 'التاريخ', 'الثقافة المالية', 'البرمجة', 'الرياضيات', 'الفيزياء', 'الكيمياء', 'علم النفس', 'المحاسبة', 'إدارة أعمال', 'لغة تانية'];
+
+  function load() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) { var o = JSON.parse(raw); if (o && o.v === 1 && o.subjects instanceof Array) { o.days = o.days instanceof Array ? o.days : []; return o; } }
+    } catch (e) {}
+    return { v: 1, subjects: [], days: [] };
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function el(tag, cls, txt) { var n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; }
+  function iso(d) { var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (dd < 10 ? '0' + dd : dd); }
+  function dt(s) { var p = s.split('-'); return new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)); }
+  function fmtDay(s) { try { return dt(s).toLocaleDateString('ar-EG', { weekday: 'long' }); } catch (e) { return ''; } }
+  function fmtDate(s) { try { return dt(s).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' }); } catch (e) { return s; } }
+  function normNum(s) { var map = '٠١٢٣٤٥٦٧٨٩', out = ''; for (var i = 0; i < s.length; i++) { var k = map.indexOf(s.charAt(i)); out += k >= 0 ? String(k) : s.charAt(i); } return out; }
+  function parseLectures(v) {
+    var s = normNum(String(v || '').replace(/،/g, ',')).trim();
+    if (!s) return [];
+    if (/^[0-9]+$/.test(s)) { var n = parseInt(s, 10) || 0, a = []; for (var i = 1; i <= n; i++) a.push('محاضرة ' + i); return a; }
+    var parts = s.split(NL).join(',').split(','), out = [];
+    for (var j = 0; j < parts.length; j++) { var p = parts[j].trim(); if (p) out.push(p); }
+    return out;
+  }
+  function allLectures() {
+    var q = [];
+    for (var i = 0; i < state.subjects.length; i++) {
+      var s = state.subjects[i];
+      for (var j = 0; j < s.lectures.length; j++) q.push({ subject: s.name, name: s.lectures[j], n: j + 1 });
+    }
+    return q;
+  }
+  function buildSchedule() {
+    var queue = allLectures();
+    var days = state.days.slice().sort(function (a, b) { return a.iso < b.iso ? -1 : (a.iso > b.iso ? 1 : 0); });
+    var rows = [], qi = 0;
+    for (var i = 0; i < days.length && qi < queue.length; i++) {
+      var cap = Math.min(MAXH, Math.max(1, parseInt(days[i].hours, 10) || 1));
+      var items = [];
+      while (cap >= 1 && qi < queue.length) { items.push(queue[qi]); qi++; cap--; }
+      if (items.length) rows.push({ iso: days[i].iso, items: items, hours: items.length });
+    }
+    return { rows: rows, total: queue.length, placed: qi, left: queue.length - qi };
+  }
+
+  var state = load();
+
+  function renderSubjects() {
+    var wrap = document.getElementById('rb-bp-subs');
+    if (!wrap) return;
+    wrap.textContent = '';
+    if (!state.subjects.length) { wrap.appendChild(el('p', 'rb-bp-note', 'لسه مفيش مواد. اكتب المادة وعدد محاضراتها فوق.')); return; }
+    state.subjects.forEach(function (s, i) {
+      var row = el('div', 'rb-bp-chip');
+      var t = el('div', null);
+      t.appendChild(el('b', null, s.name));
+      t.appendChild(document.createTextNode(' — ' + s.lectures.length + ' محاضرة'));
+      row.appendChild(t);
+      var b = el('button', 'rb-bp-x', 'شيل');
+      b.type = 'button';
+      b.addEventListener('click', function () { state.subjects.splice(i, 1); save(); renderAll(); });
+      row.appendChild(b);
+      wrap.appendChild(row);
+    });
+  }
+  function renderDays() {
+    var wrap = document.getElementById('rb-bp-days');
+    if (!wrap) return;
+    wrap.textContent = '';
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    for (var i = 0; i < 21; i++) {
+      var d = new Date(today.getTime()); d.setDate(d.getDate() + i);
+      var key = iso(d);
+      var found = null;
+      for (var j = 0; j < state.days.length; j++) if (state.days[j].iso === key) found = state.days[j];
+      var row = el('label', 'rb-bp-day');
+      var cb = el('input'); cb.type = 'checkbox'; cb.checked = !!found;
+      var sp = el('span', null, fmtDay(key) + ' ' + fmtDate(key));
+      var num = el('input'); num.type = 'number'; num.min = '1'; num.max = String(MAXH); num.value = String(found ? found.hours : 2);
+      row.appendChild(cb); row.appendChild(sp); row.appendChild(num);
+      (function (k, c, n) {
+        function sync() {
+          var idx = -1;
+          for (var z = 0; z < state.days.length; z++) if (state.days[z].iso === k) idx = z;
+          if (c.checked) {
+            var h = Math.min(MAXH, Math.max(1, parseInt(n.value, 10) || 1));
+            n.value = String(h);
+            if (idx >= 0) state.days[idx].hours = h; else state.days.push({ iso: k, hours: h });
+          } else if (idx >= 0) state.days.splice(idx, 1);
+          save();
+        }
+        c.addEventListener('change', function () { sync(); renderOut(); });
+        n.addEventListener('change', function () { if (c.checked) { sync(); renderOut(); } });
+      })(key, cb, num);
+      wrap.appendChild(row);
+    }
+  }
+  function renderOut() {
+    var out = document.getElementById('rb-bp-out');
+    if (!out) return;
+    out.textContent = '';
+    if (!allLectures().length) { out.appendChild(el('p', 'rb-bp-note', 'ضيف موادك ومحاضراتها الأول، وبعدها اختار أيامك.')); return; }
+    if (!state.days.length) { out.appendChild(el('p', 'rb-bp-note', 'اختار الأيام اللي فاضي فيها الأول.')); return; }
+    var sch = buildSchedule();
+    if (!sch.rows.length) { out.appendChild(el('p', 'rb-bp-note', 'مفيش أيام مختارة.')); return; }
+    var last = sch.rows[sch.rows.length - 1].iso;
+    var sum = el('div', 'rb-bp-sum');
+    sum.appendChild(document.createTextNode('عندك ' + sch.total + ' محاضرة — اتوزّع ' + sch.placed + ' على ' + sch.rows.length + ' يوم، وتخلص '));
+    sum.appendChild(el('b', null, fmtDay(last) + ' ' + fmtDate(last)));
+    out.appendChild(sum);
+    var tbl = el('table', 'rb-bp-table');
+    var thead = el('thead'), trh = el('tr');
+    ['التاريخ', 'اليوم', 'المحاضرات', 'الساعات'].forEach(function (h) { trh.appendChild(el('th', null, h)); });
+    thead.appendChild(trh); tbl.appendChild(thead);
+    var tb = el('tbody');
+    sch.rows.forEach(function (r) {
+      var tr = el('tr');
+      tr.appendChild(el('td', 'rb-bp-h', fmtDate(r.iso)));
+      tr.appendChild(el('td', null, fmtDay(r.iso)));
+      var cell = el('td'), wrap = el('div');
+      r.items.forEach(function (it) {
+        var line = el('span', 'rb-bp-lect');
+        line.appendChild(el('i', null, it.subject + ': '));
+        line.appendChild(document.createTextNode(it.name));
+        wrap.appendChild(line);
+      });
+      cell.appendChild(wrap); tr.appendChild(cell);
+      tr.appendChild(el('td', null, r.hours + ' ساعة'));
+      tb.appendChild(tr);
+    });
+    tbl.appendChild(tb);
+    out.appendChild(tbl);
+    if (sch.left > 0) {
+      var w = el('div', 'rb-bp-warn');
+      w.textContent = 'فاضل ' + sch.left + ' محاضرة مش داخلة في الأيام المختارة — زوّد أيام أو ساعات.';
+      out.appendChild(w);
+    }
+    out.appendChild(el('p', 'rb-bp-note', 'كل محاضرة بساعة، وأقصى ' + MAXH + ' ساعات في اليوم. الجدول محفوظ على جهازك بس.'));
+  }
+  function renderAll() { renderSubjects(); renderDays(); renderOut(); }
+  function msg(t) {
+    var m = document.getElementById('rb-bp-msg');
+    if (!m) return;
+    m.textContent = t; m.style.display = 'block';
+    setTimeout(function () { m.style.display = 'none'; }, 4000);
+  }
+
+  function build() {
+    var sIn = document.getElementById('rb-bp-subj'), lIn = document.getElementById('rb-bp-lect');
+    var name = sIn ? sIn.value.trim() : '';
+    var lecs = parseLectures(lIn ? lIn.value : '');
+    if (!name || !lecs.length) { msg('اكتب اسم المادة وعدد المحاضرات أو أسماءها.'); return; }
+    state.subjects.push({ name: name, lectures: lecs });
+    sIn.value = ''; lIn.value = '';
+    save(); renderAll();
+  }
+
+  box.textContent = '';
+  var step1 = el('div', 'rb-bp-step');
+  step1.appendChild(el('h2', null, '١) موادك ومحاضراتك'));
+  step1.appendChild(el('p', 'rb-bp-note', 'اكتب اسم المادة، وبعدها عدد المحاضرات (زي 5) أو أسماءها (سطر أو فاصلة بين كل واحدة).'));
+  var row1 = el('div', 'rb-bp-row');
+  var sIn = el('input'); sIn.id = 'rb-bp-subj'; sIn.placeholder = 'اسم المادة'; sIn.setAttribute('list', 'rb-bp-subjects');
+  var dl = el('datalist'); dl.id = 'rb-bp-subjects';
+  SUBJECTS.forEach(function (s) { var o = el('option'); o.value = s; dl.appendChild(o); });
+  var lIn = el('input'); lIn.id = 'rb-bp-lect'; lIn.placeholder = 'مثال: 5   أو   أسماء المحاضرات';
+  var addB = el('button', 'btn btn-gold', 'أضف مادة'); addB.type = 'button'; addB.id = 'rb-bp-add';
+  addB.addEventListener('click', build);
+  row1.appendChild(sIn); row1.appendChild(lIn); row1.appendChild(addB);
+  step1.appendChild(row1); step1.appendChild(dl);
+  var subs = el('div'); subs.id = 'rb-bp-subs'; step1.appendChild(subs);
+  box.appendChild(step1);
+
+  var step2 = el('div', 'rb-bp-step');
+  step2.appendChild(el('h2', null, '٢) أيامك الفاضية'));
+  step2.appendChild(el('p', 'rb-bp-note', 'علّم الأيام اللي فاضي فيها وحدد الساعات المتاحة (أقصى ' + MAXH + ' ساعات في اليوم).'));
+  var days = el('div'); days.id = 'rb-bp-days'; step2.appendChild(days);
+  box.appendChild(step2);
+
+  var acts = el('div', 'rb-bp-actions');
+  var printB = el('button', 'btn btn-gold', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp-print';
+  var shiftB = el('button', 'btn btn-ghost', 'قدّم الأيام'); shiftB.type = 'button'; shiftB.id = 'rb-bp-shift';
+  var clearB = el('button', 'btn btn-ghost', 'امسح الخطة'); clearB.type = 'button'; clearB.id = 'rb-bp-clear';
+  acts.appendChild(printB); acts.appendChild(shiftB); acts.appendChild(clearB);
+  box.appendChild(acts);
+  var msgBox = el('div', 'rb-bp-warn'); msgBox.id = 'rb-bp-msg'; msgBox.style.display = 'none'; box.appendChild(msgBox);
+
+  var out = el('div'); out.id = 'rb-bp-out'; box.appendChild(out);
+
+  printB.addEventListener('click', function () {
+    document.body.classList.add('rb-bp-printing');
+    var done = function () { document.body.classList.remove('rb-bp-printing'); window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    setTimeout(function () { window.print(); setTimeout(done, 1500); }, 60);
+  });
+  shiftB.addEventListener('click', function () {
+    var sch = buildSchedule();
+    if (!sch.rows.length) { msg('مفيش جدول بعد — اختار أيام الأول.'); return; }
+    var lost = sch.rows[0];
+    var keep = [], lostHours = 2;
+    for (var i = 0; i < state.days.length; i++) {
+      if (state.days[i].iso === lost.iso) { lostHours = state.days[i].hours; }
+      else keep.push(state.days[i]);
+    }
+    var lastIso = lost.iso;
+    for (var k = 0; k < keep.length; k++) if (keep[k].iso > lastIso) lastIso = keep[k].iso;
+    var nd = dt(lastIso); nd.setDate(nd.getDate() + 1);
+    keep.push({ iso: iso(nd), hours: lostHours });
+    state.days = keep;
+    save(); renderAll();
+  });
+  clearB.addEventListener('click', function () {
+    state = { v: 1, subjects: [], days: [] };
+    save(); renderAll();
+  });
+
+  renderAll();
+})();
+</script>
 <script>/* rb-cert-end */
 })();
 </script>
