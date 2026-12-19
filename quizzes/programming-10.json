@@ -1,0 +1,210 @@
+{
+  "id": "programming-10",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+  "lang": "en",
+  "unitBook": "Lesson 3-3",
+  "title": "اختبر نفسك — أساسيات تكنولوجيا الواجهة الأمامية",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 69–75",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does HTML do in a web page?",
+      "options": [
+        "It defines the structure — headings, paragraphs and links",
+        "It adds colours and fonts",
+        "It adds behaviour and interactivity",
+        "It stores the data"
+      ],
+      "answer": 0,
+      "explain": "« HTML builds the structure — the headings, paragraphs, and links, like the frame of a building. »",
+      "ar": "HTML: الهيكل.",
+      "src": "Point!, p. 70"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does CSS do?",
+      "options": [
+        "It adds the appearance — colours, layout and fonts",
+        "It defines the structure",
+        "It adds behaviour and interactivity",
+        "It sends requests to the server"
+      ],
+      "answer": 0,
+      "explain": "« CSS adds the appearance — colours, layout, and fonts, like a building's interior. »",
+      "ar": "CSS: الشكل والألوان.",
+      "src": "p. 70"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does JavaScript add to a page?",
+      "options": [
+        "Behaviour and interactivity",
+        "Structure",
+        "Appearance",
+        "Data storage"
+      ],
+      "answer": 0,
+      "explain": "« JavaScript adds behavior — search boxes that respond, buttons that count, screens that update. »",
+      "ar": "JavaScript: السلوك والتفاعل.",
+      "src": "p. 70"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is semantic HTML?",
+      "options": [
+        "Describing each part of a page with tags that indicate its meaning",
+        "Using only colours to describe a page",
+        "Writing all the code in JavaScript",
+        "Storing the page in a database"
+      ],
+      "answer": 0,
+      "explain": "« Semantic HTML … the concept of describing each part of a web page using element names (tags) that indicate their meaning. »",
+      "ar": "HTML الدلالي: تاجات بمعنى.",
+      "src": "p. 71"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tag is used for navigation?",
+      "options": [
+        "<nav>",
+        "<header>",
+        "<main>",
+        "<footer>"
+      ],
+      "answer": 0,
+      "explain": "« Use <header> at the top, <nav> for navigation, <main> for the body, and <footer> at the bottom. »",
+      "ar": "<nav> للتنقل.",
+      "src": "p. 71"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which is a benefit of semantic HTML?",
+      "options": [
+        "Improved accessibility — screen readers can understand the structure",
+        "It makes the page load without a server",
+        "It encrypts the page",
+        "It replaces CSS"
+      ],
+      "answer": 0,
+      "explain": "Benefit ①: improved accessibility, because screen reader software can correctly understand the structure of the page.",
+      "ar": "فايدة: الوصولية (accessibility).",
+      "src": "p. 71"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is responsive design?",
+      "options": [
+        "A concept in which the layout is automatically adjusted according to different screen sizes",
+        "A design that uses only one colour",
+        "A design that works only on PCs",
+        "A design without images"
+      ],
+      "answer": 0,
+      "explain": "Worked Example C: responsive design adjusts the layout according to different screen sizes.",
+      "ar": "تصميم يتظبط على كل الشاشات.",
+      "src": "Worked Example, p. 72"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does using a framework provide?",
+      "options": [
+        "It removes the need to write all the code from scratch",
+        "It replaces HTML completely",
+        "It encrypts the page",
+        "It stores the data"
+      ],
+      "answer": 0,
+      "explain": "Worked Example D: a framework eliminates the need to write all code from scratch and allows efficient development.",
+      "ar": "الفريمورك بيوفر كتابة كل حاجة من الصفر.",
+      "src": "Worked Example, p. 72"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does SEO mean?",
+      "options": [
+        "Being found by search engines",
+        "Secure encryption online",
+        "A type of server error",
+        "A JavaScript framework"
+      ],
+      "answer": 0,
+      "explain": "Key terms: SEO — being found by search engines.",
+      "ar": "SEO: ظهور في محركات البحث.",
+      "src": "Key Terms, p. 74"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "CSS is a technology that adds behaviour to a web page.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — CSS adds appearance; JavaScript adds behaviour.",
+      "ar": "غلط — CSS للشكل.",
+      "src": "Worked Example, p. 72"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "HTML is a technology that defines the structure (skeleton) of a web page.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — HTML is the structure.",
+      "ar": "صح.",
+      "src": "Worked Example, p. 72"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Fill in the blank: « … the concept of adjusting the layout according to different screen sizes such as PCs, smartphones and tablets is called ( d ). »",
+      "options": [
+        "responsive design",
+        "semantic HTML",
+        "an API",
+        "a status code"
+      ],
+      "answer": 0,
+      "explain": "The Exercise passage defines (d) as responsive design.",
+      "ar": "responsive design.",
+      "src": "Exercise, p. 75"
+    }
+  ],
+  "essays": [
+    {
+      "q": "A school club wants a page with a sign-up counter that works on phones and is easy for screen readers. Recommend how to separate HTML, CSS and JavaScript, and give two reasons for the separation.",
+      "a": "The three technologies should be separated by role. HTML holds the content and structure: a <header> with the club name, a <nav> for the menu, a <main> containing the sign-up form and the counter, and a <footer> for contact details — using semantic tags rather than plain boxes. CSS holds the appearance: colours, spacing and layout, plus a responsive design that adjusts the layout to phone, tablet and PC widths. JavaScript holds the behaviour: it reads the form, sends the sign-up with a POST request, and updates the counter without reloading the page. Two reasons for separating them: each part can be changed without breaking the others, so a new colour scheme or a new rule does not touch the structure; and semantic HTML plus separate CSS improves accessibility, because a screen reader can understand the structure of the page and announce the counter correctly."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "programming-9",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "طرق الاتصال في تطبيقات الويب",
+  "lang": "en",
+  "unitBook": "Lesson 3-2",
+  "title": "اختبر نفسك — طرق الاتصال في تطبيقات الويب",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 63–68",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the client–server model, what is the client?",
+      "options": [
+        "The browser or app that makes the request",
+        "The computer that stores the database",
+        "The protocol that carries the messages",
+        "The encryption key"
+      ],
+      "answer": 0,
+      "explain": "« Your browser is the client that makes the request; a server somewhere answers with a response. »",
+      "ar": "العميل = المتصفح اللي بيطلب.",
+      "src": "Point!, p. 64"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the role of the GET method?",
+      "options": [
+        "Retrieving data from the server",
+        "Sending data to the server",
+        "Encrypting the data",
+        "Deleting the database"
+      ],
+      "answer": 0,
+      "explain": "Table: GET — retrieve data from the server (displaying a web page, retrieving search results).",
+      "ar": "GET: جلب بيانات.",
+      "src": "Table, p. 65"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the role of the POST method?",
+      "options": [
+        "Sending data to the server",
+        "Retrieving data from the server",
+        "Encrypting the connection",
+        "Reporting a status code"
+      ],
+      "answer": 0,
+      "explain": "Table: POST — send data to the server (login information, form contents).",
+      "ar": "POST: إرسال بيانات.",
+      "src": "Table, p. 65"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does status code 200 mean?",
+      "options": [
+        "Success — the request was processed successfully",
+        "The page was not found",
+        "A server error occurred",
+        "The request was encrypted"
+      ],
+      "answer": 0,
+      "explain": "Status codes: 200 success, 404 page not found, 500 server error.",
+      "ar": "200 = نجاح.",
+      "src": "Table, p. 65"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does status code 404 mean?",
+      "options": [
+        "The page was not found",
+        "Success",
+        "A server error",
+        "The user is not logged in"
+      ],
+      "answer": 0,
+      "explain": "404 indicates that the page is not found.",
+      "ar": "404 = الصفحة مش موجودة.",
+      "src": "Solution, p. 66"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does status code 500 mean?",
+      "options": [
+        "A server error",
+        "Success",
+        "Page not found",
+        "The request was sent"
+      ],
+      "answer": 0,
+      "explain": "500 reports a server-side error.",
+      "ar": "500 = خطأ في السيرفر.",
+      "src": "Table, p. 65"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is HTTPS?",
+      "options": [
+        "HTTP with added SSL/TLS encryption",
+        "A faster version of HTTP without encryption",
+        "A database protocol",
+        "A programming language for servers"
+      ],
+      "answer": 0,
+      "explain": "Solution B: HTTPS adds SSL/TLS encryption to HTTP.",
+      "ar": "HTTPS = HTTP + تشفير.",
+      "src": "Solution, p. 66"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is an API?",
+      "options": [
+        "A system for exchanging data between different pieces of software",
+        "A technology for adjusting the appearance of pages",
+        "A technology for encrypting data",
+        "An HTTP method for retrieving data"
+      ],
+      "answer": 0,
+      "explain": "Solution: an API is a system for exchanging data between different pieces of software.",
+      "ar": "API: تبادل بيانات بين برامج.",
+      "src": "Exercise, p. 67"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "The GET method is used for sending data to the server.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — GET retrieves data; POST sends it.",
+      "ar": "غلط — GET بيجيب و POST بيبعت.",
+      "src": "Solution, p. 66"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "HTTPS adds SSL/TLS encryption to HTTP so the content is not easily intercepted.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — that is exactly how the lesson defines HTTPS.",
+      "ar": "صح.",
+      "src": "Solution, p. 66"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which protocol carries the messages between client and server?",
+      "options": [
+        "HTTP",
+        "HTML",
+        "CSS",
+        "SQL"
+      ],
+      "answer": 0,
+      "explain": "« HTTP carries the messages, and HTTPS adds SSL/TLS encryption. »",
+      "ar": "البروتوكول: HTTP.",
+      "src": "p. 68"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain how a client and a server communicate to make a web application work. Refer to the protocol, the HTTP methods GET and POST, the status code, and the role of an API.",
+      "a": "A web application works as an exchange: the client — the browser or app on the user's device — sends a request, and a server somewhere processes it and returns a response. The exchange follows shared rules called protocols: HTTP carries the messages, and HTTPS is HTTP with SSL/TLS encryption added, so the content cannot easily be intercepted. Each request carries an HTTP method that says what is wanted: GET retrieves data, such as displaying a page or returning search results, while POST sends data, such as login information or the contents of a form. Each response carries a status code that reports the result: 200 means success, 404 means the page was not found, and 500 means a server error, which lets the client react correctly. When two different pieces of software need to exchange data rather than a browser and a page, they do it through an API, which defines how the request and the data are structured."
+    }
+  ]
+}

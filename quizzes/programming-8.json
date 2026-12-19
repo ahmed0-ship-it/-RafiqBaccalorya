@@ -1,0 +1,210 @@
+{
+  "id": "programming-8",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "البنية العامة لتطبيقات الويب",
+  "lang": "en",
+  "unitBook": "Lesson 3-1",
+  "title": "اختبر نفسك — البنية العامة لتطبيقات الويب",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 56–62",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a web application?",
+      "options": [
+        "A program you use through your browser, with nothing to install",
+        "A program installed only on the server",
+        "A printed web page",
+        "A type of database"
+      ],
+      "answer": 0,
+      "explain": "« … you are using a web application — a program you use through your browser, with nothing to install. »",
+      "ar": "تطبيق ويب: برنامج بتستخدمه من المتصفح من غير تثبيت.",
+      "src": "Point!, p. 57"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier is the screen component that users interact with directly?",
+      "options": [
+        "Frontend",
+        "Backend",
+        "Database",
+        "Server"
+      ],
+      "answer": 0,
+      "explain": "Solution: the frontend is the screen component that users see and interact with.",
+      "ar": "الواجهة (frontend) هي الشاشة.",
+      "src": "Worked Example, p. 59"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier is responsible for server-side processing that users do not see?",
+      "options": [
+        "Backend",
+        "Frontend",
+        "Database",
+        "Browser"
+      ],
+      "answer": 0,
+      "explain": "Solution: the backend is the part responsible for server-side processing users do not see.",
+      "ar": "الخلفية (backend) هي المعالجة المخفية.",
+      "src": "p. 59"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier organizes, stores and manages data?",
+      "options": [
+        "Database",
+        "Frontend",
+        "Backend",
+        "Firewall"
+      ],
+      "answer": 0,
+      "explain": "Solution: a database is a system that organizes, stores and manages data.",
+      "ar": "قاعدة البيانات بتحفظ وتنظّم.",
+      "src": "p. 59"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the product-search example, what does the backend do?",
+      "options": [
+        "It searches the database for products that match the criteria",
+        "It displays the results on the screen",
+        "It receives the keywords from the user",
+        "It stores the customer's password"
+      ],
+      "answer": 0,
+      "explain": "Step ③: the backend searches the database for products that match the criteria; the frontend displays the results.",
+      "ar": "الباك إند بيدوّر في قاعدة البيانات.",
+      "src": "Point!, p. 58"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement most appropriately describes the three-tier architecture?",
+      "options": [
+        "In response to user actions, the frontend, backend and database cooperate to perform processing",
+        "The frontend stores and manages data",
+        "The backend is the part users interact with in the browser",
+        "The database displays screens to users"
+      ],
+      "answer": 0,
+      "explain": "The three tiers cooperate: the frontend collects input, the backend processes, the database returns data.",
+      "ar": "التلات طبقات بتتعاون.",
+      "src": "Exercise, p. 62"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier does a product listing page belong to?",
+      "options": [
+        "Frontend",
+        "Backend",
+        "Database",
+        "None of these"
+      ],
+      "answer": 0,
+      "explain": "A page the user sees and interacts with is the frontend.",
+      "ar": "صفحة العرض = frontend.",
+      "src": "Exercise, p. 60"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier does stock checking processing belong to?",
+      "options": [
+        "Backend",
+        "Frontend",
+        "Database",
+        "Browser"
+      ],
+      "answer": 0,
+      "explain": "Processing that runs on the server is the backend.",
+      "ar": "فحص المخزون = backend.",
+      "src": "Exercise, p. 60"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier does the storage of order history belong to?",
+      "options": [
+        "Database",
+        "Frontend",
+        "Backend",
+        "Operating system"
+      ],
+      "answer": 0,
+      "explain": "Stored data belongs to the database tier.",
+      "ar": "تخزين الطلبات = database.",
+      "src": "Exercise, p. 60"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which tier does payment processing belong to?",
+      "options": [
+        "Backend",
+        "Frontend",
+        "Database",
+        "Screen"
+      ],
+      "answer": 0,
+      "explain": "Payment processing is server-side logic: the backend.",
+      "ar": "معالجة الدفع = backend.",
+      "src": "Exercise, p. 60"
+    },
+    {
+      "n": 11,
+      "type": "tf",
+      "lang": "en",
+      "q": "The backend runs on the server, not in the user's browser.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — the backend is the hidden server-side processing.",
+      "ar": "صح.",
+      "src": "Solution, p. 59"
+    },
+    {
+      "n": 12,
+      "type": "tf",
+      "lang": "en",
+      "q": "The database has the role of displaying screens to users.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — displaying screens is the frontend's role; the database stores and manages data.",
+      "ar": "غلط — العرض وظيفة الواجهة.",
+      "src": "Exercise, p. 62"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Trace how a search on an online shopping site moves through the three tiers, from the moment the user types the keywords to the moment the results appear. Name each tier and its role at each step.",
+      "a": "The user types keywords into the search box, and the frontend — the screen component the user interacts with directly — receives that input. The frontend then sends the keywords to the backend, which is the hidden processing that runs on the server rather than in the browser. The backend queries the database, the system that organizes, stores and manages the data, asking for the products that match the criteria. The database returns the data of the matching products to the backend, which organizes the results, for example by relevance or price, and returns them to the frontend. Finally the frontend displays the results on the user's screen. No single tier could do the job alone: the frontend cannot search millions of records, the backend cannot store them permanently, and the database cannot show anything to a person."
+    }
+  ]
+}
