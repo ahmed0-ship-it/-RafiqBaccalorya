@@ -6472,6 +6472,8 @@ function handleUser(u) {
       });
     }
     S.doc = d;
+
+    if (d.name) S.user.name = d.name;
     var _p = d.prefs || null;
     S.track = (_p && _p.track) || d.track || null;
     S.spec = (_p && _p.spec) || d.spec || null;
@@ -6701,7 +6703,22 @@ function renderAccount() {
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
       : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
     (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a></p>' : "") +
-    '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' + msgBox();
+    '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' +
+    '<div style="display:flex;gap:8px;align-items:center;margin:10px 0">' +
+      '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
+      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' +
+    '</div>' + msgBox();
+  var rnBtn = box.querySelector('#rn-save');
+  if (rnBtn) rnBtn.addEventListener('click', function () {
+    var inp = box.querySelector('#rn-name');
+    var nm = ((inp && inp.value) || '').trim();
+    if (!nm) return;
+    S.user.name = nm;
+    api.patchUser(S.user.uid, { name: nm }).catch(function () {});
+    if (api.setPublic) api.setPublic(S.user.uid, { name: nm }).catch(function () {});
+    if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe(nm);
+    renderAccount();
+  });
 }
 
 function renderTeam() {
