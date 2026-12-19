@@ -347,3 +347,10 @@ html[data-theme="light"] .rb-tile{
   .rb-btn,.rb-btn-gold:hover,.rb-part,.rb-part:hover,.rb-icon-btn,.rb-nav a{transition:none;transform:none}
   body{transition:none}
 }
+
+/* RB-HIDE-LECTURES: إزالة قسم المحاضرات من الواجهة (طلب الإدارة) */
+a[href="#lectures"],
+a[href="#lecture"]{display:none !important}
+#view-lectures,
+#view-lecture{display:none !important}
+#admin-root button[data-atype="lecture"]{display:none !important}
