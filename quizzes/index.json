@@ -2175,5 +2175,49 @@
     "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
     "file": "quizzes/programming-10.json",
     "count": 12
+  },
+  {
+    "id": "programming-11",
+    "subject": "programming",
+    "unit": "4",
+    "lesson": "أنواع الوسائط وخصائصها",
+    "lang": "en",
+    "unitBook": "Lesson 4-1",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-11.json",
+    "count": 11
+  },
+  {
+    "id": "programming-12",
+    "subject": "programming",
+    "unit": "4",
+    "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+    "lang": "en",
+    "unitBook": "Lesson 4-2",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-12.json",
+    "count": 10
+  },
+  {
+    "id": "programming-13",
+    "subject": "programming",
+    "unit": "4",
+    "lesson": "أساليب تقييم المواقع الإلكترونية",
+    "lang": "en",
+    "unitBook": "Lesson 4-3",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-13.json",
+    "count": 10
+  },
+  {
+    "id": "programming-14",
+    "subject": "programming",
+    "unit": "4",
+    "lesson": "عملية التحسين التكراري للمواقع",
+    "lang": "en",
+    "unitBook": "Lesson 4-4",
+    "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+    "file": "quizzes/programming-14.json",
+    "count": 10
   }
 ]
