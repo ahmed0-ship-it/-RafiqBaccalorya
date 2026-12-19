@@ -1,0 +1,178 @@
+{
+  "id": "programming-12",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+  "lang": "en",
+  "unitBook": "Lesson 4-2",
+  "title": "اختبر نفسك — تصميم المعلومات وتجربة المستخدم للمواقع",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 82–88",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a persona?",
+      "options": [
+        "A typical user image of those who will use the website, set up as a concrete person",
+        "A final design that includes colours and fonts",
+        "A blueprint of the database",
+        "A type of server"
+      ],
+      "answer": 0,
+      "explain": "« A persona is a typical user image of those who will use the website, set up as a concrete person. »",
+      "ar": "البيرسونا: صورة مستخدم نموذجي كشخص حقيقي.",
+      "src": "Worked Example, p. 85"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is a wireframe?",
+      "options": [
+        "A blueprint that shows the placement and priority of information on a page",
+        "A finished design with colours and images",
+        "A written report of user testing",
+        "A list of server rules"
+      ],
+      "answer": 0,
+      "explain": "« A wireframe … a blueprint that shows the placement and priority of information on a web page. »",
+      "ar": "الوايرفريم: مخطط مكان وأولوية المعلومة.",
+      "src": "Exercise, p. 88"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What are the four principles of design (CRAP)?",
+      "options": [
+        "Contrast, repetition, alignment, proximity",
+        "Colour, radius, animation, position",
+        "Content, response, access, privacy",
+        "Clarity, readability, accuracy, pace"
+      ],
+      "answer": 0,
+      "explain": "The four principles are contrast, repetition, alignment and proximity.",
+      "ar": "مبادئ التصميم الأربعة.",
+      "src": "Point!, p. 84"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is the purpose of contrast?",
+      "options": [
+        "To make the priority of information clear and immediately highlight the most important elements",
+        "To repeat the same colour on every page",
+        "To place all items in one corner",
+        "To remove headings"
+      ],
+      "answer": 0,
+      "explain": "Table: contrast — make the priority of information clear and immediately highlight the most important elements.",
+      "ar": "التباين: يوضّح الأهمية.",
+      "src": "Table, p. 84"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is user-centered design (UCD)?",
+      "options": [
+        "Designing from the user's perspective rather than the creator's",
+        "Designing only with the newest colours",
+        "Designing without any planning",
+        "Designing for the fastest server"
+      ],
+      "answer": 0,
+      "explain": "« This user-first mindset is called user-centered design. »",
+      "ar": "التصميم من منظور المستخدم.",
+      "src": "Point!, p. 83"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why does a designer create a wireframe before choosing colours and fonts?",
+      "options": [
+        "To decide where information goes and its priority before appearance",
+        "To choose the colours first",
+        "To test the server speed",
+        "To write the JavaScript"
+      ],
+      "answer": 0,
+      "explain": "A wireframe settles the placement and priority of information before any appearance decisions.",
+      "ar": "الأولوية والمكان قبل الألوان.",
+      "src": "Point!, p. 83"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which is an important goal of UCD?",
+      "options": [
+        "Improving usability and accessibility for a wide range of people",
+        "Making the page as heavy as possible",
+        "Using every colour available",
+        "Removing all headings"
+      ],
+      "answer": 0,
+      "explain": "« Improving usability for users and accessibility for a wide range of people are important goals of UCD. »",
+      "ar": "سهولة الاستخدام والوصولية.",
+      "src": "p. 85"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "A wireframe is a final-version design that includes colour and design details.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — a wireframe is a blueprint of placement and priority, without colours and detailed design.",
+      "ar": "غلط — الوايرفريم مخطط مش تصميم نهائي.",
+      "src": "Worked Example, p. 85"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "A persona is set up as a concrete person representing typical users.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — that is the definition of a persona.",
+      "ar": "صح.",
+      "src": "Worked Example, p. 85"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which principle would you use to group related items close to each other?",
+      "options": [
+        "Proximity",
+        "Contrast",
+        "Repetition",
+        "Alignment"
+      ],
+      "answer": 0,
+      "explain": "Proximity groups related items by placing them close together.",
+      "ar": "التقارب: الحاجات المترابطة قريبة.",
+      "src": "Table, p. 84"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Explain why a designer creates a persona and a wireframe before choosing colours and fonts. Refer to the user's needs and to reaching agreement with stakeholders.",
+      "a": "A website that makes sense to its designer can still confuse its visitors, so design starts with the user rather than the creator. A persona fixes who the user is by describing a typical user as a concrete person — a sixteen-year-old student on a phone, an older patient with low vision, someone using a library computer — and states what that person needs most. That turns vague discussion into a specific test: does this page serve this person? The wireframe then decides where information goes and in what priority, before any colour or font is chosen, because placement answers the user's main question (what do I do here?) while colours only support it. Both artefacts also make agreement possible: a persona and a wireframe are concrete objects that a client, a developer and a designer can look at and criticise, so the team settles structure once instead of arguing about appearance twice."
+    }
+  ]
+}

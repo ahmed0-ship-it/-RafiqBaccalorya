@@ -1,0 +1,178 @@
+{
+  "id": "programming-13",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أساليب تقييم المواقع الإلكترونية",
+  "lang": "en",
+  "unitBook": "Lesson 4-3",
+  "title": "اختبر نفسك — أساليب تقييم المواقع الإلكترونية",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 89–95",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is qualitative evaluation?",
+      "options": [
+        "Watching real users try the site and asking what confuses them",
+        "Counting how many people visit",
+        "Measuring the conversion rate",
+        "Counting page views"
+      ],
+      "answer": 0,
+      "explain": "« You can watch real users try it and ask what confuses them — that is qualitative evaluation. »",
+      "ar": "التقييم النوعي: نلاحظ المستخدمين ونسألهم.",
+      "src": "Point!, p. 90"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is quantitative evaluation?",
+      "options": [
+        "Counting visits, time spent and purchases",
+        "Asking users what confuses them",
+        "Experts checking the UI by rules of thumb",
+        "Sketching a wireframe"
+      ],
+      "answer": 0,
+      "explain": "« Or you can count how many people visit, how long they stay, and how many buy — that is quantitative evaluation. »",
+      "ar": "التقييم الكمي: أرقام.",
+      "src": "p. 90"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does PV (page view) measure?",
+      "options": [
+        "The total number of times a page has been viewed",
+        "The proportion of visits that ended on the first page",
+        "The proportion of visits that achieved a target action",
+        "The number of servers"
+      ],
+      "answer": 0,
+      "explain": "Table: PV — the total number of times a page has been viewed.",
+      "ar": "PV: عدد مرات العرض.",
+      "src": "Table, p. 91"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the bounce rate measure?",
+      "options": [
+        "The proportion of visits that ended after viewing only the first page",
+        "The total number of page views",
+        "The proportion of visits that achieved a target action",
+        "The loading speed"
+      ],
+      "answer": 0,
+      "explain": "Table: bounce rate — the proportion of visits that ended after viewing only the first page.",
+      "ar": "نسبة الزوار اللي خرجوا من أول صفحة.",
+      "src": "Table, p. 91"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What does the conversion rate (CVR) measure?",
+      "options": [
+        "The proportion of visits that achieved a target action such as a purchase or registration",
+        "The proportion of visits that ended on the first page",
+        "The total number of page views",
+        "The number of visitors per day"
+      ],
+      "answer": 0,
+      "explain": "Table: conversion rate — the proportion of visits that achieved a target action (product purchase, member registration, etc.).",
+      "ar": "نسبة اللي عملوا الهدف (شراء/تسجيل).",
+      "src": "Table, p. 91"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "What is heuristic evaluation?",
+      "options": [
+        "A method in which experts identify UI problems based on rules of thumb",
+        "A method in which users explore the site and usability is observed",
+        "A method in which numerical data is tallied",
+        "A method in which two patterns are compared with data"
+      ],
+      "answer": 0,
+      "explain": "Key terms: heuristic evaluation — experts check the UI by rules of thumb.",
+      "ar": "تقييم الخبراء بقواعد عملية.",
+      "src": "Key Terms, p. 94"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which indicator would reveal that many visitors leave after the first page?",
+      "options": [
+        "The bounce rate",
+        "The page view count",
+        "The conversion rate",
+        "The server load"
+      ],
+      "answer": 0,
+      "explain": "In a New Context: a site with many visits where most people leave after the first page is revealed by a high bounce rate.",
+      "ar": "معدل الارتداد هو اللي يبان بيه.",
+      "src": "In a New Context, p. 94"
+    },
+    {
+      "n": 8,
+      "type": "tf",
+      "lang": "en",
+      "q": "Using numerical data is qualitative evaluation.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — numerical data is quantitative evaluation; qualitative evaluation observes users' voices and behaviour.",
+      "ar": "غلط — الأرقام تقييم كمي.",
+      "src": "Solution, p. 92"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "The bounce rate is the proportion of visits that achieved a target action.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 1,
+      "explain": "False — that is the conversion rate; the bounce rate is the proportion of visits that ended after the first page.",
+      "ar": "غلط — دي نسبة التحويل.",
+      "src": "Solution, p. 92"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why do the best teams combine quantitative and qualitative evaluation?",
+      "options": [
+        "Because numbers tell you how much is happening, while users' voices tell you why",
+        "Because numbers are always wrong",
+        "Because users cannot be observed",
+        "Because experts are never needed"
+      ],
+      "answer": 0,
+      "explain": "« Numbers tell you how much is happening; users' voices tell you why. The best teams use both. »",
+      "ar": "الأرقام بتقول قد إيه، وكلام المستخدمين بيقول ليه.",
+      "src": "p. 90"
+    }
+  ],
+  "essays": [
+    {
+      "q": "A school's new website gets many visits, but most people leave after the first page. Name one quantitative indicator that reveals the problem, one qualitative method to find its cause, and one likely fix.",
+      "a": "The quantitative indicator is the bounce rate: the proportion of visits that ended after viewing only the first page. A high bounce rate next to a high page-view count is exactly the pattern described — many people arrive, few go further. To find the cause I would use qualitative evaluation: watch a few real students and parents try the home page and ask them what they were looking for and what confused them, which shows why they left rather than only that they left. Expert heuristic evaluation could add to this by checking the page against known rules of thumb. A likely fix follows from what the users say: if they cannot tell where the timetable or the news is, the home page needs clearer contrast and proximity — a clear heading and the most-wanted items grouped at the top — and the change should then be measured with the bounce rate again."
+    }
+  ]
+}

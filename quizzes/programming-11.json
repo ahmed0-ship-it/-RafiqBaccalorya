@@ -1,0 +1,194 @@
+{
+  "id": "programming-11",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أنواع الوسائط وخصائصها",
+  "lang": "en",
+  "unitBook": "Lesson 4-1",
+  "title": "اختبر نفسك — أنواع الوسائط وخصائصها",
+  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
+  "pages": "pp. 76–81",
+  "exercises": "Lesson exercises",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which medium reaches millions of people at once but only in one direction?",
+      "options": [
+        "TV",
+        "A website",
+        "SNS",
+        "A form"
+      ],
+      "answer": 0,
+      "explain": "« TV reaches millions at once but only one way. »",
+      "ar": "التليفزيون: ملايين بس في اتجاه واحد.",
+      "src": "Point!, p. 77"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which medium conveys sound only?",
+      "options": [
+        "Radio",
+        "TV",
+        "A website",
+        "A newspaper"
+      ],
+      "answer": 0,
+      "explain": "« Radio can be received almost anywhere but conveys sound only. »",
+      "ar": "الراديو: صوت بس.",
+      "src": "p. 77"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which medium lasts on paper without the Internet?",
+      "options": [
+        "A newspaper",
+        "A website",
+        "SNS",
+        "A web application"
+      ],
+      "answer": 0,
+      "explain": "« A newspaper lasts on paper without the Internet. »",
+      "ar": "الجريدة: ورق بدون إنترنت.",
+      "src": "p. 77"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which of these is a strength of a website?",
+      "options": [
+        "It combines text, images and video, and can be updated at any time",
+        "It reaches everyone without an Internet connection",
+        "It only conveys sound",
+        "It cannot respond to users"
+      ],
+      "answer": 0,
+      "explain": "« A website combines text, images, and video, updates at any time, and can even respond through forms. »",
+      "ar": "الموقع: نص وصور وفيديو وبيتحدّث في أي وقت.",
+      "src": "p. 77"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which medium spreads news the fastest of all, according to the lesson?",
+      "options": [
+        "SNS (social networking services)",
+        "A newspaper",
+        "TV",
+        "Radio"
+      ],
+      "answer": 0,
+      "explain": "« … while SNS spreads news the fastest of all. »",
+      "ar": "السوشيال ميديا أسرع انتشارًا.",
+      "src": "p. 77"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which is a constraint of a website?",
+      "options": [
+        "It normally requires an Internet connection unless the page is cached",
+        "It cannot show images",
+        "It cannot be updated",
+        "It reaches only one person"
+      ],
+      "answer": 0,
+      "explain": "Constraints of websites: normally requires an Internet connection (unless the page is cached); information does not reach users unless they actively access it; display and loading speed may differ by device and network.",
+      "ar": "محدودية: محتاج إنترنت إلا لو الصفحة مخزّنة.",
+      "src": "p. 78"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which is another constraint of a website?",
+      "options": [
+        "Information does not reach users unless they actively access it",
+        "It cannot contain video",
+        "It cannot be updated at any time",
+        "It cannot use forms"
+      ],
+      "answer": 0,
+      "explain": "Constraint ②: information does not reach users unless they actively access it.",
+      "ar": "المعلومة مش بتوصل غير لما المستخدم يدخل.",
+      "src": "p. 78"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why may a website display differently for different users?",
+      "options": [
+        "Because display and loading speed may differ depending on the user's device and network environment",
+        "Because the text changes automatically",
+        "Because the database edits the page",
+        "Because HTML has no structure"
+      ],
+      "answer": 0,
+      "explain": "Constraint ③: display and loading speed may differ depending on the user's device and network environment.",
+      "ar": "الجهاز والشبكة بيأثروا على العرض والسرعة.",
+      "src": "p. 78"
+    },
+    {
+      "n": 9,
+      "type": "tf",
+      "lang": "en",
+      "q": "TV is a one-way medium from sender to receiver.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — TV reaches many people but only one way.",
+      "ar": "صح.",
+      "src": "Solution, p. 79"
+    },
+    {
+      "n": 10,
+      "type": "tf",
+      "lang": "en",
+      "q": "A website normally requires an Internet connection.",
+      "options": [
+        "True",
+        "False",
+        "Not mentioned"
+      ],
+      "answer": 0,
+      "explain": "True — unless the page is cached.",
+      "ar": "صح.",
+      "src": "Solution, p. 79"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which medium allows detailed information to be viewed at any time?",
+      "options": [
+        "A website",
+        "A newspaper",
+        "TV",
+        "Radio"
+      ],
+      "answer": 0,
+      "explain": "Solution (2) a: a website allows detailed information to be viewed at any time.",
+      "ar": "الموقع: تفاصيل في أي وقت.",
+      "src": "Solution, p. 79"
+    }
+  ],
+  "essays": [
+    {
+      "q": "A public library must choose its main channel for announcing events. Compare a website with TV, radio and SNS, then recommend a media plan and justify it for three audience groups: a family with no home Internet, a student, and the librarian.",
+      "a": "Each medium has a different strength. TV reaches millions at once but only one way and at a fixed time; radio is received almost anywhere but conveys sound only; a newspaper lasts on paper without the Internet but cannot be updated; SNS spreads news the fastest; a website combines text, images and video, can be updated at any time and can take registrations through a form, but it needs an Internet connection and the information only reaches people who actively visit it. For the family with no home Internet the website is a drawback, so a printed notice in the library and a radio announcement matter; the student will use the website and SNS, where updates and registration are fastest; the librarian needs the website as the master record, with an events page updated once and reused everywhere. My plan: the website is the main channel and the source of truth, SNS carries each new event outward, and print plus radio cover people who are not online."
+    }
+  ]
+}
