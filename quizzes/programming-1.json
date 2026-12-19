@@ -3,207 +3,207 @@
   "subject": "programming",
   "unit": "1",
   "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
-  "lang": "en",
-  "unitBook": "Lesson 1-1",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1",
   "title": "اختبر نفسك — تطور تكنولوجيا المعلومات والتحول الاجتماعي",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 5–12",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 5–12",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which option lists the stages of information technology development in the correct chronological order?",
+      "lang": "ar",
+      "q": "أي اختيار يسرد مراحل تطور تكنولوجيا المعلومات بالترتيب الزمني الصحيح؟",
       "options": [
-        "Birth of the computer → Commercialization of the Internet → Rise of smartphones → Spread of cloud computing",
-        "Birth of the computer → Rise of smartphones → Commercialization of the Internet → Spread of cloud computing",
-        "Commercialization of the Internet → Birth of the computer → Spread of cloud computing → Rise of smartphones",
-        "Rise of smartphones → Commercialization of the Internet → Birth of the computer → Spread of cloud computing"
+        "ظهور الكمبيوتر ← تسويق الإنترنت تجاريًا ← انتشار الهواتف الذكية ← انتشار الحوسبة السحابية (cloud computing)",
+        "ظهور الكمبيوتر ← انتشار الهواتف الذكية ← تسويق الإنترنت تجاريًا ← انتشار الحوسبة السحابية",
+        "تسويق الإنترنت تجاريًا ← ظهور الكمبيوتر ← انتشار الحوسبة السحابية ← انتشار الهواتف الذكية",
+        "انتشار الهواتف الذكية ← تسويق الإنترنت تجاريًا ← ظهور الكمبيوتر ← انتشار الحوسبة السحابية"
       ],
       "answer": 0,
-      "explain": "The worked example gives the order: computer, then commercial Internet, then smartphones, then cloud computing.",
+      "explain": "المثال المحلول يعطي الترتيب: الكمبيوتر، ثم الإنترنت التجاري، ثم الهواتف الذكية، ثم الحوسبة السحابية.",
       "ar": "الترتيب: الكمبيوتر ← الإنترنت التجاري ← السمارتفون ← الكلاود.",
-      "src": "Worked Example, p. 9"
+      "src": "مثال محلول (ص. 9)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does Moore's Law state?",
+      "lang": "ar",
+      "q": "ماذا ينص قانون مور (Moore's Law)؟",
       "options": [
-        "The number of transistors on a chip roughly doubles about every two years",
-        "Computing power halves every two years",
-        "The price of computers doubles every year",
-        "Every computer needs a new operating system every two years"
+        "عدد الترانزستورات على الشريحة يتضاعف تقريبًا كل سنتين",
+        "قدرة الحوسبة تنخفض إلى النصف كل سنتين",
+        "سعر الكمبيوتر يتضاعف كل سنة",
+        "كل كمبيوتر يحتاج نظام تشغيل جديد كل سنتين"
       ],
       "answer": 0,
-      "explain": "Key terms: Moore's Law — the number of transistors on a chip roughly doubles about every two years.",
+      "explain": "المصطلحات الأساسية: قانون مور — عدد الترانزستورات على الشريحة يتضاعف تقريبًا كل سنتين.",
       "ar": "قانون مور: عدد الترانزستورات بيتضاعف كل سنتين تقريبًا.",
-      "src": "Key Terms, p. 7"
+      "src": "المصطلحات الأساسية (ص. 7)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why is edge computing used in autonomous driving?",
+      "lang": "ar",
+      "q": "لماذا تُستخدم الحوسبة الطرفية (edge computing) في القيادة الذاتية؟",
       "options": [
-        "Because a delay of even 0.1 seconds can lead to an accident, so data is processed on the vehicle itself",
-        "Because the cloud is cheaper than the vehicle's computer",
-        "Because cameras cannot send data to the cloud",
-        "Because edge computing stores more data than the cloud"
+        "لأن تأخيرًا مقداره 0.1 ثانية قد يؤدي إلى حادث، فتُعالَج البيانات داخل السيارة نفسها",
+        "لأن السحابة أرخص من كمبيوتر السيارة",
+        "لأن الكاميرات لا تستطيع إرسال البيانات إلى السحابة",
+        "لأن الحوسبة الطرفية تخزن بيانات أكثر من السحابة"
       ],
       "answer": 0,
-      "explain": "The book explains that because a delay of 0.1 seconds can cause an accident, processing is done instantly on the vehicle instead of sending data to the cloud.",
+      "explain": "يشرح الكتاب أنه لأن تأخير 0.1 ثانية قد يسبب حادثًا، تُجرى المعالجة فورًا داخل السيارة بدلًا من إرسال البيانات إلى السحابة.",
       "ar": "تأخير 0.1 ثانية ممكن يعمل حادثة، فالمعالجة بتحصل في العربية نفسها.",
-      "src": "Point!, p. 8"
+      "src": "ملاحظة مهمة (ص. 8)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is augmented reality (AR)?",
+      "lang": "ar",
+      "q": "ما هو الواقع المعزز (AR)؟",
       "options": [
-        "Overlaying digital information on real-world images",
-        "Immersing oneself completely in a virtual space",
-        "Driving a vehicle without human operation",
-        "Storing data on a remote server"
+        "تركيب معلومات رقمية على صور من العالم الحقيقي",
+        "الانغماس الكامل في فضاء افتراضي",
+        "قيادة السيارة بدون تدخل بشري",
+        "تخزين البيانات على خادم بعيد"
       ],
       "answer": 0,
-      "explain": "Solution: overlaying digital information on real-world images is AR; immersing oneself in a virtual space is VR.",
+      "explain": "الحل: تركيب المعلومات الرقمية على صور العالم الحقيقي هو الواقع المعزز، أما الانغماس في فضاء افتراضي فهو الواقع الافتراضي (VR).",
       "ar": "AR: معلومات رقمية فوق صور الواقع.",
-      "src": "Worked Example, p. 10"
+      "src": "مثال محلول (ص. 10)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is virtual reality (VR)?",
+      "lang": "ar",
+      "q": "ما هو الواقع الافتراضي (VR)؟",
       "options": [
-        "Immersing oneself in a virtual space",
-        "Overlaying digital information on real images",
-        "Paying without cash",
-        "Analysing large-scale data in the cloud"
+        "الانغماس في فضاء افتراضي",
+        "تركيب معلومات رقمية على صور حقيقية",
+        "الدفع بدون نقد",
+        "تحليل بيانات ضخمة في السحابة"
       ],
       "answer": 0,
-      "explain": "VR means immersing oneself in a virtual space.",
+      "explain": "الواقع الافتراضي يعني الانغماس في فضاء افتراضي.",
       "ar": "VR: الانغماس في عالم افتراضي.",
-      "src": "Worked Example, p. 10"
+      "src": "مثال محلول (ص. 10)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What problem appears as transistors approach their physical miniaturization limit?",
+      "lang": "ar",
+      "q": "أي مشكلة تظهر عندما تقترب الترانزستورات من حدها الفيزيائي في التصغير؟",
       "options": [
-        "Quantum tunneling and leakage current",
-        "The screen becomes too bright",
-        "The battery becomes too large",
-        "The Internet connection becomes slower"
+        "النفق الكمي وتيار التسرب",
+        "سطوع الشاشة يزيد أكثر من اللازم",
+        "البطارية تصبح أكبر حجمًا",
+        "اتصال الإنترنت يصبح أبطأ"
       ],
       "answer": 0,
-      "explain": "The text names the quantum tunneling effect (electrons slip through barriers) and leakage current.",
+      "explain": "يذكر النص ظاهرة النفق الكمي (quantum tunneling) حيث تتسرب الإلكترونات عبر الحواجز، وتيار التسرب (leakage current).",
       "ar": "المشاكل: quantum tunneling و leakage current.",
-      "src": "Point!, p. 7"
+      "src": "ملاحظة مهمة (ص. 7)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which technology uses AI, cameras and sensors to drive a vehicle without human operation?",
+      "lang": "ar",
+      "q": "أي تقنية تستخدم الذكاء الاصطناعي والكاميرات والحساسات لقيادة السيارة بدون تدخل بشري؟",
       "options": [
-        "Autonomous driving",
-        "Cloud computing",
-        "Edge computing",
-        "Cashless payment"
+        "القيادة الذاتية (autonomous driving)",
+        "الحوسبة السحابية",
+        "الحوسبة الطرفية",
+        "الدفع بدون نقد"
       ],
       "answer": 0,
-      "explain": "« Autonomous driving … a technology that uses AI to drive a vehicle without human operation. It uses cameras and sensors. »",
+      "explain": "القيادة الذاتية تقنية تستخدم الذكاء الاصطناعي لقيادة السيارة بدون تدخل بشري، وتستخدم الكاميرات والحساسات.",
       "ar": "القيادة الذاتية: AI + كاميرات وحساسات.",
-      "src": "Point!, p. 8"
+      "src": "ملاحظة مهمة (ص. 8)"
     },
     {
       "n": 8,
       "type": "tf",
-      "lang": "en",
-      "q": "Cloud computing spread after the rise of smartphones.",
+      "lang": "ar",
+      "q": "انتشرت الحوسبة السحابية بعد ظهور الهواتف الذكية.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — the correct chronological order puts the spread of cloud computing last.",
+      "explain": "صح — الترتيب الزمني الصحيح يضع انتشار الحوسبة السحابية في النهاية.",
       "ar": "صح — الكلاود جاء بعد السمارتفون.",
-      "src": "Worked Example, p. 9"
+      "src": "مثال محلول (ص. 9)"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "Moore's Law says that computing power halves every two years.",
+      "lang": "ar",
+      "q": "يقول قانون مور إن قدرة الحوسبة تنخفض إلى النصف كل سنتين.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — Moore's Law is about the number of transistors roughly doubling every two years.",
+      "explain": "خطأ — قانون مور يتعلق بمضاعفة عدد الترانزستورات تقريبًا كل سنتين.",
       "ar": "غلط — العدد بيتضاعف مش بيقل.",
-      "src": "Key Terms, p. 7"
+      "src": "المصطلحات الأساسية (ص. 7)"
     },
     {
       "n": 10,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which of these is an example of cashless payment?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الدفع بدون نقد؟",
       "options": [
-        "Paying with a card, mobile app or QR code",
-        "Paying with coins",
-        "Bartering goods",
-        "Writing a cheque in person"
+        "الدفع بالبطاقة أو تطبيق الموبايل أو رمز QR",
+        "الدفع بالعملات المعدنية",
+        "المقايضة بالسلع",
+        "كتابة شيك بنفسك"
       ],
       "answer": 0,
-      "explain": "The lesson uses cashless payment (card, mobile app, QR code) as an example of a social change brought by IT.",
+      "explain": "يستخدم الدرس الدفع بدون نقد (بطاقة، تطبيق موبايل، رمز QR) كمثال على تغير اجتماعي أحدثته تكنولوجيا المعلومات.",
       "ar": "الدفع بدون كاش: كارت أو أب أو QR.",
-      "src": "Think as an Engineer, p. 11"
+      "src": "فكر كمهندس (ص. 11)"
     },
     {
       "n": 11,
       "type": "tf",
-      "lang": "en",
-      "q": "Computers were invented in the 1940s and were first used mainly for military and scientific computation.",
+      "lang": "ar",
+      "q": "اختُرع الكمبيوتر في أربعينيات القرن العشرين واستُخدم أول الأمر أساسًا في الحسابات العسكرية والعلمية.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — the Exercise passage says exactly this.",
+      "explain": "صح — نص التمرين يقول هذا بالضبط.",
       "ar": "صح.",
-      "src": "Exercise, p. 12"
+      "src": "تمرين (ص. 12)"
     },
     {
       "n": 12,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does SNS stand for in the lesson's opening example?",
+      "lang": "ar",
+      "q": "ماذا يعني اختصار SNS في المثال الافتتاحي للدرس؟",
       "options": [
-        "Social networking service",
-        "Secure network system",
-        "Smart navigation software",
-        "Standard number system"
+        "خدمة شبكة اجتماعية (social networking service)",
+        "نظام شبكة آمن",
+        "برنامج ملاحة ذكي",
+        "نظام أعداد قياسي"
       ],
       "answer": 0,
-      "explain": "The student checks messages on an SNS (social networking service) app.",
+      "explain": "الطالب يتابع رسائل على تطبيق SNS، أي خدمة شبكة اجتماعية (social networking service).",
       "ar": "SNS = شبكة تواصل اجتماعي.",
-      "src": "Point!, p. 6"
+      "src": "ملاحظة مهمة (ص. 6)"
     }
   ],
   "essays": [
     {
-      "q": "Analyse how the spread of cloud computing (from the 2010s onward) has changed the way information technology is used. Refer to large-scale data analysis, AI, and at least one everyday service.",
-      "a": "Before cloud computing, each organization had to buy and maintain its own servers, so the size of the data it could analyse and the AI it could train were limited by that hardware. Cloud computing turned computing power into a service rented over the Internet, so a school, a hospital or a small company can now store very large data sets and run large-scale data analysis without owning a data centre. That change made AI practical: training a model needs far more data and processing than one machine holds, and the cloud supplies both on demand, which is why recommendation systems, translation apps and voice assistants can run for millions of users at once. Everyday services changed too: a student in Egypt can join an online lesson, pay with a cashless app and order a book from an e-commerce shop from the same phone. The trade-off is dependence: when the connection or the provider fails, the service fails with it, and personal data now sits on someone else's servers, which is why privacy and security became central issues in the following lessons."
+      "q": "حلّل كيف غيّر انتشار الحوسبة السحابية (من العقد الثاني من القرن الحالي وما بعده) طريقة استخدام تكنولوجيا المعلومات. أشر إلى تحليل البيانات الضخمة والذكاء الاصطناعي وخدمة يومية واحدة على الأقل.",
+      "a": "قبل الحوسبة السحابية كان على كل مؤسسة شراء خوادمها وصيانتها، فكان حجم البيانات التي تحللها والذكاء الاصطناعي الذي تدرّبه محدودين بقدرة تلك الأجهزة. ثم حوّلت الحوسبة السحابية قدرة الحوسبة إلى خدمة تُستأجر عبر الإنترنت، فأصبح في مقدور مدرسة أو مستشفى أو شركة صغيرة تخزين مجموعات بيانات ضخمة جدًا وتشغيل تحليل بيانات واسع النطاق دون أن تملك مركز بيانات. وهذا التغير جعل الذكاء الاصطناعي عمليًا: تدريب أي نموذج يحتاج بيانات ومعالجة أكثر بكثير مما تحمله آلة واحدة، والسحابة توفر الاثنين حسب الطلب، ولهذا تعمل أنظمة التوصية وتطبيقات الترجمة والمساعدات الصوتية لملايين المستخدمين في وقت واحد. وتغيرت الخدمات اليومية أيضًا: يستطيع طالب في مصر أن يحضر درسًا أونلاين ويدفع بتطبيق بدون نقد ويطلب كتابًا من متجر إلكتروني من الهاتف نفسه. والمقابل هو الاعتماد: إذا تعطل الاتصال أو تعطل المزود تعطلت الخدمة معه، والبيانات الشخصية صارت على خوادم شخص آخر، ولهذا أصبحت الخصوصية والأمان محور الدروس التالية."
     }
   ]
 }

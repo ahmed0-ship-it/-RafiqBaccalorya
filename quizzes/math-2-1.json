@@ -2,35 +2,35 @@
   "id": "math-2-1",
   "subject": "math",
   "unit": "2",
-  "lesson": "المتتابعات الحسابية",
-  "lang": "en",
-  "unitBook": "Lesson 2-1 — المتتابعات الحسابية",
+  "lesson": "المتتابعات الحسابية (Arithmetic Sequences)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — المتتابعات الحسابية",
   "title": "اختبر نفسك — المتتابعات الحسابية",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 40–56",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 40–56",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the first term and the common difference of the arithmetic sequence 10, 7, 4, 1, −2, …",
+      "lang": "ar",
+      "q": "أوجد الحد الأول والفرق المشترك للمتتابعة الحسابية 10، 7، 4، 1، −2، …",
       "options": [
-        "a = 10, d = −3",
-        "a = 10, d = 3",
-        "a = 7, d = −3",
-        "a = −2, d = 3"
+        "a = 10، d = −3",
+        "a = 10، d = 3",
+        "a = 7، d = −3",
+        "a = −2، d = 3"
       ],
       "answer": 0,
-      "explain": "The first term is 10 and each term is 3 less than the one before, so d = 7 − 10 = −3.",
+      "explain": "الحد الأول 10، وكل حد أقل من الذي قبله بمقدار 3، إذن d = 7 − 10 = −3.",
       "ar": "أول حد ١٠، والفرق المشترك ٧ − ١٠ = −٣.",
-      "src": "Exercise 1(d) (p. 44)"
+      "src": "تمرين 1(د) (ص. 44)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find n such that the sum of the first n terms of an arithmetic sequence with first term 3 and common difference 2 is 63.",
+      "lang": "ar",
+      "q": "أوجد n بحيث يكون مجموع أول n حدًا من متتابعة حسابية حدها الأول 3 وفرقها المشترك 2 مساويًا 63.",
       "options": [
         "n = 7",
         "n = 9",
@@ -38,15 +38,15 @@
         "n = 12"
       ],
       "answer": 0,
-      "explain": "Sₙ = n/2[2a + (n − 1)d] = n/2[6 + 2(n − 1)] = n(n + 2). Setting n(n + 2) = 63 gives n² + 2n − 63 = 0, so n = 7.",
+      "explain": "Sₙ = n/2[2a + (n − 1)d] = n/2[6 + 2(n − 1)] = n(n + 2). وبوضع n(n + 2) = 63 نحصل على n² + 2n − 63 = 0، إذن n = 7.",
       "ar": "Sₙ = n(n + ٢) = ٦٣، فـ n = ٧.",
-      "src": "Exercise 1 (p. 58)"
+      "src": "تمرين 1 (ص. 58)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find n such that the sum of the first n terms of an arithmetic sequence with first term 24 and common difference −4 is −28.",
+      "lang": "ar",
+      "q": "أوجد n بحيث يكون مجموع أول n حدًا من متتابعة حسابية حدها الأول 24 وفرقها المشترك −4 مساويًا −28.",
       "options": [
         "n = 14",
         "n = 7",
@@ -54,15 +54,15 @@
         "n = 28"
       ],
       "answer": 0,
-      "explain": "Sₙ = n/2[48 − 4(n − 1)] = n(26 − 2n). Setting n(26 − 2n) = −28 gives n² − 13n − 14 = 0, so n = 14.",
+      "explain": "Sₙ = n/2[48 − 4(n − 1)] = n(26 − 2n). وبوضع n(26 − 2n) = −28 نحصل على n² − 13n − 14 = 0، إذن n = 14.",
       "ar": "n(٢٦ − ٢n) = −٢٨، فـ n = ١٤.",
-      "src": "Exercise 2 (p. 58)"
+      "src": "تمرين 2 (ص. 58)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "An arithmetic sequence has first term 4 and the sum of its first 6 terms is 114. What is its general term?",
+      "lang": "ar",
+      "q": "متتابعة حسابية حدها الأول 4 ومجموع أول 6 حدود منها 114. ما حدها العام؟",
       "options": [
         "aₙ = 6n − 2",
         "aₙ = 4 + 5n",
@@ -70,45 +70,45 @@
         "aₙ = 4n + 6"
       ],
       "answer": 0,
-      "explain": "S₆ = 3(2a + 5d) = 3(8 + 5d) = 114, so 8 + 5d = 38, d = 6, and aₙ = 4 + 6(n − 1) = 6n − 2.",
+      "explain": "S₆ = 3(2a + 5d) = 3(8 + 5d) = 114، إذن 8 + 5d = 38 وd = 6، وaₙ = 4 + 6(n − 1) = 6n − 2.",
       "ar": "d = ٦، فـ aₙ = ٤ + ٦(n − ١) = ٦n − ٢.",
-      "src": "Exercise 3 (p. 58)"
+      "src": "تمرين 3 (ص. 58)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "For the arithmetic sequence with first term 20 and common difference −6, which n gives the maximum sum, and what is that sum?",
+      "lang": "ar",
+      "q": "في المتتابعة الحسابية التي حدها الأول 20 وفرقها المشترك −6، أي قيمة لـn تعطي أكبر مجموع، وما هذا المجموع؟",
       "options": [
-        "n = 4 with sum 44",
-        "n = 3 with sum 42",
-        "n = 4 with sum 50",
-        "n = 5 with sum 40"
+        "n = 4 والمجموع 44",
+        "n = 3 والمجموع 42",
+        "n = 4 والمجموع 50",
+        "n = 5 والمجموع 40"
       ],
       "answer": 0,
-      "explain": "The terms stay positive while 20 − 6(n − 1) > 0, i.e. n < 4.33, so n = 4. Then S₄ = 2[40 + 3(−6)] = 44.",
+      "explain": "تبقى الحدود موجبة ما دام 20 − 6(n − 1) > 0، أي n < 4.33، إذن n = 4. وعندها S₄ = 2[40 + 3(−6)] = 44.",
       "ar": "الحدود تفضل موجبة لحد n = ٤، وS₄ = ٢(٤٠ − ١٨) = ٤٤.",
-      "src": "Exercise 4 (p. 58)"
+      "src": "تمرين 4 (ص. 58)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "In an arithmetic sequence each term is obtained by adding the common difference to the term before it.",
+      "lang": "ar",
+      "q": "في المتتابعة الحسابية يُحصل على كل حد بإضافة الفرق المشترك إلى الحد الذي قبله.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct, and that gives aₙ = a + (n − 1)d, with the sum Sₙ = n/2[2a + (n − 1)d].",
+      "explain": "صح، ومن ذلك aₙ = a + (n − 1)d، والمجموع Sₙ = n/2[2a + (n − 1)d].",
       "ar": "صح — كل حد = اللي قبله + الفرق المشترك، وaₙ = a + (n − ١)d.",
-      "src": "Lesson text (p. 40)"
+      "src": "نص الدرس (ص. 40)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how to find the sum of the first n terms of an arithmetic sequence, and use it to find n when the first term is 3, the common difference is 2 and the sum is 63.",
-      "a": "An arithmetic sequence has aₙ = a + (n − 1)d. Pairing the first term with the last, the second with the second-last and so on, each pair adds to 2a + (n − 1)d, and there are n/2 pairs, so Sₙ = n/2[2a + (n − 1)d]. With a = 3 and d = 2 this becomes Sₙ = n/2[6 + 2(n − 1)] = n(n + 2). Setting n(n + 2) = 63 gives n² + 2n − 63 = 0, that is (n − 7)(n + 9) = 0, so n = 7 since n must be positive. Check: the first seven terms are 3, 5, 7, 9, 11, 13, 15, whose sum is 63."
+      "q": "اشرح كيف يُوجد مجموع أول n حدًا من متتابعة حسابية، واستخدمه في إيجاد n عندما يكون الحد الأول 3 والفرق المشترك 2 والمجموع 63.",
+      "a": "في المتتابعة الحسابية aₙ = a + (n − 1)d. وبمزاوجة الحد الأول مع الأخير والثاني مع ما قبل الأخير وهكذا، يكون مجموع كل زوج 2a + (n − 1)d، وعدد الأزواج n/2، إذن Sₙ = n/2[2a + (n − 1)d]. ومع a = 3 وd = 2 يصبح Sₙ = n/2[6 + 2(n − 1)] = n(n + 2). وبوضع n(n + 2) = 63 نحصل على n² + 2n − 63 = 0، أي (n − 7)(n + 9) = 0، إذن n = 7 لأن n يجب أن تكون موجبة. والتحقق: الحدود السبعة الأولى هي 3، 5، 7، 9، 11، 13، 15 ومجموعها 63."
     }
   ]
 }

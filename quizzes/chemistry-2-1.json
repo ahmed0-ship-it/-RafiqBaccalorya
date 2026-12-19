@@ -2,97 +2,97 @@
   "id": "chemistry-2-1",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Chemical Reactions and Enthalpy Changes",
-  "lang": "en",
-  "unitBook": "Lesson 2-1 — Chemical Reactions and Enthalpy Changes",
-  "title": "اختبر نفسك — Chemical Reactions and Enthalpy Changes",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 66–71",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "التفاعلات الكيميائية وتغيرات المحتوى الحراري (Enthalpy Changes)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — التفاعلات الكيميائية وتغيرات المحتوى الحراري",
+  "title": "اختبر نفسك — التفاعلات الكيميائية وتغيرات المحتوى الحراري",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 66–71",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In an experiment, dissolving NaOH raised the temperature from 25 °C to 34 °C, while dissolving NH₄NO₃ lowered it to 18 °C. Which process is exothermic?",
+      "lang": "ar",
+      "q": "في تجربة، إذابة NaOH رفعت درجة الحرارة من 25 °C إلى 34 °C، بينما إذابة NH₄NO₃ خفضتها إلى 18 °C. أي عملية طاردة للحرارة؟",
       "options": [
-        "Dissolving NaOH",
-        "Dissolving NH₄NO₃",
-        "Both of them",
-        "Neither of them"
+        "إذابة NaOH",
+        "إذابة NH₄NO₃",
+        "كلتاهما",
+        "لا هذه ولا تلك"
       ],
       "answer": 0,
-      "explain": "The temperature of the mixture rises only when heat is released to the surroundings, so dissolving NaOH is exothermic.",
+      "explain": "ترتفع درجة حرارة الخليط فقط عندما تتحرر حرارة إلى المحيط، إذن إذابة NaOH طاردة للحرارة (exothermic).",
       "ar": "درجة الحرارة زادت مع NaOH، يبقى العملية طاردة للحرارة.",
-      "src": "Data interpretation (p. 71)"
+      "src": "تفسير بيانات (ص. 71)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which process has ΔH > 0?",
+      "lang": "ar",
+      "q": "أي عملية يكون فيها ΔH > 0؟",
       "options": [
-        "Dissolving NH₄NO₃",
-        "Dissolving NaOH",
-        "Burning methane",
-        "Neutralising HCl with KOH"
+        "إذابة NH₄NO₃",
+        "إذابة NaOH",
+        "احتراق الميثان",
+        "تعادل HCl مع KOH"
       ],
       "answer": 0,
-      "explain": "ΔH > 0 means the system absorbs heat, which is why the temperature fell when ammonium nitrate dissolved.",
+      "explain": "ΔH > 0 يعني أن النظام يمتص حرارة، ولهذا انخفضت درجة الحرارة عند إذابة نترات الأمونيوم.",
       "ar": "ΔH > 0 معناه امتصاص حرارة، وده اللي حصل مع نترات الأمونيوم.",
-      "src": "Data interpretation (p. 71)"
+      "src": "تفسير بيانات (ص. 71)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "HCl(aq) + KOH(aq) → KCl(aq) + H₂O(l), ΔH = −56 kJ. What does this value represent?",
+      "lang": "ar",
+      "q": "HCl(aq) + KOH(aq) → KCl(aq) + H₂O(l)، ΔH = −56 kJ. ماذا تمثل هذه القيمة؟",
       "options": [
-        "The enthalpy of neutralisation, per mole of water formed",
-        "The enthalpy of formation of HCl",
-        "The bond enthalpy of the H–Cl bond",
-        "The enthalpy of combustion of hydrogen"
+        "المحتوى الحراري للتعادل، لكل مول ماء متكوّن",
+        "المحتوى الحراري لتكوين HCl",
+        "طاقة الرابطة H–Cl",
+        "المحتوى الحراري لاحتراق الهيدروجين"
       ],
       "answer": 0,
-      "explain": "It is the heat released when one mole of water is formed by neutralising a strong acid with a strong base.",
+      "explain": "هي الحرارة المتحررة عند تكوّن مول واحد من الماء بتعادل حمض قوي مع قاعدة قوية.",
       "ar": "دي حرارة التعادل لكل مول ماء متكوّن.",
-      "src": "Try — Q1(a) (p. 71)"
+      "src": "جرّب — س1(أ) (ص. 71)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which thermochemical equation matches: burning 1 mol of methane releases 891 kJ?",
+      "lang": "ar",
+      "q": "أي معادلة كيميائية حرارية تطابق: احتراق 1 مول ميثان يحرر 891 kJ؟",
       "options": [
-        "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −891 kJ",
-        "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = +891 kJ",
-        "CH₄(g) + O₂(g) → CO₂(g) + H₂O(l), ΔH = −891 kJ",
-        "2CH₄(g) + 4O₂(g) → 2CO₂(g) + 4H₂O(l), ΔH = −891 kJ"
+        "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)، ΔH = −891 kJ",
+        "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)، ΔH = +891 kJ",
+        "CH₄(g) + O₂(g) → CO₂(g) + H₂O(l)، ΔH = −891 kJ",
+        "2CH₄(g) + 4O₂(g) → 2CO₂(g) + 4H₂O(l)، ΔH = −891 kJ"
       ],
       "answer": 0,
-      "explain": "Heat released means ΔH is negative, and the equation must be balanced for one mole of methane.",
+      "explain": "تحرر الحرارة يعني أن ΔH سالبة، والمعادلة لازم تكون موزونة لمول واحد من الميثان.",
       "ar": "الحرارة المنطلقة معناها ΔH سالبة، والمعادلة لازم تكون موزونة لمول ميثان واحد.",
-      "src": "Try — Q2(a) (p. 71)"
+      "src": "جرّب — س2(أ) (ص. 71)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "In an exothermic reaction ΔH is negative because the system releases heat to the surroundings.",
+      "lang": "ar",
+      "q": "في التفاعل الطارد للحرارة تكون ΔH سالبة لأن النظام يحرر حرارة إلى المحيط.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. ΔH is measured from the system's point of view: heat given out lowers its enthalpy, so ΔH < 0.",
+      "explain": "صح. ΔH تُقاس من وجهة نظر النظام: خروج الحرارة يخفض محتواه الحراري، فتصبح ΔH < 0.",
       "ar": "صح — النظام بيفقد حرارة، فالتغير في الإنثالبي سالب.",
-      "src": "Lesson text (pp. 66–68)"
+      "src": "نص الدرس (ص. 66–68)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the temperature data show which dissolution is exothermic and which is endothermic, and write the thermochemical equation for hydrogen burning to form gaseous water when 1 mol releases 242 kJ.",
-      "a": "The temperature of the solution rises when heat is released, so dissolving NaOH (25 → 34 °C) is exothermic with ΔH < 0, while dissolving NH₄NO₃ (25 → 18 °C) absorbs heat from the surroundings and is endothermic with ΔH > 0. The combustion of hydrogen is written H₂(g) + ½O₂(g) → H₂O(g), ΔH = −242 kJ, because heat is released and one mole of hydrogen is burned."
+      "q": "اشرح كيف تدل بيانات درجة الحرارة على أي إذابة طاردة وأيها ماصة للحرارة، واكتب المعادلة الكيميائية الحرارية لاحتراق الهيدروجين لتكوين بخار الماء عندما يحرر 1 مول 242 kJ.",
+      "a": "ترتفع درجة حرارة المحلول عند تحرر الحرارة، فإذابة NaOH (من 25 إلى 34 °C) طاردة للحرارة وΔH سالبة، أما إذابة NH₄NO₃ (من 25 إلى 18 °C) فتمتص حرارة من المحيط وتكون ماصة للحرارة (endothermic) وΔH موجبة. ويُكتب احتراق الهيدروجين H₂(g) + ½O₂(g) → H₂O(g)، ΔH = −242 kJ، لأن الحرارة تتحرر ويُحرق مول واحد من الهيدروجين."
     }
   ]
 }

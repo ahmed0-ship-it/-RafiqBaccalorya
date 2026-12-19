@@ -2,19 +2,19 @@
   "id": "physics-2-4",
   "subject": "physics",
   "unit": "2",
-  "lesson": "Sine Waves",
-  "lang": "en",
-  "unitBook": "Lesson 2-4 — Sine Waves",
-  "title": "اختبر نفسك — Sine Waves",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 96–102",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الموجات الجيبية (Sine Waves)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — الموجات الجيبية",
+  "title": "اختبر نفسك — الموجات الجيبية",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 96–102",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A simple harmonic motion has a period of 0.10 s. What is its frequency?",
+      "lang": "ar",
+      "q": "حركة توافقية بسيطة زمنها الدوري 0.10 ث. ما ترددها؟",
       "options": [
         "10 Hz",
         "0.10 Hz",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "f = 1/T = 1/0.10 = 10 Hz.",
       "ar": "f = ١/T = ١٠ هرتز.",
-      "src": "Exercise (a) (p. 102)"
+      "src": "تمرين (أ) (ص. 102)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A simple harmonic motion has a period of 4.0 s. What is its frequency?",
+      "lang": "ar",
+      "q": "حركة توافقية بسيطة زمنها الدوري 4.0 ث. ما ترددها؟",
       "options": [
         "0.25 Hz",
         "4.0 Hz",
@@ -40,13 +40,13 @@
       "answer": 0,
       "explain": "f = 1/T = 1/4.0 = 0.25 Hz.",
       "ar": "f = ١/٤ = ٠.٢٥ هرتز.",
-      "src": "Exercise (b) (p. 102)"
+      "src": "تمرين (ب) (ص. 102)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A sine wave has a period of 0.20 s and a wavelength of 3.0 m. What is its speed?",
+      "lang": "ar",
+      "q": "موجة جيبية زمنها الدوري 0.20 ث وطولها الموجي 3.0 m. ما سرعتها؟",
       "options": [
         "15 m/s",
         "0.60 m/s",
@@ -54,15 +54,15 @@
         "6.0 m/s"
       ],
       "answer": 0,
-      "explain": "f = 1/0.20 = 5.0 Hz, so v = fλ = 5.0 × 3.0 = 15 m/s.",
+      "explain": "f = 1/0.20 = 5.0 Hz، إذن v = fλ = 5.0 × 3.0 = 15 m/s.",
       "ar": "f = ٥ هرتز، وv = fλ = ١٥ م/ث.",
-      "src": "Exercise (c) (p. 102)"
+      "src": "تمرين (ج) (ص. 102)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "A sine wave has a wavelength of 1.5 m and a frequency of 4.0 Hz. What is its speed?",
+      "lang": "ar",
+      "q": "موجة جيبية طولها الموجي 1.5 m وترددها 4.0 Hz. ما سرعتها؟",
       "options": [
         "6.0 m/s",
         "0.38 m/s",
@@ -72,43 +72,43 @@
       "answer": 0,
       "explain": "v = fλ = 4.0 × 1.5 = 6.0 m/s.",
       "ar": "v = fλ = ٦ م/ث.",
-      "src": "Exercise (d) (p. 102)"
+      "src": "تمرين (د) (ص. 102)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A sine wave on a string has a y–x graph showing a wavelength of 0.60 m and a y–t graph showing a period of 0.20 s. What are its frequency and speed?",
+      "lang": "ar",
+      "q": "موجة جيبية على وتر: منحنى y–x يوضح طولًا موجيًا 0.60 m، ومنحنى y–t يوضح زمنًا دوريًا 0.20 ث. ما ترددها وسرعتها؟",
       "options": [
-        "5.0 Hz and 3.0 m/s",
-        "0.20 Hz and 0.12 m/s",
-        "5.0 Hz and 0.12 m/s",
-        "0.60 Hz and 3.0 m/s"
+        "5.0 Hz و3.0 m/s",
+        "0.20 Hz و0.12 m/s",
+        "5.0 Hz و0.12 m/s",
+        "0.60 Hz و3.0 m/s"
       ],
       "answer": 0,
-      "explain": "f = 1/T = 1/0.20 = 5.0 Hz, and v = fλ = 5.0 × 0.60 = 3.0 m/s.",
+      "explain": "f = 1/T = 1/0.20 = 5.0 Hz، وv = fλ = 5.0 × 0.60 = 3.0 m/s.",
       "ar": "f = ٥ هرتز، وv = fλ = ٣ م/ث.",
-      "src": "Exam-style question (p. 102)"
+      "src": "سؤال بنمط الامتحان (ص. 102)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "In a wave, the particles of the medium travel along with the wave.",
+      "lang": "ar",
+      "q": "في الموجة تنتقل جزيئات الوسط مع الموجة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 1,
-      "explain": "Wrong. The particles oscillate about their equilibrium positions while the disturbance and its energy travel through the medium, like spectators in a stadium wave.",
+      "explain": "خطأ. الجزيئات تتذبذب حول مواضع اتزانها بينما ينتقل الاضطراب وطاقته في الوسط، مثل المشجعين في موجة المدرج.",
       "ar": "غلط — الجزيئات بتتذبذب حوالين موضع اتزانها، والموجة هي اللي بتنتقل.",
-      "src": "Lesson question answered (p. 102)"
+      "src": "سؤال الدرس محلولًا (ص. 102)"
     }
   ],
   "essays": [
     {
-      "q": "A sine wave on a string has a y–x graph with a wavelength of 0.60 m and a y–t graph for one point with a period of 0.20 s. Find the frequency and the wave speed, and explain what the two graphs each tell you.",
-      "a": "The y–t graph follows one point as time passes, so the repeat time is the period T = 0.20 s and the frequency is f = 1/T = 5.0 Hz. The y–x graph is a snapshot of the whole string at one instant, so the repeat distance is the wavelength λ = 0.60 m. The wave travels one wavelength in one period, so v = λ/T = fλ = 5.0 × 0.60 = 3.0 m/s. The height of each graph gives the amplitude, which is the same in both."
+      "q": "موجة جيبية على وتر: منحنى y–x يوضح طولًا موجيًا 0.60 m، ومنحنى y–t لنقطة واحدة يوضح زمنًا دوريًا 0.20 ث. أوجد التردد وسرعة الموجة، واشرح ماذا يعطيك كل من المنحنيين.",
+      "a": "منحنى y–t يتابع نقطة واحدة مع مرور الزمن، فزمن التكرار هو الزمن الدوري T = 0.20 ث والتردد f = 1/T = 5.0 Hz. ومنحنى y–x لقطة للوتر كله في لحظة واحدة، فمسافة التكرار هي الطول الموجي λ = 0.60 m. والموجة تقطع طولًا موجيًا في زمن دوري واحد، إذن v = λ/T = fλ = 5.0 × 0.60 = 3.0 m/s. وارتفاع كل منحنى يعطي السعة، وهي واحدة في الاثنين."
     }
   ]
 }

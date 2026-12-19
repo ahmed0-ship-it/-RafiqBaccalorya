@@ -2,35 +2,35 @@
   "id": "physics-1-9",
   "subject": "physics",
   "unit": "1",
-  "lesson": "Momentum and Mechanical Energy",
-  "lang": "en",
-  "unitBook": "Lesson 1-9 — Momentum and Mechanical Energy",
-  "title": "اختبر نفسك — Momentum and Mechanical Energy",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 50–55",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "كمية الحركة والطاقة الميكانيكية (Momentum and Mechanical Energy)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-9 — كمية الحركة والطاقة الميكانيكية",
+  "title": "اختبر نفسك — كمية الحركة والطاقة الميكانيكية",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 50–55",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Ball A (2.0 kg, 8.0 m/s) hits ball B (1.0 kg, 2.0 m/s); after the collision A moves at 5.0 m/s and B at 8.0 m/s. Is momentum conserved?",
+      "lang": "ar",
+      "q": "كرة A (2.0 kg، 8.0 m/s) تصطدم بكرة B (1.0 kg، 2.0 m/s)؛ وبعد التصادم تتحرك A بسرعة 5.0 m/s وB بسرعة 8.0 m/s. هل كمية الحركة محفوظة؟",
       "options": [
-        "Yes: 18 kg·m/s before and after",
-        "No: it falls to 13 kg·m/s",
-        "Yes, but only if the collision is elastic",
-        "It cannot be checked without the contact time"
+        "نعم: 18 kg·m/s قبل التصادم وبعده",
+        "لا: تنخفض إلى 13 kg·m/s",
+        "نعم، لكن فقط إذا كان التصادم مرنًا",
+        "لا يمكن التحقق بدون زمن التلامس"
       ],
       "answer": 0,
-      "explain": "Before: 2.0 × 8.0 + 1.0 × 2.0 = 18; after: 2.0 × 5.0 + 1.0 × 8.0 = 18, so momentum is conserved.",
+      "explain": "قبل: 2.0 × 8.0 + 1.0 × 2.0 = 18؛ وبعد: 2.0 × 5.0 + 1.0 × 8.0 = 18، فكمية الحركة محفوظة.",
       "ar": "قبل ١٨ وبعد ١٨، فالزخم محفوظ.",
-      "src": "Exercise (a)(i) (p. 55)"
+      "src": "تمرين (أ)(i) (ص. 55)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "How much kinetic energy is lost in that collision?",
+      "lang": "ar",
+      "q": "كم طاقة حركة تُفقد في هذا التصادم؟",
       "options": [
         "9.0 J",
         "18 J",
@@ -38,15 +38,15 @@
         "3.0 J"
       ],
       "answer": 0,
-      "explain": "KE before = ½(2)(8²) + ½(1)(2²) = 66 J; after = ½(2)(5²) + ½(1)(8²) = 57 J, so 9.0 J is lost.",
+      "explain": "طاقة الحركة قبل = ½(2)(8²) + ½(1)(2²) = 66 J؛ وبعد = ½(2)(5²) + ½(1)(8²) = 57 J، إذن يُفقد 9.0 J.",
       "ar": "الطاقة قبل ٦٦ جول وبعد ٥٧، فالفقد ٩ جول.",
-      "src": "Exercise (a)(ii) (p. 55)"
+      "src": "تمرين (أ)(ii) (ص. 55)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Ball A (0.10 kg, 3.0 m/s right) hits ball B (0.20 kg, 2.0 m/s left). After the collision A moves at 1.0 m/s left and B is at rest. How much kinetic energy is lost?",
+      "lang": "ar",
+      "q": "كرة A (0.10 kg، 3.0 m/s إلى اليمين) تصطدم بكرة B (0.20 kg، 2.0 m/s إلى اليسار). بعد التصادم تتحرك A بسرعة 1.0 m/s إلى اليسار وB ساكنة. كم طاقة حركة تُفقد؟",
       "options": [
         "0.80 J",
         "0.85 J",
@@ -54,43 +54,43 @@
         "1.65 J"
       ],
       "answer": 0,
-      "explain": "KE before = ½(0.10)(3²) + ½(0.20)(2²) = 0.85 J; after = ½(0.10)(1²) = 0.05 J, so 0.80 J is lost.",
+      "explain": "طاقة الحركة قبل = ½(0.10)(3²) + ½(0.20)(2²) = 0.85 J؛ وبعد = ½(0.10)(1²) = 0.05 J، إذن يُفقد 0.80 J.",
       "ar": "قبل ٠.٨٥ وبعد ٠.٠٥، فالفقد ٠.٨٠ جول.",
-      "src": "Exercise (b) (p. 55)"
+      "src": "تمرين (ب) (ص. 55)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "In a perfectly elastic collision both momentum and kinetic energy are conserved.",
+      "lang": "ar",
+      "q": "في التصادم المرن تمامًا تُحفظ كمية الحركة وطاقة الحركة معًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Elastic collisions conserve kinetic energy as well as momentum; inelastic ones conserve only momentum.",
+      "explain": "صح. التصادمات المرنة تحفظ طاقة الحركة إضافة إلى كمية الحركة، أما غير المرنة فتحفظ كمية الحركة فقط.",
       "ar": "صح — التصادم المرن بيحفظ الزخم والطاقة الحركية.",
-      "src": "Lesson text (p. 51)"
+      "src": "نص الدرس (ص. 51)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "In an explosion the kinetic energy of the pieces is greater than the kinetic energy before, because stored energy is released.",
+      "lang": "ar",
+      "q": "في الانفجار تكون طاقة حركة القطع أكبر من طاقة الحركة قبل الانفجار، لأن طاقة مختزنة تتحرر.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Momentum stays conserved, but stored chemical or elastic energy is converted into kinetic energy.",
+      "explain": "صح. كمية الحركة تبقى محفوظة، لكن الطاقة الكيميائية أو المرونية المختزنة تتحول إلى طاقة حركة.",
       "ar": "صح — الطاقة المخزونة بتتحول لطاقة حركية، فالطاقة بعد الانفجار أكبر.",
-      "src": "Lesson text (p. 53)"
+      "src": "نص الدرس (ص. 53)"
     }
   ],
   "essays": [
     {
-      "q": "Explain the difference between elastic and inelastic collisions, using the numbers from the two-ball collision in the lesson.",
-      "a": "In both kinds of collision the total momentum is conserved, because no external force acts. In an elastic collision the kinetic energy is also conserved, so the bodies separate with the same total kinetic energy they had before. In an inelastic collision some kinetic energy is converted into heat, sound and deformation. In the lesson's first collision momentum stayed at 18 kg·m/s but the kinetic energy fell from 66 J to 57 J, so 9.0 J was lost: that collision is inelastic. When the bodies stick together the collision is perfectly inelastic and the loss is largest, but momentum is still conserved."
+      "q": "اشرح الفرق بين التصادم المرن وغير المرن، باستخدام الأرقام الواردة في تصادم الكرتين في الدرس.",
+      "a": "في نوعي التصادم تُحفظ كمية الحركة الكلية، لأنه لا توجد قوة خارجية مؤثرة. وفي التصادم المرن تُحفظ طاقة الحركة أيضًا، فينفصل الجسمان بطاقة حركة كلية تساوي ما كان لهما قبل التصادم. أما في التصادم غير المرن فيتحول جزء من طاقة الحركة إلى حرارة وصوت وتشوّه. وفي التصادم الأول في الدرس بقيت كمية الحركة 18 kg·m/s لكن طاقة الحركة انخفضت من 66 J إلى 57 J، أي فُقد 9.0 J، فهذا التصادم غير مرن. وعندما يلتصق الجسمان يكون التصادم غير مرن تمامًا والفقد أكبر، لكن كمية الحركة تبقى محفوظة."
     }
   ]
 }

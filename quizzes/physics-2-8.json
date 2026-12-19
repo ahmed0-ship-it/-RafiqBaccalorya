@@ -2,19 +2,19 @@
   "id": "physics-2-8",
   "subject": "physics",
   "unit": "2",
-  "lesson": "The Doppler Effect",
-  "lang": "en",
-  "unitBook": "Lesson 2-8 — The Doppler Effect",
-  "title": "اختبر نفسك — The Doppler Effect",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 121–127",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "ظاهرة دوبلر (The Doppler Effect)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-8 — ظاهرة دوبلر",
+  "title": "اختبر نفسك — ظاهرة دوبلر",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 121–127",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A source emitting 800 Hz moves at 20 m/s towards a stationary observer. Take the speed of sound as 340 m/s. What frequency does the observer hear?",
+      "lang": "ar",
+      "q": "مصدر يصدر تردد 800 Hz يتحرك بسرعة 20 m/s نحو راصد ساكن. خذ سرعة الصوت 340 m/s. ما التردد الذي يسمعه الراصد؟",
       "options": [
         "850 Hz",
         "753 Hz",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "f' = f v/(v − v_s) = 800 × 340/(340 − 20) = 800 × 340/320 = 850 Hz.",
       "ar": "f' = f v/(v − v_s) = ٨٠٠ × ٣٤٠/٣٢٠ = ٨٥٠ هرتز.",
-      "src": "Exercise (a)(i) (p. 127)"
+      "src": "تمرين (أ)(i) (ص. 127)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A source emitting 720 Hz moves at 20 m/s away from a stationary observer (v = 340 m/s). What frequency does the observer hear?",
+      "lang": "ar",
+      "q": "مصدر يصدر 720 Hz يتحرك بسرعة 20 m/s مبتعدًا عن راصد ساكن (v = 340 m/s). ما التردد الذي يسمعه الراصد؟",
       "options": [
         "680 Hz",
         "765 Hz",
@@ -40,13 +40,13 @@
       "answer": 0,
       "explain": "f' = f v/(v + v_s) = 720 × 340/360 = 680 Hz.",
       "ar": "f' = f v/(v + v_s) = ٧٢٠ × ٣٤٠/٣٦٠ = ٦٨٠ هرتز.",
-      "src": "Exercise (a)(ii) (p. 127)"
+      "src": "تمرين (أ)(ii) (ص. 127)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "An observer moving at 20 m/s approaches a stationary source emitting 510 Hz (v = 340 m/s). What frequency does the observer hear?",
+      "lang": "ar",
+      "q": "راصد يتحرك بسرعة 20 m/s مقتربًا من مصدر ساكن يصدر 510 Hz (v = 340 m/s). ما التردد الذي يسمعه الراصد؟",
       "options": [
         "540 Hz",
         "480 Hz",
@@ -56,13 +56,13 @@
       "answer": 0,
       "explain": "f' = f (v + v_o)/v = 510 × 360/340 = 540 Hz.",
       "ar": "f' = f (v + v_o)/v = ٥١٠ × ٣٦٠/٣٤٠ = ٥٤٠ هرتز.",
-      "src": "Exercise (a)(iii) (p. 127)"
+      "src": "تمرين (أ)(iii) (ص. 127)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "A car sounding 576 Hz drives east while a motorcycle rider moving west at 10 m/s passes it. After they pass, the rider hears 528 Hz (v = 340 m/s). What is the speed of the car?",
+      "lang": "ar",
+      "q": "سيارة تصدر 576 Hz تسير شرقًا بينما يعبر راكب دراجة نارية يتحرك غربًا بسرعة 10 m/s فيتجاوزها. بعد أن يتجاوزا بعضهما يسمع الراكب 528 Hz (v = 340 m/s). ما سرعة السيارة؟",
       "options": [
         "20 m/s",
         "10 m/s",
@@ -70,15 +70,15 @@
         "15 m/s"
       ],
       "answer": 0,
-      "explain": "After passing they separate: f' = f (v − v_o)/(v + v_s), so 528 = 576 × 330/(340 + v_s), giving 340 + v_s = 360 and v_s = 20 m/s.",
+      "explain": "بعد التجاوز يتباعدان: f' = f (v − v_o)/(v + v_s)، إذن 528 = 576 × 330/(340 + v_s)، ومنها 340 + v_s = 360 وv_s = 20 m/s.",
       "ar": "بعد ما يعدّوا بيفترقوا: ٥٢٨ = ٥٧٦ × ٣٣٠/(٣٤٠ + v)، فـ v = ٢٠ م/ث.",
-      "src": "Exercise (b)(i) (p. 127)"
+      "src": "تمرين (ب)(i) (ص. 127)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that same car and motorcycle, what frequency did the rider hear before they passed?",
+      "lang": "ar",
+      "q": "للسيارة والدراجة نفسيهما، ما التردد الذي سمعه الراكب قبل التجاوز؟",
       "options": [
         "630 Hz",
         "528 Hz",
@@ -86,15 +86,15 @@
         "600 Hz"
       ],
       "answer": 0,
-      "explain": "Before passing they approach: f' = f (v + v_o)/(v − v_s) = 576 × 350/320 = 630 Hz.",
+      "explain": "قبل التجاوز يقتربان: f' = f (v + v_o)/(v − v_s) = 576 × 350/320 = 630 Hz.",
       "ar": "قبل ما يعدّوا بيقربوا: ٥٧٦ × ٣٥٠/٣٢٠ = ٦٣٠ هرتز.",
-      "src": "Exercise (b)(ii) (p. 127)"
+      "src": "تمرين (ب)(ii) (ص. 127)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "A train horn is heard at 918 Hz as it approaches a crossing and 816 Hz as it moves away (v = 340 m/s). What is the frequency of the horn itself?",
+      "lang": "ar",
+      "q": "يُسمع بوق قطار عند 918 Hz أثناء اقترابه من مزلقان وعند 816 Hz أثناء ابتعاده (v = 340 m/s). ما تردد البوق نفسه؟",
       "options": [
         "864 Hz",
         "867 Hz",
@@ -102,29 +102,29 @@
         "880 Hz"
       ],
       "answer": 0,
-      "explain": "From 918/816 = (v + v_s)/(v − v_s) the speed is 20 m/s, and f = 918 × 320/340 = 864 Hz (checked with 816 × 360/340 = 864 Hz).",
+      "explain": "من 918/816 = (v + v_s)/(v − v_s) تكون السرعة 20 m/s، وf = 918 × 320/340 = 864 Hz، وبالتحقق 816 × 360/340 = 864 Hz.",
       "ar": "السرعة ٢٠ م/ث، وf = ٩١٨ × ٣٢٠/٣٤٠ = ٨٦٤ هرتز.",
-      "src": "Exercise (c)(i), (ii) (p. 127)"
+      "src": "تمرين (ج)(i)، (ii) (ص. 127)"
     },
     {
       "n": 7,
       "type": "tf",
-      "lang": "en",
-      "q": "A siren approaching a stationary observer is heard at a higher frequency than it emits, because the wavefronts reaching the observer are closer together.",
+      "lang": "ar",
+      "q": "تُسمع صافرة سيارة إسعاف مقتربة من راصد ساكن بتردد أعلى من التردد الذي تصدره، لأن الجبهات الموجية الواصلة إلى الراصد تكون متقاربة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The source keeps emitting at the same frequency, but its motion compresses the wavefronts in front of it, so the observer meets them more often and hears a higher pitch.",
+      "explain": "صح. المصدر يستمر في الإصدار بالتردد نفسه، لكن حركته تضغط الجبهات الموجية أمامه، فيقابلها الراصد أكثر، فيسمع طبقة أعلى.",
       "ar": "صح — الموجات بتتضاغط قدام المصدر، فالراصد بيقابلها أكتر فبيسمع تردد أعلى.",
-      "src": "Exam-style question (p. 127)"
+      "src": "سؤال بنمط الامتحان (ص. 127)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why the pitch of a siren changes as an ambulance passes you, and find the frequency of a train horn that is heard at 918 Hz approaching and 816 Hz receding (v = 340 m/s).",
-      "a": "The siren emits one constant frequency, and the speed of sound is set by the air. As the source moves toward you, each wavefront is emitted from a point closer to you than the last, so the wavefronts bunch up: the wavelength reaching you is shorter and, by v = fλ, the frequency you hear is higher. After it passes, the wavefronts are stretched apart and you hear a lower frequency. For the train, approaching gives 918 = f v/(v − v_s) and receding gives 816 = f v/(v + v_s). Dividing them, 918/816 = (340 + v_s)/(340 − v_s), which gives v_s = 20 m/s, and then f = 918 × 320/340 = 864 Hz."
+      "q": "اشرح لماذا يتغير ارتفاع صوت صافرة الإسعاف أثناء مرورها بك، وأوجد تردد بوق قطار يُسمع عند 918 Hz مقتربًا و816 Hz مبتعدًا (v = 340 m/s).",
+      "a": "الصافرة تصدر ترددًا واحدًا ثابتًا، وسرعة الصوت يحددها الهواء. وعندما يتحرك المصدر نحوك تُصدر كل جبهة موجية من نقطة أقرب إليك من التي قبلها، فتتقارب الجبهات: الطول الموجي الواصل إليك أقصر، ووفق v = fλ يكون التردد الذي تسمعه أعلى. وبعد مروره تتباعد الجبهات فتسمع ترددًا أقل. وبالنسبة للقطار يعطي الاقتراب 918 = f v/(v − v_s) ويعطي الابتعاد 816 = f v/(v + v_s). وبقسمتهما 918/816 = (340 + v_s)/(340 − v_s) نحصل على v_s = 20 m/s، ثم f = 918 × 320/340 = 864 Hz."
     }
   ]
 }

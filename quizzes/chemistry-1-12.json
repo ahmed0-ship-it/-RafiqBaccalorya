@@ -2,35 +2,35 @@
   "id": "chemistry-1-12",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Structure of Metallic Crystals",
-  "lang": "en",
-  "unitBook": "Lesson 1-12 — Structure of Metallic Crystals",
-  "title": "اختبر نفسك — Structure of Metallic Crystals",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 57–61",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "تركيب البلورات الفلزية (Structure of Metallic Crystals)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-12 — تركيب البلورات الفلزية",
+  "title": "اختبر نفسك — تركيب البلورات الفلزية",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 57–61",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A metallic crystal has a coordination number of 8. Which structure is most likely present?",
+      "lang": "ar",
+      "q": "بلورة فلزية عددها التناسقي 8. أي تركيب هو الأرجح؟",
       "options": [
-        "BCC",
-        "FCC",
-        "HCP",
-        "Amorphous structure"
+        "مكعبة مركزية الجسم (BCC)",
+        "مكعبة مركزية الأوجه (FCC)",
+        "سداسية متراصة (HCP)",
+        "تركيب غير متبلور"
       ],
       "answer": 0,
-      "explain": "In the body-centred cubic lattice the central atom touches the eight atoms at the corners, so the coordination number is 8.",
+      "explain": "في الشبكة المكعبة مركزية الجسم (BCC) تلامس الذرة المركزية الذرات الثماني في الأركان، فيكون العدد التناسقي 8.",
       "ar": "في الشبكة المكعبة مركزية الجسم كل ذرة بتلمس ٨ ذرات، فالعدد التناسقي ٨.",
-      "src": "Try — Q1 (p. 60)"
+      "src": "جرّب — س1 (ص. 60)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Both FCC and HCP structures have a coordination number of:",
+      "lang": "ar",
+      "q": "كل من التركيبين FCC وHCP عدد التناسق فيهما:",
       "options": [
         "12",
         "6",
@@ -38,15 +38,15 @@
         "10"
       ],
       "answer": 0,
-      "explain": "In both the face-centred cubic and hexagonal close-packed lattices each atom touches twelve neighbours.",
+      "explain": "في كل من الشبكة المكعبة مركزية الأوجه والشبكة السداسية المتراصة تلامس كل ذرة اثني عشر جارًا.",
       "ar": "FCC و HCP الاتنين العدد التناسقي فيهم ١٢.",
-      "src": "Try — Q2 (p. 60)"
+      "src": "جرّب — س2 (ص. 60)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "How many atoms are there in one unit cell of a face-centred cubic lattice?",
+      "lang": "ar",
+      "q": "كم عدد الذرات في وحدة خلية واحدة من شبكة مكعبة مركزية الأوجه؟",
       "options": [
         "4",
         "2",
@@ -54,45 +54,45 @@
         "8"
       ],
       "answer": 0,
-      "explain": "Eight corner atoms count as one, and six face atoms count as three, so the FCC cell holds four atoms.",
+      "explain": "ثماني ذرات في الأركان تُحسب بواحدة، وست ذرات على الأوجه تُحسب بثلاث، فتحتوي خلية FCC على أربع ذرات.",
       "ar": "٨ أركان = ١ و٦ أوجه = ٣، فالمجموع ٤ ذرات في الخلية.",
-      "src": "Lesson text (p. 58)"
+      "src": "نص الدرس (ص. 58)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which metallic lattice has the smallest coordination number?",
+      "lang": "ar",
+      "q": "أي شبكة فلزية لها أصغر عدد تناسقي؟",
       "options": [
-        "BCC, with a coordination number of 8",
-        "FCC, with a coordination number of 12",
-        "HCP, with a coordination number of 12",
-        "They all have the same coordination number"
+        "BCC بعدد تناسقي 8",
+        "FCC بعدد تناسقي 12",
+        "HCP بعدد تناسقي 12",
+        "كلها لها العدد التناسقي نفسه"
       ],
       "answer": 0,
-      "explain": "BCC has 8 neighbours per atom, while FCC and HCP have 12, so BCC has the smallest coordination number.",
+      "explain": "BCC فيها 8 جيران لكل ذرة، أما FCC وHCP ففيهما 12، إذن BCC هي الأصغر عددًا تناسقيًا.",
       "ar": "BCC عددها التناسقي ٨، وهو الأصغر مقارنة بـ١٢ في FCC وHCP.",
-      "src": "Exercise — Q1(c) (p. 61)"
+      "src": "تمرين — س1(ج) (ص. 61)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A solid whose particles are arranged regularly is called a crystal, while one with an irregular arrangement is amorphous.",
+      "lang": "ar",
+      "q": "الجسم الصلب الذي تترتب جسيماته بانتظام يسمى بلورة، والذي ترتيبه غير منتظم يسمى غير متبلور.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The regular three-dimensional arrangement is what makes a crystal; without it the solid is amorphous.",
+      "explain": "صح. الترتيب الثلاثي الأبعاد المنتظم هو ما يجعل الصلب بلورة، وبدونه يكون غير متبلور (amorphous).",
       "ar": "صح — الترتيب المنتظم هو اللي بيعمل البلورة، ومن غيره يبقى غير متبلور.",
-      "src": "Try — Q3(d) (p. 61)"
+      "src": "جرّب — س3(د) (ص. 61)"
     }
   ],
   "essays": [
     {
-      "q": "Name the three types of metallic crystal lattice, give the number of atoms in a unit cell and the coordination number of each, and explain why metals can be hammered into sheets.",
-      "a": "The three lattices are body-centred cubic (BCC: 2 atoms per unit cell, coordination number 8), face-centred cubic (FCC: 4 atoms per unit cell, coordination number 12) and hexagonal close-packed (HCP: 6 atoms per unit cell, coordination number 12). Metals can be hammered into sheets because the atoms are held by a sea of delocalised electrons rather than by fixed bonds, so layers of atoms can slide over each other without the crystal breaking."
+      "q": "اذكر أنواع الشبكات البلورية الفلزية الثلاثة، وعدد الذرات في وحدة الخلية والعدد التناسقي لكل منها، واشرح لماذا يمكن طرْق الفلزات إلى صفائح.",
+      "a": "الشبكات الثلاث هي: مكعبة مركزية الجسم (BCC: ذرتان في وحدة الخلية، عدد تناسقي 8)، ومكعبة مركزية الأوجه (FCC: أربع ذرات في وحدة الخلية، عدد تناسقي 12)، وسداسية متراصة (HCP: ست ذرات في وحدة الخلية، عدد تناسقي 12). ويمكن طرق الفلزات إلى صفائح لأن الذرات يمسكها بحر من الإلكترونات الحرة وليس روابط ثابتة، فتستطيع طبقات الذرات الانزلاق فوق بعضها دون أن تنكسر البلورة."
     }
   ]
 }

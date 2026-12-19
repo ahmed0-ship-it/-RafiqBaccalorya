@@ -2,113 +2,113 @@
   "id": "physics-2-5",
   "subject": "physics",
   "unit": "2",
-  "lesson": "Wave Interference and Standing Waves",
-  "lang": "en",
-  "unitBook": "Lesson 2-5 — Wave Interference and Standing Waves",
-  "title": "اختبر نفسك — Wave Interference and Standing Waves",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 103–108",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "تداخل الموجات والموجات الواقفة (Wave Interference and Standing Waves)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-5 — تداخل الموجات والموجات الواقفة",
+  "title": "اختبر نفسك — تداخل الموجات والموجات الواقفة",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 103–108",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Two points S₁ and S₂ on a water surface emit waves in phase with amplitude 0.30 cm and wavelength 4.0 cm. At point A the path difference is 4.0 cm. What is the amplitude at A?",
+      "lang": "ar",
+      "q": "نقطتان S₁ وS₂ على سطح الماء تصدران موجات متوافقة في الطور سعتها 0.30 cm وطولها الموجي 4.0 cm. عند النقطة A فرق المسار 4.0 cm. ما السعة عند A؟",
       "options": [
         "0.60 cm",
         "0.30 cm",
-        "zero",
+        "صفر",
         "0.15 cm"
       ],
       "answer": 0,
-      "explain": "The path difference is one whole wavelength, so the waves arrive in phase and reinforce: 0.30 + 0.30 = 0.60 cm.",
+      "explain": "فرق المسار طول موجي كامل، فالموجتان تصلان متوافقتين في الطور وتتعاضدان: 0.30 + 0.30 = 0.60 cm.",
       "ar": "فرق المسار = طول موجة كامل، فالتداخل بنّاء والسعة ٠.٦ سم.",
-      "src": "Exercise (b) (p. 108)"
+      "src": "تمرين (ب) (ص. 108)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "For the same two sources (amplitude 0.30 cm, wavelength 4.0 cm), the path difference at point C is 6.0 cm. What is the amplitude at C?",
+      "lang": "ar",
+      "q": "للمصدرين نفسيهما (سعة 0.30 cm وطول موجي 4.0 cm)، فرق المسار عند النقطة C يساوي 6.0 cm. ما السعة عند C؟",
       "options": [
-        "zero",
+        "صفر",
         "0.60 cm",
         "0.30 cm",
         "0.42 cm"
       ],
       "answer": 0,
-      "explain": "6.0 cm is 1.5 wavelengths, an odd number of half-wavelengths, so the waves arrive in antiphase and cancel: amplitude zero.",
+      "explain": "6.0 cm تساوي 1.5 طول موجي، أي عددًا فرديًا من أنصاف الأطوال الموجية، فالموجتان تصلان متعاكستين في الطور وتتلاشيان: السعة صفر.",
       "ar": "٦ سم = ١.٥ طول موجة، فالتداخل هدّام والسعة صفر.",
-      "src": "Exercise (b) (p. 108)"
+      "src": "تمرين (ب) (ص. 108)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Two waves of wavelength 6.0 cm and amplitude 0.40 cm come from S₁ and S₂. At P, S₁P = 20 cm and S₂P = 35 cm, and the sources vibrate in phase. What is the amplitude at P?",
+      "lang": "ar",
+      "q": "موجتان طولهما الموجي 6.0 cm وسعتهما 0.40 cm تصدران من S₁ وS₂. عند P يكون S₁P = 20 cm وS₂P = 35 cm، والمصدران يهتزان في الطور نفسه. ما السعة عند P؟",
       "options": [
-        "zero",
+        "صفر",
         "0.80 cm",
         "0.40 cm",
         "0.57 cm"
       ],
       "answer": 0,
-      "explain": "The path difference is 15 cm = 2.5 wavelengths, an odd number of half-wavelengths, so the waves cancel and the amplitude is zero.",
+      "explain": "فرق المسار 15 cm = 2.5 طول موجي، أي عدد فردي من أنصاف الأطوال الموجية، فالموجتان تتلاشيان والسعة صفر.",
       "ar": "فرق المسار ١٥ سم = ٢.٥λ، يعني تداخل هدّام والسعة صفر.",
-      "src": "Exercise (c)(i) (p. 108)"
+      "src": "تمرين (ج)(i) (ص. 108)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "With the same geometry (path difference 15 cm, wavelength 6.0 cm, amplitude 0.40 cm) the sources vibrate in opposite phase. What is the amplitude at P?",
+      "lang": "ar",
+      "q": "بالهندسة نفسها (فرق مسار 15 cm، طول موجي 6.0 cm، سعة 0.40 cm) يهتز المصدران في طورين متعاكسين. ما السعة عند P؟",
       "options": [
         "0.80 cm",
-        "zero",
+        "صفر",
         "0.40 cm",
         "0.20 cm"
       ],
       "answer": 0,
-      "explain": "The 2.5-wavelength path difference already reverses the phase, and the sources are already in opposite phase, so the two reversals cancel: the waves arrive in phase and add to 0.80 cm.",
+      "explain": "فرق المسار البالغ 2.5 طول موجي يعكس الطور أصلًا، والمصدران متعاكسان في الطور أصلًا، فالتعكسان يلغيان بعضهما: تصل الموجتان متوافقتين وتجمعان 0.80 cm.",
       "ar": "فرق المسار بيعكس الطور، والمصدرين متعاكسين، فالانعكاسين بيلغوا بعض والسعة ٠.٨ سم.",
-      "src": "Exercise (c)(ii) (p. 108)"
+      "src": "تمرين (ج)(ii) (ص. 108)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Two coherent sources emit identical water waves in phase and the water surface at point M stays almost still. Why?",
+      "lang": "ar",
+      "q": "مصدران مترابطان يصدران موجات ماء متطابقة في الطور ويبقى سطح الماء عند النقطة M شبه ساكن. لماذا؟",
       "options": [
-        "The path difference from the two sources to M is an odd number of half-wavelengths, so the waves arrive in antiphase and cancel",
-        "The waves reach M with different frequencies and cannot combine",
-        "M is closer to one source, so its amplitude is doubled",
-        "The two waves travel in opposite directions and stop each other"
+        "فرق المسار من المصدرين إلى M عدد فردي من أنصاف الأطوال الموجية، فتصل الموجتان متعاكستين في الطور وتتلاشيان",
+        "تصل الموجتان إلى M بترددين مختلفين فلا يمكن أن تتجمعا",
+        "M أقرب إلى أحد المصدرين فتتضاعف سعتها",
+        "الموجتان تنتقلان في اتجاهين متعاكسين فتوقف كل منهما الأخرى"
       ],
       "answer": 0,
-      "explain": "At M the two waves arrive in opposite phase and their displacements cancel, giving almost zero resultant displacement.",
+      "explain": "عند M تصل الموجتان متعاكستين في الطور وتتلاشى إزاحتهما، فتكون الإزاحة المحصلة صفرًا تقريبًا.",
       "ar": "الموجتين بيوصلوا M متعاكستين في الطور فبيلغوا بعض.",
-      "src": "Exam-style question (p. 108)"
+      "src": "سؤال بنمط الامتحان (ص. 108)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "The two fixed ends of a plucked string must be nodes of the standing wave, because the string cannot move there.",
+      "lang": "ar",
+      "q": "طرفا الوتر المشدود المثبتان يجب أن يكونا عقدتين في الموجة الواقفة، لأن الوتر لا يستطيع الحركة عندهما.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. A fixed end has zero displacement at all times, which is exactly what a node is.",
+      "explain": "صح. الطرف المثبت إزاحته صفر في كل الأوقات، وهذا هو تعريف العقدة (node).",
       "ar": "صح — الطرف المثبّت إزاحته صفر دايمًا، وده تعريف العقدة.",
-      "src": "Nature of Science question (p. 108)"
+      "src": "سؤال طبيعة العلم (ص. 108)"
     }
   ],
   "essays": [
     {
-      "q": "Explain the conditions for constructive and destructive interference of two waves from coherent sources, and use them to find the amplitude at a point where the path difference is 2.5 wavelengths.",
-      "a": "Two coherent sources vibrate with a constant phase relation. At any point the two waves have travelled different distances, and the path difference Δd decides the result. When Δd = nλ (a whole number of wavelengths) the waves arrive in phase, their displacements add, and the interference is constructive: with equal amplitudes A the resultant is 2A. When Δd = (n + ½)λ (an odd number of half-wavelengths) they arrive in opposite phase, the displacements cancel, and the interference is destructive: the resultant is zero. For Δd = 2.5λ, which is (2 + ½)λ, the interference is destructive and the amplitude is zero. A quiet position between two loudspeakers is the same effect in sound, and it is strong evidence that sound travels as a wave."
+      "q": "اشرح شرطي التداخل البنّاء والهدّام لموجتين من مصدرين مترابطين، واستخدمهما في إيجاد السعة عند نقطة فرق المسار إليها 2.5 طول موجي.",
+      "a": "المصدران المترابطان يهتزان بعلاقة طور ثابتة. وعند أي نقطة تكون الموجتان قد قطعتا مسافتين مختلفتين، وفرق المسار Δd هو الذي يحدد النتيجة. فعندما يكون Δd = nλ، أي عدد صحيح من الأطوال الموجية، تصل الموجتان متوافقتين في الطور وتتجمع إزاحتهما، ويكون التداخل بنّاءً: وبسعة A متساوية تكون المحصلة 2A. وعندما يكون Δd = (n + ½)λ، أي عدد فردي من أنصاف الأطوال الموجية، تصل الموجتان متعاكستين في الطور وتتلاشى الإزاحتان، ويكون التداخل هدّامًا: المحصلة صفر. وعند Δd = 2.5λ، أي (2 + ½)λ، يكون التداخل هدّامًا والسعة صفرًا. والموضع الهادئ بين سماعتين هو الأثر نفسه في الصوت، وهو دليل قوي على أن الصوت ينتقل في صورة موجة."
     }
   ]
 }

@@ -2,97 +2,97 @@
   "id": "chemistry-1-11",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Colloids",
-  "lang": "en",
-  "unitBook": "Lesson 1-11 — Colloids",
-  "title": "اختبر نفسك — Colloids",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 53–56",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الغرويات (Colloids)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-11 — الغرويات",
+  "title": "اختبر نفسك — الغرويات",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 53–56",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which statement about colloids is correct?",
+      "lang": "ar",
+      "q": "أي العبارات عن الغرويات صحيحة؟",
       "options": [
-        "Brownian motion happens because solvent molecules in thermal motion collide irregularly with the colloidal particles.",
-        "Colloidal particles are about 10⁻³ m across, so they cannot pass through filter paper.",
-        "The Tyndall effect is the absorption of light by a colloid.",
-        "Adding a large amount of electrolyte to egg-white solution causes no precipitation."
+        "الحركة البراونية تحدث لأن جزيئات المذيب في حركة حرارية تتصادم مع جسيمات الغرويد تصادمًا غير منتظم.",
+        "أقطار جسيمات الغرويد حوالي 10⁻³ م، فهي لا تستطيع المرور من ورق الترشيح.",
+        "ظاهرة تندل هي امتصاص الغرويد للضوء.",
+        "إضافة كمية كبيرة من إلكتروليت إلى محلول بياض البيض لا تسبب أي ترسيب."
       ],
       "answer": 0,
-      "explain": "Brownian motion is the irregular motion of colloidal particles caused by unequal collisions with solvent molecules; the other statements are wrong.",
+      "explain": "الحركة البراونية (Brownian motion) هي حركة جسيمات الغرويد غير المنتظمة نتيجة التصادمات غير المتساوية مع جزيئات المذيب، والعبارات الأخرى غير صحيحة.",
       "ar": "الحركة البراونية سببها تصادم جزيئات المذيب عشوائيًا بالجزيئات الغروية.",
-      "src": "Exercise — Q3 (p. 56)"
+      "src": "تمرين — س3 (ص. 56)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "The Tyndall effect is:",
+      "lang": "ar",
+      "q": "ظاهرة تندل هي:",
       "options": [
-        "the scattering of light by colloidal particles, which makes the beam visible from the side",
-        "the absorption of all light by the colloid",
-        "the settling of colloidal particles at the bottom",
-        "the passing of colloidal particles through a semipermeable membrane"
+        "تشتت جسيمات الغرويد للضوء، فيصبح مسار الحزمة مرئيًا من الجانب",
+        "امتصاص الغرويد لكل الضوء",
+        "ترسّب جسيمات الغرويد في القاع",
+        "مرور جسيمات الغرويد عبر غشاء شبه منفذ"
       ],
       "answer": 0,
-      "explain": "Colloidal particles are big enough to scatter light, so the beam's path can be seen from the side.",
+      "explain": "جسيمات الغرويد كبيرة بما يكفي لتشتيت الضوء، فيُرى مسار الحزمة من الجانب.",
       "ar": "تأثير تيندال = تشتت الضوء بواسطة الجزيئات الغروية، فبيبان مسار الشعاع من الجنب.",
-      "src": "Exercise — Q3 (p. 56)"
+      "src": "تمرين — س3 (ص. 56)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Separating a colloidal solution from dissolved ions by putting it in a cellophane bag in water is called:",
+      "lang": "ar",
+      "q": "فصل محلول غروي عن الأيونات المذابة بوضعه في كيس سيلوفان داخل الماء يسمى:",
       "options": [
-        "dialysis",
-        "coagulation",
-        "filtration",
-        "sublimation"
+        "الديالزة",
+        "التجميع",
+        "الترشيح",
+        "التسامي"
       ],
       "answer": 0,
-      "explain": "Ions pass through the cellophane membrane while the colloidal particles stay inside the bag, which is dialysis.",
+      "explain": "الأيونات تمر عبر غشاء السيلوفان بينما تبقى جسيمات الغرويد داخل الكيس، وهذه هي الديالزة (dialysis).",
       "ar": "الأيونات بتعدي من غشاء السيلوفان والجزيئات الغروية تفضل جوه = دياليز.",
-      "src": "Exercise (a)(i) (p. 55)"
+      "src": "تمرين (أ)(i) (ص. 55)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Adding a small amount of electrolyte to a colloidal solution so that the particles gather and settle is called:",
+      "lang": "ar",
+      "q": "إضافة كمية صغيرة من إلكتروليت إلى محلول غروي فتتجمع الجسيمات وتترسب تسمى:",
       "options": [
-        "coagulation",
-        "dialysis",
-        "electrolysis",
-        "dissolution"
+        "التجميع (التخثير)",
+        "الديالزة",
+        "التحليل الكهربي",
+        "الذوبان"
       ],
       "answer": 0,
-      "explain": "The ions neutralise the charge on the colloidal particles, so they clump together and precipitate — coagulation.",
+      "explain": "الأيونات تعادل شحنة جسيمات الغرويد فتتكتل وتترسب، وهذا هو التجميع (coagulation).",
       "ar": "الأيونات بتعادل شحنة الجزيئات فتتجمع وتترسب = تخثر.",
-      "src": "Exercise (a)(i) (p. 55)"
+      "src": "تمرين (أ)(i) (ص. 55)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A colloid that has lost its fluidity, like chilled mahallabiya, is called a gel.",
+      "lang": "ar",
+      "q": "الغروي الذي فقد سيولته، مثل المهلبية بعد التبريد، يسمى هلامًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. A fluid colloid is a sol; when it sets and loses fluidity it becomes a gel.",
+      "explain": "صح. الغروي السائل يسمى سول (sol)، وعندما يتماسك ويفقد سيولته يصبح هلامًا (gel).",
       "ar": "صح — الغروي السائل اسمه سول، ولما يتماسك ويفقد سيولته يبقى هلام (جل).",
-      "src": "Exercise — Q3 option E (p. 56)"
+      "src": "تمرين — س3 اختيار هـ (ص. 56)"
     }
   ],
   "essays": [
     {
-      "q": "Explain the Tyndall effect, Brownian motion and electrophoresis in colloids, and what each one shows about colloidal particles.",
-      "a": "The Tyndall effect is the scattering of a light beam by colloidal particles, which makes its path visible from the side and shows that the particles are large enough to scatter light (unlike true solutions). Brownian motion is the irregular zigzag movement of the particles caused by unequal collisions with solvent molecules in thermal motion, which shows that the particles are small enough to be pushed around and that the solvent is in constant motion. Electrophoresis is the movement of colloidal particles towards one electrode under a DC voltage, which shows that the particles carry an electric charge; that charge is also why they repel each other and stay suspended instead of settling."
+      "q": "اشرح ظاهرة تندل والحركة البراونية والهجرة الكهربية في الغرويات، وماذا يوضح كل منها عن جسيمات الغرويد.",
+      "a": "ظاهرة تندل هي تشتت حزمة الضوء بواسطة جسيمات الغرويد، فيظهر مسارها من الجانب، وهذا يوضح أن الجسيمات كبيرة بما يكفي لتشتيت الضوء بخلاف المحاليل الحقيقية. والحركة البراونية هي حركة الجسيمات المتعرجة غير المنتظمة نتيجة التصادمات غير المتساوية مع جزيئات المذيب المتحركة حركة حرارية، وهي توضح أن الجسيمات صغيرة بما يكفي لتدفعها الجزيئات وأن المذيب في حركة دائمة. والهجرة الكهربية (electrophoresis) هي انتقال جسيمات الغرويد نحو أحد القطبين تحت جهد مستمر، وهي توضح أن الجسيمات تحمل شحنة كهربية، وهذه الشحنة هي أيضًا سبب تنافرها وبقائها معلقة بدلًا من الترسيب."
     }
   ]
 }

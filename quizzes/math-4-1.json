@@ -2,19 +2,19 @@
   "id": "math-4-1",
   "subject": "math",
   "unit": "4",
-  "lesson": "أسسيات الهندسة الإحدادية",
-  "lang": "en",
-  "unitBook": "Lesson 4-1 — أسسيات الهندسة الإحدادية",
+  "lesson": "أسسيات الهندسة الإحدادية (Coordinate Geometry Basics)",
+  "lang": "ar",
+  "unitBook": "الدرس 4-1 — أسسيات الهندسة الإحدادية",
   "title": "اختبر نفسك — أسسيات الهندسة الإحدادية",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 150–161",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 150–161",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the distance between A(1, 2) and B(11, 7).",
+      "lang": "ar",
+      "q": "أوجد المسافة بين A(1, 2) وB(11, 7).",
       "options": [
         "5√5",
         "√125/2",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "d = √[(11 − 1)² + (7 − 2)²] = √(100 + 25) = √125 = 5√5.",
       "ar": "d = √(١٠٠ + ٢٥) = ٥√٥.",
-      "src": "Exercise 1(a) (p. 155)"
+      "src": "تمرين 1(أ) (ص. 155)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the distance between A(3, −1) and B(−1, 3).",
+      "lang": "ar",
+      "q": "أوجد المسافة بين A(3, −1) وB(−1, 3).",
       "options": [
         "4√2",
         "2√2",
@@ -40,13 +40,13 @@
       "answer": 0,
       "explain": "d = √[(−1 − 3)² + (3 + 1)²] = √(16 + 16) = 4√2.",
       "ar": "d = √(١٦ + ١٦) = ٤√٢.",
-      "src": "Exercise 1(b) (p. 155)"
+      "src": "تمرين 1(ب) (ص. 155)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the distance between the origin and A(−3, 4).",
+      "lang": "ar",
+      "q": "أوجد المسافة بين نقطة الأصل والنقطة A(−3, 4).",
       "options": [
         "5",
         "7",
@@ -56,61 +56,61 @@
       "answer": 0,
       "explain": "d = √(9 + 16) = 5.",
       "ar": "d = √(٩ + ١٦) = ٥.",
-      "src": "Exercise 1(c) (p. 155)"
+      "src": "تمرين 1(ج) (ص. 155)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "The distance between A(3, −1) and B(x, 2) is 5. Find the values of x.",
+      "lang": "ar",
+      "q": "المسافة بين A(3, −1) وB(x, 2) تساوي 5. أوجد قيم x.",
       "options": [
-        "x = 7 or x = −1",
-        "x = 7 only",
-        "x = 1 or x = −7",
-        "x = 4 or x = 2"
+        "x = 7 أو x = −1",
+        "x = 7 فقط",
+        "x = 1 أو x = −7",
+        "x = 4 أو x = 2"
       ],
       "answer": 0,
-      "explain": "(x − 3)² + (2 + 1)² = 25 gives (x − 3)² = 16, so x − 3 = ±4 and x = 7 or x = −1.",
+      "explain": "(x − 3)² + (2 + 1)² = 25 تعطي (x − 3)² = 16، إذن x − 3 = ±4 وx = 7 أو x = −1.",
       "ar": "(x − ٣)² = ١٦، فـ x = ٧ أو −١.",
-      "src": "Exercise 2 (p. 155)"
+      "src": "تمرين 2 (ص. 155)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "The distance between A(1, −3) and B(−2, y) is √13. Find the values of y.",
+      "lang": "ar",
+      "q": "المسافة بين A(1, −3) وB(−2, y) تساوي √13. أوجد قيم y.",
       "options": [
-        "y = −1 or y = −5",
-        "y = 1 or y = 5",
-        "y = −1 only",
-        "y = 2 or y = −8"
+        "y = −1 أو y = −5",
+        "y = 1 أو y = 5",
+        "y = −1 فقط",
+        "y = 2 أو y = −8"
       ],
       "answer": 0,
-      "explain": "9 + (y + 3)² = 13 gives (y + 3)² = 4, so y = −1 or y = −5.",
+      "explain": "9 + (y + 3)² = 13 تعطي (y + 3)² = 4، إذن y = −1 أو y = −5.",
       "ar": "(y + ٣)² = ٤، فـ y = −١ أو −٥.",
-      "src": "Exercise 3 (p. 155)"
+      "src": "تمرين 3 (ص. 155)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "The distance between A(−4, −2) and B(x, 3) is 5√5. Find the values of x.",
+      "lang": "ar",
+      "q": "المسافة بين A(−4, −2) وB(x, 3) تساوي 5√5. أوجد قيم x.",
       "options": [
-        "x = 6 or x = −14",
-        "x = 6 only",
-        "x = −14 only",
-        "x = 1 or x = −9"
+        "x = 6 أو x = −14",
+        "x = 6 فقط",
+        "x = −14 فقط",
+        "x = 1 أو x = −9"
       ],
       "answer": 0,
-      "explain": "(x + 4)² + 25 = 125 gives (x + 4)² = 100, so x = 6 or x = −14.",
+      "explain": "(x + 4)² + 25 = 125 تعطي (x + 4)² = 100، إذن x = 6 أو x = −14.",
       "ar": "(x + ٤)² = ١٠٠، فـ x = ٦ أو −١٤.",
-      "src": "Exercise 4 (p. 155)"
+      "src": "تمرين 4 (ص. 155)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the distance formula comes from Pythagoras, and use it to find x when the distance between A(3, −1) and B(x, 2) is 5.",
-      "a": "Two points A(x₁, y₁) and B(x₂, y₂) form a right triangle whose horizontal leg is |x₂ − x₁| and vertical leg is |y₂ − y₁|, so by Pythagoras AB = √[(x₂ − x₁)² + (y₂ − y₁)²]. For A(3, −1) and B(x, 2) with AB = 5: (x − 3)² + (2 + 1)² = 25, so (x − 3)² = 16 and x − 3 = ±4, giving x = 7 or x = −1. Both answers are valid because the point B can lie on either side of A at the same distance, which is why the distance equation usually gives two positions."
+      "q": "اشرح كيف تُستنتج صيغة المسافة من نظرية فيثاغورس، واستخدمها في إيجاد x عندما تكون المسافة بين A(3, −1) وB(x, 2) تساوي 5.",
+      "a": "النقطتان A(x₁, y₁) وB(x₂, y₂) تكوّنان مثلثًا قائمًا ضلعه الأفقي |x₂ − x₁| وضلعه الرأسي |y₂ − y₁|، إذن بنظرية فيثاغورس AB = √[(x₂ − x₁)² + (y₂ − y₁)²]. وللنقطتين A(3, −1) وB(x, 2) مع AB = 5: (x − 3)² + (2 + 1)² = 25، إذن (x − 3)² = 16 وx − 3 = ±4، ومنها x = 7 أو x = −1. والجوابان صحيحان لأن النقطة B يمكن أن تقع على أي من جانبي A بالمسافة نفسها، ولهذا تعطي معادلة المسافة موضعين عادةً."
     }
   ]
 }

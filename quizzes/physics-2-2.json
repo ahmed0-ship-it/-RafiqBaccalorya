@@ -2,51 +2,51 @@
   "id": "physics-2-2",
   "subject": "physics",
   "unit": "2",
-  "lesson": "The Mass–Spring Oscillator",
-  "lang": "en",
-  "unitBook": "Lesson 2-2 — The Mass–Spring Oscillator",
-  "title": "اختبر نفسك — The Mass–Spring Oscillator",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 83–89",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "متذبذب الكتلة والزنبرك (The Mass–Spring Oscillator)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — متذبذب الكتلة والزنبرك",
+  "title": "اختبر نفسك — متذبذب الكتلة والزنبرك",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 83–89",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A light spring of constant k = 25 N/m carries a 1.0 kg block on a smooth horizontal surface. The block is pulled a little and released. What is the period? (π = 3.14)",
+      "lang": "ar",
+      "q": "زنبرك خفيف ثابت قوته k = 25 N/m يحمل كتلة 1.0 kg على سطح أفقي أملس. تُسحب الكتلة قليلًا ثم تُترك. ما الزمن الدوري؟ (π = 3.14)",
       "options": [
-        "1.3 s",
-        "0.20 s",
-        "1.6 s",
-        "0.63 s"
+        "1.3 ث",
+        "0.20 ث",
+        "1.6 ث",
+        "0.63 ث"
       ],
       "answer": 0,
-      "explain": "T = 2π√(m/k) = 2π√(1.0/25) = 2π × 0.20 ≈ 1.3 s.",
+      "explain": "T = 2π√(m/k) = 2π√(1.0/25) = 2π × 0.20 ≈ 1.3 ث.",
       "ar": "T = ٢π√(m/k) = ٢π × ٠.٢ ≈ ١.٣ ثانية.",
-      "src": "Exercise (a) (p. 88)"
+      "src": "تمرين (أ) (ص. 88)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "The same spring (k = 25 N/m) now carries a 0.80 kg block, pulled 0.20 m from equilibrium and released. What is the period? (π = 3.14)",
+      "lang": "ar",
+      "q": "الزنبرك نفسه (k = 25 N/m) يحمل الآن كتلة 0.80 kg تُسحب 0.20 m من موضع الاتزان ثم تُترك. ما الزمن الدوري؟ (π = 3.14)",
       "options": [
-        "1.1 s",
-        "0.80 s",
-        "1.8 s",
-        "0.56 s"
+        "1.1 ث",
+        "0.80 ث",
+        "1.8 ث",
+        "0.56 ث"
       ],
       "answer": 0,
-      "explain": "T = 2π√(m/k) = 2π√(0.80/25) = 2π × 0.179 ≈ 1.1 s. The amplitude does not affect the period.",
+      "explain": "T = 2π√(m/k) = 2π√(0.80/25) = 2π × 0.179 ≈ 1.1 ث. والسعة لا تؤثر في الزمن الدوري.",
       "ar": "T = ٢π√(٠.٨/٢٥) ≈ ١.١ ثانية، والسعة مش بتأثر على الدورة.",
-      "src": "Exercise (b)(i) (p. 88)"
+      "src": "تمرين (ب)(i) (ص. 88)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that 0.80 kg block pulled 0.20 m from equilibrium on the k = 25 N/m spring, what is its speed as it passes through the equilibrium point?",
+      "lang": "ar",
+      "q": "لهذه الكتلة (0.80 kg) المسحوبة 0.20 m من موضع الاتزان على زنبرك ثابته k = 25 N/m، ما سرعتها عند مرورها بموضع الاتزان؟",
       "options": [
         "1.1 m/s",
         "0.20 m/s",
@@ -54,15 +54,15 @@
         "0.45 m/s"
       ],
       "answer": 0,
-      "explain": "ω = √(k/m) = √(25/0.80) = 5.6 rad/s, so v_max = ωA = 5.6 × 0.20 ≈ 1.1 m/s.",
+      "explain": "ω = √(k/m) = √(25/0.80) = 5.6 rad/s، إذن v_max = ωA = 5.6 × 0.20 ≈ 1.1 m/s.",
       "ar": "v = ωA، وω = √(k/m) ≈ ٥.٦، فـ v ≈ ١.١ م/ث.",
-      "src": "Exercise (b)(ii) (p. 88)"
+      "src": "تمرين (ب)(ii) (ص. 88)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that same block, what is the greatest magnitude of the acceleration?",
+      "lang": "ar",
+      "q": "للكتلة نفسها، ما أكبر مقدار للتعجل؟",
       "options": [
         "6.3 m/s²",
         "1.1 m/s²",
@@ -72,43 +72,43 @@
       "answer": 0,
       "explain": "a_max = ω²A = (25/0.80) × 0.20 = 6.25 ≈ 6.3 m/s².",
       "ar": "a_max = ω²A = ٣١.٢٥ × ٠.٢ ≈ ٦.٣ م/ث².",
-      "src": "Exercise (b)(iii) (p. 88)"
+      "src": "تمرين (ب)(iii) (ص. 88)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 0.20 kg mass hangs on a light spring and stretches it 0.049 m at rest. What are the spring constant and the period of small vertical oscillations? (g = 9.8 m/s², π = 3.14)",
+      "lang": "ar",
+      "q": "كتلة 0.20 kg معلقة في زنبرك خفيف تمدّه 0.049 m عند السكون. ما ثابت الزنبرك والزمن الدوري للاهتزازات الرأسية الصغيرة؟ (g = 9.8 m/s²، π = 3.14)",
       "options": [
-        "k = 40 N/m and T = 0.44 s",
-        "k = 40 N/m and T = 0.044 s",
-        "k = 4.0 N/m and T = 1.4 s",
-        "k = 1.96 N/m and T = 0.44 s"
+        "k = 40 N/m وT = 0.44 ث",
+        "k = 40 N/m وT = 0.044 ث",
+        "k = 4.0 N/m وT = 1.4 ث",
+        "k = 1.96 N/m وT = 0.44 ث"
       ],
       "answer": 0,
-      "explain": "At rest kx₀ = mg, so k = 0.20 × 9.8 / 0.049 = 40 N/m. Then T = 2π√(0.20/40) = 2π × 0.0707 ≈ 0.44 s.",
+      "explain": "عند السكون kx₀ = mg، إذن k = 0.20 × 9.8 / 0.049 = 40 N/m. ثم T = 2π√(0.20/40) = 2π × 0.0707 ≈ 0.44 ث.",
       "ar": "k = mg/x₀ = ٤٠ نيوتن/م، وT = ٢π√(m/k) ≈ ٠.٤٤ ثانية.",
-      "src": "Exam-style question (p. 88)"
+      "src": "سؤال بنمط الامتحان (ص. 88)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "A mass hanging vertically on a spring has a different period from the same mass on the same spring lying horizontally.",
+      "lang": "ar",
+      "q": "كتلة معلقة رأسيًا في زنبرك لها زمن دوري مختلف عن الكتلة نفسها في الزنبرك نفسه موضوعًا أفقيًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 1,
-      "explain": "Wrong. Gravity only shifts the equilibrium position; measured from there the period is still T = 2π√(m/k), with no g in it.",
+      "explain": "خطأ. الجاذبية تزيح موضع الاتزان فقط؛ وبالقياس من هناك يبقى الزمن الدوري T = 2π√(m/k) بلا g فيه.",
       "ar": "غلط — الجاذبية بتغيّر موضع الاتزان بس، والدورة نفسها ٢π√(m/k).",
-      "src": "Lesson question answered (p. 88)"
+      "src": "سؤال الدرس محلولًا (ص. 88)"
     }
   ],
   "essays": [
     {
-      "q": "A 0.20 kg mass hangs on a light spring and stretches it by 0.049 m. Find the spring constant, then the period of small vertical oscillations, and explain why hanging the spring vertically does not change the period.",
-      "a": "At equilibrium the spring force balances the weight, kx₀ = mg, so k = mg/x₀ = (0.20 × 9.8)/0.049 = 40 N/m. The period is T = 2π√(m/k) = 2π√(0.20/40) = 2π × 0.0707 ≈ 0.44 s. Hanging the spring vertically only moves the equilibrium position down by x₀. When the displacement is measured from that new equilibrium, the resultant force is F = −kx, exactly as for the horizontal spring, so the period contains no g and the two arrangements have the same period for the same mass and spring constant."
+      "q": "كتلة 0.20 kg معلقة في زنبرك خفيف تمدّه 0.049 m. أوجد ثابت الزنبرك ثم الزمن الدوري للاهتزازات الرأسية الصغيرة، واشرح لماذا لا يغير تعليق الزنبرك رأسيًا الزمن الدوري.",
+      "a": "عند الاتزان تتوازن قوة الزنبرك مع الوزن، kx₀ = mg، إذن k = mg/x₀ = (0.20 × 9.8)/0.049 = 40 N/m. والزمن الدوري T = 2π√(m/k) = 2π√(0.20/40) = 2π × 0.0707 ≈ 0.44 ث. وتعليق الزنبرك رأسيًا يحرّك موضع الاتزان لأسفل بمقدار x₀ فقط. وعندما تُقاس الإزاحة من موضع الاتزان الجديد تصبح القوة المحصلة F = −kx تمامًا كما في الزنبرك الأفقي، فلا يحتوي الزمن الدوري على g ويكون الزمن الدوري واحدًا في الترتيبين عند نفس الكتلة وثابت الزنبرك."
     }
   ]
 }

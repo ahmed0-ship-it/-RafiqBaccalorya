@@ -2,19 +2,19 @@
   "id": "math-2-3",
   "subject": "math",
   "unit": "2",
-  "lesson": "التجميع",
-  "lang": "en",
-  "unitBook": "Lesson 2-3 — التجميع",
+  "lesson": "التجميع (Summation)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — التجميع",
   "title": "اختبر نفسك — التجميع",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 68–84",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 68–84",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Write the sum Σ(k = 1 to 5) 3k without using Σ, and give its value.",
+      "lang": "ar",
+      "q": "اكتب المجموع Σ(k = 1 إلى 5) 3k بدون رمز Σ، وأوجد قيمته.",
       "options": [
         "3 + 6 + 9 + 12 + 15 = 45",
         "3 + 6 + 9 + 12 = 30",
@@ -22,15 +22,15 @@
         "3 + 6 + 9 + 12 + 15 = 30"
       ],
       "answer": 0,
-      "explain": "Putting k = 1, 2, 3, 4, 5 gives 3 + 6 + 9 + 12 + 15 = 3(1 + 2 + 3 + 4 + 5) = 45.",
+      "explain": "بالتعويض k = 1، 2، 3، 4، 5 نحصل على 3 + 6 + 9 + 12 + 15 = 3(1 + 2 + 3 + 4 + 5) = 45.",
       "ar": "٣ + ٦ + ٩ + ١٢ + ١٥ = ٤٥.",
-      "src": "Exercise 1(a) (p. 72)"
+      "src": "تمرين 1(أ) (ص. 72)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find Σ(k = 1 to 4) k².",
+      "lang": "ar",
+      "q": "أوجد Σ(k = 1 إلى 4) k².",
       "options": [
         "30",
         "10",
@@ -40,29 +40,29 @@
       "answer": 0,
       "explain": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30.",
       "ar": "١ + ٤ + ٩ + ١٦ = ٣٠.",
-      "src": "Exercise 1(d) (p. 72)"
+      "src": "تمرين 1(د) (ص. 72)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Express 1 + 3 + 5 + … + (2n − 1) using the summation symbol, and give its value.",
+      "lang": "ar",
+      "q": "عبّر عن 1 + 3 + 5 + … + (2n − 1) برمز التجميع، وأوجد قيمته.",
       "options": [
-        "Σ(k = 1 to n) (2k − 1) = n²",
-        "Σ(k = 1 to n) (2k + 1) = n²",
-        "Σ(k = 1 to n) k = n²",
-        "Σ(k = 1 to n) (2k − 1) = 2n"
+        "Σ(k = 1 إلى n) (2k − 1) = n²",
+        "Σ(k = 1 إلى n) (2k + 1) = n²",
+        "Σ(k = 1 إلى n) k = n²",
+        "Σ(k = 1 إلى n) (2k − 1) = 2n"
       ],
       "answer": 0,
-      "explain": "The k-th odd number is 2k − 1, and the sum of the first n odd numbers is n².",
+      "explain": "العدد الفردي رقم k هو 2k − 1، ومجموع أول n عددًا فرديًا يساوي n².",
       "ar": "الحد العام للأعداد الفردية ٢k − ١، ومجموع أول n عدد فردي = n².",
-      "src": "Exercise 2(a) (p. 72)"
+      "src": "تمرين 2(أ) (ص. 72)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find Σ(k = 1 to n) k(k² − 1).",
+      "lang": "ar",
+      "q": "أوجد Σ(k = 1 إلى n) k(k² − 1).",
       "options": [
         "[n(n + 1)/2]² − n(n + 1)/2",
         "n²(n + 1)²/4",
@@ -70,15 +70,15 @@
         "n³ − n"
       ],
       "answer": 0,
-      "explain": "k(k² − 1) = k³ − k, so the sum is Σk³ − Σk = [n(n + 1)/2]² − n(n + 1)/2.",
+      "explain": "k(k² − 1) = k³ − k، فالمجموع Σk³ − Σk = [n(n + 1)/2]² − n(n + 1)/2.",
       "ar": "k³ − k، فالمجموع = (Σk)² − Σk.",
-      "src": "Exercise (a) (p. 77)"
+      "src": "تمرين (أ) (ص. 77)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find Σ(k = 1 to n) 4 × 2^(k−1).",
+      "lang": "ar",
+      "q": "أوجد Σ(k = 1 إلى n) 4 × 2^(k−1).",
       "options": [
         "4(2ⁿ − 1)",
         "4 × 2ⁿ",
@@ -86,15 +86,15 @@
         "4ⁿ − 1"
       ],
       "answer": 0,
-      "explain": "This is a geometric sum with a = 4 and r = 2, so Sₙ = 4(2ⁿ − 1)/(2 − 1) = 4(2ⁿ − 1).",
+      "explain": "هذا مجموع هندسي فيه a = 4 وr = 2، إذن Sₙ = 4(2ⁿ − 1)/(2 − 1) = 4(2ⁿ − 1).",
       "ar": "متتابعة هندسية a = ٤ وr = ٢، فالمجموع ٤(٢ⁿ − ١).",
-      "src": "Exercise (g) (p. 77)"
+      "src": "تمرين (ز) (ص. 77)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find Σ(k = 1 to n) (−2)^(k−1).",
+      "lang": "ar",
+      "q": "أوجد Σ(k = 1 إلى n) (−2)^(k−1).",
       "options": [
         "(1 − (−2)ⁿ)/3",
         "(1 + (−2)ⁿ)/3",
@@ -102,15 +102,15 @@
         "(1 − 2ⁿ)/3"
       ],
       "answer": 0,
-      "explain": "A geometric sum with a = 1 and r = −2 gives (1 − (−2)ⁿ)/(1 − (−2)) = (1 − (−2)ⁿ)/3.",
+      "explain": "مجموع هندسي فيه a = 1 وr = −2 يعطي (1 − (−2)ⁿ)/(1 − (−2)) = (1 − (−2)ⁿ)/3.",
       "ar": "a = ١ وr = −٢، فالمجموع (١ − (−٢)ⁿ)/٣.",
-      "src": "Exercise (j) (p. 77)"
+      "src": "تمرين (ي) (ص. 77)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the summation symbol is used and how standard sums help to evaluate a sum, using Σ(k = 1 to n) k(k² − 1) as an example.",
-      "a": "Σ from k = 1 to n of aₖ means a₁ + a₂ + … + aₙ: the index k runs through the integers from the lower to the upper limit. Sums can be split term by term and constant factors taken outside. Standard results are Σk = n(n + 1)/2, Σk² = n(n + 1)(2n + 1)/6 and Σk³ = [n(n + 1)/2]², and a geometric sum Σar^(k−1) equals a(rⁿ − 1)/(r − 1). For k(k² − 1) = k³ − k the sum becomes Σk³ − Σk = [n(n + 1)/2]² − n(n + 1)/2, which for n = 2 gives 9 − 3 = 6, matching 0 + 6."
+      "q": "اشرح كيف يُستخدم رمز التجميع وكيف تساعد المجاميع القياسية في حساب مجموع، باستخدام Σ(k = 1 إلى n) k(k² − 1) كمثال.",
+      "a": "Σ من k = 1 إلى n لـaₖ تعني a₁ + a₂ + … + aₙ، أي أن الدليل k يأخذ الأعداد الصحيحة من الحد الأدنى إلى الحد الأعلى. ويمكن تقسيم المجموع حدًا حدًا وإخراج العوامل الثابتة خارجه. والمجاميع القياسية هي Σk = n(n + 1)/2 وΣk² = n(n + 1)(2n + 1)/6 وΣk³ = [n(n + 1)/2]²، والمجموع الهندسي Σar^(k−1) يساوي a(rⁿ − 1)/(r − 1). ولأن k(k² − 1) = k³ − k يصبح المجموع Σk³ − Σk = [n(n + 1)/2]² − n(n + 1)/2، وهو عند n = 2 يساوي 9 − 3 = 6، وهو مطابق لـ0 + 6."
     }
   ]
 }

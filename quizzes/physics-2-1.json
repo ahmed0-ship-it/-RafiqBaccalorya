@@ -2,95 +2,95 @@
   "id": "physics-2-1",
   "subject": "physics",
   "unit": "2",
-  "lesson": "Simple Harmonic Motion",
-  "lang": "en",
-  "unitBook": "Lesson 2-1 — Simple Harmonic Motion",
-  "title": "اختبر نفسك — Simple Harmonic Motion",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 77–82",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الحركة التوافقية البسيطة (Simple Harmonic Motion)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — الحركة التوافقية البسيطة",
+  "title": "اختبر نفسك — الحركة التوافقية البسيطة",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 77–82",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "The displacement in SHM is x = 0.20 sin(4.0πt) metres. What are the amplitude and the period?",
+      "lang": "ar",
+      "q": "الإزاحة في الحركة التوافقية البسيطة x = 0.20 sin(4.0πt) بالمتر. ما السعة والزمن الدوري؟",
       "options": [
-        "A = 0.20 m and T = 0.50 s",
-        "A = 0.20 m and T = 4.0 s",
-        "A = 0.40 m and T = 0.50 s",
-        "A = 0.20 m and T = 0.25 s"
+        "A = 0.20 m وT = 0.50 ث",
+        "A = 0.20 m وT = 4.0 ث",
+        "A = 0.40 m وT = 0.50 ث",
+        "A = 0.20 m وT = 0.25 ث"
       ],
       "answer": 0,
-      "explain": "The amplitude is the coefficient 0.20 m; ω = 4.0π, so T = 2π/ω = 0.50 s.",
+      "explain": "السعة هي المعامل 0.20 m؛ وω = 4.0π، إذن T = 2π/ω = 0.50 ث.",
       "ar": "السعة ٠.٢ م، وT = ٢π/ω = ٠.٥ ثانية.",
-      "src": "Exercise (a) (p. 82)"
+      "src": "تمرين (أ) (ص. 82)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 0.50 kg object oscillates under the restoring force F = −50x. What is the period?",
+      "lang": "ar",
+      "q": "جسم كتلته 0.50 kg يهتز تحت تأثير قوة إرجاع F = −50x. ما الزمن الدوري؟",
       "options": [
-        "About 0.63 s",
-        "About 0.32 s",
-        "About 1.3 s",
-        "About 0.10 s"
+        "حوالي 0.63 ث",
+        "حوالي 0.32 ث",
+        "حوالي 1.3 ث",
+        "حوالي 0.10 ث"
       ],
       "answer": 0,
-      "explain": "k = 50 N/m, so T = 2π√(m/k) = 2π√(0.010) ≈ 0.63 s.",
+      "explain": "k = 50 N/m، إذن T = 2π√(m/k) = 2π√(0.010) ≈ 0.63 ث.",
       "ar": "k = ٥٠، فـ T = ٢π√(m/k) ≈ ٠.٦٣ ثانية.",
-      "src": "Exercise (b) (p. 82)"
+      "src": "تمرين (ب) (ص. 82)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 7.5 kg object oscillates under F = −30x. What is the period? (π = 3.14)",
+      "lang": "ar",
+      "q": "جسم كتلته 7.5 kg يهتز تحت تأثير F = −30x. ما الزمن الدوري؟ (π = 3.14)",
       "options": [
-        "About 3.1 s",
-        "About 1.6 s",
-        "About 6.3 s",
-        "About 0.50 s"
+        "حوالي 3.1 ث",
+        "حوالي 1.6 ث",
+        "حوالي 6.3 ث",
+        "حوالي 0.50 ث"
       ],
       "answer": 0,
-      "explain": "T = 2π√(m/k) = 2π√(7.5/30) = 2π × 0.50 ≈ 3.1 s.",
+      "explain": "T = 2π√(m/k) = 2π√(7.5/30) = 2π × 0.50 ≈ 3.1 ث.",
       "ar": "T = ٢π√(٧.٥/٣٠) ≈ ٣.١ ثانية.",
-      "src": "Exercise (c) (p. 82)"
+      "src": "تمرين (ج) (ص. 82)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "In simple harmonic motion the acceleration is proportional to the displacement and directed towards the equilibrium position.",
+      "lang": "ar",
+      "q": "في الحركة التوافقية البسيطة يتناسب التعجل مع الإزاحة ويتجه نحو موضع الاتزان.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. a = −ω²x, the minus sign showing that the acceleration always points back towards equilibrium.",
+      "explain": "صح. a = −ω²x، والإشارة السالبة تدل على أن التعجل يتجه دائمًا إلى موضع الاتزان.",
       "ar": "صح — a = −ω²x، والإشارة السالبة معناها ناحية موضع الاتزان.",
-      "src": "Lesson text (p. 77)"
+      "src": "نص الدرس (ص. 77)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "The period of a mass–spring oscillator depends on the amplitude of the motion.",
+      "lang": "ar",
+      "q": "الزمن الدوري لمتذبذب كتلة وزنبرك يعتمد على سعة الحركة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 1,
-      "explain": "Wrong. For SHM the period depends on the mass and the force constant, not on the amplitude.",
+      "explain": "خطأ. في الحركة التوافقية البسيطة يعتمد الزمن الدوري على الكتلة وثابت القوة، لا على السعة.",
       "ar": "غلط — الدورة بتعتمد على الكتلة وثابت القوة، مش على السعة.",
-      "src": "Lesson text (p. 79)"
+      "src": "نص الدرس (ص. 79)"
     }
   ],
   "essays": [
     {
-      "q": "Explain what simple harmonic motion is and how the period of a mass on a spring is calculated from the restoring force.",
-      "a": "Simple harmonic motion is oscillation in which the restoring force, and therefore the acceleration, is proportional to the displacement from equilibrium and always directed back towards it: F = −kx and a = −ω²x. For a mass m on a spring of constant k, Newton's second law gives ω = √(k/m), so the period is T = 2π√(m/k). A stiffer spring or a smaller mass gives a shorter period, and the period does not depend on the amplitude. For example, with m = 0.50 kg and F = −50x, k = 50 N/m and T = 2π√(0.010) ≈ 0.63 s."
+      "q": "اشرح ما هي الحركة التوافقية البسيطة وكيف يُحسب الزمن الدوري لكتلة معلقة في زنبرك (زنبرك) من قوة الإرجاع.",
+      "a": "الحركة التوافقية البسيطة هي اهتزاز تتناسب فيه قوة الإرجاع، ومن ثم التعجل، مع الإزاحة من موضع الاتزان وتتجه دائمًا إليه: F = −kx وa = −ω²x. ولكتلة m على زنبرك ثابته k يعطي قانون نيوتن الثاني ω = √(k/m)، فيكون الزمن الدوري T = 2π√(m/k). وزنبرك أشد صلابة أو كتلة أصغر يعطيان زمنًا دوريًا أقصر، والزمن الدوري لا يعتمد على السعة. ومثال ذلك: مع m = 0.50 kg وF = −50x يكون k = 50 N/m وT = 2π√(0.010) ≈ 0.63 ث."
     }
   ]
 }

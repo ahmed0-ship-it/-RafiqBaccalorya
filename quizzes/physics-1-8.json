@@ -2,95 +2,95 @@
   "id": "physics-1-8",
   "subject": "physics",
   "unit": "1",
-  "lesson": "The Law of Conservation of Momentum",
-  "lang": "en",
-  "unitBook": "Lesson 1-8 — The Law of Conservation of Momentum",
-  "title": "اختبر نفسك — The Law of Conservation of Momentum",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 44–49",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "قانون حفظ كمية الحركة (The Law of Conservation of Momentum)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-8 — قانون حفظ كمية الحركة",
+  "title": "اختبر نفسك — قانون حفظ كمية الحركة",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 44–49",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Object A of 2.0 kg moving at 3.0 m/s hits object B of 1.0 kg at rest and they stick together. What is their common velocity?",
+      "lang": "ar",
+      "q": "جسم A كتلته 2.0 kg يتحرك بسرعة 3.0 m/s يصطدم بالجسم B كتلته 1.0 kg الساكن ويلتصقان. ما سرعتهما المشتركة؟",
       "options": [
-        "2.0 m/s in the original direction",
-        "3.0 m/s in the original direction",
-        "1.5 m/s in the original direction",
-        "0"
+        "2.0 m/s في الاتجاه الأصلي",
+        "3.0 m/s في الاتجاه الأصلي",
+        "1.5 m/s في الاتجاه الأصلي",
+        "صفر"
       ],
       "answer": 0,
-      "explain": "Momentum before = 2.0 × 3.0 = 6.0 kg·m/s, and the combined mass is 3.0 kg, so v = 6.0 / 3.0 = 2.0 m/s.",
+      "explain": "كمية الحركة قبل التصادم = 2.0 × 3.0 = 6.0 kg·m/s، والكتلة الكلية 3.0 kg، إذن v = 6.0 / 3.0 = 2.0 m/s.",
       "ar": "كمية الحركة قبل = ٦، والكتلة بعد ٣ كجم، فالسرعة ٢ م/ث.",
-      "src": "Exercise (a) (p. 49)"
+      "src": "تمرين (أ) (ص. 49)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Cart A (2.0 kg, 4.5 m/s) hits cart B (5.0 kg, 0.40 m/s) in the same direction. After the collision B moves at 2.6 m/s. What happens to A?",
+      "lang": "ar",
+      "q": "عربة A (2.0 kg، 4.5 m/s) تصطدم بعربة B (5.0 kg، 0.40 m/s) في الاتجاه نفسه. بعد التصادم تتحرك B بسرعة 2.6 m/s. ماذا يحدث لـA؟",
       "options": [
-        "It moves at 1.0 m/s in the opposite direction",
-        "It moves at 1.0 m/s in the same direction",
-        "It stops completely",
-        "It moves at 2.6 m/s in the same direction"
+        "تتحرك بسرعة 1.0 m/s في الاتجاه المعاكس",
+        "تتحرك بسرعة 1.0 m/s في الاتجاه نفسه",
+        "تتوقف تمامًا",
+        "تتحرك بسرعة 2.6 m/s في الاتجاه نفسه"
       ],
       "answer": 0,
-      "explain": "Total momentum = 9.0 + 2.0 = 11.0 kg·m/s; after the collision B carries 13.0, so A must carry −2.0, giving −1.0 m/s.",
+      "explain": "كمية الحركة الكلية = 9.0 + 2.0 = 11.0 kg·m/s؛ وبعد التصادم تحمل B مقدار 13.0، فلابد أن تحمل A مقدار −2.0، أي −1.0 m/s.",
       "ar": "المجموع قبل ١١، وبعد الكرة B شايلة ١٣، فـ A لازم تكون −٢ ⇒ −١ م/ث.",
-      "src": "Exercise (b) (p. 49)"
+      "src": "تمرين (ب) (ص. 49)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 7.0 kg object at rest explodes into 4.0 kg moving left at 9.0 m/s and 3.0 kg. What is the velocity of the 3.0 kg piece?",
+      "lang": "ar",
+      "q": "جسم كتلته 7.0 kg ساكن ينفجر إلى قطعة كتلتها 4.0 kg تتحرك إلى اليسار بسرعة 9.0 m/s وقطعة كتلتها 3.0 kg. ما سرعة القطعة الثانية؟",
       "options": [
-        "12 m/s to the right",
-        "9.0 m/s to the right",
-        "6.0 m/s to the right",
-        "12 m/s to the left"
+        "12 m/s إلى اليمين",
+        "9.0 m/s إلى اليمين",
+        "6.0 m/s إلى اليمين",
+        "12 m/s إلى اليسار"
       ],
       "answer": 0,
-      "explain": "The total momentum must stay zero: 4.0 × 9.0 = 36 to the left, so the 3.0 kg piece carries 36 to the right, giving 12 m/s.",
+      "explain": "كمية الحركة الكلية يجب أن تبقى صفرًا: 4.0 × 9.0 = 36 إلى اليسار، فتحمل قطعة 3.0 kg مقدار 36 إلى اليمين، أي 12 m/s.",
       "ar": "الزخم الكلي صفر: ٤×٩ = ٣٦ شمالًا، فالقطعة التانية ٣٦ يمينًا ⇒ ١٢ م/ث.",
-      "src": "Exercise (c) (p. 49)"
+      "src": "تمرين (ج) (ص. 49)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "Total momentum is conserved in a collision when no external force acts on the system.",
+      "lang": "ar",
+      "q": "تُحفظ كمية الحركة الكلية في التصادم عندما لا تؤثر قوة خارجية على النظام.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Internal forces between the bodies cancel out, so the total momentum before and after is the same.",
+      "explain": "صح. القوى الداخلية بين الأجسام تتلاشى، فتبقى كمية الحركة الكلية قبل التصادم وبعده واحدة.",
       "ar": "صح — القوى الداخلية بتلغي بعضها، فالزخم الكلي ثابت.",
-      "src": "Lesson text (p. 44)"
+      "src": "نص الدرس (ص. 44)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "In a perfectly inelastic collision the kinetic energy is not conserved, although momentum is.",
+      "lang": "ar",
+      "q": "في التصادم غير المرن تمامًا لا تُحفظ طاقة الحركة، مع أن كمية الحركة محفوظة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The bodies stick together and some kinetic energy becomes heat and sound, but momentum is still conserved.",
+      "explain": "صح. الجسمان يلتصقان ويتحول جزء من طاقة الحركة إلى حرارة وصوت، لكن كمية الحركة تبقى محفوظة.",
       "ar": "صح — الطاقة الحركية بتقل بس الزخم محفوظ.",
-      "src": "Lesson text (p. 47)"
+      "src": "نص الدرس (ص. 47)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how conservation of momentum applies when an object at rest explodes into two pieces, and why the two pieces must move in opposite directions.",
-      "a": "Before the explosion the total momentum is zero because the object is at rest. If no external force acts, the total momentum after the explosion must still be zero, so the two pieces must carry equal and opposite momenta: m_A v_A = −m_B v_B. That is why the lighter piece moves faster and the two pieces always travel in opposite directions. The kinetic energy after the explosion is larger than before, because the stored (chemical or elastic) energy of the object is converted into kinetic energy."
+      "q": "اشرح كيف ينطبق حفظ كمية الحركة عندما ينفجر جسم ساكن إلى قطعتين، ولماذا يجب أن تتحرك القطعتان في اتجاهين متعاكسين.",
+      "a": "قبل الانفجار تكون كمية الحركة الكلية صفرًا لأن الجسم ساكن. وإذا لم تؤثر قوة خارجية، يجب أن تبقى كمية الحركة الكلية بعد الانفجار صفرًا أيضًا، فتحمل القطعتان كميتي حركة متساويتين ومتعاكستين: m_A v_A = −m_B v_B. ولهذا تتحرك القطعة الأخف أسرع، وتتحرك القطعتان دائمًا في اتجاهين متعاكسين. وطاقة الحركة بعد الانفجار أكبر من قبلها، لأن الطاقة المختزنة (الكيميائية أو المرونية) في الجسم تتحول إلى طاقة حركة."
     }
   ]
 }

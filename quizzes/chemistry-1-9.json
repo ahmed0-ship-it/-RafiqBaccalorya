@@ -2,51 +2,51 @@
   "id": "chemistry-1-9",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Boiling Point Elevation and Freezing Point Depression",
-  "lang": "en",
-  "unitBook": "Lesson 1-9 — Boiling Point Elevation and Freezing Point Depression",
-  "title": "اختبر نفسك — Boiling Point Elevation and Freezing Point Depression",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 43–48",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "ارتفاع نقطة الغليان وانخفاض نقطة التجمد (Boiling Point Elevation and Freezing Point Depression)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-9 — ارتفاع نقطة الغليان وانخفاض نقطة التجمد",
+  "title": "اختبر نفسك — ارتفاع نقطة الغليان وانخفاض نقطة التجمد",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 43–48",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A solution is cooled below its freezing point and no crystals form yet. What is this state called?",
+      "lang": "ar",
+      "q": "محلول بُرِّد إلى ما تحت نقطة تجمده ولم تتكون بلورات بعد. ماذا نسمي هذه الحالة؟",
       "options": [
-        "Supercooling",
-        "Superheating",
-        "Saturation",
-        "Sublimation"
+        "التبريد فائق",
+        "التسخين فائق",
+        "التشبع",
+        "التسامي"
       ],
       "answer": 0,
-      "explain": "Cooling a liquid below its freezing point without crystals forming is supercooling; crystallisation starts when a nucleus forms.",
+      "explain": "تبريد سائل إلى ما تحت نقطة تجمده دون تكوّن بلورات يسمى التبريد فائق (supercooling)، والتبلور يبدأ عند تكوّن نواة.",
       "ar": "تبريد السائل تحت نقطة التجمد من غير بلورات = تبريد فائق.",
-      "src": "Warm Up (a)(i) (p. 46)"
+      "src": "تمهيد (أ)(i) (ص. 46)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "On the cooling curve of a solution, at which point do crystals begin to form?",
+      "lang": "ar",
+      "q": "في منحنى التبريد لمحلول، عند أي نقطة تبدأ البلورات في التكوّن؟",
       "options": [
-        "Point b, the lowest temperature reached",
-        "Point a, where cooling starts",
-        "Point d, the end of the experiment",
-        "Crystals form only after the curve is flat"
+        "النقطة b، أقل درجة حرارة وصل إليها",
+        "النقطة a، حيث يبدأ التبريد",
+        "النقطة d، نهاية التجربة",
+        "البلورات تتكون فقط بعد أن يصبح المنحنى أفقيًا"
       ],
       "answer": 0,
-      "explain": "When freezing begins in a supercooled liquid the temperature rises to the freezing point, so the lowest point (b) is where crystals first form.",
+      "explain": "عندما يبدأ التجمد في سائل مبرد تبريدًا فائقًا ترتفع درجة الحرارة إلى نقطة التجمد، فأقل نقطة (b) هي حيث تتكون البلورات أولًا.",
       "ar": "أقل نقطة في المنحنى (b) هي اللي بتبدأ عندها البلورات.",
-      "src": "Warm Up (a)(ii) (p. 46)"
+      "src": "تمهيد (أ)(ii) (ص. 46)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "11.7 g of NaCl (formula mass 58.5) is dissolved in 500 g of water. What is the freezing point of the solution? (Kf = 1.85 K·kg/mol, NaCl completely ionised)",
+      "lang": "ar",
+      "q": "11.7 جم من NaCl (كتلة الصيغة 58.5) تذوب في 500 جم ماء. ما نقطة تجمد المحلول؟ (Kf = 1.85 K·kg/mol، وNaCl متأين تمامًا)",
       "options": [
         "−1.48 °C",
         "−0.74 °C",
@@ -54,15 +54,15 @@
         "−0.37 °C"
       ],
       "answer": 0,
-      "explain": "0.2 mol NaCl in 0.5 kg water gives molality 0.4 mol/kg; with two ions per formula unit the effective molality is 0.8, so ΔTf = 1.85 × 0.8 = 1.48 K and the freezing point is −1.48 °C.",
+      "explain": "0.2 مول NaCl في 0.5 kg ماء تعطي مولالية 0.4 مول/kg، ومع وجود أيونين لكل وحدة صيغة تصبح المولالية الفعالة 0.8، إذن ΔTf = 1.85 × 0.8 = 1.48 K ونقطة التجمد −1.48 °C.",
       "ar": "٠.٢ مول في ٠.٥ كجم = ٠.٤ مولال، × ٢ أيون = ٠.٨، وΔT = ١.٨٥ × ٠.٨ = ١.٤٨، فالتجمد −١.٤٨ °م.",
-      "src": "Warm Up (b)(i) (p. 46)"
+      "src": "تمهيد (ب)(i) (ص. 46)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "7.5 g of a non-volatile non-electrolyte in 250 g of water lowers the freezing point by 0.30 °C. What is its relative molecular mass? (Kf = 1.85 K·kg/mol)",
+      "lang": "ar",
+      "q": "7.5 جم من مادة غير متطايرة وغير إلكتروليتية في 250 جم ماء تخفض نقطة التجمد بمقدار 0.30 °C. ما كتلتها الجزيئية النسبية؟ (Kf = 1.85 K·kg/mol)",
       "options": [
         "185",
         "37",
@@ -70,29 +70,29 @@
         "250"
       ],
       "answer": 0,
-      "explain": "m = ΔTf / Kf = 0.30 / 1.85 ≈ 0.162 mol/kg, so the moles in 0.25 kg are about 0.0405, and M = 7.5 / 0.0405 ≈ 185 g/mol.",
+      "explain": "m = ΔTf / Kf = 0.30 / 1.85 ≈ 0.162 مول/kg، إذن عدد المولات في 0.25 kg حوالي 0.0405، وM = 7.5 / 0.0405 ≈ 185 جم/مول.",
       "ar": "مولالية = ٠.٣٠ ÷ ١.٨٥ ≈ ٠.١٦٢، والمولات ٠.٠٤٠٥، فـ M ≈ ١٨٥.",
-      "src": "Warm Up (b)(ii) (p. 46)"
+      "src": "تمهيد (ب)(ii) (ص. 46)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "Adding a non-volatile solute raises the boiling point of a liquid and lowers its freezing point.",
+      "lang": "ar",
+      "q": "إضافة مذاب غير متطاير ترفع نقطة غليان السائل وتخفض نقطة تجمده.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The solute lowers the vapour pressure, so a higher temperature is needed to boil and a lower temperature to freeze.",
+      "explain": "صح. المذاب يخفض ضغط البخار، فنحتاج درجة حرارة أعلى للغليان ودرجة أقل للتجمد.",
       "ar": "صح — المذاب بيقلل ضغط البخار، فدرجة الغليان تزيد والتجمد يقل.",
-      "src": "Lesson text (pp. 43–45)"
+      "src": "نص الدرس (ص. 43–45)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why salt water freezes at a lower temperature than pure water, and why a solution's cooling curve shows a rise in temperature when freezing starts.",
-      "a": "The dissolved salt particles occupy part of the surface and lower the vapour pressure of the water, so the liquid has to be cooled further before its vapour pressure equals that of ice — the freezing point drops, and the drop grows with the number of dissolved particles. When the solution has been supercooled, freezing releases the latent heat of fusion, which warms the mixture back up to the true freezing point; that is why the cooling curve rises and then stays flat while the ice forms and the solution becomes more concentrated."
+      "q": "اشرح لماذا يتجمد الماء المالح عند درجة حرارة أقل من الماء النقي، ولماذا يظهر منحنى تبريد المحلول ارتفاعًا في درجة الحرارة عند بدء التجمد.",
+      "a": "جزيئات الملح المذابة تشغل جزءًا من السطح وتخفض ضغط بخار الماء، فلازم تبريد السائل أكثر قبل أن يتساوى ضغط بخاره مع ضغط بخار الجليد، أي أن نقطة التجمد تنخفض، ويزيد الانخفاض مع عدد الجزيئات المذابة. وبعد التبريد الفائق، إطلاق الحرارة الكامنة للانصهار عند التجمد يعيد رفع حرارة الخليط إلى نقطة التجمد الحقيقية، ولهذا يرتفع المنحنى ثم يبقى أفقيًا أثناء تكوّن الجليد وزيادة تركيز المحلول."
     }
   ]
 }

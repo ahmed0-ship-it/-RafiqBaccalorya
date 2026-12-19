@@ -2,19 +2,19 @@
   "id": "physics-1-10",
   "subject": "physics",
   "unit": "1",
-  "lesson": "Uniform Circular Motion and Centripetal Force",
-  "lang": "en",
-  "unitBook": "Lesson 1-10 — Uniform Circular Motion and Centripetal Force",
-  "title": "اختبر نفسك — Uniform Circular Motion and Centripetal Force",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 56–61",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الحركة الدائرية المنتظمة والقوة الجاذبة المركزية (Centripetal Force)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-10 — الحركة الدائرية المنتظمة والقوة الجاذبة المركزية",
+  "title": "اختبر نفسك — الحركة الدائرية المنتظمة والقوة الجاذبة المركزية",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 56–61",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 0.50 kg ball on a 2.0 m thread moves in a circle with angular velocity 3.0 rad/s. What is its speed?",
+      "lang": "ar",
+      "q": "كرة كتلتها 0.50 kg في خيط طوله 2.0 m تتحرك في دائرة بسرعة زاوية 3.0 rad/s. ما سرعتها الخطية؟",
       "options": [
         "6.0 m/s",
         "1.5 m/s",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "v = ωr = 3.0 × 2.0 = 6.0 m/s.",
       "ar": "السرعة = ω × r = ٣ × ٢ = ٦ م/ث.",
-      "src": "Exercise (a)(i) (p. 61)"
+      "src": "تمرين (أ)(i) (ص. 61)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the centripetal acceleration of that ball?",
+      "lang": "ar",
+      "q": "ما تعجل الكرة الجاذب المركزي؟",
       "options": [
         "18 m/s²",
         "9.0 m/s²",
@@ -38,15 +38,15 @@
         "4.5 m/s²"
       ],
       "answer": 0,
-      "explain": "a = ω²r = 9.0 × 2.0 = 18 m/s² (the same as v²/r = 36/2).",
+      "explain": "a = ω²r = 9.0 × 2.0 = 18 m/s²، وهو نفسه v²/r = 36/2.",
       "ar": "العجلة المركزية = ω²r = ١٨ م/ث².",
-      "src": "Exercise (a)(ii) (p. 61)"
+      "src": "تمرين (أ)(ii) (ص. 61)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What force is needed to keep that ball in its circle?",
+      "lang": "ar",
+      "q": "ما القوة اللازمة لإبقاء الكرة في دائرتها؟",
       "options": [
         "9.0 N",
         "18 N",
@@ -54,15 +54,15 @@
         "3.0 N"
       ],
       "answer": 0,
-      "explain": "F = ma = 0.50 × 18 = 9.0 N, directed towards the centre.",
+      "explain": "F = ma = 0.50 × 18 = 9.0 N، في اتجاه المركز.",
       "ar": "القوة = ٠.٥ × ١٨ = ٩ نيوتن ناحية المركز.",
-      "src": "Exercise (a)(iii) (p. 61)"
+      "src": "تمرين (أ)(iii) (ص. 61)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 3.0 kg object moves in a circle of radius 2.0 m, completing one revolution in 4.0 s. What is its angular velocity? (π = 3.14)",
+      "lang": "ar",
+      "q": "جسم كتلته 3.0 kg يتحرك في دائرة نصف قطرها 2.0 m ويكمل دورة واحدة في 4.0 ث. ما سرعته الزاوية؟ (π = 3.14)",
       "options": [
         "1.6 rad/s",
         "0.79 rad/s",
@@ -72,27 +72,27 @@
       "answer": 0,
       "explain": "ω = 2π / T = 6.28 / 4.0 ≈ 1.6 rad/s.",
       "ar": "ω = ٢π ÷ ٤ ≈ ١.٦ راديان/ث.",
-      "src": "Exercise (b)(i) (p. 61)"
+      "src": "تمرين (ب)(i) (ص. 61)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "In uniform circular motion the speed is constant but the velocity changes, because the direction of motion keeps changing.",
+      "lang": "ar",
+      "q": "في الحركة الدائرية المنتظمة يكون مقدار السرعة ثابتًا لكن السرعة المتجهة تتغير، لأن اتجاه الحركة يتغير باستمرار.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Velocity is a vector, so a changing direction means a changing velocity and therefore an acceleration towards the centre.",
+      "explain": "صح. السرعة المتجهة كمية متجهة، فتغير الاتجاه يعني تغير السرعة المتجهة، ومن ثم تعجلًا في اتجاه المركز.",
       "ar": "صح — الاتجاه بيتغير، فالسرعة المتجهة بتتغير وفيه عجلة ناحية المركز.",
-      "src": "Lesson text (p. 56)"
+      "src": "نص الدرس (ص. 56)"
     }
   ],
   "essays": [
     {
-      "q": "Explain what centripetal force is and why a body cannot move in a circle without it, using the ball on the thread as an example.",
-      "a": "A body in uniform circular motion keeps a constant speed but its velocity direction changes continuously, so it has an acceleration of magnitude v²/r (or ω²r) directed towards the centre. By Newton's second law a net force must act in that direction, and this is the centripetal force. For the ball on the thread the tension in the thread supplies it: F = mω²r = 0.50 × 9.0 × 2.0 = 9.0 N. If the thread is cut the centripetal force disappears, and the ball then moves in a straight line along the tangent, which shows that the force is needed only to keep changing the direction."
+      "q": "اشرح ما هي القوة الجاذبة المركزية ولماذا لا يستطيع الجسم التحرك في دائرة بدونها، باستخدام كرة في خيط كمثال.",
+      "a": "الجسم في الحركة الدائرية المنتظمة يحافظ على مقدار سرعة ثابت لكن اتجاه سرعته المتجهة يتغير باستمرار، فيكون له تعجل مقداره v²/r أو ω²r في اتجاه المركز. ووفق قانون نيوتن الثاني يجب أن تؤثر قوة محصلة في هذا الاتجاه، وهذه هي القوة الجاذبة المركزية (centripetal force). وفي حالة الكرة في الخيط يوفرها شد الخيط: F = mω²r = 0.50 × 9.0 × 2.0 = 9.0 N. وإذا قُطع الخيط تختفي القوة الجاذبة المركزية، فتتحرك الكرة بعدها في خط مستقيم على المماس، وهذا يوضح أن القوة مطلوبة فقط لتغيير الاتجاه باستمرار."
     }
   ]
 }

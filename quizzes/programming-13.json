@@ -3,176 +3,176 @@
   "subject": "programming",
   "unit": "4",
   "lesson": "أساليب تقييم المواقع الإلكترونية",
-  "lang": "en",
-  "unitBook": "Lesson 4-3",
+  "lang": "ar",
+  "unitBook": "الدرس 4-3",
   "title": "اختبر نفسك — أساليب تقييم المواقع الإلكترونية",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 89–95",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 89–95",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is qualitative evaluation?",
+      "lang": "ar",
+      "q": "ما هو التقييم النوعي (qualitative)؟",
       "options": [
-        "Watching real users try the site and asking what confuses them",
-        "Counting how many people visit",
-        "Measuring the conversion rate",
-        "Counting page views"
+        "مشاهدة مستخدمين حقيقيين يجربون الموقع وسؤالهم عما يربكهم",
+        "عدّ عدد الزوار",
+        "قياس معدل التحويل",
+        "عدّ مشاهدات الصفحة"
       ],
       "answer": 0,
-      "explain": "« You can watch real users try it and ask what confuses them — that is qualitative evaluation. »",
+      "explain": "يمكنك مشاهدة مستخدمين حقيقيين يجربونه وسؤالهم عما يربكهم، وهذا هو التقييم النوعي.",
       "ar": "التقييم النوعي: نلاحظ المستخدمين ونسألهم.",
-      "src": "Point!, p. 90"
+      "src": "ملاحظة مهمة (ص. 90)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is quantitative evaluation?",
+      "lang": "ar",
+      "q": "ما هو التقييم الكمي (quantitative)؟",
       "options": [
-        "Counting visits, time spent and purchases",
-        "Asking users what confuses them",
-        "Experts checking the UI by rules of thumb",
-        "Sketching a wireframe"
+        "عدّ الزيارات والوقت المستغرق وعمليات الشراء",
+        "سؤال المستخدمين عما يربكهم",
+        "فحص الخبراء لواجهة المستخدم وفق قواعد عملية",
+        "رسم إطار هيكلي"
       ],
       "answer": 0,
-      "explain": "« Or you can count how many people visit, how long they stay, and how many buy — that is quantitative evaluation. »",
+      "explain": "أو يمكنك عدّ عدد من يزورون، وكم يبقون، وكم يشترون، وهذا هو التقييم الكمي.",
       "ar": "التقييم الكمي: أرقام.",
-      "src": "p. 90"
+      "src": "ص. 90"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does PV (page view) measure?",
+      "lang": "ar",
+      "q": "ماذا يقيس عدد مشاهدات الصفحة (PV)؟",
       "options": [
-        "The total number of times a page has been viewed",
-        "The proportion of visits that ended on the first page",
-        "The proportion of visits that achieved a target action",
-        "The number of servers"
+        "إجمالي عدد المرات التي شوهدت فيها الصفحة",
+        "نسبة الزيارات التي انتهت عند الصفحة الأولى",
+        "نسبة الزيارات التي حققت فعلًا مستهدفًا",
+        "عدد الخوادم"
       ],
       "answer": 0,
-      "explain": "Table: PV — the total number of times a page has been viewed.",
+      "explain": "الجدول: PV — إجمالي عدد المرات التي شوهدت فيها الصفحة.",
       "ar": "PV: عدد مرات العرض.",
-      "src": "Table, p. 91"
+      "src": "جدول (ص. 91)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does the bounce rate measure?",
+      "lang": "ar",
+      "q": "ماذا يقيس معدل الارتداد (bounce rate)؟",
       "options": [
-        "The proportion of visits that ended after viewing only the first page",
-        "The total number of page views",
-        "The proportion of visits that achieved a target action",
-        "The loading speed"
+        "نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط",
+        "إجمالي عدد مشاهدات الصفحة",
+        "نسبة الزيارات التي حققت فعلًا مستهدفًا",
+        "سرعة التحميل"
       ],
       "answer": 0,
-      "explain": "Table: bounce rate — the proportion of visits that ended after viewing only the first page.",
+      "explain": "الجدول: معدل الارتداد — نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط.",
       "ar": "نسبة الزوار اللي خرجوا من أول صفحة.",
-      "src": "Table, p. 91"
+      "src": "جدول (ص. 91)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does the conversion rate (CVR) measure?",
+      "lang": "ar",
+      "q": "ماذا يقيس معدل التحويل (CVR)؟",
       "options": [
-        "The proportion of visits that achieved a target action such as a purchase or registration",
-        "The proportion of visits that ended on the first page",
-        "The total number of page views",
-        "The number of visitors per day"
+        "نسبة الزيارات التي حققت فعلًا مستهدفًا مثل الشراء أو التسجيل",
+        "نسبة الزيارات التي انتهت عند الصفحة الأولى",
+        "إجمالي عدد مشاهدات الصفحة",
+        "عدد الزوار يوميًا"
       ],
       "answer": 0,
-      "explain": "Table: conversion rate — the proportion of visits that achieved a target action (product purchase, member registration, etc.).",
+      "explain": "الجدول: معدل التحويل — نسبة الزيارات التي حققت فعلًا مستهدفًا مثل شراء منتج أو تسجيل عضوية.",
       "ar": "نسبة اللي عملوا الهدف (شراء/تسجيل).",
-      "src": "Table, p. 91"
+      "src": "جدول (ص. 91)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is heuristic evaluation?",
+      "lang": "ar",
+      "q": "ما هو التقييم الاستكشافي بالقواعد (heuristic evaluation)؟",
       "options": [
-        "A method in which experts identify UI problems based on rules of thumb",
-        "A method in which users explore the site and usability is observed",
-        "A method in which numerical data is tallied",
-        "A method in which two patterns are compared with data"
+        "طريقة يحدد فيها الخبراء مشكلات واجهة المستخدم بناءً على قواعد عملية",
+        "طريقة يستكشف فيها المستخدمون الموقع وتُلاحظ سهولة الاستخدام",
+        "طريقة تُحصى فيها البيانات الرقمية",
+        "طريقة تُقارن فيها طريقتان بالبيانات"
       ],
       "answer": 0,
-      "explain": "Key terms: heuristic evaluation — experts check the UI by rules of thumb.",
+      "explain": "المصطلحات الأساسية: التقييم الاستكشافي بالقواعد — يفحص الخبراء واجهة المستخدم وفق قواعد عملية.",
       "ar": "تقييم الخبراء بقواعد عملية.",
-      "src": "Key Terms, p. 94"
+      "src": "المصطلحات الأساسية (ص. 94)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which indicator would reveal that many visitors leave after the first page?",
+      "lang": "ar",
+      "q": "أي مؤشر يكشف أن كثيرين من الزوار يغادرون بعد الصفحة الأولى؟",
       "options": [
-        "The bounce rate",
-        "The page view count",
-        "The conversion rate",
-        "The server load"
+        "معدل الارتداد",
+        "عدد مشاهدات الصفحة",
+        "معدل التحويل",
+        "حمل الخادم"
       ],
       "answer": 0,
-      "explain": "In a New Context: a site with many visits where most people leave after the first page is revealed by a high bounce rate.",
+      "explain": "في سياق جديد: موقع له زيارات كثيرة يغادر معظم زواره بعد الصفحة الأولى يكشف ذلك معدل ارتداد مرتفع.",
       "ar": "معدل الارتداد هو اللي يبان بيه.",
-      "src": "In a New Context, p. 94"
+      "src": "في سياق جديد (ص. 94)"
     },
     {
       "n": 8,
       "type": "tf",
-      "lang": "en",
-      "q": "Using numerical data is qualitative evaluation.",
+      "lang": "ar",
+      "q": "استخدام البيانات الرقمية هو التقييم النوعي.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — numerical data is quantitative evaluation; qualitative evaluation observes users' voices and behaviour.",
+      "explain": "خطأ — البيانات الرقمية هي التقييم الكمي، والتقييم النوعي يراقب أصوات المستخدمين وسلوكهم.",
       "ar": "غلط — الأرقام تقييم كمي.",
-      "src": "Solution, p. 92"
+      "src": "الحل (ص. 92)"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "The bounce rate is the proportion of visits that achieved a target action.",
+      "lang": "ar",
+      "q": "معدل الارتداد هو نسبة الزيارات التي حققت فعلًا مستهدفًا.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — that is the conversion rate; the bounce rate is the proportion of visits that ended after the first page.",
+      "explain": "خطأ — هذا هو معدل التحويل؛ أما معدل الارتداد فهو نسبة الزيارات التي انتهت بعد الصفحة الأولى.",
       "ar": "غلط — دي نسبة التحويل.",
-      "src": "Solution, p. 92"
+      "src": "الحل (ص. 92)"
     },
     {
       "n": 10,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why do the best teams combine quantitative and qualitative evaluation?",
+      "lang": "ar",
+      "q": "لماذا يجمع أفضل الفرق بين التقييم الكمي والنوعي؟",
       "options": [
-        "Because numbers tell you how much is happening, while users' voices tell you why",
-        "Because numbers are always wrong",
-        "Because users cannot be observed",
-        "Because experts are never needed"
+        "لأن الأرقام تخبرك بمقدار ما يحدث، وأصوات المستخدمين تخبرك بالسبب",
+        "لأن الأرقام دائمًا خاطئة",
+        "لأن المستخدمين لا يمكن ملاحظتهم",
+        "لأن الخبراء لا يحتاج إليهم أبدًا"
       ],
       "answer": 0,
-      "explain": "« Numbers tell you how much is happening; users' voices tell you why. The best teams use both. »",
+      "explain": "الأرقام تخبرك بمقدار ما يحدث، وأصوات المستخدمين تخبرك بالسبب، وأفضل الفرق تستخدم الاثنين.",
       "ar": "الأرقام بتقول قد إيه، وكلام المستخدمين بيقول ليه.",
-      "src": "p. 90"
+      "src": "ص. 90"
     }
   ],
   "essays": [
     {
-      "q": "A school's new website gets many visits, but most people leave after the first page. Name one quantitative indicator that reveals the problem, one qualitative method to find its cause, and one likely fix.",
-      "a": "The quantitative indicator is the bounce rate: the proportion of visits that ended after viewing only the first page. A high bounce rate next to a high page-view count is exactly the pattern described — many people arrive, few go further. To find the cause I would use qualitative evaluation: watch a few real students and parents try the home page and ask them what they were looking for and what confused them, which shows why they left rather than only that they left. Expert heuristic evaluation could add to this by checking the page against known rules of thumb. A likely fix follows from what the users say: if they cannot tell where the timetable or the news is, the home page needs clearer contrast and proximity — a clear heading and the most-wanted items grouped at the top — and the change should then be measured with the bounce rate again."
+      "q": "موقع مدرسة جديد يحصل على زيارات كثيرة، لكن معظم الزوار يغادرون بعد الصفحة الأولى. اذكر مؤشرًا كميًا واحدًا يكشف المشكلة، وطريقة نوعية واحدة لمعرفة سببها، وإصلاحًا محتملًا واحدًا.",
+      "a": "المؤشر الكمي هو معدل الارتداد، أي نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط. فارتفاع معدل الارتداد مع كثرة مشاهدات الصفحة هو بالضبط النمط الموصوف: كثيرون يصلون، وقليلون يكملون. ولمعرفة السبب أستخدم التقييم النوعي: مشاهدة بعض الطلاب وأولياء الأمور الحقيقيين يجربون الصفحة الرئيسية وسؤالهم عما كانوا يبحثون عنه وما أربكهم، وهذا يوضح لماذا غادروا لا أنهم غادروا فقط. ويمكن أن يضيف التقييم الاستكشافي بالقواعد من الخبراء بفحص الصفحة على قواعد عملية معروفة. والإصلاح المحتمل يأتي مما يقوله المستخدمون: إذا كانوا لا يستطيعون معرفة موضع الجدول أو الأخبار فالصفحة الرئيسية تحتاج تباينًا وتقاربًا أوضح، أي عنوانًا واضحًا وتجميع العناصر الأكثر طلبًا في الأعلى، ثم يُقاس التغيير بمعدل الارتداد مرة أخرى."
     }
   ]
 }

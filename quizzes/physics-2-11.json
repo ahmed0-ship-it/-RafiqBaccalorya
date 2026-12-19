@@ -2,19 +2,19 @@
   "id": "physics-2-11",
   "subject": "physics",
   "unit": "2",
-  "lesson": "Young’s Double-Slit Experiment",
-  "lang": "en",
-  "unitBook": "Lesson 2-11 — Young’s Double-Slit Experiment",
-  "title": "اختبر نفسك — Young’s Double-Slit Experiment",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 142–147",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "تجربة يونج بالشق المزدوج (Young's Double-Slit Experiment)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-11 — تجربة يونج بالشق المزدوج",
+  "title": "اختبر نفسك — تجربة يونج بالشق المزدوج",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 142–147",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In a double-slit experiment the fringe spacing is 4.5 mm, the slit separation is 0.20 mm and the slit-to-screen distance is 1.5 m. What is the wavelength of the light?",
+      "lang": "ar",
+      "q": "في تجربة الشق المزدوج المسافة بين الهدب 4.5 mm، والمسافة بين الشقين 0.20 mm، وبُعد الشقين عن الحاجز 1.5 m. ما الطول الموجي للضوء؟",
       "options": [
         "6.0 × 10⁻⁷ m",
         "3.3 × 10⁻⁷ m",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "λ = Δy d / D = (4.5 × 10⁻³ × 0.20 × 10⁻³)/1.5 = 6.0 × 10⁻⁷ m.",
       "ar": "λ = Δy d/D = ٦.٠ × ١٠⁻⁷ م.",
-      "src": "Exercise (a)(i) (p. 147)"
+      "src": "تمرين (أ)(i) (ص. 147)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "The space between the slits and the screen is then filled with water of refractive index 1.3. What is the new fringe spacing?",
+      "lang": "ar",
+      "q": "ثم يُملأ الحيز بين الشقين والحاجز بالماء معامل انكساره 1.3. ما المسافة الجديدة بين الهدب؟",
       "options": [
         "3.5 mm",
         "5.9 mm",
@@ -38,47 +38,47 @@
         "1.3 mm"
       ],
       "answer": 0,
-      "explain": "In water the wavelength becomes λ/n, so the spacing shrinks by the same factor: 4.5/1.3 ≈ 3.5 mm.",
+      "explain": "في الماء يصبح الطول الموجي λ/n، فتقل المسافة بالمعامل نفسه: 4.5/1.3 ≈ 3.5 mm.",
       "ar": "الطول الموجي بيبقى λ/n، فالمسافة بتقل: ٤.٥/١.٣ ≈ ٣.٥ مم.",
-      "src": "Exercise (a)(ii) (p. 147)"
+      "src": "تمرين (أ)(ii) (ص. 147)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What happens to the spacing between adjacent bright fringes if the slit separation is increased?",
+      "lang": "ar",
+      "q": "ماذا يحدث للمسافة بين الهدب المضيء المتجاورة إذا زادت المسافة بين الشقين؟",
       "options": [
-        "It becomes smaller",
-        "It becomes larger",
-        "It stays the same",
-        "It doubles"
+        "تقل",
+        "تزيد",
+        "تبقى كما هي",
+        "تتضاعف"
       ],
       "answer": 0,
-      "explain": "Δy = λD/d, so the spacing is inversely proportional to the slit separation: a bigger d gives a smaller spacing.",
+      "explain": "Δy = λD/d، فالمسافة تتناسب عكسيًا مع المسافة بين الشقين: زيادة d تقلل المسافة.",
       "ar": "Δy = λD/d، فلو d زادت المسافة بتقل.",
-      "src": "Exercise (b)(i) (p. 147)"
+      "src": "تمرين (ب)(i) (ص. 147)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What happens to that spacing if the screen is moved farther from the slits, and if the light is changed to a longer wavelength?",
+      "lang": "ar",
+      "q": "ماذا يحدث لتلك المسافة إذا تحرّك الحاجز بعيدًا عن الشقين، وإذا استُبدل الضوء بضوء أطول موجة؟",
       "options": [
-        "Larger in both cases",
-        "Smaller in both cases",
-        "Larger then smaller",
-        "Smaller then larger"
+        "تزيد في الحالتين",
+        "تقل في الحالتين",
+        "تزيد ثم تقل",
+        "تقل ثم تزيد"
       ],
       "answer": 0,
-      "explain": "Δy = λD/d grows with both the screen distance D and the wavelength λ.",
+      "explain": "Δy = λD/d تزيد بزيادة بُعد الحاجز D وبزيادة الطول الموجي λ.",
       "ar": "Δy = λD/d بتزيد لو D زادت أو λ زادت.",
-      "src": "Exercise (b)(ii), (iii) (p. 147)"
+      "src": "تمرين (ب)(ii)، (iii) (ص. 147)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "In a double-slit experiment d = 0.40 mm, D = 2.0 m and λ = 6.0 × 10⁻⁷ m. What is the spacing between adjacent bright fringes?",
+      "lang": "ar",
+      "q": "في تجربة شق مزدوج d = 0.40 mm وD = 2.0 m وλ = 6.0 × 10⁻⁷ m. ما المسافة بين الهدب المضيء المتجاورة؟",
       "options": [
         "3.0 mm",
         "0.30 mm",
@@ -88,27 +88,27 @@
       "answer": 0,
       "explain": "Δy = λD/d = (6.0 × 10⁻⁷ × 2.0)/(0.40 × 10⁻³) = 3.0 × 10⁻³ m = 3.0 mm.",
       "ar": "Δy = λD/d = ٣.٠ مم.",
-      "src": "Exam-style question (p. 147)"
+      "src": "سؤال بنمط الامتحان (ص. 147)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "The central fringe of a double-slit pattern is bright because the path difference from the two slits to that point is zero.",
+      "lang": "ar",
+      "q": "الهدب المركزي في نمط الشق المزدوج مضيء لأن فرق المسار من الشقين إلى تلك النقطة صفر.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Zero path difference means the two waves arrive in phase and reinforce, giving maximum brightness at the centre.",
+      "explain": "صح. فرق المسار الصفري يعني أن الموجتين تصلان متوافقتين في الطور وتتعاضدان، فتكون شدة الضوء أقصى ما يمكن في المركز.",
       "ar": "صح — فرق المسار صفر فالموجتين بيوصلوا متفقين في الطور.",
-      "src": "Lesson question answered (p. 147)"
+      "src": "سؤال الدرس محلولًا (ص. 147)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how Young's double-slit experiment produces bright and dark fringes, and use the fringe-spacing relation to find the wavelength when the spacing is 4.5 mm, the slits are 0.20 mm apart and the screen is 1.5 m away.",
-      "a": "The two slits are illuminated by the same light, so they act as coherent sources with a constant phase difference, and the waves from them overlap on the screen. At a point a distance x from the centre the path difference is Δ ≈ dx/D. Where Δ = nλ the waves arrive in phase and the fringe is bright; where Δ = (n + ½)λ they arrive in antiphase and the fringe is dark. Adjacent bright fringes are therefore separated by Δy = λD/d. Rearranging, λ = Δy d/D = (4.5 × 10⁻³ m × 0.20 × 10⁻³ m)/1.5 m = 6.0 × 10⁻⁷ m. Immersing the space in water shortens the wavelength to λ/n, so the fringes move closer together by the factor 1.3, to about 3.5 mm."
+      "q": "اشرح كيف تنتج تجربة يونج بالشق المزدوج هدبًا مضيئة وأخرى معتمة، واستخدم علاقة المسافة بين الهدب في إيجاد الطول الموجي عندما تكون المسافة بين الهدب 4.5 mm والمسافة بين الشقين 0.20 mm وبُعد الحاجز 1.5 m.",
+      "a": "الشقان يُضاءان بالضوء نفسه، فيعملان كمصدرين مترابطين بفرق طور ثابت، وتتراكب الموجتان الصادرتان منهما على الحاجز. وعند نقطة على بُعد x من المركز يكون فرق المسار Δ ≈ dx/D. وحيث Δ = nλ تصل الموجتان متوافقتين في الطور ويكون الهدب مضيئًا، وحيث Δ = (n + ½)λ تصلان متعاكستين في الطور ويكون الهدب معتمًا. ولذلك تفصل بين الهدب المضيء المتجاورة مسافة Δy = λD/d. وبإعادة الترتيب λ = Δy d/D = (4.5 × 10⁻³ m × 0.20 × 10⁻³ m)/1.5 m = 6.0 × 10⁻⁷ m. وغمر الحيز بالماء يقصر الطول الموجي إلى λ/n، فتقترب الهدب من بعضها بالمعامل 1.3 إلى حوالي 3.5 mm."
     }
   ]
 }

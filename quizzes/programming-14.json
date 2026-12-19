@@ -3,176 +3,176 @@
   "subject": "programming",
   "unit": "4",
   "lesson": "عملية التحسين التكراري للمواقع",
-  "lang": "en",
-  "unitBook": "Lesson 4-4",
+  "lang": "ar",
+  "unitBook": "الدرس 4-4",
   "title": "اختبر نفسك — عملية التحسين التكراري للمواقع",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 96–102",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 96–102",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the PDCA cycle?",
+      "lang": "ar",
+      "q": "ما هي دورة PDCA؟",
       "options": [
-        "An improvement method that repeats Plan → Do → Check → Act",
-        "A design principle for colours",
-        "A type of database",
-        "A web protocol"
+        "طريقة تحسين تكرر: التخطيط ← التنفيذ ← الفحص ← التصرف",
+        "مبدأ تصميم للألوان",
+        "نوع من قواعد البيانات",
+        "بروتوكول ويب"
       ],
       "answer": 0,
-      "explain": "The PDCA cycle repeats four steps: Plan, Do, Check, Act.",
+      "explain": "دورة PDCA تكرر أربع خطوات: التخطيط والتنفيذ والفحص والتصرف.",
       "ar": "دورة PDCA.",
-      "src": "Point!, p. 97"
+      "src": "ملاحظة مهمة (ص. 97)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the important point of the PDCA cycle?",
+      "lang": "ar",
+      "q": "ما النقطة المهمة في دورة PDCA؟",
       "options": [
-        "Not to aim for completion in one round, but to improve gradually through repetition",
-        "To finish the website in one round",
-        "To avoid measuring results",
-        "To change everything at once"
+        "ألا يكون الهدف الإنجاز في دورة واحدة، بل التحسين التدريجي بالتكرار",
+        "إنهاء الموقع في دورة واحدة",
+        "تجنب قياس النتائج",
+        "تغيير كل شيء مرة واحدة"
       ],
       "answer": 0,
-      "explain": "« The important point of the PDCA cycle is not to aim for completion in one round, but to gradually improve through repetition. »",
+      "explain": "النقطة المهمة في دورة PDCA ليست الإنجاز في دورة واحدة، بل التحسين التدريجي بالتكرار.",
       "ar": "التحسين بالتكرار مش مرة واحدة.",
-      "src": "p. 98"
+      "src": "ص. 98"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is design thinking?",
+      "lang": "ar",
+      "q": "ما هو التفكير التصميمي (design thinking)؟",
       "options": [
-        "A way of thinking that discovers problems and generates solutions from the user's perspective",
-        "A method for writing JavaScript",
-        "A way to store data",
-        "A type of status code"
+        "طريقة تفكير تكتشف المشكلات وتولّد الحلول من منظور المستخدم",
+        "طريقة لكتابة JavaScript",
+        "طريقة لتخزين البيانات",
+        "نوع من رموز الحالة"
       ],
       "answer": 0,
-      "explain": "« Design thinking … a way of thinking that leads to discovering problems and generating solutions from the perspective of the user. »",
+      "explain": "التفكير التصميمي طريقة تفكير تؤدي إلى اكتشاف المشكلات وتوليد الحلول من منظور المستخدم.",
       "ar": "التفكير التصميمي من منظور المستخدم.",
-      "src": "p. 98"
+      "src": "ص. 98"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which PDCA step tells you whether your change actually worked?",
+      "lang": "ar",
+      "q": "أي خطوة في PDCA تخبرك هل نجح تغييرك فعلًا؟",
       "options": [
-        "Check",
-        "Plan",
-        "Do",
-        "Act"
+        "الفحص",
+        "التخطيط",
+        "التنفيذ",
+        "التصرف"
       ],
       "answer": 0,
-      "explain": "Check is the step in which results are measured — it tells you whether the change worked.",
+      "explain": "الفحص هو الخطوة التي تُقاس فيها النتائج، وهي التي تخبرك هل نجح التغيير.",
       "ar": "Check: قياس النتيجة.",
-      "src": "Pause & Think, p. 98"
+      "src": "توقف وفكر (ص. 98)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the first rule of A/B testing?",
+      "lang": "ar",
+      "q": "ما القاعدة الأولى في اختبار A/B؟",
       "options": [
-        "Change only one element at a time",
-        "Change as many elements as possible",
-        "Decide immediately without data",
-        "Test only after launching"
+        "تغيير عنصر واحد فقط في المرة",
+        "تغيير أكبر عدد ممكن من العناصر",
+        "القرار فورًا دون بيانات",
+        "الاختبار بعد الإطلاق فقط"
       ],
       "answer": 0,
-      "explain": "Rule ①: change only one element at a time, because if several change it is unclear which produced the effect.",
+      "explain": "القاعدة الأولى: تغيير عنصر واحد فقط في المرة، لأنه إذا تغيرت عدة عناصر لا يتضح أيها أحدث الأثر.",
       "ar": "غيّر عنصر واحد بس في المرة.",
-      "src": "p. 99"
+      "src": "ص. 99"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the second rule of A/B testing?",
+      "lang": "ar",
+      "q": "ما القاعدة الثانية في اختبار A/B؟",
       "options": [
-        "Make decisions only after collecting a sufficient amount of data",
-        "Decide after the first click",
-        "Use no data at all",
-        "Change the whole design between tests"
+        "اتخاذ القرار بعد جمع كمية كافية من البيانات فقط",
+        "القرار بعد أول نقرة",
+        "عدم استخدام أي بيانات",
+        "تغيير التصميم كله بين الاختبارات"
       ],
       "answer": 0,
-      "explain": "Rule ②: make decisions only after collecting a sufficient amount of data.",
+      "explain": "القاعدة الثانية: اتخاذ القرار بعد جمع كمية كافية من البيانات فقط.",
       "ar": "قرار بعد بيانات كافية.",
-      "src": "p. 99"
+      "src": "ص. 99"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does A/B testing do?",
+      "lang": "ar",
+      "q": "ماذا يفعل اختبار A/B؟",
       "options": [
-        "It prepares two patterns and compares them with data to see which is more effective",
-        "It changes the server hardware",
-        "It writes the HTML automatically",
-        "It measures the bounce rate only"
+        "يجهز طريقتين ويقارنهما بالبيانات لمعرفة أيهما أكثر فاعلية",
+        "يغير أجهزة الخادم",
+        "يكتب HTML تلقائيًا",
+        "يقيس معدل الارتداد فقط"
       ],
       "answer": 0,
-      "explain": "A/B testing prepares two patterns and compares them with data to see which is more effective.",
+      "explain": "اختبار A/B يجهز طريقتين ويقارنهما بالبيانات لمعرفة أيهما أكثر فاعلية.",
       "ar": "A/B: نمطين ومقارنة بالبيانات.",
-      "src": "Exercise, p. 102"
+      "src": "تمرين (ص. 102)"
     },
     {
       "n": 8,
       "type": "tf",
-      "lang": "en",
-      "q": "The PDCA cycle is a method that repeats the four steps Plan → Do → Check → Act.",
+      "lang": "ar",
+      "q": "دورة PDCA طريقة تكرر الخطوات الأربع: التخطيط ← التنفيذ ← الفحص ← التصرف.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — that is its definition.",
+      "explain": "صح — وهذا هو تعريفها.",
       "ar": "صح.",
-      "src": "Worked Example, p. 99"
+      "src": "مثال محلول (ص. 99)"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "Design thinking solves problems only from the designer's point of view.",
+      "lang": "ar",
+      "q": "التفكير التصميمي يحل المشكلات من وجهة نظر المصمم فقط.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — design thinking works from the perspective of the user.",
+      "explain": "خطأ — التفكير التصميمي يعمل من منظور المستخدم.",
       "ar": "غلط — من منظور المستخدم.",
-      "src": "Worked Example, p. 99"
+      "src": "مثال محلول (ص. 99)"
     },
     {
       "n": 10,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why is a website never truly finished?",
+      "lang": "ar",
+      "q": "لماذا لا ينتهي الموقع الإلكتروني نهائيًا؟",
       "options": [
-        "Because the first version is only a best guess and the team learns what works only after real people use it",
-        "Because HTML changes every week",
-        "Because servers stop working",
-        "Because users never visit it"
+        "لأن الإصدار الأول تخمين أفضل ما يمكن، والفريق يعرف ما ينجح فقط بعد استخدام الناس الحقيقيين له",
+        "لأن HTML تتغير كل أسبوع",
+        "لأن الخوادم تتوقف عن العمل",
+        "لأن المستخدمين لا يزورونه أبدًا"
       ],
       "answer": 0,
-      "explain": "« A website is never truly finished. The first version is only a best guess, and a team learns what truly works only after real people use it. »",
+      "explain": "الموقع لا ينتهي نهائيًا: الإصدار الأول تخمين أفضل ما يمكن، والفريق يعرف ما ينجح فعلًا فقط بعد استخدام الناس الحقيقيين له.",
       "ar": "أول نسخة تخمين، والتعلم من الاستخدام الحقيقي.",
-      "src": "Point!, p. 97"
+      "src": "ملاحظة مهمة (ص. 97)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why a website team improves in repeated PDCA cycles instead of trying to build a perfect site in one go. Refer to measuring results and acting on them, and to A/B testing.",
-      "a": "Because the first version is only a best guess: nobody knows before real people use the site which wording, layout or button actually works. A single big launch commits the team to those guesses for months, while a PDCA cycle treats each change as an experiment — Plan a single change, Do it, Check the measured result, then Act on what the number showed. Checking is what makes the loop useful, because a change that feels better to the designer can lower the conversion rate; acting means keeping what worked and discarding what did not. A/B testing formalises the same logic: two patterns are prepared and compared with real data, changing only one element at a time so it is clear which change produced the effect, and deciding only after enough data has been collected. Repeating small cycles therefore costs less and converges faster than waiting for one perfect launch."
+      "q": "اشرح لماذا يحسّن فريق الموقع في دورات PDCA متكررة بدلًا من محاولة بناء موقع كامل من أول مرة. أشر إلى قياس النتائج والتصرف بناءً عليها وإلى اختبار A/B.",
+      "a": "لأن الإصدار الأول تخمين أفضل ما يمكن: لا أحد يعرف قبل استخدام الناس الحقيقيين للموقع أي صياغة أو تنسيق أو زر ينجح فعلًا. فالإطلاق الكبير الواحد يلزم الفريق بهذه التخمينات لأشهر، أما دورة PDCA فتعامل كل تغيير كتجربة: تخطيط تغيير واحد، ثم تنفيذه، ثم فحص النتيجة المقاسة، ثم التصرف بناءً على ما أظهره الرقم. والفحص هو ما يجعل الحلقة مفيدة، لأن تغييرًا يبدو أفضل للمصمم قد يخفض معدل التحويل؛ والتصرف يعني الاحتفاظ بما نجح وترك ما لم ينجح. واختبار A/B يصوغ المنطق نفسه: تُجهَّز طريقتان وتُقارنان ببيانات حقيقية، مع تغيير عنصر واحد في المرة حتى يتضح أي تغيير أحدث الأثر، والقرار لا يُتخذ إلا بعد جمع بيانات كافية. ولهذا تكلف الدورات الصغيرة أقل وتصل أسرع من انتظار إطلاق واحد كامل."
     }
   ]
 }

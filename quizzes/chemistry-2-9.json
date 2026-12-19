@@ -2,19 +2,19 @@
   "id": "chemistry-2-9",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Chemical Equilibrium",
-  "lang": "en",
-  "unitBook": "Lesson 2-9 — Chemical Equilibrium",
-  "title": "اختبر نفسك — Chemical Equilibrium",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 109–113",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الاتزان الكيميائي (Chemical Equilibrium)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-9 — الاتزان الكيميائي",
+  "title": "اختبر نفسك — الاتزان الكيميائي",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 109–113",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "For the equilibrium aA + bB ⇌ cC + dD, the equilibrium constant K is written as:",
+      "lang": "ar",
+      "q": "للاتزان aA + bB ⇌ cC + dD يُكتب ثابت الاتزان K على الصورة:",
       "options": [
         "[C]^c [D]^d / ([A]^a [B]^b)",
         "[A]^a [B]^b / ([C]^c [D]^d)",
@@ -22,15 +22,15 @@
         "[C] [D] / ([A] [B])"
       ],
       "answer": 0,
-      "explain": "K is the product of the product concentrations raised to their coefficients divided by the same for the reactants.",
+      "explain": "K هو حاصل ضرب تراكيز النواتج مرفوعة إلى معاملاتها مقسومًا على المقدار نفسه للمتفاعلات.",
       "ar": "K = حاصل ضرب تركيزات النواتج مرفوعة لمعاملاتها ÷ نفس الشيء للمتفاعلات.",
-      "src": "Lesson text (p. 110)"
+      "src": "نص الدرس (ص. 110)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "1.00 mol of acetic acid and 1.00 mol of ethanol react, and at equilibrium 0.25 mol of acetic acid remains. What is K?",
+      "lang": "ar",
+      "q": "1.00 مول من حمض الأسيتيك و1.00 مول من الإيثانول يتفاعلان، ويبقى عند الاتزان 0.25 مول من حمض الأسيتيك. ما K؟",
       "options": [
         "9.0",
         "3.0",
@@ -38,59 +38,59 @@
         "0.11"
       ],
       "answer": 0,
-      "explain": "0.75 mol of each reactant has reacted, giving 0.75 mol of ester and 0.75 mol of water; K = (0.75 × 0.75)/(0.25 × 0.25) = 9.0.",
+      "explain": "0.75 مول من كل متفاعل تفاعل، فيتكوّن 0.75 مول إستر و0.75 مول ماء؛ K = (0.75 × 0.75)/(0.25 × 0.25) = 9.0.",
       "ar": "اتفاعل ٠.٧٥ مول من كل متفاعل، فـ K = (٠.٧٥ × ٠.٧٥)/(٠.٢٥ × ٠.٢٥) = ٩.٠.",
-      "src": "Try — Q1(a) (p. 113)"
+      "src": "جرّب — س1(أ) (ص. 113)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Starting with 3.00 mol each of H₂ and I₂ and K = 49, how many moles of HI are present at equilibrium?",
+      "lang": "ar",
+      "q": "بالبدء بـ3.00 مول من كل من H₂ وI₂ وبثابت اتزان K = 49، كم مول من HI يوجد عند الاتزان؟",
       "options": [
-        "4.7 mol",
-        "2.3 mol",
-        "3.0 mol",
-        "6.0 mol"
+        "4.7 مول",
+        "2.3 مول",
+        "3.0 مول",
+        "6.0 مول"
       ],
       "answer": 0,
-      "explain": "Solving (2x)² / (3.00 − x)² = 49 with 0 < x < 3 gives x = 2.33, so the HI formed is 2 × 2.33 ≈ 4.7 mol.",
+      "explain": "بحل (2x)² / (3.00 − x)² = 49 مع 0 < x < 3 نحصل على x = 2.33، فيكون HI المتكوّن 2 × 2.33 ≈ 4.7 مول.",
       "ar": "بحل المعادلة x = ٢.٣٣، فـ HI = ٢ × ٢.٣٣ ≈ ٤.٧ مول.",
-      "src": "Worked example (b) (p. 113)"
+      "src": "مثال محلول (ب) (ص. 113)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "At equilibrium the rates of the forward and reverse reactions are equal, so the concentrations stay constant.",
+      "lang": "ar",
+      "q": "عند الاتزان تتساوى سرعتا التفاعل الأمامي والعكسي، فتبقى التراكيز ثابتة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Equilibrium is dynamic: both reactions continue at the same rate, so nothing appears to change.",
+      "explain": "صح. الاتزان ديناميكي: التفاعلان مستمران بالسرعة نفسها، فلا يظهر أي تغيير.",
       "ar": "صح — الاتزان ديناميكي: المعدلين متساويين والتركيزات ثابتة.",
-      "src": "Lesson text (p. 109)"
+      "src": "نص الدرس (ص. 109)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "The value of the equilibrium constant changes when the temperature changes.",
+      "lang": "ar",
+      "q": "تتغير قيمة ثابت الاتزان عندما تتغير درجة الحرارة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. K depends only on temperature; changing the concentrations shifts the position but not the value of K at that temperature.",
+      "explain": "صح. K تعتمد على درجة الحرارة وحدها؛ وتغيير التراكيز يزيح موضع الاتزان دون أن يغيّر قيمة K عند تلك الدرجة.",
       "ar": "صح — K بيتغير مع الحرارة بس.",
-      "src": "Lesson text (p. 111)"
+      "src": "نص الدرس (ص. 111)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how an equilibrium table is used to calculate the equilibrium constant, using the reaction of 1.00 mol of acetic acid with 1.00 mol of ethanol where 0.25 mol of the acid remains.",
-      "a": "Write the balanced equation and an ICE table: the initial amounts, the change in amounts (x), and the equilibrium amounts. Here 1.00 mol of acid and 1.00 mol of ethanol start with no products, and at equilibrium 0.25 mol of acid remains, so x = 0.75 mol. That gives 0.75 mol of ester and 0.75 mol of water. Substituting into the expression K = [ester][water]/([acid][alcohol]) gives (0.75 × 0.75)/(0.25 × 0.25) = 9.0."
+      "q": "اشرح كيف يُستخدم جدول الاتزان في حساب ثابت الاتزان، باستخدام تفاعل 1.00 مول من حمض الأسيتيك مع 1.00 مول من الإيثانول حيث يبقى 0.25 مول من الحمض.",
+      "a": "نكتب المعادلة الموزونة وجدول الاتزان: الكميات الابتدائية، والتغير في الكميات (x)، وكميات الاتزان. هنا يبدأ التفاعل بـ1.00 مول حمض و1.00 مول إيثانول بدون نواتج، ويبقى عند الاتزان 0.25 مول حمض، إذن x = 0.75 مول. وهذا يعطي 0.75 مول إستر و0.75 مول ماء. وبالتعويض في K = [الإستر][الماء]/([الحمض][الكحول]) نحصل على (0.75 × 0.75)/(0.25 × 0.25) = 9.0."
     }
   ]
 }

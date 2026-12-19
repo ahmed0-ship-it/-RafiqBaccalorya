@@ -3,192 +3,192 @@
   "subject": "programming",
   "unit": "1",
   "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
-  "lang": "en",
-  "unitBook": "Lesson 1-3",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3",
   "title": "اختبر نفسك — الذكاء الاصطناعي في الحياة اليومية والصناعة",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 20–26",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 20–26",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which of these is an example of AI in daily life?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الذكاء الاصطناعي في الحياة اليومية؟",
       "options": [
-        "A phone unlocking by recognizing your face",
-        "A car engine burning fuel",
-        "A printed timetable on the wall",
-        "A calculator adding two numbers"
+        "هاتف يُفتح بالتعرف على وجهك",
+        "محرك سيارة يحرق الوقود",
+        "جدول مواعيد مطبوع على الحائط",
+        "آلة حاسبة تجمع رقمين"
       ],
       "answer": 0,
-      "explain": "Daily-life examples in the lesson: recommendations, voice assistant, machine translation, face recognition.",
+      "explain": "أمثلة الحياة اليومية في الدرس: أنظمة التوصية، والمساعد الصوتي، والترجمة الآلية، والتعرف على الوجوه.",
       "ar": "فتح الموبايل بالوش = AI في الحياة اليومية.",
-      "src": "Point!, p. 21"
+      "src": "ملاحظة مهمة (ص. 21)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is an example of AI in healthcare?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الذكاء الاصطناعي في الرعاية الصحية؟",
       "options": [
-        "Detecting diseases from X-ray and CT images",
-        "Predicting harvest timing",
-        "Optimizing delivery routes",
-        "Automating product quality inspection"
+        "كشف الأمراض من صور الأشعة السينية والمقطعية",
+        "التنبؤ بموعد الحصاد",
+        "تحسين مسارات التوصيل",
+        "أتمتة فحص جودة المنتجات"
       ],
       "answer": 0,
-      "explain": "The industry table: healthcare — image-diagnosis AI (X-ray, CT), drug-discovery support.",
+      "explain": "جدول الصناعات: الرعاية الصحية — ذكاء اصطناعي لتشخيص الصور (أشعة سينية ومقطعية)، ودعم اكتشاف الأدوية.",
       "ar": "الصحة: تشخيص من الأشعة.",
-      "src": "p. 22"
+      "src": "ص. 22"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is an example of AI in agriculture?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الذكاء الاصطناعي في الزراعة؟",
       "options": [
-        "Predicting harvest timing and detecting pests and diseases",
-        "Detecting diseases from CT images",
-        "Optimizing delivery routes",
-        "Predictive maintenance of machines"
+        "التنبؤ بموعد الحصاد وكشف الآفات والأمراض",
+        "كشف الأمراض من الصور المقطعية",
+        "تحسين مسارات التوصيل",
+        "الصيانة التنبؤية للآلات"
       ],
       "answer": 0,
-      "explain": "The table: agriculture — predicting harvest timing, detecting pests and diseases.",
+      "explain": "الجدول: الزراعة — التنبؤ بموعد الحصاد وكشف الآفات والأمراض.",
       "ar": "الزراعة: مواعيد الحصاد والآفات.",
-      "src": "p. 22"
+      "src": "ص. 22"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is an example of AI in manufacturing?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الذكاء الاصطناعي في الصناعة التحويلية؟",
       "options": [
-        "Automation of product quality inspection and predictive maintenance",
-        "Detecting pests",
-        "Optimizing delivery routes",
-        "Voice assistants"
+        "أتمتة فحص جودة المنتجات والصيانة التنبؤية",
+        "كشف الآفات",
+        "تحسين مسارات التوصيل",
+        "المساعدات الصوتية"
       ],
       "answer": 0,
-      "explain": "The table: manufacturing — quality inspection automation, predictive maintenance.",
+      "explain": "الجدول: الصناعة التحويلية — أتمتة فحص الجودة، والصيانة التنبؤية.",
       "ar": "التصنيع: فحص الجودة وصيانة تنبؤية.",
-      "src": "p. 22"
+      "src": "ص. 22"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is an example of AI in logistics?",
+      "lang": "ar",
+      "q": "أي مما يلي مثال على الذكاء الاصطناعي في الخدمات اللوجستية؟",
       "options": [
-        "Optimization of delivery routes",
-        "Detecting diseases from X-ray images",
-        "Predicting harvest timing",
-        "Unlocking a phone by face"
+        "تحسين مسارات التوصيل",
+        "كشف الأمراض من صور الأشعة السينية",
+        "التنبؤ بموعد الحصاد",
+        "فتح الهاتف بالوجه"
       ],
       "answer": 0,
-      "explain": "The table: logistics — optimization of delivery routes.",
+      "explain": "الجدول: الخدمات اللوجستية — تحسين مسارات التوصيل.",
       "ar": "اللوجستيات: تحسين مسارات التوصيل.",
-      "src": "p. 22"
+      "src": "ص. 22"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is AI especially good at?",
+      "lang": "ar",
+      "q": "في أي شيء يتفوق الذكاء الاصطناعي بوجه خاص؟",
       "options": [
-        "Finding and classifying patterns in complex data such as images and text",
-        "Making ethical judgments",
-        "Taking final responsibility for decisions",
-        "Protecting privacy automatically"
+        "إيجاد الأنماط وتصنيفها في بيانات معقدة مثل الصور والنصوص",
+        "إصدار الأحكام الأخلاقية",
+        "تحمّل المسؤولية النهائية عن القرارات",
+        "حماية الخصوصية تلقائيًا"
       ],
       "answer": 0,
-      "explain": "« What AI is good at: finding and classifying patterns in complex data such as images and text; recognition and generation of images, audio and text; probabilistic reasoning and prediction. »",
+      "explain": "ما يتفوق فيه الذكاء الاصطناعي: إيجاد الأنماط وتصنيفها في بيانات معقدة مثل الصور والنصوص، والتعرف على الصور والصوت والنصوص وتوليدها، والاستدلال الاحتمالي والتنبؤ.",
       "ar": "AI شاطر في الأنماط والتصنيف.",
-      "src": "p. 22"
+      "src": "ص. 22"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which of these does NOT belong to « what requires caution when using AI »?",
+      "lang": "ar",
+      "q": "أي مما يلي لا ينتمي إلى «ما يحتاج حذرًا عند استخدام الذكاء الاصطناعي»؟",
       "options": [
-        "Finding and classifying patterns",
-        "Ethical judgments",
-        "Judgments involving personal information or privacy",
-        "Final decision-making"
+        "إيجاد الأنماط وتصنيفها",
+        "الأحكام الأخلاقية",
+        "أحكام تتعلق بمعلومات شخصية أو بالخصوصية",
+        "اتخاذ القرار النهائي"
       ],
       "answer": 0,
-      "explain": "The exercise asks for the one that does NOT belong: finding and classifying patterns is what AI is good at.",
+      "explain": "التمرين يطلب العنصر الذي لا ينتمي، وإيجاد الأنماط وتصنيفها هو من الأمور التي يتفوق فيها الذكاء الاصطناعي.",
       "ar": "الأنماط هي قوة AI، مش محل حذر.",
-      "src": "Exercise, p. 24"
+      "src": "تمرين (ص. 24)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which service lets you operate a smartphone by speaking?",
+      "lang": "ar",
+      "q": "أي خدمة تتيح لك تشغيل هاتف ذكي بالكلام؟",
       "options": [
-        "A voice assistant",
-        "A recommendation system",
-        "Machine translation",
-        "Face recognition"
+        "المساعد الصوتي",
+        "نظام التوصية",
+        "الترجمة الآلية",
+        "التعرف على الوجوه"
       ],
       "answer": 0,
-      "explain": "Solution: operating by speaking is a voice assistant.",
+      "explain": "الحل: التشغيل بالكلام هو المساعد الصوتي.",
       "ar": "المساعد الصوتي.",
-      "src": "p. 26"
+      "src": "ص. 26"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "It is fine to leave ethical judgments entirely to AI.",
+      "lang": "ar",
+      "q": "لا مشكلة في ترك الأحكام الأخلاقية للذكاء الاصطناعي بالكامل.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — ethical judgments require caution and human judgment.",
+      "explain": "خطأ — الأحكام الأخلاقية تحتاج حذرًا وحكمًا بشريًا.",
       "ar": "غلط — الأخلاقيات للإنسان.",
-      "src": "Worked Example, p. 23"
+      "src": "مثال محلول (ص. 23)"
     },
     {
       "n": 10,
       "type": "tf",
-      "lang": "en",
-      "q": "AI judgments can become inaccurate when the training data is biased.",
+      "lang": "ar",
+      "q": "قد تصبح أحكام الذكاء الاصطناعي غير دقيقة عندما تكون بيانات التدريب متحيزة.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — biased training data produces biased or inaccurate judgments.",
+      "explain": "صح — بيانات التدريب المتحيزة تنتج أحكامًا متحيزة أو غير دقيقة.",
       "ar": "صح.",
-      "src": "Worked Example, p. 23"
+      "src": "مثال محلول (ص. 23)"
     },
     {
       "n": 11,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does machine translation do?",
+      "lang": "ar",
+      "q": "ماذا تفعل الترجمة الآلية؟",
       "options": [
-        "Converts text from one language into another",
-        "Recommends videos",
-        "Detects faces",
-        "Predicts machine failure"
+        "تحوّل النص من لغة إلى أخرى",
+        "توصي بمقاطع الفيديو",
+        "تكتشف الوجوه",
+        "تتنبأ بتعطل الآلة"
       ],
       "answer": 0,
-      "explain": "Solution: translating a foreign language into one's native language is machine translation.",
+      "explain": "الحل: ترجمة لغة أجنبية إلى اللغة الأم هي الترجمة الآلية.",
       "ar": "الترجمة الآلية: لغة للغة.",
-      "src": "p. 26"
+      "src": "ص. 26"
     }
   ],
   "essays": [
     {
-      "q": "AI is used widely in daily life and industry, but human judgment is still needed. Explain what AI is good at and what needs caution, with one example from daily life and one from industry.",
-      "a": "AI is good at pattern-based work: finding and classifying patterns in complex data such as images and text, recognizing and generating images, audio and text, and making probabilistic predictions from data. In daily life this appears in recommendation systems that match suggestions to your preferences, voice assistants that operate a phone by speech, machine translation on a foreign menu, and face recognition that unlocks a phone. In industry the same strengths appear as image-diagnosis AI detecting diseases on X-ray and CT scans, pest detection in agriculture, quality inspection in manufacturing and route optimization in logistics. What needs caution is everything that requires responsibility rather than pattern matching: ethical judgments, decisions involving personal information and privacy, and final decision-making. Because AI can be confidently wrong, especially when its training data is biased, its output must be verified and a human must remain accountable."
+      "q": "يُستخدم الذكاء الاصطناعي على نطاق واسع في الحياة اليومية والصناعة، لكن الحكم البشري ما زال مطلوبًا. اشرح ما يتفوق فيه الذكاء الاصطناعي وما يحتاج حذرًا، مع مثال من الحياة اليومية ومثال من الصناعة.",
+      "a": "يتفوق الذكاء الاصطناعي في الأعمال القائمة على الأنماط: إيجاد الأنماط وتصنيفها في بيانات معقدة مثل الصور والنصوص، والتعرف على الصور والصوت والنصوص وتوليدها، وعمل تنبؤات احتمالية من البيانات. وفي الحياة اليومية يظهر ذلك في أنظمة التوصية التي تطابق الاقتراحات مع تفضيلاتك، والمساعد الصوتي الذي يشغل الهاتف بالكلام، والترجمة الآلية لقائمة طعام أجنبية، والتعرف على الوجه الذي يفتح الهاتف. وفي الصناعة تظهر القوة نفسها في ذكاء اصطناعي لتشخيص الصور يكشف الأمراض في الأشعة السينية والمقطعية، وكشف الآفات في الزراعة، وفحص الجودة في الصناعة التحويلية، وتحسين المسارات في الخدمات اللوجستية. أما ما يحتاج حذرًا فهو كل ما يتطلب مسؤولية لا مجرد مطابقة أنماط: الأحكام الأخلاقية، والقرارات التي تتعلق بمعلومات شخصية وبالخصوصية، واتخاذ القرار النهائي. ولأن الذكاء الاصطناعي قد يكون واثقًا وهو مخطئ، خصوصًا إذا كانت بيانات تدريبه متحيزة، فلابد من التحقق من ناتجه وأن يبقى إنسان مسؤولًا عنه."
     }
   ]
 }

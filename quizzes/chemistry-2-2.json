@@ -2,35 +2,35 @@
   "id": "chemistry-2-2",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Hess’s Law",
-  "lang": "en",
-  "unitBook": "Lesson 2-2 — Hess’s Law",
-  "title": "اختبر نفسك — Hess’s Law",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 72–75",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "قانون هس (Hess's Law)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — قانون هس",
+  "title": "اختبر نفسك — قانون هس",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 72–75",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Hess's law states that the enthalpy change of a reaction:",
+      "lang": "ar",
+      "q": "ينص قانون هس على أن التغير في المحتوى الحراري لتفاعل:",
       "options": [
-        "depends only on the initial and final states, not on the route between them",
-        "depends on the speed of the reaction",
-        "is always negative",
-        "equals the sum of the bond enthalpies of the products only"
+        "يعتمد على الحالة الابتدائية والنهائية فقط، لا على المسار بينهما",
+        "يعتمد على سرعة التفاعل",
+        "يكون سالبًا دائمًا",
+        "يساوي مجموع طاقات روابط النواتج فقط"
       ],
       "answer": 0,
-      "explain": "Enthalpy is a state function, so the overall change is the same whatever path the reaction takes.",
+      "explain": "المحتوى الحراري دالة حالة (state function)، فالتغير الكلي واحد مهما كان المسار الذي يسلكه التفاعل.",
       "ar": "الإنثالبي دالة حالة، فالتغير الكلي واحد مهما كان المسار.",
-      "src": "Lesson text (p. 72)"
+      "src": "نص الدرس (ص. 72)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Using the worked combination (i)×3 + (ii)×4 − (iii), the enthalpy of formation of propane comes out as:",
+      "lang": "ar",
+      "q": "باستخدام التوليفة المحلولة (i)×3 + (ii)×4 − (iii)، يكون المحتوى الحراري لتكوين البروبان:",
       "options": [
         "−107 kJ/mol",
         "+107 kJ/mol",
@@ -38,15 +38,15 @@
         "−394 kJ/mol"
       ],
       "answer": 0,
-      "explain": "The calculation gives {−394 × 3 + (−286) × 4} − (−2219) = −107 kJ/mol.",
+      "explain": "الحساب يعطي {−394 × 3 + (−286) × 4} − (−2219) = −107 kJ/mol.",
       "ar": "الحساب بيدي −١٠٧ كيلوجول/مول.",
-      "src": "Worked example (a) (p. 75)"
+      "src": "مثال محلول (أ) (ص. 75)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "From the worked example, the bond enthalpy of one O–H bond in water is about:",
+      "lang": "ar",
+      "q": "من المثال المحلول، طاقة رابطة O–H واحدة في الماء حوالي:",
       "options": [
         "464 kJ/mol",
         "927 kJ/mol",
@@ -54,43 +54,43 @@
         "498 kJ/mol"
       ],
       "answer": 0,
-      "explain": "The total for breaking both O–H bonds is 927 kJ, so one bond is 927 ÷ 2 ≈ 464 kJ/mol.",
+      "explain": "مجموع كسر رابطتي O–H يساوي 927 kJ، إذن الرابطة الواحدة 927 ÷ 2 ≈ 464 kJ/mol.",
       "ar": "٩٢٧ ÷ ٢ ≈ ٤٦٤ كيلوجول/مول للرابطة الواحدة.",
-      "src": "Worked example (b) (p. 75)"
+      "src": "مثال محلول (ب) (ص. 75)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "Reversing a chemical equation changes the sign of its ΔH.",
+      "lang": "ar",
+      "q": "عكس المعادلة الكيميائية يغير إشارة ΔH.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The reverse reaction has the same magnitude of enthalpy change with the opposite sign.",
+      "explain": "صح. التفاعل العكسي له المقدار نفسه من التغير في المحتوى الحراري بإشارة معاكسة.",
       "ar": "صح — التفاعل العكسي نفس القيمة بإشارة معاكسة.",
-      "src": "Lesson text (p. 73)"
+      "src": "نص الدرس (ص. 73)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "If an equation is multiplied by 3, its enthalpy change is multiplied by 3 as well.",
+      "lang": "ar",
+      "q": "إذا ضُربت المعادلة في 3، فإن تغير المحتوى الحراري يُضرب في 3 أيضًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. ΔH is proportional to the amounts in the balanced equation, so scaling the equation scales ΔH.",
+      "explain": "صح. ΔH تتناسب مع الكميات في المعادلة الموزونة، فضرب المعادلة يضرب ΔH.",
       "ar": "صح — ΔH بيتناسب مع كميات المعادلة، فلو ضربناها في ٣ يتضرب في ٣.",
-      "src": "Lesson text (p. 73)"
+      "src": "نص الدرس (ص. 73)"
     }
   ],
   "essays": [
     {
-      "q": "Many industrial reactions happen at temperatures and pressures that make direct measurement of ΔH impossible. Explain how Hess's law solves this, and state the rules for combining equations.",
-      "a": "Because enthalpy is a state function, the enthalpy change of the overall reaction is the same whatever route it takes. So the reaction can be built from other reactions whose ΔH values are known or easy to measure: write each known equation with its ΔH, then combine them (add, reverse, or multiply) until they give the target equation, and apply the same operations to the ΔH values. Reversing an equation changes the sign of ΔH, multiplying it multiplies ΔH, and adding equations adds their ΔH values."
+      "q": "كثير من التفاعلات الصناعية تحدث عند درجات حرارة وضغوط تجعل القياس المباشر لـΔH مستحيلًا. اشرح كيف يحل قانون هس هذه المشكلة، واذكر قواعد جمع المعادلات.",
+      "a": "لأن المحتوى الحراري دالة حالة، فإن تغيره في التفاعل الكلي واحد مهما كان مساره. فيمكن بناء التفاعل من تفاعلات أخرى معروفة ΔH أو يسهل قياسها: تُكتب كل معادلة معروفة مع ΔH، ثم تُجمَع (بالجمع أو العكس أو الضرب) حتى تعطي المعادلة المطلوبة، مع تطبيق العمليات نفسها على قيم ΔH. عكس المعادلة يغير إشارة ΔH، وضربها يضرب ΔH، وجمع المعادلات يجمع قيم ΔH."
     }
   ]
 }

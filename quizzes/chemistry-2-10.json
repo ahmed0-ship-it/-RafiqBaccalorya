@@ -2,97 +2,97 @@
   "id": "chemistry-2-10",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Le Chatelier’s Principle",
-  "lang": "en",
-  "unitBook": "Lesson 2-10 — Le Chatelier’s Principle",
-  "title": "اختبر نفسك — Le Chatelier’s Principle",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 114–118",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "قاعدة لوشاتلييه (Le Chatelier's Principle)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-10 — قاعدة لوشاتلييه",
+  "title": "اختبر نفسك — قاعدة لوشاتلييه",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 114–118",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "H⁺ + OH⁻ ⇌ H₂O(l), ΔH = −56 kJ. Which way does the equilibrium shift when the mixture is cooled?",
+      "lang": "ar",
+      "q": "H⁺ + OH⁻ ⇌ H₂O(l)، ΔH = −56 kJ. في أي اتجاه ينزاح الاتزان عند تبريد الخليط؟",
       "options": [
-        "Right, towards the products",
-        "Left, towards the reactants",
-        "It does not shift",
-        "It stops completely"
+        "إلى اليمين، نحو النواتج",
+        "إلى اليسار، نحو المتفاعلات",
+        "لا ينزاح",
+        "يتوقف تمامًا"
       ],
       "answer": 0,
-      "explain": "The forward reaction is exothermic, so cooling removes heat and the equilibrium shifts in the direction that produces heat — to the right.",
+      "explain": "التفاعل الأمامي طارد للحرارة، فالتبريد يسحب حرارة وينزاح الاتزان في الاتجاه الذي ينتج حرارة، أي إلى اليمين.",
       "ar": "التفاعل الطردي طارد للحرارة، فالتبريد بيزح الاتزان لليمين.",
-      "src": "Try — Q1(a) (p. 118)"
+      "src": "جرّب — س1(أ) (ص. 118)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "CO(g) + 2H₂(g) ⇌ CH₃OH(g). Which way does the equilibrium shift when the pressure is increased?",
+      "lang": "ar",
+      "q": "CO(g) + 2H₂(g) ⇌ CH₃OH(g). في أي اتجاه ينزاح الاتزان عند زيادة الضغط؟",
       "options": [
-        "Right, because the number of gas moles falls",
-        "Left, because the number of gas moles rises",
-        "It does not shift",
-        "The equilibrium constant changes"
+        "إلى اليمين، لأن عدد مولات الغاز يقل",
+        "إلى اليسار، لأن عدد مولات الغاز يزيد",
+        "لا ينزاح",
+        "ثابت الاتزان يتغير"
       ],
       "answer": 0,
-      "explain": "Three moles of gas become one, so raising the pressure favours the side with fewer gas molecules — the products.",
+      "explain": "ثلاثة مولات غاز تصبح مولًا واحدًا، فزيادة الضغط تفضّل الجانب الأقل في عدد جزيئات الغاز، أي النواتج.",
       "ar": "٣ مولات غاز بتتحول لمول واحد، فزيادة الضغط بتزح ناحية المولات الأقل.",
-      "src": "Try — Q1(b) (p. 118)"
+      "src": "جرّب — س1(ب) (ص. 118)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What happens to the equilibrium CO + 2H₂ ⇌ CH₃OH when a catalyst is added?",
+      "lang": "ar",
+      "q": "ماذا يحدث للاتزان CO + 2H₂ ⇌ CH₃OH عند إضافة عامل حفاز؟",
       "options": [
-        "It does not shift; the reaction just reaches equilibrium faster",
-        "It shifts to the right",
-        "It shifts to the left",
-        "The value of K increases"
+        "لا ينزاح؛ التفاعل يصل إلى الاتزان أسرع فقط",
+        "ينزاح إلى اليمين",
+        "ينزاح إلى اليسار",
+        "قيمة K تزيد"
       ],
       "answer": 0,
-      "explain": "A catalyst speeds both directions equally, so it shortens the time to equilibrium but does not change its position or K.",
+      "explain": "العامل الحفاز يسرّع الاتجاهين بالتساوي، فيقصر زمن الوصول إلى الاتزان دون أن يغيّر موضعه أو قيمة K.",
       "ar": "المحفز بيسرّع الاتجاهين بالتساوي، فبيوصل للاتزان أسرع من غير ما يزحه.",
-      "src": "Try — Q1(c) (p. 118)"
+      "src": "جرّب — س1(ج) (ص. 118)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Argon is added at constant volume to N₂ + 3H₂ ⇌ 2NH₃. What happens to the equilibrium?",
+      "lang": "ar",
+      "q": "أُضيف الأرجون عند حجم ثابت إلى N₂ + 3H₂ ⇌ 2NH₃. ماذا يحدث للاتزان؟",
       "options": [
-        "It does not shift, because the partial pressures of the reacting gases are unchanged",
-        "It shifts to the right because the total pressure rises",
-        "It shifts to the left because argon reacts with nitrogen",
-        "The value of K falls"
+        "لا ينزاح، لأن الضغوط الجزئية للغازات المتفاعلة لم تتغير",
+        "ينزاح إلى اليمين لأن الضغط الكلي يزيد",
+        "ينزاح إلى اليسار لأن الأرجون يتفاعل مع النيتروجين",
+        "قيمة K تقل"
       ],
       "answer": 0,
-      "explain": "At constant volume the added argon raises the total pressure but not the partial pressures of N₂, H₂ and NH₃, so nothing shifts.",
+      "explain": "عند حجم ثابت، الأرجون المضاف يرفع الضغط الكلي لكنه لا يرفع الضغوط الجزئية لـN₂ وH₂ وNH₃، فلا ينزاح شيء.",
       "ar": "الأرجون مش بيغير الضغوط الجزئية للغازات المتفاعلة، فالاتزان ما بيتحركش.",
-      "src": "Try — Q1(d) (p. 118)"
+      "src": "جرّب — س1(د) (ص. 118)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "Raising the temperature shifts an equilibrium in the endothermic direction.",
+      "lang": "ar",
+      "q": "رفع درجة الحرارة يزيح الاتزان في الاتجاه الماص للحرارة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Adding heat is offset by the direction that absorbs heat, which is the endothermic one.",
+      "explain": "صح. إضافة الحرارة يقابلها الاتجاه الذي يمتص الحرارة، وهو الاتجاه الماص.",
       "ar": "صح — زيادة الحرارة بتزح الاتزان ناحية التفاعل الماص للحرارة.",
-      "src": "Lesson text (p. 115)"
+      "src": "نص الدرس (ص. 115)"
     }
   ],
   "essays": [
     {
-      "q": "State Le Chatelier's principle and use it to explain the conditions chosen for the industrial synthesis of ammonia, N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ.",
-      "a": "Le Chatelier's principle: when a system at equilibrium is disturbed by a change in concentration, pressure or temperature, the position of equilibrium shifts to oppose the change. For ammonia: raising the pressure shifts the equilibrium to the right because four moles of gas become two; lowering the temperature shifts it to the right because the forward reaction is exothermic; removing ammonia as it forms also pulls the equilibrium to the right. In practice a moderate temperature and a catalyst are used because at low temperature the reaction is too slow, so the conditions balance yield against rate."
+      "q": "اذكر قاعدة لوشاتلييه واستخدمها في تفسير الظروف المختارة للتحضير الصناعي للأمونيا: N₂ + 3H₂ ⇌ 2NH₃، ΔH = −92 kJ.",
+      "a": "قاعدة لوشاتلييه: عندما يختل نظام في حالة اتزان بتغير في التركيز أو الضغط أو درجة الحرارة، ينزاح موضع الاتزان في الاتجاه الذي يعارض التغير. وبالنسبة للأمونيا: رفع الضغط يزيح الاتزان إلى اليمين لأن أربعة مولات غاز تصبح اثنين؛ وخفض درجة الحرارة يزيحه إلى اليمين لأن التفاعل الأمامي طارد للحرارة؛ وسحب الأمونيا بمجرد تكوّنها يجذب الاتزان إلى اليمين أيضًا. وعمليًا يُستخدم ضغط مرتفع ودرجة حرارة معتدلة وعامل حفاز، لأن التفاعل عند درجة حرارة منخفضة يكون بطيئًا جدًا، فالظروف توازن بين الناتج والسرعة."
     }
   ]
 }

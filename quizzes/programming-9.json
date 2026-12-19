@@ -3,176 +3,176 @@
   "subject": "programming",
   "unit": "3",
   "lesson": "طرق الاتصال في تطبيقات الويب",
-  "lang": "en",
-  "unitBook": "Lesson 3-2",
+  "lang": "ar",
+  "unitBook": "الدرس 3-2",
   "title": "اختبر نفسك — طرق الاتصال في تطبيقات الويب",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 63–68",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 63–68",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the client–server model, what is the client?",
+      "lang": "ar",
+      "q": "في نموذج العميل والخادم (client–server)، ما هو العميل؟",
       "options": [
-        "The browser or app that makes the request",
-        "The computer that stores the database",
-        "The protocol that carries the messages",
-        "The encryption key"
+        "المتصفح أو التطبيق الذي يرسل الطلب",
+        "الكمبيوتر الذي يخزن قاعدة البيانات",
+        "البروتوكول الذي يحمل الرسائل",
+        "مفتاح التشفير"
       ],
       "answer": 0,
-      "explain": "« Your browser is the client that makes the request; a server somewhere answers with a response. »",
+      "explain": "متصفحك هو العميل الذي يرسل الطلب، وخادم في مكان ما يرد عليه باستجابة.",
       "ar": "العميل = المتصفح اللي بيطلب.",
-      "src": "Point!, p. 64"
+      "src": "ملاحظة مهمة (ص. 64)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the role of the GET method?",
+      "lang": "ar",
+      "q": "ما دور طريقة GET؟",
       "options": [
-        "Retrieving data from the server",
-        "Sending data to the server",
-        "Encrypting the data",
-        "Deleting the database"
+        "استرجاع البيانات من الخادم",
+        "إرسال البيانات إلى الخادم",
+        "تشفير البيانات",
+        "حذف قاعدة البيانات"
       ],
       "answer": 0,
-      "explain": "Table: GET — retrieve data from the server (displaying a web page, retrieving search results).",
+      "explain": "الجدول: GET — استرجاع البيانات من الخادم، مثل عرض صفحة ويب أو استرجاع نتائج بحث.",
       "ar": "GET: جلب بيانات.",
-      "src": "Table, p. 65"
+      "src": "جدول (ص. 65)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the role of the POST method?",
+      "lang": "ar",
+      "q": "ما دور طريقة POST؟",
       "options": [
-        "Sending data to the server",
-        "Retrieving data from the server",
-        "Encrypting the connection",
-        "Reporting a status code"
+        "إرسال البيانات إلى الخادم",
+        "استرجاع البيانات من الخادم",
+        "تشفير الاتصال",
+        "الإبلاغ برمز حالة"
       ],
       "answer": 0,
-      "explain": "Table: POST — send data to the server (login information, form contents).",
+      "explain": "الجدول: POST — إرسال البيانات إلى الخادم، مثل بيانات تسجيل الدخول أو محتوى نموذج.",
       "ar": "POST: إرسال بيانات.",
-      "src": "Table, p. 65"
+      "src": "جدول (ص. 65)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does status code 200 mean?",
+      "lang": "ar",
+      "q": "ماذا يعني رمز الحالة 200؟",
       "options": [
-        "Success — the request was processed successfully",
-        "The page was not found",
-        "A server error occurred",
-        "The request was encrypted"
+        "النجاح — تمت معالجة الطلب بنجاح",
+        "الصفحة غير موجودة",
+        "حدث خطأ في الخادم",
+        "تم تشفير الطلب"
       ],
       "answer": 0,
-      "explain": "Status codes: 200 success, 404 page not found, 500 server error.",
+      "explain": "رموز الحالة: 200 نجاح، و404 صفحة غير موجودة، و500 خطأ في الخادم.",
       "ar": "200 = نجاح.",
-      "src": "Table, p. 65"
+      "src": "جدول (ص. 65)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does status code 404 mean?",
+      "lang": "ar",
+      "q": "ماذا يعني رمز الحالة 404؟",
       "options": [
-        "The page was not found",
-        "Success",
-        "A server error",
-        "The user is not logged in"
+        "الصفحة غير موجودة",
+        "النجاح",
+        "خطأ في الخادم",
+        "المستخدم غير مسجل الدخول"
       ],
       "answer": 0,
-      "explain": "404 indicates that the page is not found.",
+      "explain": "الرمز 404 يعني أن الصفحة غير موجودة.",
       "ar": "404 = الصفحة مش موجودة.",
-      "src": "Solution, p. 66"
+      "src": "الحل (ص. 66)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does status code 500 mean?",
+      "lang": "ar",
+      "q": "ماذا يعني رمز الحالة 500؟",
       "options": [
-        "A server error",
-        "Success",
-        "Page not found",
-        "The request was sent"
+        "خطأ في الخادم",
+        "النجاح",
+        "الصفحة غير موجودة",
+        "تم إرسال الطلب"
       ],
       "answer": 0,
-      "explain": "500 reports a server-side error.",
+      "explain": "الرمز 500 يبلّغ بخطأ من جانب الخادم.",
       "ar": "500 = خطأ في السيرفر.",
-      "src": "Table, p. 65"
+      "src": "جدول (ص. 65)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is HTTPS?",
+      "lang": "ar",
+      "q": "ما هو HTTPS؟",
       "options": [
-        "HTTP with added SSL/TLS encryption",
-        "A faster version of HTTP without encryption",
-        "A database protocol",
-        "A programming language for servers"
+        "HTTP مع إضافة تشفير SSL/TLS",
+        "نسخة أسرع من HTTP بدون تشفير",
+        "بروتوكول لقواعد البيانات",
+        "لغة برمجة للخوادم"
       ],
       "answer": 0,
-      "explain": "Solution B: HTTPS adds SSL/TLS encryption to HTTP.",
+      "explain": "HTTPS يضيف تشفير SSL/TLS إلى HTTP.",
       "ar": "HTTPS = HTTP + تشفير.",
-      "src": "Solution, p. 66"
+      "src": "الحل (ص. 66)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is an API?",
+      "lang": "ar",
+      "q": "ما هي واجهة البرمجة API؟",
       "options": [
-        "A system for exchanging data between different pieces of software",
-        "A technology for adjusting the appearance of pages",
-        "A technology for encrypting data",
-        "An HTTP method for retrieving data"
+        "نظام لتبادل البيانات بين أجزاء برمجية مختلفة",
+        "تقنية لتعديل شكل الصفحات",
+        "تقنية لتشفير البيانات",
+        "طريقة HTTP لاسترجاع البيانات"
       ],
       "answer": 0,
-      "explain": "Solution: an API is a system for exchanging data between different pieces of software.",
+      "explain": "الحل: واجهة البرمجة API نظام لتبادل البيانات بين أجزاء برمجية مختلفة.",
       "ar": "API: تبادل بيانات بين برامج.",
-      "src": "Exercise, p. 67"
+      "src": "تمرين (ص. 67)"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "The GET method is used for sending data to the server.",
+      "lang": "ar",
+      "q": "تُستخدم طريقة GET لإرسال البيانات إلى الخادم.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — GET retrieves data; POST sends it.",
+      "explain": "خطأ — GET تسترجع البيانات، وPOST ترسلها.",
       "ar": "غلط — GET بيجيب و POST بيبعت.",
-      "src": "Solution, p. 66"
+      "src": "الحل (ص. 66)"
     },
     {
       "n": 10,
       "type": "tf",
-      "lang": "en",
-      "q": "HTTPS adds SSL/TLS encryption to HTTP so the content is not easily intercepted.",
+      "lang": "ar",
+      "q": "يضيف HTTPS تشفير SSL/TLS إلى HTTP حتى لا يُعترَض المحتوى بسهولة.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — that is exactly how the lesson defines HTTPS.",
+      "explain": "صح — وهذا بالضبط تعريف HTTPS في الدرس.",
       "ar": "صح.",
-      "src": "Solution, p. 66"
+      "src": "الحل (ص. 66)"
     },
     {
       "n": 11,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which protocol carries the messages between client and server?",
+      "lang": "ar",
+      "q": "أي بروتوكول يحمل الرسائل بين العميل والخادم؟",
       "options": [
         "HTTP",
         "HTML",
@@ -180,15 +180,15 @@
         "SQL"
       ],
       "answer": 0,
-      "explain": "« HTTP carries the messages, and HTTPS adds SSL/TLS encryption. »",
+      "explain": "HTTP يحمل الرسائل، وHTTPS يضيف تشفير SSL/TLS.",
       "ar": "البروتوكول: HTTP.",
-      "src": "p. 68"
+      "src": "ص. 68"
     }
   ],
   "essays": [
     {
-      "q": "Explain how a client and a server communicate to make a web application work. Refer to the protocol, the HTTP methods GET and POST, the status code, and the role of an API.",
-      "a": "A web application works as an exchange: the client — the browser or app on the user's device — sends a request, and a server somewhere processes it and returns a response. The exchange follows shared rules called protocols: HTTP carries the messages, and HTTPS is HTTP with SSL/TLS encryption added, so the content cannot easily be intercepted. Each request carries an HTTP method that says what is wanted: GET retrieves data, such as displaying a page or returning search results, while POST sends data, such as login information or the contents of a form. Each response carries a status code that reports the result: 200 means success, 404 means the page was not found, and 500 means a server error, which lets the client react correctly. When two different pieces of software need to exchange data rather than a browser and a page, they do it through an API, which defines how the request and the data are structured."
+      "q": "اشرح كيف يتصل العميل والخادم ليعمل تطبيق الويب. أشر إلى البروتوكول وطريقتي HTTP المسماتين GET وPOST ورمز الحالة ودور واجهة البرمجة API.",
+      "a": "تطبيق الويب يعمل في صورة تبادل: يرسل العميل، وهو المتصفح أو التطبيق على جهاز المستخدم، طلبًا، فيعالجه خادم في مكان ما ويعيد استجابة. ويتبع التبادل قواعد مشتركة تسمى البروتوكولات: HTTP يحمل الرسائل، وHTTPS هو HTTP مع تشفير SSL/TLS مضافًا إليه حتى لا يُعترَض المحتوى بسهولة. ويحمل كل طلب طريقة HTTP تحدد المطلوب: GET تسترجع البيانات مثل عرض صفحة أو إرجاع نتائج بحث، أما POST فترسل البيانات مثل بيانات تسجيل الدخول أو محتوى نموذج. ويحمل كل رد رمز حالة يبلّغ بالنتيجة: 200 تعني النجاح، و404 تعني أن الصفحة غير موجودة، و500 تعني خطأ في الخادم، وهذا يتيح للعميل أن يتصرف تصرفًا صحيحًا. وعندما يحتاج جزءان برمجيان مختلفان إلى تبادل البيانات بدلًا من متصفح وصفحة، يتم ذلك عبر واجهة برمجة API تحدد كيفية بناء الطلب والبيانات."
     }
   ]
 }

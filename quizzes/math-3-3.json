@@ -2,35 +2,35 @@
   "id": "math-3-3",
   "subject": "math",
   "unit": "3",
-  "lesson": "المعادلات ذات الدرجة العليا",
-  "lang": "en",
-  "unitBook": "Lesson 3-3 — المعادلات ذات الدرجة العليا",
+  "lesson": "المعادلات ذات الدرجة العليا (Higher-Degree Equations)",
+  "lang": "ar",
+  "unitBook": "الدرس 3-3 — المعادلات ذات الدرجة العليا",
   "title": "اختبر نفسك — المعادلات ذات الدرجة العليا",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 142–151",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 142–151",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x³ = 27.",
+      "lang": "ar",
+      "q": "حل x³ = 27.",
       "options": [
         "x = 3",
         "x = ±3",
-        "x = 3 or x = 3i",
+        "x = 3 أو x = 3i",
         "x = 9"
       ],
       "answer": 0,
-      "explain": "27 = 3³, and over the reals the cube function is one-to-one, so the only real root is x = 3.",
+      "explain": "27 = 3³، ودالة التكعيب على الأعداد الحقيقية واحدة لواحد، فالجذر الحقيقي الوحيد هو x = 3.",
       "ar": "٢٧ = ٣³، فالحل الحقيقي x = ٣.",
-      "src": "Exercise (a) (p. 144)"
+      "src": "تمرين (أ) (ص. 144)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve 8x³ = 1.",
+      "lang": "ar",
+      "q": "حل 8x³ = 1.",
       "options": [
         "x = 1/2",
         "x = 2",
@@ -38,77 +38,77 @@
         "x = ±1/2"
       ],
       "answer": 0,
-      "explain": "x³ = 1/8, so x = 1/2.",
+      "explain": "x³ = 1/8، إذن x = 1/2.",
       "ar": "x³ = ١/٨، فـ x = ١/٢.",
-      "src": "Exercise (c) (p. 144)"
+      "src": "تمرين (ج) (ص. 144)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x³ + 6x² + 11x + 6 = 0.",
+      "lang": "ar",
+      "q": "حل x³ + 6x² + 11x + 6 = 0.",
       "options": [
-        "x = −1, −2, −3",
-        "x = 1, 2, 3",
-        "x = −1, 2, 3",
-        "x = 0, −2, −3"
+        "x = −1، −2، −3",
+        "x = 1، 2، 3",
+        "x = −1، 2، 3",
+        "x = 0، −2، −3"
       ],
       "answer": 0,
-      "explain": "x = −1 makes the expression zero, and dividing by x + 1 leaves x² + 5x + 6 = (x + 2)(x + 3), so the roots are −1, −2, −3.",
+      "explain": "x = −1 يجعل المقدار صفرًا، وبالقسمة على x + 1 يتبقى x² + 5x + 6 = (x + 2)(x + 3)، فالجذور −1 و−2 و−3.",
       "ar": "بالقسمة على (x + ١): x² + ٥x + ٦ = (x + ٢)(x + ٣)، فالجذور −١، −٢، −٣.",
-      "src": "Exercise (d) (p. 144)"
+      "src": "تمرين (د) (ص. 144)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x³ + x² − 8x − 12 = 0.",
+      "lang": "ar",
+      "q": "حل x³ + x² − 8x − 12 = 0.",
       "options": [
-        "x = 3 or x = −2 (repeated)",
-        "x = −3 or x = 2 (repeated)",
-        "x = 3, 2, −2",
-        "x = −3, −2, 2"
+        "x = 3 أو x = −2 (مكرر)",
+        "x = −3 أو x = 2 (مكرر)",
+        "x = 3، 2، −2",
+        "x = −3، −2، 2"
       ],
       "answer": 0,
-      "explain": "x = 3 gives 27 + 9 − 24 − 12 = 0, and dividing by x − 3 leaves x² + 4x + 4 = (x + 2)², so the roots are 3 and the double root −2.",
+      "explain": "x = 3 يعطي 27 + 9 − 24 − 12 = 0، وبالقسمة على x − 3 يتبقى x² + 4x + 4 = (x + 2)²، فالجذور 3 والجذر المكرر −2.",
       "ar": "x = ٣ جذر، والقسمة بتدي (x + ٢)²، فالجذور ٣ و−٢ (مكرر).",
-      "src": "Exercise (j) (p. 144)"
+      "src": "تمرين (ي) (ص. 144)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x⁴ − 5x² − 36 = 0.",
+      "lang": "ar",
+      "q": "حل x⁴ − 5x² − 36 = 0.",
       "options": [
-        "x = ±3 or x = ±2i",
-        "x = ±3 only",
-        "x = ±6 or x = ±1",
-        "x = ±9 or x = ±4"
+        "x = ±3 أو x = ±2i",
+        "x = ±3 فقط",
+        "x = ±6 أو x = ±1",
+        "x = ±9 أو x = ±4"
       ],
       "answer": 0,
-      "explain": "Put y = x²: y² − 5y − 36 = 0 gives y = 9 or y = −4, so x = ±3 or x = ±2i.",
+      "explain": "بوضع y = x²: y² − 5y − 36 = 0 تعطي y = 9 أو y = −4، إذن x = ±3 أو x = ±2i.",
       "ar": "y = x²، فـ y = ٩ أو −٤، ومنها x = ±٣ أو ±٢i.",
-      "src": "Exercise (m) (p. 144)"
+      "src": "تمرين (م) (ص. 144)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "In a higher-degree equation, a value that makes the polynomial zero can be used to divide the polynomial and lower its degree.",
+      "lang": "ar",
+      "q": "في معادلة من درجة عليا يمكن استخدام قيمة تجعل كثيرة الحدود صفرًا لقسمة كثيرة الحدود وتخفيض درجتها.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. That is the factor theorem: if P(a) = 0 then x − a is a factor, and dividing reduces the equation to a lower degree.",
+      "explain": "صح. هذه هي نظرية العامل (factor theorem): إذا كان P(a) = 0 فإن x − a عامل، والقسمة تخفض المعادلة إلى درجة أقل.",
       "ar": "صح — نظرية العامل: لو P(a) = ٠ يبقى (x − a) عامل، والقسمة بتقلل الدرجة.",
-      "src": "Lesson text (p. 142)"
+      "src": "نص الدرس (ص. 142)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how to solve a higher-degree equation such as x³ + x² − 8x − 12 = 0, and give all its roots.",
-      "a": "A cubic cannot be solved by the quadratic formula directly, so we look for an integer root by testing factors of the constant term. Testing x = 3 gives 27 + 9 − 24 − 12 = 0, so by the factor theorem x − 3 is a factor. Dividing x³ + x² − 8x − 12 by x − 3 gives x² + 4x + 4, which factorises as (x + 2)². So the equation is (x − 3)(x + 2)² = 0 and the roots are x = 3 and x = −2, the second repeated. The same strategy works for quartic equations that are quadratic in x², where substituting y = x² reduces them to a quadratic in y."
+      "q": "اشرح كيف تُحل معادلة من درجة عليا مثل x³ + x² − 8x − 12 = 0، وأعطِ كل جذورها.",
+      "a": "المعادلة التكعيبية لا تُحل بالصيغة التربيعية مباشرة، فنبحث عن جذر صحيح بتجربة عوامل الحد الثابت. وباختبار x = 3 نحصل على 27 + 9 − 24 − 12 = 0، إذن حسب نظرية العامل يكون x − 3 عاملًا. وبقسمة x³ + x² − 8x − 12 على x − 3 نحصل على x² + 4x + 4 الذي يُحلَّل إلى (x + 2)². فالمعادلة تصبح (x − 3)(x + 2)² = 0 وجذورها x = 3 وx = −2، والثاني مكرر. والاستراتيجية نفسها تصلح للمعادلات من الدرجة الرابعة التي تكون تربيعية في x²، حيث التعويض y = x² يخفضها إلى معادلة تربيعية في y."
     }
   ]
 }

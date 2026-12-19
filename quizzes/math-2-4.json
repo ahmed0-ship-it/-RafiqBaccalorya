@@ -2,19 +2,19 @@
   "id": "math-2-4",
   "subject": "math",
   "unit": "2",
-  "lesson": "متتابعات متقدّمة",
-  "lang": "en",
-  "unitBook": "Lesson 2-4 — متتابعات متقدّمة",
+  "lesson": "متتابعات متقدّمة (Advanced Sequences)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — متتابعات متقدّمة",
   "title": "اختبر نفسك — متتابعات متقدّمة",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 85–105",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 85–105",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the sum S = 1×1 + 2×2 + 3×2² + … + n×2ⁿ⁻¹.",
+      "lang": "ar",
+      "q": "أوجد المجموع S = 1×1 + 2×2 + 3×2² + … + n×2ⁿ⁻¹.",
       "options": [
         "(n − 1)2ⁿ + 1",
         "n2ⁿ + 1",
@@ -22,15 +22,15 @@
         "n2ⁿ⁻¹"
       ],
       "answer": 0,
-      "explain": "Writing S and 2S and subtracting, the middle terms cancel and leave S = (n − 1)2ⁿ + 1.",
+      "explain": "بكتابة S و2S وطرحهما تتلاشى الحدود الوسطى ويتبقى S = (n − 1)2ⁿ + 1.",
       "ar": "بضرب في ٢ والطرح: S = (n − ١)٢ⁿ + ١.",
-      "src": "Exercise 1 (p. 80)"
+      "src": "تمرين 1 (ص. 80)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the general term of the difference sequence 1, 2, 5, 14, 41, 122, …",
+      "lang": "ar",
+      "q": "أوجد الحد العام لمتتابعة الفروق 1، 2، 5، 14، 41، 122، …",
       "options": [
         "aₙ = (3ⁿ⁻¹ + 1)/2",
         "aₙ = 3ⁿ⁻¹ + 1",
@@ -38,15 +38,15 @@
         "aₙ = 2 × 3ⁿ⁻¹ − 1"
       ],
       "answer": 0,
-      "explain": "The differences are 1, 3, 9, 27, 81 = 3^k, and summing them gives aₙ = 1 + (3ⁿ⁻¹ − 1)/2 = (3ⁿ⁻¹ + 1)/2.",
+      "explain": "الفروق هي 1، 3، 9، 27، 81 أي 3^k، وجمعها يعطي aₙ = 1 + (3ⁿ⁻¹ − 1)/2 = (3ⁿ⁻¹ + 1)/2.",
       "ar": "الفروق ١، ٣، ٩، ٢٧… = ٣^k، فـ aₙ = (٣ⁿ⁻¹ + ١)/٢.",
-      "src": "Exercise (a) (p. 87)"
+      "src": "تمرين (أ) (ص. 87)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the general term of the difference sequence 1, 6, 15, 28, 45, 66, …",
+      "lang": "ar",
+      "q": "أوجد الحد العام لمتتابعة الفروق 1، 6، 15، 28، 45، 66، …",
       "options": [
         "aₙ = 2n² − n",
         "aₙ = n² + 2n − 2",
@@ -54,15 +54,15 @@
         "aₙ = 4n² − 3"
       ],
       "answer": 0,
-      "explain": "The first differences 5, 9, 13, 17, 21 have a constant second difference 4, so aₙ = 2n² + bn + c; using the first two terms gives b = −1 and c = 0.",
+      "explain": "الفروق الأولى 5، 9، 13، 17، 21 والفرق الثاني ثابت 4، إذن aₙ = 2n² + bn + c؛ وباستخدام الحدين الأولين نحصل على b = −1 وc = 0.",
       "ar": "الفرق الثاني ثابت ٤، فـ aₙ = ٢n² − n.",
-      "src": "Exercise (d) (p. 87)"
+      "src": "تمرين (د) (ص. 87)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the general term of the difference sequence 5, 8, 9, 8, 5, 0, …",
+      "lang": "ar",
+      "q": "أوجد الحد العام لمتتابعة الفروق 5، 8، 9، 8، 5، 0، …",
       "options": [
         "aₙ = 6n − n²",
         "aₙ = n² − 6n",
@@ -70,15 +70,15 @@
         "aₙ = 9 − n²"
       ],
       "answer": 0,
-      "explain": "The differences 3, 1, −1, −3, −5 fall by 2 each time, so the sequence is quadratic: aₙ = −n² + 6n = 6n − n².",
+      "explain": "الفروق 3، 1، −1، −3، −5 تنقص بمقدار 2 كل مرة، فالمتتابعة تربيعية: aₙ = −n² + 6n = 6n − n².",
       "ar": "الفروق بتقل ٢ كل مرة، فـ aₙ = ٦n − n².",
-      "src": "Exercise (b) (p. 87)"
+      "src": "تمرين (ب) (ص. 87)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Find the general term of the difference sequence 2, 3, 1, 5, −3, 13, …",
+      "lang": "ar",
+      "q": "أوجد الحد العام لمتتابعة الفروق 2، 3، 1، 5، −3، 13، …",
       "options": [
         "aₙ = 2 + (1 − (−2)ⁿ⁻¹)/3",
         "aₙ = 2 + (−2)ⁿ⁻¹",
@@ -86,15 +86,15 @@
         "aₙ = 1 + 2ⁿ⁻¹"
       ],
       "answer": 0,
-      "explain": "The differences are 1, −2, 4, −8, 16 = (−2)^(k−1), and their sum from the first term gives aₙ = 2 + (1 − (−2)ⁿ⁻¹)/3.",
+      "explain": "الفروق هي 1، −2، 4، −8، 16 أي (−2)^(k−1)، ومجموعها ابتداءً من الحد الأول يعطي aₙ = 2 + (1 − (−2)ⁿ⁻¹)/3.",
       "ar": "الفروق = (−٢)^(k−١)، فـ aₙ = ٢ + (١ − (−٢)ⁿ⁻¹)/٣.",
-      "src": "Exercise (c) (p. 87)"
+      "src": "تمرين (ج) (ص. 87)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how a difference sequence is used to find the general term of a sequence, and find aₙ for 1, 6, 15, 28, 45, 66, …",
-      "a": "For a sequence whose terms are not arithmetic or geometric, look at the differences of consecutive terms. If the first differences are themselves arithmetic, the second difference is constant and the general term is a quadratic in n. Here the first differences are 5, 9, 13, 17, 21 and the second difference is 4, so aₙ = an² + bn + c with 2a = 4, giving a = 2. Using n = 1: 2 + b + c = 1, and n = 2: 8 + 2b + c = 6. Subtracting gives 6 + b = 5, so b = −1, and then c = 0. Hence aₙ = 2n² − n, which gives 1, 6, 15, 28, 45, 66 as required. When the differences themselves form a geometric sequence, summing them gives a geometric-type formula, as in 1, 2, 5, 14, 41, 122 with aₙ = (3ⁿ⁻¹ + 1)/2."
+      "q": "اشرح كيف تُستخدم متتابعة الفروق في إيجاد الحد العام لمتتابعة، وأوجد aₙ للمتتابعة 1، 6، 15، 28، 45، 66، …",
+      "a": "في المتتابعة التي لا تكون حسابية ولا هندسية ننظر إلى فروق الحدود المتتالية. فإذا كانت الفروق الأولى حسابية كان الفرق الثاني ثابتًا وكان الحد العام تربيعيًا في n. وهنا الفروق الأولى 5، 9، 13، 17، 21 والفرق الثاني 4، إذن aₙ = an² + bn + c مع 2a = 4 أي a = 2. وباستخدام n = 1: 2 + b + c = 1، ومع n = 2: 8 + 2b + c = 6. وبالطرح 6 + b = 5 إذن b = −1، ومنها c = 0. فالحد العام aₙ = 2n² − n، وهو يعطي 1، 6، 15، 28، 45، 66 كما هو مطلوب. وعندما تكون الفروق نفسها متتابعة هندسية فإن جمعها يعطي صيغة من نوع هندسي، كما في 1، 2، 5، 14، 41، 122 حيث aₙ = (3ⁿ⁻¹ + 1)/2."
     }
   ]
 }

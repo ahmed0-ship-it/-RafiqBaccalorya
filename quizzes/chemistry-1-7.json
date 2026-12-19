@@ -2,97 +2,97 @@
   "id": "chemistry-1-7",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Ideal Gas and Real Gas",
-  "lang": "en",
-  "unitBook": "Lesson 1-7 — Ideal Gas and Real Gas",
-  "title": "اختبر نفسك — Ideal Gas and Real Gas",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 31–36",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الغاز المثالي والغاز الحقيقي (Ideal Gas and Real Gas)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-7 — الغاز المثالي والغاز الحقيقي",
+  "title": "اختبر نفسك — الغاز المثالي والغاز الحقيقي",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 31–36",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which statement correctly describes an ideal gas?",
+      "lang": "ar",
+      "q": "أي العبارات تصف الغاز المثالي وصفًا صحيحًا؟",
       "options": [
-        "Gas molecules have zero volume and no intermolecular forces.",
-        "Gas molecules have finite volume and attractive forces.",
-        "Gas molecules have large volume but no attractive forces.",
-        "Gas molecules occupy half of the container volume."
+        "جزيئات الغاز حجمها صفر ولا توجد بينها قوى تجاذب.",
+        "جزيئات الغاز لها حجم محدود وقوى تجاذب.",
+        "جزيئات الغاز لها حجم كبير لكن بلا قوى تجاذب.",
+        "جزيئات الغاز تشغل نصف حجم الوعاء."
       ],
       "answer": 0,
-      "explain": "The ideal gas model assumes the particles themselves have no volume and exert no forces on each other.",
+      "explain": "نموذج الغاز المثالي (ideal gas) يفترض أن الجزيئات نفسها بلا حجم ولا تؤثر بقوى على بعضها.",
       "ar": "الغاز المثالي: جزيئاته حجمها صفر ومفيش قوى بينها.",
-      "src": "Try — Q1 (p. 35)"
+      "src": "جرّب — س1 (ص. 35)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Under which conditions will a real gas behave most like an ideal gas?",
+      "lang": "ar",
+      "q": "تحت أي ظروف يقترب الغاز الحقيقي من سلوك الغاز المثالي أكثر؟",
       "options": [
-        "High temperature and low pressure",
-        "Low temperature and high pressure",
-        "Low temperature and low pressure",
-        "High temperature and high pressure"
+        "درجة حرارة عالية وضغط منخفض",
+        "درجة حرارة منخفضة وضغط مرتفع",
+        "درجة حرارة منخفضة وضغط منخفض",
+        "درجة حرارة عالية وضغط مرتفع"
       ],
       "answer": 0,
-      "explain": "At high temperature the molecules move fast and the attractive forces matter less; at low pressure they are far apart, so their own volume matters less.",
+      "explain": "عند درجة حرارة عالية تتحرك الجزيئات بسرعة فتصغر أهمية قوى التجاذب، وعند ضغط منخفض تكون متباعدة فيصغر تأثير حجمها.",
       "ar": "حرارة عالية وضغط منخفض: الجزيئات بعيدة وسريعة، فالسلوك أقرب للمثالي.",
-      "src": "Try — Q2 (p. 35)"
+      "src": "جرّب — س2 (ص. 35)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which statement is correct?",
+      "lang": "ar",
+      "q": "أي العبارات صحيحة؟",
       "options": [
-        "As the temperature rises, the deviation of a real gas from ideal behaviour becomes smaller.",
-        "A gas whose molecules have no volume and no intermolecular forces is a real gas.",
-        "For a real gas the ideal gas equation holds strictly at any temperature, volume and pressure.",
-        "Hydrogen at 300 K and 1.0 × 10⁵ Pa is closer to ideal than hydrogen at 350 K and 4.0 × 10⁴ Pa."
+        "كلما ارتفعت درجة الحرارة قل انحراف الغاز الحقيقي عن السلوك المثالي.",
+        "الغاز الذي جزيئاته بلا حجم وبلا قوى تجاذب هو غاز حقيقي.",
+        "معادلة الغاز المثالي تنطبق على الغاز الحقيقي انطباقًا تامًا عند أي درجة حرارة وحجم وضغط.",
+        "الهيدروجين عند 300 K و1.0 × 10⁵ Pa أقرب إلى المثالية من الهيدروجين عند 350 K و4.0 × 10⁴ Pa."
       ],
       "answer": 0,
-      "explain": "Raising the temperature weakens the effect of attractive forces, so the gas behaves more ideally. The other statements contradict the model.",
+      "explain": "رفع درجة الحرارة يقلل تأثير قوى التجاذب فيقترب الغاز من السلوك المثالي، أما العبارات الأخرى فتخالف النموذج.",
       "ar": "مع ارتفاع الحرارة، انحراف الغاز الحقيقي عن المثالي بيقل.",
-      "src": "Try — Q3 (p. 35)"
+      "src": "جرّب — س3 (ص. 35)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "The van der Waals equation is an improved model that takes the volume of the molecules and the attractive forces between them into account.",
+      "lang": "ar",
+      "q": "معادلة فان دير فالس (van der Waals) نموذج محسّن يراعي حجم الجزيئات وقوى التجاذب بينها.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The ideal model could not explain some observations, so scientists added corrections for molecular volume and attraction.",
+      "explain": "صح. النموذج المثالي لم يفسر بعض الملاحظات، فأضاف العلماء تصحيحات لحجم الجزيئات ولقوى التجاذب.",
       "ar": "صح — معادلة فان دير فالس بتصحّح الحجم الجزيئي وقوى التجاذب.",
-      "src": "Nature of Science (p. 35)"
+      "src": "طبيعة العلم (ص. 35)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A real gas deviates most from ideal behaviour when:",
+      "lang": "ar",
+      "q": "ينحرف الغاز الحقيقي عن السلوك المثالي أكثر عندما:",
       "options": [
-        "the pressure is high and the temperature is low",
-        "the pressure is low and the temperature is high",
-        "the pressure and the temperature are both low",
-        "the gas is hydrogen at room temperature"
+        "يكون الضغط مرتفعًا ودرجة الحرارة منخفضة",
+        "يكون الضغط منخفضًا ودرجة الحرارة مرتفعة",
+        "يكون الضغط ودرجة الحرارة منخفضين",
+        "يكون الغاز هيدروجين عند درجة حرارة الغرفة"
       ],
       "answer": 0,
-      "explain": "High pressure pushes molecules close together, so their volume and their attraction matter; low temperature slows them so attraction has more effect.",
+      "explain": "الضغط المرتفع يقرّب الجزيئات فيصير لحجمها ولقوى تجاذبها أثر، ودرجة الحرارة المنخفضة تبطئها فيزيد أثر التجاذب.",
       "ar": "ضغط عالي وحرارة منخفضة = أكبر انحراف عن السلوك المثالي.",
-      "src": "Lesson text (pp. 31–34)"
+      "src": "نص الدرس (ص. 31–34)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why real gases deviate from ideal behaviour, and when the deviation grows.",
-      "a": "The ideal model assumes molecules have no volume and no forces between them. Real molecules do occupy a small volume and do attract each other, so the measured pressure and volume differ from the ideal prediction. The deviation grows at high pressure, where the molecules are squeezed close together and their own volume matters, and at low temperature, where they move slowly and the attractive forces pull them together. Raising the temperature and lowering the pressure brings the behaviour closer to ideal."
+      "q": "اشرح لماذا ينحرف الغاز الحقيقي عن السلوك المثالي، ومتى يزداد هذا الانحراف.",
+      "a": "يفترض النموذج المثالي أن الجزيئات بلا حجم ولا قوى بينها. لكن جزيئات الغاز الحقيقي لها حجم صغير فعلًا وتتجاذب، فيختلف الضغط والحجم المقاسان عن التوقع المثالي. ويزداد الانحراف عند الضغط المرتفع حيث تُضغط الجزيئات وتقترب فيصير حجمها مؤثرًا، وعند درجة الحرارة المنخفضة حيث تتحرك ببطء فتجذبها القوى. ورفع درجة الحرارة وتقليل الضغط يقرّبان السلوك من المثالية."
     }
   ]
 }

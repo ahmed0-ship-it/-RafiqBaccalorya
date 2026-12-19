@@ -2,35 +2,35 @@
   "id": "chemistry-2-13",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Solubility Product",
-  "lang": "en",
-  "unitBook": "Lesson 2-13 — Solubility Product",
-  "title": "اختبر نفسك — Solubility Product",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 130–134",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "حاصل الإذابة (Solubility Product)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-13 — حاصل الإذابة",
+  "title": "اختبر نفسك — حاصل الإذابة",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 130–134",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "For Ag₂CrO₄, Ksp = 1.0 × 10⁻¹¹. Solution A has an ion product of 1.0 × 10⁻¹² and solution B of 1.0 × 10⁻⁹. In which is precipitation expected?",
+      "lang": "ar",
+      "q": "لـAg₂CrO₄، Ksp = 1.0 × 10⁻¹¹. المحلول A حاصل ضرب أيوناته 1.0 × 10⁻¹² والمحلول B 1.0 × 10⁻⁹. في أي المحلولين يُتوقع الترسيب؟",
       "options": [
-        "Solution B, because its ion product is greater than Ksp",
-        "Solution A, because its ion product is smaller than Ksp",
-        "Neither of them",
-        "Both of them equally"
+        "المحلول B، لأن حاصل ضرب أيوناته أكبر من Ksp",
+        "المحلول A، لأن حاصل ضرب أيوناته أصغر من Ksp",
+        "لا هذا ولا ذاك",
+        "كلاهما بالتساوي"
       ],
       "answer": 0,
-      "explain": "Precipitation happens only when the ion product exceeds Ksp, and 1.0 × 10⁻⁹ > 1.0 × 10⁻¹¹.",
+      "explain": "الترسيب يحدث فقط عندما يتجاوز حاصل ضرب الأيونات قيمة Ksp، و1.0 × 10⁻⁹ > 1.0 × 10⁻¹¹.",
       "ar": "الترسيب بيحصل لما حاصل ضرب الأيونات يزيد على Ksp، وده في المحلول B.",
-      "src": "Data interpretation (p. 134)"
+      "src": "تفسير بيانات (ص. 134)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the solubility product expression for Mg(OH)₂?",
+      "lang": "ar",
+      "q": "ما تعبير حاصل الإذابة للمادة Mg(OH)₂؟",
       "options": [
         "Ksp = [Mg²⁺][OH⁻]²",
         "Ksp = [Mg²⁺][OH⁻]",
@@ -38,15 +38,15 @@
         "Ksp = [Mg²⁺] + [OH⁻]"
       ],
       "answer": 0,
-      "explain": "Each ion concentration is raised to the power of its coefficient in the dissociation equation.",
+      "explain": "كل تركيز أيون يُرفع إلى أُس يساوي معامله في معادلة التفكك.",
       "ar": "كل تركيز مرفوع لأس معامله في معادلة التفكك.",
-      "src": "Try (b) (p. 134)"
+      "src": "جرّب (ب) (ص. 134)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "[Mg²⁺] = 1.0 × 10⁻³ mol/L and Ksp of Mg(OH)₂ = 1.0 × 10⁻¹¹. Above what [OH⁻] does precipitation begin?",
+      "lang": "ar",
+      "q": "[Mg²⁺] = 1.0 × 10⁻³ mol/L وKsp لـMg(OH)₂ = 1.0 × 10⁻¹¹. فوق أي تركيز لـ[OH⁻] يبدأ الترسيب؟",
       "options": [
         "1.0 × 10⁻⁴ mol/L",
         "1.0 × 10⁻⁵ mol/L",
@@ -54,45 +54,45 @@
         "3.2 × 10⁻³ mol/L"
       ],
       "answer": 0,
-      "explain": "1.0 × 10⁻¹¹ = 1.0 × 10⁻³ × x², so x² = 1.0 × 10⁻⁸ and x = 1.0 × 10⁻⁴ mol/L.",
+      "explain": "1.0 × 10⁻¹¹ = 1.0 × 10⁻³ × x²، إذن x² = 1.0 × 10⁻⁸ وx = 1.0 × 10⁻⁴ mol/L.",
       "ar": "x² = ١.٠ × ١٠⁻⁸، فـ x = ١.٠ × ١٠⁻⁴ مول/لتر.",
-      "src": "Try (c) (p. 134)"
+      "src": "جرّب (ج) (ص. 134)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "The solubility of AgCl at 25 °C is 1.9 mg/L. What is its molar solubility? (Ag = 108, Cl = 35.5)",
+      "lang": "ar",
+      "q": "ذوبانية AgCl عند 25 °C تساوي 1.9 mg/L. ما ذوبانيته المولية؟ (Ag = 108، Cl = 35.5)",
       "options": [
-        "About 1.3 × 10⁻⁵ mol/L",
-        "About 1.9 × 10⁻³ mol/L",
-        "About 1.0 × 10⁻⁵ mol/L",
-        "About 2.6 × 10⁻⁵ mol/L"
+        "حوالي 1.3 × 10⁻⁵ mol/L",
+        "حوالي 1.9 × 10⁻³ mol/L",
+        "حوالي 1.0 × 10⁻⁵ mol/L",
+        "حوالي 2.6 × 10⁻⁵ mol/L"
       ],
       "answer": 0,
-      "explain": "1.9 mg/L is 1.9 × 10⁻³ g/L, and dividing by the molar mass 143.5 g/mol gives about 1.3 × 10⁻⁵ mol/L.",
+      "explain": "1.9 mg/L هي 1.9 × 10⁻³ جم/لتر، وبالقسمة على الكتلة المولية 143.5 جم/مول نحصل على حوالي 1.3 × 10⁻⁵ mol/L.",
       "ar": "١.٩ × ١٠⁻³ جم/لتر ÷ ١٤٣.٥ ≈ ١.٣ × ١٠⁻⁵ مول/لتر.",
-      "src": "Exercise (a) (p. 135)"
+      "src": "تمرين (أ) (ص. 135)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A precipitate forms when the product of the ion concentrations in solution exceeds the solubility product.",
+      "lang": "ar",
+      "q": "يتكوّن راسب عندما يتجاوز حاصل ضرب تراكيز الأيونات في المحلول حاصل الإذابة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Once the ion product is larger than Ksp the solution is supersaturated and the excess comes out as solid.",
+      "explain": "صح. بمجرد أن يصبح حاصل ضرب الأيونات أكبر من Ksp يكون المحلول فوق مشبع ويخرج الزائد في صورة صلب.",
       "ar": "صح — لو حاصل ضرب الأيونات أكبر من Ksp، الزيادة بتترسب.",
-      "src": "Lesson text (p. 133)"
+      "src": "نص الدرس (ص. 133)"
     }
   ],
   "essays": [
     {
-      "q": "The solubility of silver chloride at 25 °C is 1.9 mg/L. Calculate its solubility product, and explain what happens when sodium chloride solution is added to a solution of silver nitrate.",
-      "a": "Convert the solubility to mol/L: 1.9 mg/L = 1.9 × 10⁻³ g/L, and dividing by the molar mass of AgCl (143.5 g/mol) gives about 1.3 × 10⁻⁵ mol/L. Each formula unit gives one Ag⁺ and one Cl⁻, so both concentrations are 1.3 × 10⁻⁵ mol/L and Ksp = [Ag⁺][Cl⁻] ≈ (1.3 × 10⁻⁵)² ≈ 1.8 × 10⁻¹⁰. When sodium chloride is added to silver nitrate solution, the chloride concentration rises; as soon as the product [Ag⁺][Cl⁻] exceeds Ksp, silver chloride starts to precipitate, and it keeps precipitating until the ion product falls back to Ksp."
+      "q": "ذوبانية كلوريد الفضة عند 25 °C تساوي 1.9 mg/L. احسب حاصل إذابته، واشرح ما يحدث عند إضافة محلول كلوريد الصوديوم إلى محلول نترات الفضة.",
+      "a": "نحوّل الذوبانية إلى mol/L: 1.9 mg/L = 1.9 × 10⁻³ جم/لتر، وبالقسمة على الكتلة المولية لـAgCl (143.5 جم/مول) نحصل على حوالي 1.3 × 10⁻⁵ mol/L. وكل وحدة صيغة تعطي أيون Ag⁺ وأيون Cl⁻، فالتركيزان 1.3 × 10⁻⁵ mol/L وKsp = [Ag⁺][Cl⁻] ≈ (1.3 × 10⁻⁵)² ≈ 1.8 × 10⁻¹⁰. وعند إضافة كلوريد الصوديوم إلى محلول نترات الفضة يرتفع تركيز الكلوريد، وبمجرد أن يتجاوز حاصل ضرب [Ag⁺][Cl⁻] قيمة Ksp يبدأ كلوريد الفضة في الترسيب، ويستمر حتى يعود حاصل ضرب الأيونات إلى Ksp."
     }
   ]
 }

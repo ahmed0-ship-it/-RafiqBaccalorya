@@ -2,35 +2,35 @@
   "id": "chemistry-2-5",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Electrolysis (1) (Reactions at Electrodes)",
-  "lang": "en",
-  "unitBook": "Lesson 2-5 — Electrolysis (1) (Reactions at Electrodes)",
-  "title": "اختبر نفسك — Electrolysis (1) (Reactions at Electrodes)",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 86–90",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "التحليل الكهربي (1) — التفاعلات عند الأقطاب (Reactions at Electrodes)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-5 — التحليل الكهربي (1): التفاعلات عند الأقطاب",
+  "title": "اختبر نفسك — التحليل الكهربي (1): التفاعلات عند الأقطاب",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 86–90",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "During the electrolysis of sodium chloride solution, sodium metal does not form at the cathode because:",
+      "lang": "ar",
+      "q": "أثناء التحليل الكهربي لمحلول كلوريد الصوديوم لا يتكوّن فلز الصوديوم عند الكاثود لأن:",
       "options": [
-        "hydrogen ions are easier to reduce, so hydrogen gas is produced",
-        "sodium ions cannot reach the cathode",
-        "sodium metal dissolves at once in water",
-        "the cathode is made of platinum"
+        "أيونات الهيدروجين أسهل في الاختزال، فيتكوّن غاز الهيدروجين",
+        "أيونات الصوديوم لا تستطيع الوصول إلى الكاثود",
+        "فلز الصوديوم يذوب في الماء فورًا",
+        "الكاثود مصنوع من البلاتين"
       ],
       "answer": 0,
-      "explain": "Sodium is more reactive than hydrogen, so the hydrogen ions are reduced preferentially and hydrogen gas is released.",
+      "explain": "الصوديوم أنشط من الهيدروجين، فتختزل أيونات الهيدروجين بالأولوية ويتحرر غاز الهيدروجين.",
       "ar": "الصوديوم أنشط من الهيدروجين، فأيونات الهيدروجين بتتختزل أولًا وينطلق هيدروجين.",
-      "src": "Think like a chemist (p. 90)"
+      "src": "فكر ككيميائي (ص. 90)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "During the electrolysis of copper(II) sulfate solution with platinum electrodes, what happens at the cathode?",
+      "lang": "ar",
+      "q": "أثناء التحليل الكهربي لمحلول كبريتات النحاس(II) بأقطاب بلاتين، ماذا يحدث عند الكاثود؟",
       "options": [
         "Cu²⁺ + 2e⁻ → Cu",
         "2H₂O → O₂ + 4H⁺ + 4e⁻",
@@ -38,15 +38,15 @@
         "Cu → Cu²⁺ + 2e⁻"
       ],
       "answer": 0,
-      "explain": "Copper ions are discharged at the cathode and deposited as copper metal.",
+      "explain": "أيونات النحاس تُفرَّغ عند الكاثود وتترسب في صورة نحاس فلزي.",
       "ar": "أيونات النحاس بتترسب عند الكاثود.",
-      "src": "Try — Q1(c) (p. 90)"
+      "src": "جرّب — س1(ج) (ص. 90)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "During the electrolysis of dilute sulfuric acid with platinum electrodes, what happens at the anode?",
+      "lang": "ar",
+      "q": "أثناء التحليل الكهربي لحمض الكبريتيك المخفف بأقطاب بلاتين، ماذا يحدث عند الأنود؟",
       "options": [
         "2H₂O → O₂ + 4H⁺ + 4e⁻",
         "2H⁺ + 2e⁻ → H₂",
@@ -54,45 +54,45 @@
         "2Cl⁻ → Cl₂ + 2e⁻"
       ],
       "answer": 0,
-      "explain": "Water is oxidised at the anode, giving off oxygen and releasing hydrogen ions.",
+      "explain": "الماء يتأكسد عند الأنود فيتصاعد الأكسجين وتتحرر أيونات الهيدروجين.",
       "ar": "الماء بيتأكسد عند الأنود وينطلق أكسجين.",
-      "src": "Try — Q1(a) (p. 90)"
+      "src": "جرّب — س1(أ) (ص. 90)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the ion-exchange membrane method for producing sodium hydroxide, what forms at the two electrodes?",
+      "lang": "ar",
+      "q": "في طريقة الغشاء التبادل الأيوني لإنتاج هيدروكسيد الصوديوم، ماذا يتكوّن عند القطبين؟",
       "options": [
-        "Chlorine at the anode and hydrogen at the cathode, leaving Na⁺ and OH⁻ to form NaOH",
-        "Oxygen at the anode and chlorine at the cathode",
-        "Sodium metal at the cathode and oxygen at the anode",
-        "Hydrogen at both electrodes"
+        "كلور عند الأنود وهيدروجين عند الكاثود، ويبقى Na⁺ وOH⁻ لتكوين NaOH",
+        "أكسجين عند الأنود وكلور عند الكاثود",
+        "فلز صوديوم عند الكاثود وأكسجين عند الأنود",
+        "هيدروجين عند القطبين"
       ],
       "answer": 0,
-      "explain": "Chloride ions are oxidised to chlorine at the anode, water is reduced to hydrogen at the cathode, and the sodium ions pass through the membrane to meet the hydroxide ions.",
+      "explain": "أيونات الكلوريد تتأكسد إلى كلور عند الأنود، والماء يُختزل إلى هيدروجين عند الكاثود، وأيونات الصوديوم تعبر الغشاء لتلتقي بأيونات الهيدروكسيد.",
       "ar": "كلور عند الأنود وهيدروجين عند الكاثود، وأيونات الصوديوم بتعدي الغشاء وتتحد بالهيدروكسيد.",
-      "src": "Try — Q2 (p. 90)"
+      "src": "جرّب — س2 (ص. 90)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "In any electrolytic cell, oxidation takes place at the anode.",
+      "lang": "ar",
+      "q": "في أي خلية تحليلية تحدث الأكسدة عند الأنود.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The anode is where electrons are lost, whether the cell is galvanic or electrolytic.",
+      "explain": "صح. الأنود هو مكان فقد الإلكترونات، سواء كانت الخلية جلفانية أو تحليلية.",
       "ar": "صح — الأنود دايمًا مكان التأكسد.",
-      "src": "Lesson text (p. 86)"
+      "src": "نص الدرس (ص. 86)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why sodium metal is not produced when sodium chloride solution is electrolysed, and describe what is produced at each electrode instead.",
-      "a": "Sodium is a very reactive metal, so its ions are harder to reduce than hydrogen ions from water. At the cathode the hydrogen ions are reduced instead: 2H₂O + 2e⁻ → H₂ + 2OH⁻, giving hydrogen gas and hydroxide ions, so sodium stays in solution as Na⁺. At the anode the chloride ions are oxidised to chlorine: 2Cl⁻ → Cl₂ + 2e⁻. The result is chlorine at the anode, hydrogen at the cathode, and sodium hydroxide left in the solution."
+      "q": "اشرح لماذا لا يتكوّن فلز الصوديوم عند التحليل الكهربي لمحلول كلوريد الصوديوم، وصِف ما يتكوّن عند كل قطب بدلًا منه.",
+      "a": "الصوديوم فلز شديد النشاط، فأيوناته أصعب في الاختزال من أيونات الهيدروجين الناتجة من الماء. فعند الكاثود تُختزل أيونات الهيدروجين بدلًا منها: 2H₂O + 2e⁻ → H₂ + 2OH⁻، فيتكوّن غاز الهيدروجين وأيونات هيدروكسيد، ويبقى الصوديوم في المحلول في صورة Na⁺. وعند الأنود تتأكسد أيونات الكلوريد إلى كلور: 2Cl⁻ → Cl₂ + 2e⁻. والناتج هو كلور عند الأنود وهيدروجين عند الكاثود وهيدروكسيد صوديوم يبقى في المحلول."
     }
   ]
 }

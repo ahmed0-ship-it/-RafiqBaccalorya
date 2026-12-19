@@ -3,224 +3,224 @@
   "subject": "programming",
   "unit": "2",
   "lesson": "تقنيات التشفير والمصادقة",
-  "lang": "en",
-  "unitBook": "Lesson 2-1",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1",
   "title": "اختبر نفسك — تقنيات التشفير والمصادقة",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 34–41",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 34–41",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In HTTPS, what is public-key cryptography used for?",
+      "lang": "ar",
+      "q": "في HTTPS، فيم تُستخدم تقنية تشفير المفتاح العام (public-key cryptography)؟",
       "options": [
-        "Sharing a key safely",
-        "Sending all the data quickly",
-        "Storing the password",
-        "Checking the user's identity"
+        "مشاركة المفتاح بأمان",
+        "إرسال كل البيانات بسرعة",
+        "تخزين كلمة المرور",
+        "التحقق من هوية المستخدم"
       ],
       "answer": 0,
-      "explain": "« Public-key cryptography is used to share keys safely, and common-key cryptography is used to exchange large amounts of data quickly. »",
+      "explain": "تشفير المفتاح العام يُستخدم لمشاركة المفاتيح بأمان، وتشفير المفتاح المشترك (common-key) يُستخدم لتبادل كميات كبيرة من البيانات بسرعة.",
       "ar": "المفتاح العام لتوصيل المفتاح بأمان.",
-      "src": "HTTPS Communication Flow, p. 36"
+      "src": "مسار اتصال HTTPS (ص. 36)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "In HTTPS, what is common-key cryptography used for?",
+      "lang": "ar",
+      "q": "في HTTPS، فيم يُستخدم تشفير المفتاح المشترك؟",
       "options": [
-        "Exchanging large amounts of data quickly",
-        "Sharing the key safely",
-        "Proving the site is genuine",
-        "Blocking unauthorized logins"
+        "تبادل كميات كبيرة من البيانات بسرعة",
+        "مشاركة المفتاح بأمان",
+        "إثبات أن الموقع أصلي",
+        "منع تسجيل الدخول غير المصرح"
       ],
       "answer": 0,
-      "explain": "Common-key (symmetric) cryptography protects the data that follows, because it is fast.",
+      "explain": "تشفير المفتاح المشترك (المتماثل) يحمي البيانات التي تليه لأنه سريع.",
       "ar": "المفتاح المشترك لنقل البيانات بسرعة.",
-      "src": "p. 36"
+      "src": "ص. 36"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why is common-key cryptography used for the data rather than public-key cryptography?",
+      "lang": "ar",
+      "q": "لماذا يُستخدم تشفير المفتاح المشترك للبيانات بدلًا من تشفير المفتاح العام؟",
       "options": [
-        "Because exchanging all data with public-key cryptography would be slow",
-        "Because public-key cryptography is illegal",
-        "Because common-key cryptography proves identity",
-        "Because public keys cannot be shared"
+        "لأن تبادل كل البيانات بتشفير المفتاح العام سيكون بطيئًا",
+        "لأن تشفير المفتاح العام غير قانوني",
+        "لأن تشفير المفتاح المشترك يثبت الهوية",
+        "لأن المفاتيح العامة لا يمكن مشاركتها"
       ],
       "answer": 0,
-      "explain": "Solution B: exchanging all data using public-key cryptography would be slow, so common-key is used for data.",
+      "explain": "تبادل كل البيانات بتشفير المفتاح العام سيكون بطيئًا، فيُستخدم تشفير المفتاح المشترك للبيانات.",
       "ar": "المفتاح العام بطيء على البيانات الكتير.",
-      "src": "Worked Example, p. 38"
+      "src": "مثال محلول (ص. 38)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does a digital signature do?",
+      "lang": "ar",
+      "q": "ماذا يفعل التوقيع الرقمي (digital signature)؟",
       "options": [
-        "Detects tampering or impersonation and prevents the sender denying it later",
-        "Speeds up the communication",
-        "Stores the password safely",
-        "Blocks unauthorized logins"
+        "يكشف التلاعب أو انتحال هوية المرسل ويمنع المرسل من إنكار الإرسال لاحقًا",
+        "يسرّع الاتصال",
+        "يخزن كلمة المرور بأمان",
+        "يمنع تسجيل الدخول غير المصرح"
       ],
       "answer": 0,
-      "explain": "Table: digital signature — detects data tampering or impersonation of the sender, and makes it impossible for the sender to deny having sent the data (non-repudiation).",
+      "explain": "الجدول: التوقيع الرقمي يكشف التلاعب بالبيانات أو انتحال هوية المرسل، ويجعل من المستحيل على المرسل إنكار إرساله البيانات (عدم الإنكار).",
       "ar": "التوقيع الرقمي: كشف التلاعب ومنع الإنكار.",
-      "src": "Table, p. 37"
+      "src": "جدول (ص. 37)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does a digital certificate do?",
+      "lang": "ar",
+      "q": "ماذا تفعل الشهادة الرقمية (digital certificate)؟",
       "options": [
-        "Verifies that the communication partner is authentic",
-        "Encrypts the data",
-        "Speeds up the connection",
-        "Replaces the password"
+        "تتحقق من أن الطرف الآخر في الاتصال أصلي",
+        "تشفّر البيانات",
+        "تسرّع الاتصال",
+        "تستبدل كلمة المرور"
       ],
       "answer": 0,
-      "explain": "Table: digital certificate — verifies that the communication partner is authentic.",
+      "explain": "الجدول: الشهادة الرقمية تتحقق من أن الطرف الآخر في الاتصال أصلي.",
       "ar": "الشهادة الرقمية: تتأكد إن الطرف التاني حقيقي.",
-      "src": "Table, p. 37"
+      "src": "جدول (ص. 37)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is multi-factor authentication?",
+      "lang": "ar",
+      "q": "ما هي المصادقة متعددة العوامل (multi-factor authentication)؟",
       "options": [
-        "Combining two or more of the three factors: knowledge, possession, biometric",
-        "Using two different passwords",
-        "Changing your password every month",
-        "Using a longer password"
+        "الجمع بين عاملين أو أكثر من العوامل الثلاثة: المعرفة والحيازة والخصائص الحيوية",
+        "استخدام كلمتي مرور مختلفتين",
+        "تغيير كلمة المرور كل شهر",
+        "استخدام كلمة مرور أطول"
       ],
       "answer": 0,
-      "explain": "« Multi-factor authentication … two or more of the three factors of authentication (knowledge, possession, biometric) are combined. »",
+      "explain": "المصادقة متعددة العوامل تجمع عاملين أو أكثر من عوامل المصادقة الثلاثة: المعرفة والحيازة والخصائص الحيوية.",
       "ar": "أكتر من عامل من: معرفة، حيازة، بصمة.",
-      "src": "p. 36"
+      "src": "ص. 36"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which of these is NOT multi-factor authentication?",
+      "lang": "ar",
+      "q": "أي مما يلي ليس مصادقة متعددة العوامل؟",
       "options": [
-        "Password + secret question",
-        "Password + smartphone notification",
-        "Password + SMS authentication",
-        "Face recognition + smart card"
+        "كلمة مرور + سؤال سري",
+        "كلمة مرور + إشعار على الهاتف",
+        "كلمة مرور + مصادقة برسالة SMS",
+        "التعرف على الوجه + بطاقة ذكية"
       ],
       "answer": 0,
-      "explain": "A password and a secret question are both « knowledge », so that combination is not multi-factor.",
+      "explain": "كلمة المرور والسؤال السري كلاهما من عامل «المعرفة»، فذلك التوليف ليس متعدد العوامل.",
       "ar": "باسورد + سؤال سري = عامل واحد بس.",
-      "src": "Exercise, p. 41"
+      "src": "تمرين (ص. 41)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "A password is leaked and an unauthorized login occurs. Which technology primarily addresses this threat?",
+      "lang": "ar",
+      "q": "تُسرَّب كلمة مرور ويحدث تسجيل دخول غير مصرح. أي تقنية تعالج هذا التهديد أساسًا؟",
       "options": [
-        "Multi-factor authentication",
-        "Encryption",
-        "Digital signature",
-        "Digital certificate"
+        "المصادقة متعددة العوامل",
+        "التشفير",
+        "التوقيع الرقمي",
+        "الشهادة الرقمية"
       ],
       "answer": 0,
-      "explain": "Multi-factor authentication prevents unauthorized logins even when one factor is broken.",
+      "explain": "المصادقة متعددة العوامل تمنع تسجيل الدخول غير المصرح حتى لو انكسر أحد العوامل.",
       "ar": "الحماية: مصادقة متعددة العوامل.",
-      "src": "Exercise, p. 41"
+      "src": "تمرين (ص. 41)"
     },
     {
       "n": 9,
       "type": "mcq",
-      "lang": "en",
-      "q": "Data is altered during communication. Which technology primarily addresses this?",
+      "lang": "ar",
+      "q": "تُعدَّل البيانات أثناء الاتصال. أي تقنية تعالج ذلك أساسًا؟",
       "options": [
-        "Digital signature",
-        "Multi-factor authentication",
-        "Digital certificate",
-        "Firewall"
+        "التوقيع الرقمي",
+        "المصادقة متعددة العوامل",
+        "الشهادة الرقمية",
+        "الجدار الناري"
       ],
       "answer": 0,
-      "explain": "A digital signature detects data tampering.",
+      "explain": "التوقيع الرقمي يكشف التلاعب بالبيانات.",
       "ar": "التلاعب في البيانات → توقيع رقمي.",
-      "src": "Exercise, p. 41"
+      "src": "تمرين (ص. 41)"
     },
     {
       "n": 10,
       "type": "mcq",
-      "lang": "en",
-      "q": "A user is led to a fake website. Which technology primarily addresses this?",
+      "lang": "ar",
+      "q": "يُقاد مستخدم إلى موقع مزيف. أي تقنية تعالج ذلك أساسًا؟",
       "options": [
-        "Digital certificate",
-        "Encryption",
-        "Digital signature",
-        "Multi-factor authentication"
+        "الشهادة الرقمية",
+        "التشفير",
+        "التوقيع الرقمي",
+        "المصادقة متعددة العوامل"
       ],
       "answer": 0,
-      "explain": "A digital certificate verifies that the communication partner (the site) is authentic.",
+      "explain": "الشهادة الرقمية تتحقق من أن الطرف الآخر في الاتصال، أي الموقع، أصلي.",
       "ar": "موقع مزيّف → شهادة رقمية.",
-      "src": "Exercise, p. 41"
+      "src": "تمرين (ص. 41)"
     },
     {
       "n": 11,
       "type": "mcq",
-      "lang": "en",
-      "q": "Communication content is intercepted by a third party. Which technology primarily addresses this?",
+      "lang": "ar",
+      "q": "يُعترض محتوى الاتصال بواسطة طرف ثالث. أي تقنية تعالج ذلك أساسًا؟",
       "options": [
-        "Encryption",
-        "Digital signature",
-        "Multi-factor authentication",
-        "Digital certificate"
+        "التشفير",
+        "التوقيع الرقمي",
+        "المصادقة متعددة العوامل",
+        "الشهادة الرقمية"
       ],
       "answer": 0,
-      "explain": "Encryption prevents communication content from being read by third parties.",
+      "explain": "التشفير يمنع الأطراف الثالثة من قراءة محتوى الاتصال.",
       "ar": "التجسس على المحتوى → تشفير.",
-      "src": "Exercise, p. 41"
+      "src": "تمرين (ص. 41)"
     },
     {
       "n": 12,
       "type": "tf",
-      "lang": "en",
-      "q": "Setting two passwords constitutes multi-factor authentication.",
+      "lang": "ar",
+      "q": "تعيين كلمتي مرور يمثل مصادقة متعددة العوامل.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — both passwords are « knowledge », so only one factor is used.",
+      "explain": "خطأ — كلتا الكلمتين من عامل «المعرفة»، فعامل واحد فقط مستخدم.",
       "ar": "غلط — الاتنين عامل معرفة واحد.",
-      "src": "Solution, p. 38"
+      "src": "الحل (ص. 38)"
     },
     {
       "n": 13,
       "type": "tf",
-      "lang": "en",
-      "q": "HTTPS uses public-key cryptography for key exchange and common-key cryptography for data communication.",
+      "lang": "ar",
+      "q": "يستخدم HTTPS تشفير المفتاح العام لتبادل المفتاح وتشفير المفتاح المشترك لاتصال البيانات.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — this division of roles gives both security and speed.",
+      "explain": "صح — تقسيم الأدوار هذا يوفر الأمان والسرعة معًا.",
       "ar": "صح.",
-      "src": "Solution, p. 38"
+      "src": "الحل (ص. 38)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how HTTPS keeps an online purchase secure. Refer to the TLS handshake, public-key and common-key cryptography, and at least one other technology from the lesson.",
-      "a": "When the browser connects to the shop, the TLS handshake first proves who the server is: the site presents a digital certificate, which verifies that the communication partner is authentic and stops a fake site from impersonating the shop. During the same handshake, public-key cryptography is used to share a session key safely, because a public key can be exchanged openly without revealing the secret. Once both sides hold the same session key, common-key cryptography takes over for the data itself, because it is fast enough to exchange large amounts of data — using public-key cryptography for everything would be slow. After that, the customer's login is protected by multi-factor authentication, so a leaked password alone is not enough, and a digital signature on the payment data detects tampering and prevents the sender denying the transaction later. Each technology covers a different threat, which is why they are combined."
+      "q": "اشرح كيف يحفظ HTTPS أمان عملية شراء أونلاين. أشر إلى مصافحة TLS وتشفير المفتاح العام والمفتاح المشترك وتقنية أخرى واحدة على الأقل من الدرس.",
+      "a": "عندما يتصل المتصفح بالمتجر، تُثبت مصافحة TLS أولًا هوية الخادم: يعرض الموقع شهادة رقمية تتحقق من أن الطرف الآخر أصلي وتمنع موقعًا مزيفًا من انتحال شخصية المتجر. وفي المصافحة نفسها يُستخدم تشفير المفتاح العام لمشاركة مفتاح الجلسة بأمان، لأن المفتاح العام يمكن تبادله علنًا دون كشف السر. وبعد أن يمتلك الطرفان مفتاح الجلسة نفسه، يتولى تشفير المفتاح المشترك حماية البيانات نفسها لأنه سريع بما يكفي لتبادل كميات كبيرة منها، أما استخدام تشفير المفتاح العام في كل شيء فسيكون بطيئًا. وبعد ذلك يحمي المصادقة متعددة العوامل تسجيل دخول العميل، فلا تكفي كلمة مرور مسربة وحدها، ويكشف التوقيع الرقمي على بيانات الدفع أي تلاعب ويمنع المرسل من إنكار العملية لاحقًا. وكل تقنية تغطي تهديدًا مختلفًا، ولهذا تُستخدم معًا."
     }
   ]
 }

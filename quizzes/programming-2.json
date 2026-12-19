@@ -3,208 +3,208 @@
   "subject": "programming",
   "unit": "1",
   "lesson": "كيف يعمل الذكاء الاصطناعي",
-  "lang": "en",
-  "unitBook": "Lesson 1-2",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2",
   "title": "اختبر نفسك — كيف يعمل الذكاء الاصطناعي",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 13–19",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 13–19",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does machine learning do?",
+      "lang": "ar",
+      "q": "ماذا يفعل تعلّم الآلة (machine learning)؟",
       "options": [
-        "It learns patterns from data to make predictions and judgments",
-        "It stores data in the cloud",
-        "It writes hand-written rules for every case",
-        "It replaces the operating system"
+        "يتعلم الأنماط من البيانات لعمل تنبؤات وأحكام",
+        "يخزن البيانات في السحابة",
+        "يكتب قواعد يدوية لكل حالة",
+        "يستبدل نظام التشغيل"
       ],
       "answer": 0,
-      "explain": "« Machine Learning … one of the learning technologies that makes AI work. It learns patterns from data to make predictions and judgments. »",
+      "explain": "تعلّم الآلة إحدى تقنيات التعلم التي تجعل الذكاء الاصطناعي يعمل: يتعلم الأنماط من البيانات لعمل تنبؤات وأحكام.",
       "ar": "التعلم الآلي: يتعلم أنماط من البيانات ويتوقع.",
-      "src": "Hierarchy of AI Technologies, p. 15"
+      "src": "تسلسل تقنيات الذكاء الاصطناعي (ص. 15)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does deep learning use?",
+      "lang": "ar",
+      "q": "ماذا يستخدم التعلّم العميق (deep learning)؟",
       "options": [
-        "Neural networks and large-scale data",
-        "Hand-written rules only",
-        "A single spreadsheet",
-        "Printed manuals"
+        "الشبكات العصبية وبيانات ضخمة",
+        "قواعد يدوية فقط",
+        "جدول بيانات واحدًا",
+        "أدلة مطبوعة"
       ],
       "answer": 0,
-      "explain": "« Deep Learning … an advanced technology within machine learning that uses neural networks. It learns complex patterns using large-scale data. »",
+      "explain": "التعلّم العميق تقنية متقدمة داخل تعلّم الآلة تستخدم الشبكات العصبية، وتتعلم أنماطًا معقدة باستخدام بيانات ضخمة.",
       "ar": "التعلم العميق: شبكات عصبية وبيانات ضخمة.",
-      "src": "p. 15"
+      "src": "ص. 15"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does generative AI do?",
+      "lang": "ar",
+      "q": "ماذا يفعل الذكاء الاصطناعي التوليدي (generative AI)؟",
       "options": [
-        "It uses deep learning to generate new data",
-        "It only sorts emails",
-        "It only stores images",
-        "It replaces neural networks"
+        "يستخدم التعلّم العميق لتوليد بيانات جديدة",
+        "يرتب رسائل البريد فقط",
+        "يخزن الصور فقط",
+        "يستبدل الشبكات العصبية"
       ],
       "answer": 0,
-      "explain": "Key terms: generative AI — uses deep learning to generate new data.",
+      "explain": "المصطلحات الأساسية: الذكاء الاصطناعي التوليدي — يستخدم التعلّم العميق لتوليد بيانات جديدة.",
       "ar": "الذكاء التوليدي: يولّد بيانات جديدة.",
-      "src": "Key Terms, p. 18"
+      "src": "المصطلحات الأساسية (ص. 18)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which statement best describes the relationship between AI, machine learning, deep learning and generative AI?",
+      "lang": "ar",
+      "q": "أي عبارة تصف العلاقة بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق والذكاء الاصطناعي التوليدي وصفًا أفضل؟",
       "options": [
-        "Machine learning is a type of AI, and deep learning is a type of machine learning.",
-        "AI is a type of machine learning, and generative AI is a type of deep learning only.",
-        "They are four names for the same technology.",
-        "Deep learning is a type of AI but machine learning is not."
+        "تعلّم الآلة نوع من الذكاء الاصطناعي، والتعلّم العميق نوع من تعلّم الآلة.",
+        "الذكاء الاصطناعي نوع من تعلّم الآلة، والذكاء التوليدي نوع من التعلّم العميق فقط.",
+        "هي أربعة أسماء للتقنية نفسها.",
+        "التعلّم العميق نوع من الذكاء الاصطناعي لكن تعلّم الآلة ليس كذلك."
       ],
       "answer": 0,
-      "explain": "The hierarchy is nested: AI contains machine learning, which contains deep learning, on which generative AI is built.",
+      "explain": "التسلسل متداخل: الذكاء الاصطناعي يحتوي على تعلّم الآلة، الذي يحتوي على التعلّم العميق، وعليه يُبنى الذكاء الاصطناعي التوليدي.",
       "ar": "علاقة تداخل: AI > ML > DL > Generative AI.",
-      "src": "Exercise, p. 19"
+      "src": "تمرين (ص. 19)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Automatically sorting spam emails is most closely related to …",
+      "lang": "ar",
+      "q": "ترتيب رسائل البريد المزعج تلقائيًا يرتبط أكثر بـ…",
       "options": [
-        "machine learning",
-        "deep learning",
-        "generative AI",
-        "virtual reality"
+        "تعلّم الآلة",
+        "التعلّم العميق",
+        "الذكاء الاصطناعي التوليدي",
+        "الواقع الافتراضي"
       ],
       "answer": 0,
-      "explain": "Solution: spam filtering is a classic machine-learning example (learns patterns from data).",
+      "explain": "الحل: تصفية البريد المزعج مثال كلاسيكي على تعلّم الآلة، فهو يتعلم أنماطًا من البيانات.",
       "ar": "فلترة السبام = تعلم آلي.",
-      "src": "Exercise, p. 19"
+      "src": "تمرين (ص. 19)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Recognizing pedestrians on the road in autonomous driving is most closely related to …",
+      "lang": "ar",
+      "q": "التعرف على المشاة على الطريق في القيادة الذاتية يرتبط أكثر بـ…",
       "options": [
-        "deep learning",
-        "machine learning only",
-        "generative AI",
-        "cloud storage"
+        "التعلّم العميق",
+        "تعلّم الآلة فقط",
+        "الذكاء الاصطناعي التوليدي",
+        "التخزين السحابي"
       ],
       "answer": 0,
-      "explain": "Solution: image recognition with neural networks is deep learning.",
+      "explain": "الحل: التعرف على الصور بالشبكات العصبية هو التعلّم العميق.",
       "ar": "التعرف على الصور = تعلم عميق.",
-      "src": "Exercise, p. 19"
+      "src": "تمرين (ص. 19)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Automatically generating new images from text is most closely related to …",
+      "lang": "ar",
+      "q": "توليد صور جديدة تلقائيًا من نص يرتبط أكثر بـ…",
       "options": [
-        "generative AI",
-        "machine learning",
-        "deep learning",
-        "edge computing"
+        "الذكاء الاصطناعي التوليدي",
+        "تعلّم الآلة",
+        "التعلّم العميق",
+        "الحوسبة الطرفية"
       ],
       "answer": 0,
-      "explain": "Solution: generating new data from a prompt is generative AI.",
+      "explain": "الحل: توليد بيانات جديدة من وصف نصي هو الذكاء الاصطناعي التوليدي.",
       "ar": "توليد صور من نص = ذكاء توليدي.",
-      "src": "Exercise, p. 19"
+      "src": "تمرين (ص. 19)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "Recommending products based on a user's purchase history is most closely related to …",
+      "lang": "ar",
+      "q": "التوصية بالمنتجات بناءً على سجل مشتريات المستخدم يرتبط أكثر بـ…",
       "options": [
-        "machine learning",
-        "generative AI",
-        "virtual reality",
-        "quantum computing"
+        "تعلّم الآلة",
+        "الذكاء الاصطناعي التوليدي",
+        "الواقع الافتراضي",
+        "الحوسبة الكمية"
       ],
       "answer": 0,
-      "explain": "Solution: recommendation from past behaviour is machine learning.",
+      "explain": "الحل: التوصية المبنية على السلوك السابق هي تعلّم الآلة.",
       "ar": "التوصيات = تعلم آلي.",
-      "src": "Exercise, p. 19"
+      "src": "تمرين (ص. 19)"
     },
     {
       "n": 9,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is a neural network modelled after?",
+      "lang": "ar",
+      "q": "على ماذا تُنمذج الشبكة العصبية (neural network)؟",
       "options": [
-        "The nerve cells (neurons) of the human brain",
-        "A telephone exchange",
-        "A library catalogue",
-        "A printed circuit board only"
+        "الخلايا العصبية في مخ الإنسان",
+        "سنترال التليفون",
+        "فهرس مكتبة",
+        "لوحة الدوائر المطبوعة فقط"
       ],
       "answer": 0,
-      "explain": "« A neural network … a system modeled after the workings of the nerve cells (neurons) of the human brain. »",
+      "explain": "الشبكة العصبية نظام مُنمذج على طريقة عمل الخلايا العصبية في مخ الإنسان.",
       "ar": "الشبكة العصبية مبنية على خلايا المخ.",
-      "src": "p. 15"
+      "src": "ص. 15"
     },
     {
       "n": 10,
       "type": "tf",
-      "lang": "en",
-      "q": "AI and machine learning have exactly the same meaning.",
+      "lang": "ar",
+      "q": "الذكاء الاصطناعي وتعلّم الآلة لهما المعنى نفسه بالضبط.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — machine learning is one of the technologies that makes AI work; AI is the general term.",
+      "explain": "خطأ — تعلّم الآلة إحدى التقنيات التي تجعل الذكاء الاصطناعي يعمل، والذكاء الاصطناعي هو المصطلح العام.",
       "ar": "غلط — ML جزء من AI.",
-      "src": "Worked Example, p. 16"
+      "src": "مثال محلول (ص. 16)"
     },
     {
       "n": 11,
       "type": "tf",
-      "lang": "en",
-      "q": "Deep learning is a completely different technology from machine learning.",
+      "lang": "ar",
+      "q": "التعلّم العميق تقنية مختلفة تمامًا عن تعلّم الآلة.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — deep learning is an advanced technology within machine learning.",
+      "explain": "خطأ — التعلّم العميق تقنية متقدمة داخل تعلّم الآلة.",
       "ar": "غلط — DL جوه ML.",
-      "src": "Worked Example, p. 16"
+      "src": "مثال محلول (ص. 16)"
     },
     {
       "n": 12,
       "type": "mcq",
-      "lang": "en",
-      "q": "What risk must be checked when using generative AI answers?",
+      "lang": "ar",
+      "q": "ما الخطر الذي يجب التحقق منه عند استخدام إجابات الذكاء الاصطناعي التوليدي؟",
       "options": [
-        "The answer may be factually incorrect",
-        "The answer is always too short",
-        "The answer cannot be copied",
-        "The answer uses too little data"
+        "قد تكون الإجابة غير صحيحة من حيث الحقائق",
+        "الإجابة دائمًا قصيرة جدًا",
+        "لا يمكن نسخ الإجابة",
+        "الإجابة تستخدم بيانات قليلة جدًا"
       ],
       "answer": 0,
-      "explain": "The lesson notes one benefit is speed; one risk is that the answer may be factually incorrect, so it must be checked.",
+      "explain": "يذكر الدرس أن من الفوائد السرعة، ومن المخاطر أن الإجابة قد تكون غير صحيحة من حيث الحقائق، فلابد من التحقق منها.",
       "ar": "خطر: الإجابة ممكن تكون غلط في المعلومة.",
-      "src": "p. 18"
+      "src": "ص. 18"
     }
   ],
   "essays": [
     {
-      "q": "Analyse the relationship between AI, machine learning, deep learning and generative AI. Use the idea of nested categories and give one example of each.",
-      "a": "The four are nested rather than separate: AI is the general term for technologies that reproduce intelligent human behaviour on a computer; machine learning is one technology inside AI, learning patterns from data to make predictions, as a spam filter does; deep learning is an advanced part of machine learning that uses neural networks on large-scale data, as pedestrian recognition in autonomous driving does; and generative AI is built on deep learning to produce new data, as a text-to-image tool does. Because the categories are nested, a statement such as « AI and machine learning are the same » is false, and a deep-learning system is also, by definition, a machine-learning system and an AI system."
+      "q": "حلّل العلاقة بين الذكاء الاصطناعي وتعلّم الآلة والتعلّم العميق والذكاء الاصطناعي التوليدي. استخدم فكرة الفئات المتداخلة وأعطِ مثالًا على كل منها.",
+      "a": "الأربعة متداخلة وليست منفصلة: فالذكاء الاصطناعي هو المصطلح العام للتقنيات التي تعيد إنتاج سلوك بشري ذكي على الكمبيوتر؛ وتعلّم الآلة تقنية واحدة داخل الذكاء الاصطناعي تتعلم أنماطًا من البيانات لعمل تنبؤات، كما يفعل مرشح البريد المزعج؛ والتعلّم العميق جزء متقدم من تعلّم الآلة يستخدم الشبكات العصبية على بيانات ضخمة، كما في التعرف على المشاة في القيادة الذاتية؛ والذكاء الاصطناعي التوليدي مبني على التعلّم العميق لإنتاج بيانات جديدة، كما تفعل أداة تحويل النص إلى صورة. ولأن الفئات متداخلة فإن عبارة مثل «الذكاء الاصطناعي وتعلّم الآلة شيء واحد» غير صحيحة، ونظام التعلّم العميق هو أيضًا بحكم التعريف نظام تعلّم آلة ونظام ذكاء اصطناعي."
     }
   ]
 }

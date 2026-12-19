@@ -2,97 +2,97 @@
   "id": "physics-1-1",
   "subject": "physics",
   "unit": "1",
-  "lesson": "Velocity Vectors and Relative Velocity",
-  "lang": "en",
-  "unitBook": "Lesson 1-1 — Velocity Vectors and Relative Velocity",
-  "title": "اختبر نفسك — Velocity Vectors and Relative Velocity",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 2–7",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "متجهات السرعة والسرعة النسبية (Velocity Vectors and Relative Velocity)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — متجهات السرعة والسرعة النسبية",
+  "title": "اختبر نفسك — متجهات السرعة والسرعة النسبية",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 2–7",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A boat moves at 6.0 m/s in still water straight across a river flowing at 3.0 m/s. What is the magnitude of its velocity relative to the bank?",
+      "lang": "ar",
+      "q": "قارب يتحرك بسرعة 6.0 m/s في ماء ساكن في اتجاه عمودي على شاطئ نهر يجري بسرعة 3.0 m/s. ما مقدار سرعته بالنسبة للشاطئ؟",
       "options": [
-        "About 6.7 m/s",
-        "About 9.0 m/s",
-        "About 3.0 m/s",
-        "About 5.2 m/s"
+        "حوالي 6.7 m/s",
+        "حوالي 9.0 m/s",
+        "حوالي 3.0 m/s",
+        "حوالي 5.2 m/s"
       ],
       "answer": 0,
-      "explain": "The two perpendicular velocities combine through Pythagoras: √(6.0² + 3.0²) = √45 ≈ 6.7 m/s.",
+      "explain": "السرعتان المتعامدتان تُجمعان بنظرية فيثاغورس: √(6.0² + 3.0²) = √45 ≈ 6.7 m/s.",
       "ar": "السرعتين متعامدتين: √(٣٦+٩) ≈ ٦.٧ م/ث.",
-      "src": "Try (a)(i) (p. 6)"
+      "src": "جرّب (أ)(i) (ص. 6)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "For the same boat, at what angle does the resultant velocity make with the bank?",
+      "lang": "ar",
+      "q": "للقارب نفسه، ما الزاوية التي تصنعها السرعة المحصلة مع الشاطئ؟",
       "options": [
-        "About 63°",
-        "About 27°",
-        "About 45°",
-        "About 90°"
+        "حوالي 63°",
+        "حوالي 27°",
+        "حوالي 45°",
+        "حوالي 90°"
       ],
       "answer": 0,
-      "explain": "tan θ = 6.0 / 3.0 = 2, so θ ≈ 63° from the bank.",
+      "explain": "tan θ = 6.0 / 3.0 = 2، إذن θ ≈ 63° مع الشاطئ.",
       "ar": "tan θ = ٦ ÷ ٣ = ٢، فـ θ ≈ ٦٣° مع الشاطئ.",
-      "src": "Try (a)(i) (p. 6)"
+      "src": "جرّب (أ)(i) (ص. 6)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "The same boat crosses a river 60 m wide. How long does the crossing take?",
+      "lang": "ar",
+      "q": "القارب نفسه يعبر نهرًا عرضه 60 m. كم يستغرق العبور؟",
       "options": [
-        "10 s",
-        "20 s",
-        "6.7 s",
-        "17 s"
+        "10 ث",
+        "20 ث",
+        "6.7 ث",
+        "17 ث"
       ],
       "answer": 0,
-      "explain": "Only the component perpendicular to the bank carries the boat across: 60 m ÷ 6.0 m/s = 10 s.",
+      "explain": "المركبة العمودية على الشاطئ وحدها هي التي تعبر بالقارب: 60 m ÷ 6.0 m/s = 10 ث.",
       "ar": "المكوّن العمودي هو اللي بيعدّي النهر: ٦٠ ÷ ٦ = ١٠ ثوانٍ.",
-      "src": "Try (a)(ii) (p. 6)"
+      "src": "جرّب (أ)(ii) (ص. 6)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "A passenger on a train moving at 5.0 m/s sees vertically falling rain at 30° to the vertical. What is the rain's speed?",
+      "lang": "ar",
+      "q": "راكب في قطار يتحرك بسرعة 5.0 m/s يرى المطر المتساقط رأسيًا يصنع زاوية 30° مع الرأسي. ما سرعة المطر؟",
       "options": [
-        "About 8.7 m/s",
-        "About 5.0 m/s",
-        "About 2.9 m/s",
-        "About 10 m/s"
+        "حوالي 8.7 m/s",
+        "حوالي 5.0 m/s",
+        "حوالي 2.9 m/s",
+        "حوالي 10 m/s"
       ],
       "answer": 0,
-      "explain": "tan 30° = 5.0 / v, so v = 5.0 / tan 30° ≈ 8.7 m/s.",
+      "explain": "tan 30° = 5.0 / v، إذن v = 5.0 / tan 30° ≈ 8.7 m/s.",
       "ar": "tan ٣٠ = ٥ ÷ v، فـ v ≈ ٨.٧ م/ث.",
-      "src": "Now you try (p. 6)"
+      "src": "جرّب الآن (ص. 6)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A velocity is only meaningful once the reference frame is specified.",
+      "lang": "ar",
+      "q": "السرعة لا يكون لها معنى إلا بعد تحديد الإطار المرجعي.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Two observers moving relative to each other can record different velocities for the same object, and both are right in their own frame.",
+      "explain": "صح. راصدان يتحركان أحدهما بالنسبة للآخر قد يقيسان سرعتين مختلفتين للجسم نفسه، وكلاهما صحيح في إطاره.",
       "ar": "صح — السرعة معناها بيتحدد بالنسبة لإطار مرجعي.",
-      "src": "Nature of Science (p. 7)"
+      "src": "طبيعة العلم (ص. 7)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why a ferry pointed straight across the Nile lands downstream, and why rain that falls vertically appears to streak sideways to a passenger on a moving bus.",
-      "a": "The ferry's velocity over the ground is the vector sum of its velocity in still water and the river current, taken tip to tail. The bow never turns, but the resultant points diagonally downstream, so the ferry follows a slanted track and lands downstream of the point it aimed at. For the rain, the velocity of the rain relative to the bus equals the rain's ground velocity minus the bus's ground velocity. Subtracting a horizontal vector from a vertical one gives a vector at an angle, so the rain appears to fall at an angle to the passenger, even though it falls vertically in the ground frame."
+      "q": "اشرح لماذا تصل العبّارة المتجهة مباشرة عبر النيل إلى نقطة أبعد في اتجاه مجرى الماء، ولماذا يظهر المطر المتساقط رأسيًا مائلًا لراكب في أتوبيس متحرك.",
+      "a": "سرعة العبّارة بالنسبة للأرض هي المحصلة المتجهة لسرعتها في الماء الساكن مع سرعة تيار النهر، مضافة رأسًا لذيل. مقدمة العبّارة لا تدور، لكن المحصلة تشير قطريًا مع اتجاه التيار، فتسلك العبّارة مسارًا مائلًا وتصل إلى نقطة أبعد في اتجاه مجرى الماء عن النقطة التي قصدتها. وبالنسبة للمطر، فإن سرعة المطر بالنسبة للأتوبيس تساوي سرعة المطر بالنسبة للأرض ناقص سرعة الأتوبيس. وطرح متجه أفقي من متجه رأسي يعطي متجهًا مائلًا، فيظهر المطر للراكب مائلًا رغم أنه يسقط رأسيًا بالنسبة للأرض."
     }
   ]
 }

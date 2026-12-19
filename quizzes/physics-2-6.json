@@ -2,19 +2,19 @@
   "id": "physics-2-6",
   "subject": "physics",
   "unit": "2",
-  "lesson": "Refraction of Waves",
-  "lang": "en",
-  "unitBook": "Lesson 2-6 — Refraction of Waves",
-  "title": "اختبر نفسك — Refraction of Waves",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 109–114",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "انكسار الموجات (Refraction of Waves)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-6 — انكسار الموجات",
+  "title": "اختبر نفسك — انكسار الموجات",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 109–114",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Water waves of speed 2.0 m/s and frequency 5.0 Hz pass from medium 1 into medium 2, the ray going from 45° to 30° with the normal. What is the refractive index of medium 2 relative to medium 1?",
+      "lang": "ar",
+      "q": "موجات ماء سرعتها 2.0 m/s وترددها 5.0 Hz تنتقل من وسط 1 إلى وسط 2، فينتقل الشعاع من 45° إلى 30° مع العمودي. ما معامل الانكسار للوسط 2 بالنسبة للوسط 1؟",
       "options": [
         "1.4",
         "0.71",
@@ -24,13 +24,13 @@
       "answer": 0,
       "explain": "n₂/n₁ = sin θ₁ / sin θ₂ = sin 45° / sin 30° = 0.707/0.500 ≈ 1.4.",
       "ar": "n₂/n₁ = sin ٤٥ / sin ٣٠ ≈ ١.٤.",
-      "src": "Exercise (b)(ii) (p. 114)"
+      "src": "تمرين (ب)(ii) (ص. 114)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that same wave (2.0 m/s in medium 1, ray going from 45° to 30°), what is the speed in medium 2?",
+      "lang": "ar",
+      "q": "للموجة نفسها (2.0 m/s في الوسط 1، والشعاع ينتقل من 45° إلى 30°)، ما السرعة في الوسط 2؟",
       "options": [
         "1.4 m/s",
         "2.8 m/s",
@@ -38,47 +38,47 @@
         "0.71 m/s"
       ],
       "answer": 0,
-      "explain": "sin θ₁ / sin θ₂ = v₁ / v₂, so v₂ = v₁ sin θ₂ / sin θ₁ = 2.0 × 0.500/0.707 ≈ 1.4 m/s.",
+      "explain": "sin θ₁ / sin θ₂ = v₁ / v₂، إذن v₂ = v₁ sin θ₂ / sin θ₁ = 2.0 × 0.500/0.707 ≈ 1.4 m/s.",
       "ar": "v₂ = v₁ sin θ₂/sin θ₁ ≈ ١.٤ م/ث.",
-      "src": "Exercise (b)(iii) (p. 114)"
+      "src": "تمرين (ب)(iii) (ص. 114)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that wave, what are the wavelengths in medium 1 and in medium 2?",
+      "lang": "ar",
+      "q": "لهذه الموجة، ما الطول الموجي في الوسط 1 والوسط 2؟",
       "options": [
-        "0.40 m and 0.28 m",
-        "0.40 m and 0.56 m",
-        "2.5 m and 1.8 m",
-        "0.40 m and 0.40 m"
+        "0.40 m و0.28 m",
+        "0.40 m و0.56 m",
+        "2.5 m و1.8 m",
+        "0.40 m و0.40 m"
       ],
       "answer": 0,
-      "explain": "λ = v/f: in medium 1, 2.0/5.0 = 0.40 m; in medium 2, 1.4/5.0 ≈ 0.28 m. The frequency does not change.",
+      "explain": "λ = v/f: في الوسط 1 يساوي 2.0/5.0 = 0.40 m، وفي الوسط 2 يساوي 1.4/5.0 ≈ 0.28 m. والتردد لا يتغير.",
       "ar": "λ = v/f: ٠.٤ م في الوسط ١ و٠.٢٨ م في الوسط ٢، والتردد ثابت.",
-      "src": "Exercise (b)(iv) (p. 114)"
+      "src": "تمرين (ب)(iv) (ص. 114)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Water waves of wavelength 2.0 cm and frequency 5.0 Hz pass from medium 1 into medium 2, the ray going from 30° to 60° with the normal. What are the speeds in the two media?",
+      "lang": "ar",
+      "q": "موجات ماء طولها الموجي 2.0 cm وترددها 5.0 Hz تنتقل من وسط 1 إلى وسط 2، فينتقل الشعاع من 30° إلى 60° مع العمودي. ما السرعتان في الوسطين؟",
       "options": [
-        "10 cm/s and 17 cm/s",
-        "10 cm/s and 5.8 cm/s",
-        "4.0 cm/s and 6.9 cm/s",
-        "10 cm/s and 10 cm/s"
+        "10 cm/s و17 cm/s",
+        "10 cm/s و5.8 cm/s",
+        "4.0 cm/s و6.9 cm/s",
+        "10 cm/s و10 cm/s"
       ],
       "answer": 0,
-      "explain": "v₁ = fλ₁ = 5.0 × 2.0 = 10 cm/s. Then v₂ = v₁ sin θ₂/sin θ₁ = 10 × sin 60°/sin 30° = 10 × 1.73 ≈ 17 cm/s.",
+      "explain": "v₁ = fλ₁ = 5.0 × 2.0 = 10 cm/s. ثم v₂ = v₁ sin θ₂/sin θ₁ = 10 × sin 60°/sin 30° = 10 × 1.73 ≈ 17 cm/s.",
       "ar": "v₁ = fλ₁ = ١٠ سم/ث، وv₂ = v₁ sin ٦٠/sin ٣٠ ≈ ١٧ سم/ث.",
-      "src": "Exercise (c)(iii) (p. 114)"
+      "src": "تمرين (ج)(iii) (ص. 114)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "For that same wave, what is the wavelength in medium 2?",
+      "lang": "ar",
+      "q": "للموجة نفسها، ما الطول الموجي في الوسط 2؟",
       "options": [
         "3.5 cm",
         "2.0 cm",
@@ -88,43 +88,43 @@
       "answer": 0,
       "explain": "λ₂ = v₂/f = 17.3/5.0 ≈ 3.5 cm.",
       "ar": "λ₂ = v₂/f ≈ ٣.٥ سم.",
-      "src": "Exercise (c)(iv) (p. 114)"
+      "src": "تمرين (ج)(iv) (ص. 114)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "A water wave passes from medium 1 into medium 2; the ray makes 60° with the normal in medium 1 and 45° in medium 2 (take √2 = 1.4, √3 = 1.7). What is the refractive index of medium 2 relative to medium 1, and what happens to the wave speed?",
+      "lang": "ar",
+      "q": "موجة ماء تنتقل من وسط 1 إلى وسط 2؛ الشعاع يصنع 60° مع العمودي في الوسط 1 و45° في الوسط 2 (خذ √2 = 1.4، √3 = 1.7). ما معامل الانكسار للوسط 2 بالنسبة للوسط 1، وماذا يحدث لسرعة الموجة؟",
       "options": [
-        "About 1.2, and the speed decreases",
-        "About 1.2, and the speed increases",
-        "About 0.82, and the speed decreases",
-        "About 1.4, and the speed increases"
+        "حوالي 1.2، والسرعة تقل",
+        "حوالي 1.2، والسرعة تزيد",
+        "حوالي 0.82، والسرعة تقل",
+        "حوالي 1.4، والسرعة تزيد"
       ],
       "answer": 0,
-      "explain": "n₂/n₁ = sin 60°/sin 45° = (1.7/2)/(1.4/2) = 0.85/0.70 ≈ 1.2. The ray bends toward the normal, so the wave enters a slower medium.",
+      "explain": "n₂/n₁ = sin 60°/sin 45° = (1.7/2)/(1.4/2) = 0.85/0.70 ≈ 1.2. والشعاع ينحرف نحو العمودي، فالموجة تدخل وسطًا أبطأ.",
       "ar": "n₂/n₁ ≈ ١.٢، والشعاع بيقرب من العمودي فالسرعة بتقل.",
-      "src": "Exam-style question (p. 114)"
+      "src": "سؤال بنمط الامتحان (ص. 114)"
     },
     {
       "n": 7,
       "type": "tf",
-      "lang": "en",
-      "q": "When a wave crosses into a medium where it travels more slowly, its frequency stays the same and its wavelength becomes shorter.",
+      "lang": "ar",
+      "q": "عندما تعبر موجة إلى وسط تنتقل فيه أبطأ، يبقى ترددها كما هو ويقصر طولها الموجي.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The frequency is set by the source, so by v = fλ a smaller speed means a smaller wavelength.",
+      "explain": "صح. التردد يحدده المصدر، فوفق v = fλ تكون السرعة الأقل معناها طولًا موجيًا أقصر.",
       "ar": "صح — التردد من المصدر ما بيتغيرش، فلو السرعة قلت الطول الموجي بيقل.",
-      "src": "Lesson question answered (p. 114)"
+      "src": "سؤال الدرس محلولًا (ص. 114)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why a wave bends when it crosses at a slant into a medium where its speed is different, and show how the angles in the two media are related to the two speeds.",
-      "a": "A wavefront meeting the boundary at a slant has one end in the new medium before the other, so that end changes speed first and the crest line pivots: the direction of travel bends. The frequency is fixed by the source and cannot change, so by v = fλ a smaller speed means a smaller wavelength. The geometry of the wavefronts then gives n₁ sin θ₁ = n₂ sin θ₂, which for waves can be written sin θ₁/sin θ₂ = v₁/v₂ = λ₁/λ₂. The ray bends toward the normal when the wave slows down and away from the normal when it speeds up. For water waves of 2.0 m/s going from 45° to 30°, n₂/n₁ = sin 45°/sin 30° ≈ 1.4, and v₂ = 2.0 × 0.500/0.707 ≈ 1.4 m/s with λ₂ = 1.4/5.0 ≈ 0.28 m."
+      "q": "اشرح لماذا تنحرف الموجة عند عبورها بزاوية إلى وسط تختلف فيه سرعتها، وبيّن كيف ترتبط الزاويتان في الوسطين بالسرعتين.",
+      "a": "الجبهة الموجية التي تصل إلى الحدود بزاوية يكون طرفها الأول في الوسط الجديد قبل الآخر، فيتغير طرفها الأول في السرعة أولًا وتدور خط القمة، فينحرف اتجاه الانتشار. والتردد يحدده المصدر ولا يمكن أن يتغير، فوفق v = fλ تكون السرعة الأقل معناها طولًا موجيًا أقصر. وهندسة الجبهات الموجية تعطي n₁ sin θ₁ = n₂ sin θ₂، وهي في الموجات sin θ₁/sin θ₂ = v₁/v₂ = λ₁/λ₂. وينحرف الشعاع نحو العمودي عندما تتباطأ الموجة، وبعيدًا عن العمودي عندما تتسارع. ولموجات ماء سرعتها 2.0 m/s تنتقل من 45° إلى 30° يكون n₂/n₁ = sin 45°/sin 30° ≈ 1.4، وv₂ = 2.0 × 0.500/0.707 ≈ 1.4 m/s وλ₂ = 1.4/5.0 ≈ 0.28 m."
     }
   ]
 }

@@ -2,51 +2,51 @@
   "id": "chemistry-1-13",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Structure of Ionic Crystals",
-  "lang": "en",
-  "unitBook": "Lesson 1-13 — Structure of Ionic Crystals",
-  "title": "اختبر نفسك — Structure of Ionic Crystals",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 62–65",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "تركيب البلورات الأيونية (Structure of Ionic Crystals)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-13 — تركيب البلورات الأيونية",
+  "title": "اختبر نفسك — تركيب البلورات الأيونية",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 62–65",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "How many Na⁺ and Cl⁻ ions are there in one unit cell of a sodium chloride crystal?",
+      "lang": "ar",
+      "q": "كم عدد أيونات Na⁺ وCl⁻ في وحدة خلية واحدة من بلورة كلوريد الصوديوم؟",
       "options": [
-        "4 Na⁺ and 4 Cl⁻",
-        "1 Na⁺ and 1 Cl⁻",
-        "8 Na⁺ and 8 Cl⁻",
-        "6 Na⁺ and 6 Cl⁻"
+        "4 Na⁺ و4 Cl⁻",
+        "1 Na⁺ و1 Cl⁻",
+        "8 Na⁺ و8 Cl⁻",
+        "6 Na⁺ و6 Cl⁻"
       ],
       "answer": 0,
-      "explain": "Counting the shared corners, edges and faces gives four sodium ions and four chloride ions, so the cell holds four formula units.",
+      "explain": "بحساب الأركان والأحرف والأوجه المشتركة نحصل على أربعة أيونات صوديوم وأربعة أيونات كلوريد، فتحتوي الخلية على أربع وحدات صيغة.",
       "ar": "بعد حساب الأركان والأحرف والأوجه: ٤ أيونات صوديوم و٤ كلوريد، أي ٤ وحدات صيغة.",
-      "src": "Exercise — Q1(a) (p. 64)"
+      "src": "تمرين — س1(أ) (ص. 64)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "The edge of the NaCl unit cell is 5.64 × 10⁻⁸ cm. What is the density of the crystal? (N_A = 6.0 × 10²³, Na = 23, Cl = 35.5, 5.64³ ≈ 179)",
+      "lang": "ar",
+      "q": "طول حرف وحدة خلية NaCl يساوي 5.64 × 10⁻⁸ cm. ما كثافة البلورة؟ (N_A = 6.0 × 10²³، Na = 23، Cl = 35.5، 5.64³ ≈ 179)",
       "options": [
-        "About 2.18 g/cm³",
-        "About 1.09 g/cm³",
-        "About 4.36 g/cm³",
-        "About 5.85 g/cm³"
+        "حوالي 2.18 g/cm³",
+        "حوالي 1.09 g/cm³",
+        "حوالي 4.36 g/cm³",
+        "حوالي 5.85 g/cm³"
       ],
       "answer": 0,
-      "explain": "Mass of one cell = 4 × 58.5 / (6.0 × 10²³) ≈ 3.9 × 10⁻²² g, volume = 179 × 10⁻²⁴ cm³ ≈ 1.79 × 10⁻²² cm³, so the density ≈ 2.18 g/cm³.",
+      "explain": "كتلة الخلية الواحدة = 4 × 58.5 / (6.0 × 10²³) ≈ 3.9 × 10⁻²² جم، وحجمها = 179 × 10⁻²⁴ cm³ ≈ 1.79 × 10⁻²² cm³، إذن الكثافة ≈ 2.18 g/cm³.",
       "ar": "كتلة الخلية ≈ ٣.٩ × ١٠⁻²² جم وحجمها ≈ ١.٧٩ × ١٠⁻²² سم³، فالكثافة ≈ ٢.١٨ جم/سم³.",
-      "src": "Exercise — Q1(d) (p. 64)"
+      "src": "تمرين — س1(د) (ص. 64)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the CsCl crystal, the ions touch along the body diagonal, so:",
+      "lang": "ar",
+      "q": "في بلورة CsCl تتلامس الأيونات على قطر الجسم، إذن:",
       "options": [
         "√3 · a = 2r(Cs⁺) + 2r(Cl⁻)",
         "a = 2r(Cs⁺) + 2r(Cl⁻)",
@@ -54,29 +54,29 @@
         "a = r(Cs⁺) + r(Cl⁻)"
       ],
       "answer": 0,
-      "explain": "The caesium ion sits at the centre of the cube, so the contact line runs along the body diagonal, whose length is √3 times the edge.",
+      "explain": "أيون السيزيوم يقع في مركز المكعب، فخط التلامس يمتد على قطر الجسم الذي يساوي طوله √3 مضروبًا في طول الحرف.",
       "ar": "أيون السيزيوم في مركز المكعب، فالتماس على القطر الجسمي وطوله √3 × الضلع.",
-      "src": "Equation box (p. 63)"
+      "src": "صندوق المعادلات (ص. 63)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "Ionic crystals have high melting points because the oppositely charged ions are held by strong electrostatic attraction.",
+      "lang": "ar",
+      "q": "البلورات الأيونية لها نقاط انصهار عالية لأن الأيونات مختلفة الشحنة يمسكها تجاذب كهروستاتيكي قوي.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Breaking the lattice means overcoming strong attractions between many ions, so melting points are high.",
+      "explain": "صح. كسر الشبكة يعني التغلب على تجاذب قوي بين أيونات كثيرة، ولذلك ترتفع نقاط الانصهار.",
       "ar": "صح — قوى التجاذب الكهروستاتيكي قوية، فدرجة الانصهار عالية.",
-      "src": "Lesson text (pp. 62–63)"
+      "src": "نص الدرس (ص. 62–63)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "How many formula units of CsCl are there in one unit cell?",
+      "lang": "ar",
+      "q": "كم عدد وحدات صيغة CsCl في وحدة خلية واحدة؟",
       "options": [
         "1",
         "2",
@@ -84,15 +84,15 @@
         "8"
       ],
       "answer": 0,
-      "explain": "The caesium ion is inside the cell and the chloride ions at the corners count as one, so the cell contains one formula unit.",
+      "explain": "أيون السيزيوم داخل الخلية وأيونات الكلوريد في الأركان تُحسب بواحد، فالخلية تحتوي وحدة صيغة واحدة.",
       "ar": "أيون السيزيوم جوه الخلية والكلوريد في الأركان بيساوي واحد، فالخلية فيها وحدة صيغة واحدة.",
-      "src": "Lesson text (p. 63)"
+      "src": "نص الدرس (ص. 63)"
     }
   ],
   "essays": [
     {
-      "q": "The edge of the NaCl unit cell is 5.64 × 10⁻⁸ cm and the ionic radius of Na⁺ is 1.16 × 10⁻⁸ cm. Find the ionic radius of Cl⁻ and explain how the density of the crystal is calculated.",
-      "a": "Along the edge the ions touch, so a = 2r(Na⁺) + 2r(Cl⁻): 5.64 × 10⁻⁸ = 2(1.16 × 10⁻⁸) + 2r(Cl⁻), giving 2r(Cl⁻) = 3.32 × 10⁻⁸ and r(Cl⁻) = 1.66 × 10⁻⁸ cm. The density comes from the four formula units in the cell: mass = 4 × 58.5 / (6.0 × 10²³) ≈ 3.9 × 10⁻²² g, volume = (5.64 × 10⁻⁸)³ ≈ 1.79 × 10⁻²² cm³, and density = mass ÷ volume ≈ 2.18 g/cm³."
+      "q": "طول حرف وحدة خلية NaCl يساوي 5.64 × 10⁻⁸ cm ونصف قطر أيون Na⁺ يساوي 1.16 × 10⁻⁸ cm. أوجد نصف قطر أيون Cl⁻ واشرح كيف تُحسب كثافة البلورة.",
+      "a": "على طول الحرف تتلامس الأيونات، إذن a = 2r(Na⁺) + 2r(Cl⁻): 5.64 × 10⁻⁸ = 2(1.16 × 10⁻⁸) + 2r(Cl⁻)، ومنها 2r(Cl⁻) = 3.32 × 10⁻⁸ وr(Cl⁻) = 1.66 × 10⁻⁸ cm. والكثافة تُحسب من وحدات الصيغة الأربع في الخلية: الكتلة = 4 × 58.5 / (6.0 × 10²³) ≈ 3.9 × 10⁻²² جم، والحجم = (5.64 × 10⁻⁸)³ ≈ 1.79 × 10⁻²² cm³، والكثافة = الكتلة ÷ الحجم ≈ 2.18 g/cm³."
     }
   ]
 }

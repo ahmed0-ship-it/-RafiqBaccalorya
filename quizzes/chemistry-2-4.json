@@ -2,51 +2,51 @@
   "id": "chemistry-2-4",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Electrochemical Cell (2) (Various Cells)",
-  "lang": "en",
-  "unitBook": "Lesson 2-4 — Electrochemical Cell (2) (Various Cells)",
-  "title": "اختبر نفسك — Electrochemical Cell (2) (Various Cells)",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 81–85",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الخلية الكهروكيميائية (2) — خلايا متنوعة (Various Cells)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — الخلية الكهروكيميائية (2): خلايا متنوعة",
+  "title": "اختبر نفسك — الخلية الكهروكيميائية (2): خلايا متنوعة",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 81–85",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What happens to the concentration of sulfuric acid during the discharge of a lead-acid battery?",
+      "lang": "ar",
+      "q": "ماذا يحدث لتركيز حمض الكبريتيك أثناء تفريغ بطارية الرصاص الحمضية؟",
       "options": [
-        "It decreases",
-        "It increases",
-        "It stays constant",
-        "It becomes zero at once"
+        "يقل",
+        "يزيد",
+        "يبقى ثابتًا",
+        "يصبح صفرًا فورًا"
       ],
       "answer": 0,
-      "explain": "Sulfuric acid is used up in the discharge reactions that form lead(II) sulfate, so its concentration falls.",
+      "explain": "حمض الكبريتيك يُستهلك في تفاعلات التفريغ التي تكوّن كبريتات الرصاص(II)، فيقل تركيزه.",
       "ar": "حمض الكبريتيك بيتستهلك في التفريغ، فتركيزه يقل.",
-      "src": "Try — Q1 (p. 85)"
+      "src": "جرّب — س1 (ص. 85)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "During discharge of a lead-acid battery, the mass of the electrodes:",
+      "lang": "ar",
+      "q": "أثناء تفريغ بطارية الرصاص الحمضية، كتلة القطبين:",
       "options": [
-        "increases, because Pb and PbO₂ become PbSO₄",
-        "decreases, because the metals dissolve completely",
-        "stays exactly the same",
-        "becomes zero"
+        "تزيد، لأن Pb وPbO₂ يتحولان إلى PbSO₄",
+        "تقل، لأن الفلزات تذوب تمامًا",
+        "تبقى كما هي بالضبط",
+        "تصبح صفرًا"
       ],
       "answer": 0,
-      "explain": "Lead and lead dioxide are converted to lead(II) sulfate, which has a larger formula mass, so the electrodes gain mass.",
+      "explain": "الرصاص وثاني أكسيد الرصاص يتحولان إلى كبريتات الرصاص(II) التي كتلة صيغتها أكبر، فتزداد كتلة القطبين.",
       "ar": "الرصاص وثاني أكسيد الرصاص بيتحولوا لكبريتات رصاص، فكتلة الأقطاب تزيد.",
-      "src": "Try (a)(i) (p. 85)"
+      "src": "جرّب (أ)(i) (ص. 85)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the anode reaction in a hydrogen-oxygen fuel cell?",
+      "lang": "ar",
+      "q": "ما تفاعل الأنود في خلية وقود الهيدروجين والأكسجين؟",
       "options": [
         "H₂ → 2H⁺ + 2e⁻",
         "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
@@ -54,15 +54,15 @@
         "2H₂O → O₂ + 4H⁺ + 4e⁻"
       ],
       "answer": 0,
-      "explain": "Hydrogen is oxidised at the anode, releasing electrons.",
+      "explain": "الهيدروجين يتأكسد عند الأنود وتتحرر منه إلكترونات.",
       "ar": "الهيدروجين بيتأكسد عند الأنود وبيفقد إلكترونات.",
-      "src": "Try (b)(ii) (p. 85)"
+      "src": "جرّب (ب)(ii) (ص. 85)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the cathode reaction in that fuel cell?",
+      "lang": "ar",
+      "q": "ما تفاعل الكاثود في خلية الوقود تلك؟",
       "options": [
         "O₂ + 4H⁺ + 4e⁻ → 2H₂O",
         "H₂ → 2H⁺ + 2e⁻",
@@ -70,29 +70,29 @@
         "Pb + SO₄²⁻ → PbSO₄ + 2e⁻"
       ],
       "answer": 0,
-      "explain": "Oxygen gains electrons and combines with hydrogen ions to form water at the cathode.",
+      "explain": "الأكسجين يكتسب إلكترونات ويتحد مع أيونات الهيدروجين ليكوّن ماءً عند الكاثود.",
       "ar": "الأكسجين بيكتسب إلكترونات ويتحد بأيونات الهيدروجين ويكوّن ماء عند الكاثود.",
-      "src": "Try (b)(ii) (p. 85)"
+      "src": "جرّب (ب)(ii) (ص. 85)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "During the charging of a lead-acid battery, the reactions of discharge run in reverse.",
+      "lang": "ar",
+      "q": "أثناء شحن بطارية الرصاص الحمضية تسير تفاعلات التفريغ في الاتجاه العكسي.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Charging drives the reverse reaction, converting lead(II) sulfate back to lead, lead dioxide and sulfuric acid.",
+      "explain": "صح. الشحن يدفع التفاعل العكسي فيحوّل كبريتات الرصاص(II) إلى رصاص وثاني أكسيد رصاص وحمض كبريتيك.",
       "ar": "صح — الشحن بيرجّع التفاعل بالعكس ويكوّن الرصاص وثاني أكسيده والحمض تاني.",
-      "src": "Try (a)(ii) (p. 85)"
+      "src": "جرّب (أ)(ii) (ص. 85)"
     }
   ],
   "essays": [
     {
-      "q": "Explain what happens in a lead-acid battery during discharge and during charging, and why the battery can be recharged.",
-      "a": "During discharge, lead at one electrode is oxidised and lead dioxide at the other is reduced, both forming lead(II) sulfate, while sulfuric acid is consumed and the electrodes gain mass; electrons flow through the external circuit and do work. Because the products stay on the electrodes and the reaction is reversible, passing a current in the opposite direction during charging drives the reverse reaction, turning the lead(II) sulfate back into lead, lead dioxide and sulfuric acid, so the battery can be used again."
+      "q": "اشرح ما يحدث في بطارية الرصاص الحمضية أثناء التفريغ وأثناء الشحن، ولماذا يمكن إعادة شحن البطارية.",
+      "a": "أثناء التفريغ يتأكسد الرصاص عند أحد القطبين ويُختزل ثاني أكسيد الرصاص عند الآخر، ويكوّن الاثنان كبريتات الرصاص(II)، ويُستهلك حمض الكبريتيك وتزداد كتلة القطبين، وتنتقل الإلكترونات في الدائرة الخارجية فتبذل شغلًا. ولأن النواتج تبقى على الأقطاب والتفاعل انعكاسي، فإن تمرير تيار في الاتجاه المعاكس أثناء الشحن يدفع التفاعل العكسي فيعيد كبريتات الرصاص(II) إلى رصاص وثاني أكسيد رصاص وحمض كبريتيك، فتعود البطارية صالحة للاستخدام."
     }
   ]
 }

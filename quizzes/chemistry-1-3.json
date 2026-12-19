@@ -2,95 +2,95 @@
   "id": "chemistry-1-3",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Phase Diagram",
-  "lang": "en",
-  "unitBook": "Lesson 1-3 — Phase Diagram",
-  "title": "اختبر نفسك — Phase Diagram",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 13–16",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "منحنى الأطوار (Phase Diagram)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3 — منحنى الأطوار",
+  "title": "اختبر نفسك — منحنى الأطوار",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 13–16",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "On the phase diagram of carbon dioxide, region I is solid, region II is liquid. What is region III?",
+      "lang": "ar",
+      "q": "في منحنى الأطوار لثاني أكسيد الكربون، المنطقة I صلبة والمنطقة II سائلة. فما المنطقة III؟",
       "options": [
-        "Gas",
-        "Solid",
-        "Liquid",
-        "Supercritical fluid"
+        "غاز",
+        "صلب",
+        "سائل",
+        "سائل فوق حرج"
       ],
       "answer": 0,
-      "explain": "As temperature rises at constant pressure the state goes solid → liquid → gas, so the region above the liquid line is the gas region.",
+      "explain": "مع ارتفاع درجة الحرارة عند ضغط ثابت تتغير الحالة: صلب ← سائل ← غاز، فالمنطقة الواقعة أعلى خط السائل هي منطقة الغاز.",
       "ar": "بزيادة الحرارة عند ضغط ثابت: صلب ← سائل ← غاز، فمنطقة III غاز.",
-      "src": "Warm Up (p. 15)"
+      "src": "تمهيد (ص. 15)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "The point where the three curves of a phase diagram meet is called the:",
+      "lang": "ar",
+      "q": "النقطة التي تتقابل عندها المنحنيات الثلاثة في منحنى الأطوار تُسمى:",
       "options": [
-        "triple point",
-        "critical point",
-        "boiling point",
-        "melting point"
+        "النقطة الثلاثية",
+        "النقطة الحرجة",
+        "نقطة الغليان",
+        "نقطة الانصهار"
       ],
       "answer": 0,
-      "explain": "At the triple point all three states exist together in equilibrium.",
+      "explain": "عند النقطة الثلاثية (triple point) توجد الحالات الثلاث معًا في حالة اتزان.",
       "ar": "نقطة التقاء المنحنيات التلاتة = النقطة الثلاثية، وفيها الحالات التلاتة مع بعض.",
-      "src": "Lesson text (p. 14)"
+      "src": "نص الدرس (ص. 14)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "The change of state from region II (liquid) to region I (solid) is called:",
+      "lang": "ar",
+      "q": "تغير الحالة من المنطقة II (سائل) إلى المنطقة I (صلب) يُسمى:",
       "options": [
-        "freezing (solidification)",
-        "melting",
-        "sublimation",
-        "condensation"
+        "التجمد (التبلور)",
+        "الانصهار",
+        "التسامي",
+        "التكاثف"
       ],
       "answer": 0,
-      "explain": "Going from liquid to solid is freezing; the reverse, solid to liquid, is melting.",
+      "explain": "الانتقال من السائل إلى الصلب هو التجمد، والعكس من الصلب إلى السائل هو الانصهار.",
       "ar": "من سائل لصلب = تجمّد.",
-      "src": "Warm Up (b) (p. 15)"
+      "src": "تمهيد (ب) (ص. 15)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "Above the critical point the liquid and gas states become indistinguishable.",
+      "lang": "ar",
+      "q": "فوق النقطة الحرجة لا يمكن التمييز بين الحالة السائلة والحالة الغازية.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Beyond the critical point the substance is a supercritical fluid, with no clear boundary between liquid and gas.",
+      "explain": "صح. بعد النقطة الحرجة تصبح المادة سائلًا فوق حرج (supercritical fluid) بلا حد فاصل واضح بين السائل والغاز.",
       "ar": "صح — فوق النقطة الحرجة بيبقى سائل فوق حرج ومفيش فرق واضح بين السائل والغاز.",
-      "src": "Lesson text (p. 14)"
+      "src": "نص الدرس (ص. 14)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "For carbon dioxide, increasing the pressure raises the melting point of the solid.",
+      "lang": "ar",
+      "q": "في ثاني أكسيد الكربون، زيادة الضغط ترفع نقطة انصهار الصلب.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct for CO₂: its melting curve slopes the other way from water's, so raising the pressure raises the melting point.",
+      "explain": "صح في حالة CO₂: منحنى انصهاره يميل في اتجاه معاكس لمنحنى الماء، فزيادة الضغط ترفع نقطة الانصهار.",
       "ar": "صح في حالة ثاني أكسيد الكربون: زيادة الضغط بترفع نقطة الانصهار.",
-      "src": "Warm Up (c) (p. 15)"
+      "src": "تمهيد (ج) (ص. 15)"
     }
   ],
   "essays": [
     {
-      "q": "Describe the phase diagram of water: what the three curves show, what the triple point and the critical point mean, and what happens to ice at constant pressure as it is heated.",
-      "a": "The three curves are the sublimation curve (solid–gas), the melting curve (solid–liquid) and the vaporisation curve (liquid–gas); they meet at the triple point, where all three states are in equilibrium, and the vaporisation curve ends at the critical point, above which liquid and gas cannot be told apart. For water the melting curve slopes backwards, so raising the pressure lowers the melting point. At constant pressure, heating ice first melts it at 0 °C (temperature constant while latent heat is absorbed), then raises the temperature of the liquid, and finally boils it at 100 °C at 1 atm, with the temperature constant again during boiling."
+      "q": "صِف منحنى الأطوار للماء: ماذا توضح المنحنيات الثلاثة، وماذا تعني النقطة الثلاثية والنقطة الحرجة، وماذا يحدث للجليد عند ضغط ثابت أثناء تسخينه.",
+      "a": "المنحنيات الثلاثة هي منحنى التسامي (صلب–غاز)، ومنحنى الانصهار (صلب–سائل)، ومنحنى التبخر (سائل–غاز). تتقابل الثلاثة عند النقطة الثلاثية حيث توجد الحالات الثلاث في اتزان، وينتهي منحنى التبخر عند النقطة الحرجة التي لا يمكن التمييز فوقها بين السائل والغاز. في الماء يميل منحنى الانصهار للخلف، فزيادة الضغط تخفض نقطة الانصهار. وعند ضغط ثابت، تسخين الجليد يصهره أولًا عند 0 °C (ودرجة الحرارة ثابتة أثناء امتصاص الحرارة الكامنة)، ثم ترفع حرارة السائل، وأخيرًا يغلي عند 100 °C عند ضغط 1 atm وتبقى درجة الحرارة ثابتة أثناء الغليان."
     }
   ]
 }

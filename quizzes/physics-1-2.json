@@ -2,67 +2,67 @@
   "id": "physics-1-2",
   "subject": "physics",
   "unit": "1",
-  "lesson": "Horizontal Projectile Motion",
-  "lang": "en",
-  "unitBook": "Lesson 1-2 — Horizontal Projectile Motion",
-  "title": "اختبر نفسك — Horizontal Projectile Motion",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 8–13",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "حركة المقذوفات الأفقية (Horizontal Projectile Motion)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — حركة المقذوفات الأفقية",
+  "title": "اختبر نفسك — حركة المقذوفات الأفقية",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 8–13",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "An object is projected horizontally at 9.8 m/s from a height of 14.7 m. How long does it take to reach the ground? (g = 9.8 m/s²)",
+      "lang": "ar",
+      "q": "جسم يُقذف أفقيًا بسرعة 9.8 m/s من ارتفاع 14.7 m. كم يستغرق للوصول إلى الأرض؟ (g = 9.8 m/s²)",
       "options": [
-        "1.7 s",
-        "3.0 s",
-        "1.2 s",
-        "2.4 s"
+        "1.7 ث",
+        "3.0 ث",
+        "1.2 ث",
+        "2.4 ث"
       ],
       "answer": 0,
-      "explain": "Vertical motion alone decides the time: h = ½gt², so t = √(2 × 14.7 / 9.8) = √3 ≈ 1.7 s.",
+      "explain": "الحركة الرأسية وحدها تحدد الزمن: h = ½gt²، إذن t = √(2 × 14.7 / 9.8) = √3 ≈ 1.7 ث.",
       "ar": "الزمن بيعتمد على الحركة الرأسية: t = √(٢×١٤.٧÷٩.٨) ≈ ١.٧ ثانية.",
-      "src": "Exercise (a)(i) (p. 13)"
+      "src": "تمرين (أ)(i) (ص. 13)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the horizontal range of that object?",
+      "lang": "ar",
+      "q": "ما المدى الأفقي لهذا الجسم؟",
       "options": [
-        "About 17 m",
-        "About 9.8 m",
-        "About 25 m",
-        "About 14.7 m"
+        "حوالي 17 m",
+        "حوالي 9.8 m",
+        "حوالي 25 m",
+        "حوالي 14.7 m"
       ],
       "answer": 0,
-      "explain": "The horizontal speed stays constant: 9.8 m/s × 1.7 s ≈ 17 m.",
+      "explain": "السرعة الأفقية تبقى ثابتة: 9.8 m/s × 1.7 ث ≈ 17 m.",
       "ar": "السرعة الأفقية ثابتة: ٩.٨ × ١.٧ ≈ ١٧ متر.",
-      "src": "Exercise (a)(ii) (p. 13)"
+      "src": "تمرين (أ)(ii) (ص. 13)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the speed of that object just before it hits the ground?",
+      "lang": "ar",
+      "q": "ما سرعة هذا الجسم قبل اصطدامه بالأرض مباشرة؟",
       "options": [
-        "About 19.6 m/s",
-        "About 9.8 m/s",
-        "About 17 m/s",
-        "About 29 m/s"
+        "حوالي 19.6 m/s",
+        "حوالي 9.8 m/s",
+        "حوالي 17 m/s",
+        "حوالي 29 m/s"
       ],
       "answer": 0,
-      "explain": "The vertical speed is 9.8 × 1.7 ≈ 16.9 m/s, so the resultant is √(9.8² + 16.9²) ≈ 19.6 m/s.",
+      "explain": "السرعة الرأسية = 9.8 × 1.7 ≈ 16.9 m/s، إذن المحصلة √(9.8² + 16.9²) ≈ 19.6 m/s.",
       "ar": "السرعة الرأسية ≈ ١٦.٩، والمحصلة √(٩.٨²+١٦.٩²) ≈ ١٩.٦ م/ث.",
-      "src": "Exercise (a)(iii) (p. 13)"
+      "src": "تمرين (أ)(iii) (ص. 13)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "An object projected horizontally at 6.0 m/s lands after 2.0 s. From what height was it projected?",
+      "lang": "ar",
+      "q": "جسم قُذف أفقيًا بسرعة 6.0 m/s فوصل إلى الأرض بعد 2.0 ث. من أي ارتفاع قُذف؟",
       "options": [
         "19.6 m",
         "12 m",
@@ -72,27 +72,27 @@
       "answer": 0,
       "explain": "h = ½gt² = ½ × 9.8 × 2.0² = 19.6 m.",
       "ar": "h = ½ × ٩.٨ × ٤ = ١٩.٦ متر.",
-      "src": "Exercise (b)(i) (p. 13)"
+      "src": "تمرين (ب)(i) (ص. 13)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A coin pushed horizontally off a table and a coin dropped from the same height hit the floor at the same time, ignoring air resistance.",
+      "lang": "ar",
+      "q": "عملة تدفع أفقيًا من فوق منضدة وعملة تُسقط من الارتفاع نفسه تصلان إلى الأرض في الوقت نفسه، بإهمال مقاومة الهواء.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The vertical motion is the same in both cases; the horizontal speed does not change the time of flight.",
+      "explain": "صح. الحركة الرأسية واحدة في الحالتين، والسرعة الأفقية لا تغيّر زمن الطيران.",
       "ar": "صح — الحركة الرأسية واحدة في الحالتين، فالزمن واحد.",
-      "src": "Lesson question, answered (p. 13)"
+      "src": "سؤال الدرس محلولًا (ص. 13)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why the horizontal and vertical motions of a projectile are treated separately, and calculate the horizontal range of an object projected at 6.0 m/s horizontally that takes 2.0 s to land.",
-      "a": "Ignoring air resistance, gravity acts only vertically, so it changes only the vertical component of the velocity. The horizontal component stays constant while the vertical component accelerates at g. That is why the time of flight depends only on the height and the vertical motion, while the horizontal range depends on the constant horizontal speed and that same time. Here the range is 6.0 m/s × 2.0 s = 12 m, and the height is ½ × 9.8 × 2.0² = 19.6 m."
+      "q": "اشرح لماذا تُعالَج الحركتان الأفقية والرأسية للمقذوف بشكل منفصل، واحسب المدى الأفقي لجسم قُذف أفقيًا بسرعة 6.0 m/s ويستغرق 2.0 ث للوصول.",
+      "a": "بإهمال مقاومة الهواء، تعمل الجاذبية رأسيًا فقط، فتغيّر المركبة الرأسية للسرعة وحدها. أما المركبة الأفقية فتبقى ثابتة بينما تتعجل المركبة الرأسية بمقدار g. ولهذا يعتمد زمن الطيران على الارتفاع والحركة الرأسية فقط، بينما يعتمد المدى الأفقي على السرعة الأفقية الثابتة والزمن نفسه. وهنا المدى = 6.0 m/s × 2.0 ث = 12 m، والارتفاع = ½ × 9.8 × 2.0² = 19.6 m."
     }
   ]
 }

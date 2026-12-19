@@ -2,49 +2,49 @@
   "id": "chemistry-1-2",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Vapour-Liquid Equilibrium and Vapour Pressure",
-  "lang": "en",
-  "unitBook": "Lesson 1-2 — Vapour-Liquid Equilibrium and Vapour Pressure",
-  "title": "اختبر نفسك — Vapour-Liquid Equilibrium and Vapour Pressure",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 7–12",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الاتزان بين السائل والبخار وضغط البخار (Vapour-Liquid Equilibrium and Vapour Pressure)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — الاتزان بين السائل والبخار وضغط البخار",
+  "title": "اختبر نفسك — الاتزان بين السائل والبخار وضغط البخار",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 7–12",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A liquid boils when:",
+      "lang": "ar",
+      "q": "يغلي السائل عندما:",
       "options": [
-        "its saturated vapour pressure equals the external pressure",
-        "its temperature reaches exactly 100 °C",
-        "its vapour pressure becomes zero",
-        "the external pressure rises above its vapour pressure"
+        "يتساوى ضغط بخاره المشبع مع الضغط الخارجي",
+        "تصل درجة حرارته إلى 100 °C بالضبط",
+        "يصبح ضغط بخاره صفرًا",
+        "يرتفع الضغط الخارجي فوق ضغط بخاره"
       ],
       "answer": 0,
-      "explain": "Boiling happens when the saturated vapour pressure of the liquid becomes equal to the pressure above it.",
+      "explain": "الغليان يحدث عندما يتساوى ضغط البخار المشبع (saturated vapour pressure) للسائل مع الضغط الواقع عليه.",
       "ar": "السائل بيغلي لما ضغط البخار المشبع يساوي الضغط الخارجي.",
-      "src": "Lesson text (p. 9)"
+      "src": "نص الدرس (ص. 9)"
     },
     {
       "n": 2,
       "type": "tf",
-      "lang": "en",
-      "q": "At the same temperature, a liquid with stronger intermolecular forces has a lower vapour pressure.",
+      "lang": "ar",
+      "q": "عند نفس درجة الحرارة، السائل الذي قوى تجاذبه بين الجزيئات أقوى يكون ضغط بخاره أقل.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Stronger forces hold molecules in the liquid, so fewer escape, and the vapour pressure is lower.",
+      "explain": "صح. القوى الأقوى تحتفظ بالجزيئات داخل السائل، فيتبخر عدد أقل منها، وبالتالي يكون ضغط البخار أقل.",
       "ar": "صح — قوى أقوى بتمسك الجزيئات، فبخار أقل وضغط بخار أقل.",
-      "src": "Lesson text (pp. 8–9)"
+      "src": "نص الدرس (ص. 8–9)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A mercury barometer reads 760 mmHg. A drop of ethanol is introduced and the column falls to 695 mmHg. What is the saturated vapour pressure of ethanol?",
+      "lang": "ar",
+      "q": "بارومتر زئبقي يقرأ 760 mmHg. أُضيفت قطرة من الإيثانول فنزل عمود الزئبق إلى 695 mmHg. ما ضغط البخار المشبع للإيثانول؟",
       "options": [
         "65 mmHg",
         "695 mmHg",
@@ -52,45 +52,45 @@
         "1455 mmHg"
       ],
       "answer": 0,
-      "explain": "The ethanol vapour presses on the mercury, so the drop equals its vapour pressure: 760 − 695 = 65 mmHg.",
+      "explain": "بخار الإيثانول يضغط على الزئبق، فمقدار النزول يساوي ضغط بخاره: 760 − 695 = 65 mmHg.",
       "ar": "٧٦٠ − ٦٩٥ = ٦٥ مم زئبق، وهي ضغط بخار الإيثانول.",
-      "src": "Worked example (p. 11)"
+      "src": "مثال محلول (ص. 11)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "Raising the external pressure on a liquid raises its boiling point.",
+      "lang": "ar",
+      "q": "زيادة الضغط الخارجي على سائل ترفع نقطة غليانه.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. A higher external pressure means a higher vapour pressure is needed, so the liquid boils at a higher temperature.",
+      "explain": "صح. الضغط الخارجي الأعلى يعني إننا محتاجين ضغط بخار أعلى، فيغلي السائل عند درجة حرارة أعلى.",
       "ar": "صح — ضغط خارجي أعلى يحتاج ضغط بخار أعلى، فدرجة الغليان تزيد.",
-      "src": "Lesson text (p. 9)"
+      "src": "نص الدرس (ص. 9)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which quantity stays constant in a closed container where liquid and vapour are in equilibrium at a fixed temperature?",
+      "lang": "ar",
+      "q": "أي كمية تبقى ثابتة في وعاء مغلق فيه سائل وبخاره في حالة اتزان عند درجة حرارة ثابتة؟",
       "options": [
-        "The saturated vapour pressure",
-        "The mass of the vapour only",
-        "The total volume of the container",
-        "The boiling point of the liquid"
+        "ضغط البخار المشبع",
+        "كتلة البخار فقط",
+        "الحجم الكلي للوعاء",
+        "نقطة غليان السائل"
       ],
       "answer": 0,
-      "explain": "At equilibrium the rate of evaporation equals the rate of condensation, and the vapour pressure stays constant at that temperature.",
+      "explain": "عند الاتزان يتساوى معدل التبخر مع معدل التكاثف، ويبقى ضغط البخار ثابتًا عند تلك الدرجة.",
       "ar": "عند الاتزان معدل التبخر = معدل التكاثف، وضغط البخار المشبع ثابت عند نفس الحرارة.",
-      "src": "Lesson text (p. 8)"
+      "src": "نص الدرس (ص. 8)"
     }
   ],
   "essays": [
     {
-      "q": "Explain why the mercury column falls when ethanol is injected into the barometer tube, and calculate the vapour pressure in Pa if the column falls by 65 mmHg. (1 mmHg ≈ 133 Pa.)",
-      "a": "The ethanol evaporates and its vapour fills the space above the mercury, pressing down on the surface. The mercury column falls until the pressure of the vapour plus the column balances the atmospheric pressure, so the drop measures the saturated vapour pressure of ethanol: 65 mmHg × 133 Pa/mmHg ≈ 8.6 × 10³ Pa."
+      "q": "اشرح لماذا ينزل عمود الزئبق عند حقن الإيثانول في أنبوب البارومتر، واحسب ضغط البخار بالباسكال إذا نزل العمود 65 mmHg. (1 mmHg ≈ 133 Pa.)",
+      "a": "الإيثانول يتبخر ويملأ بخاره الحيز أعلى الزئبق ويضغط على سطحه. فينزل عمود الزئبق حتى يتوازن ضغط البخار مع العمود مع الضغط الجوي، وبالتالي فإن مقدار النزول يقيس ضغط البخار المشبع للإيثانول: 65 mmHg × 133 Pa/mmHg ≈ 8.6 × 10³ Pa."
     }
   ]
 }

@@ -2,19 +2,19 @@
   "id": "chemistry-2-11",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Ionisation Equilibrium",
-  "lang": "en",
-  "unitBook": "Lesson 2-11 — Ionisation Equilibrium",
-  "title": "اختبر نفسك — Ionisation Equilibrium",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 119–123",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "اتزان التأين (Ionisation Equilibrium)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-11 — اتزان التأين",
+  "title": "اختبر نفسك — اتزان التأين",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 119–123",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A 0.10 mol/L acetic acid solution has a degree of dissociation of 0.016. What is its pH?",
+      "lang": "ar",
+      "q": "محلول حمض أسيتيك تركيزه 0.10 mol/L ودرجة تفككه 0.016. ما الأس الهيدروجيني (pH) له؟",
       "options": [
         "2.8",
         "1.6",
@@ -22,15 +22,15 @@
         "4.2"
       ],
       "answer": 0,
-      "explain": "[H⁺] = 0.10 × 0.016 = 1.6 × 10⁻³ mol/L, so pH = −log(1.6 × 10⁻³) = 2.8.",
+      "explain": "[H⁺] = 0.10 × 0.016 = 1.6 × 10⁻³ mol/L، إذن pH = −log(1.6 × 10⁻³) = 2.8.",
       "ar": "[H⁺] = ١.٦ × ١٠⁻³، فـ pH = ٢.٨.",
-      "src": "Worked example (a) (p. 123)"
+      "src": "مثال محلول (أ) (ص. 123)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "For a weak acid with K = 1.8 × 10⁻⁵ mol/L at a concentration of 0.020 mol/L, the degree of dissociation α is:",
+      "lang": "ar",
+      "q": "لحمض ضعيف K = 1.8 × 10⁻⁵ mol/L عند تركيز 0.020 mol/L، درجة التفكك α تساوي:",
       "options": [
         "3.0 × 10⁻²",
         "9.0 × 10⁻⁴",
@@ -40,27 +40,27 @@
       "answer": 0,
       "explain": "α = √(K/C) = √(1.8 × 10⁻⁵ / 0.020) = √(9.0 × 10⁻⁴) = 3.0 × 10⁻².",
       "ar": "α = √(K/C) = √(٩ × ١٠⁻⁴) = ٣ × ١٠⁻².",
-      "src": "Worked example (b)(i) (p. 123)"
+      "src": "مثال محلول (ب)(i) (ص. 123)"
     },
     {
       "n": 3,
       "type": "tf",
-      "lang": "en",
-      "q": "Diluting a weak acid increases its degree of dissociation.",
+      "lang": "ar",
+      "q": "تخفيف حمض ضعيف يزيد درجة تفككه.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. α = √(K/C), so lowering the concentration raises the fraction of molecules that ionise.",
+      "explain": "صح. α = √(K/C)، فخفض التركيز يرفع نسبة الجزيئات التي تتأين.",
       "ar": "صح — كل ما التخفيف يزيد، درجة التفكك تزيد.",
-      "src": "Lesson text (p. 121)"
+      "src": "نص الدرس (ص. 121)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "At 25 °C, a neutral aqueous solution has a pH of:",
+      "lang": "ar",
+      "q": "عند 25 °C يكون الأس الهيدروجيني لمحلول مائي متعادل:",
       "options": [
         "7",
         "0",
@@ -68,29 +68,29 @@
         "1"
       ],
       "answer": 0,
-      "explain": "In pure water [H⁺] = [OH⁻] = 10⁻⁷ mol/L at 25 °C, so the pH is 7.",
+      "explain": "في الماء النقي [H⁺] = [OH⁻] = 10⁻⁷ mol/L عند 25 °C، إذن pH = 7.",
       "ar": "في الماء النقي عند ٢٥ °م pH = ٧.",
-      "src": "Lesson text (p. 120)"
+      "src": "نص الدرس (ص. 120)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "pH is defined as the negative logarithm of the hydrogen ion concentration.",
+      "lang": "ar",
+      "q": "يُعرَّف الأس الهيدروجيني pH بأنه اللوغاريتم السالب لتركيز أيون الهيدروجين.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. pH = −log₁₀[H⁺], so each unit means a tenfold change in hydrogen ion concentration.",
+      "explain": "صح. pH = −log₁₀[H⁺]، فكل وحدة تعني تغيرًا بمقدار عشرة أمثال في تركيز أيون الهيدروجين.",
       "ar": "صح — pH = −log[H⁺]، وكل وحدة معناها تغير عشرة أضعاف.",
-      "src": "Lesson text (p. 120)"
+      "src": "نص الدرس (ص. 120)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the pH of a weak acid is calculated, using 0.10 mol/L acetic acid with K = 1.8 × 10⁻⁵ mol/L.",
-      "a": "For a weak acid the ionisation is only partial, so the degree of dissociation is found first: α = √(K/C) = √(1.8 × 10⁻⁵ / 0.10) ≈ 1.3 × 10⁻². Then [H⁺] = C × α = 0.10 × 1.3 × 10⁻² ≈ 1.3 × 10⁻³ mol/L, and pH = −log(1.3 × 10⁻³) ≈ 2.9. Because the acid is weak, this pH is higher than the pH of a strong acid of the same concentration."
+      "q": "اشرح كيف يُحسب الأس الهيدروجيني لحمض ضعيف، باستخدام حمض أسيتيك تركيزه 0.10 mol/L وK = 1.8 × 10⁻⁵ mol/L.",
+      "a": "في الحمض الضعيف يكون التأين جزئيًا، فتُحسب درجة التفكك أولًا: α = √(K/C) = √(1.8 × 10⁻⁵ / 0.10) ≈ 1.3 × 10⁻². ثم [H⁺] = C × α = 0.10 × 1.3 × 10⁻² ≈ 1.3 × 10⁻³ mol/L، وpH = −log(1.3 × 10⁻³) ≈ 2.9. ولأن الحمض ضعيف، فإن هذا الأس الهيدروجيني أعلى من الأس الهيدروجيني لحمض قوي بالتركيز نفسه."
     }
   ]
 }

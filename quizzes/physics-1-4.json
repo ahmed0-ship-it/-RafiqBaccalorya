@@ -2,35 +2,35 @@
   "id": "physics-1-4",
   "subject": "physics",
   "unit": "1",
-  "lesson": "Moment of a Force",
-  "lang": "en",
-  "unitBook": "Lesson 1-4 — Moment of a Force",
-  "title": "اختبر نفسك — Moment of a Force",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 20–25",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "عزم القوة (Moment of a Force)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — عزم القوة",
+  "title": "اختبر نفسك — عزم القوة",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 20–25",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "The moment of a force about a point is calculated as:",
+      "lang": "ar",
+      "q": "يُحسب عزم قوة حول نقطة كالتالي:",
       "options": [
-        "force × perpendicular distance from the pivot",
-        "force × time",
-        "force ÷ distance",
-        "mass × acceleration"
+        "القوة × المسافة العمودية من محور الدوران",
+        "القوة × الزمن",
+        "القوة ÷ المسافة",
+        "الكتلة × التعجل"
       ],
       "answer": 0,
-      "explain": "Moment = F × d, where d is the perpendicular distance from the line of action to the pivot.",
+      "explain": "العزم = F × d، حيث d هي المسافة العمودية من خط عمل القوة إلى محور الدوران.",
       "ar": "العزم = القوة × المسافة العمودية من محور الدوران.",
-      "src": "Lesson text (p. 20)"
+      "src": "نص الدرس (ص. 20)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A force of 6.0 N acts at the end of a lever 0.50 m long, at 30° to the lever. What is its moment about the other end?",
+      "lang": "ar",
+      "q": "قوة مقدارها 6.0 N تؤثر عند طرف رافعة طولها 0.50 m بزاوية 30° مع الرافعة. ما عزمها حول الطرف الآخر؟",
       "options": [
         "1.5 N·m",
         "3.0 N·m",
@@ -38,43 +38,43 @@
         "5.2 N·m"
       ],
       "answer": 0,
-      "explain": "Only the perpendicular component turns the lever: M = 6.0 × 0.50 × sin 30° = 1.5 N·m.",
+      "explain": "المركبة العمودية وحدها هي التي تدير الرافعة: M = 6.0 × 0.50 × sin 30° = 1.5 N·m.",
       "ar": "المركبة العمودية بس اللي بتدوّر: ٦ × ٠.٥ × sin ٣٠ = ١.٥ نيوتن·متر.",
-      "src": "Exam-style question (p. 25)"
+      "src": "سؤال بنمط الامتحان (ص. 25)"
     },
     {
       "n": 3,
       "type": "tf",
-      "lang": "en",
-      "q": "A force whose line of action passes through the pivot produces zero moment.",
+      "lang": "ar",
+      "q": "القوة التي يمر خط عملها بمحور الدوران تعطي عزمًا صفرًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Its perpendicular distance is zero, so the moment is zero.",
+      "explain": "صح. مسافتها العمودية صفر، فيكون العزم صفرًا.",
       "ar": "صح — المسافة العمودية صفر، فالعزم صفر.",
-      "src": "Exercise (a) (p. 25)"
+      "src": "تمرين (أ) (ص. 25)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "The moment of a force depends on the distance from the pivot as well as on the size of the force.",
+      "lang": "ar",
+      "q": "عزم القوة يعتمد على المسافة من محور الدوران وعلى مقدار القوة أيضًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Doubling the distance doubles the moment for the same force, which is why long spanners turn bolts easily.",
+      "explain": "صح. مضاعفة المسافة تضاعف العزم عند القوة نفسها، ولهذا تلف المفاتيح الطويلة البراغي بسهولة.",
       "ar": "صح — العزم بيعتمد على المسافة كمان، مش القوة بس.",
-      "src": "Lesson text (p. 21)"
+      "src": "نص الدرس (ص. 21)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "The unit of the moment of a force is:",
+      "lang": "ar",
+      "q": "وحدة قياس عزم القوة هي:",
       "options": [
         "N·m",
         "N/m",
@@ -82,15 +82,15 @@
         "J/s"
       ],
       "answer": 0,
-      "explain": "A moment is a force multiplied by a distance, so its unit is the newton metre.",
+      "explain": "العزم قوة مضروبة في مسافة، فوحدته النيوتن متر.",
       "ar": "وحدة العزم نيوتن·متر.",
-      "src": "Lesson text (p. 20)"
+      "src": "نص الدرس (ص. 20)"
     }
   ],
   "essays": [
     {
-      "q": "Explain what the moment of a force is, and calculate the moment of a 6.0 N force applied at 30° to a 0.50 m lever about the other end.",
-      "a": "The moment of a force measures its turning effect about a pivot: M = F × d, where d is the perpendicular distance from the pivot to the line of action of the force. If the force is applied at an angle θ to the lever, only the component perpendicular to the lever turns it, so M = F × L × sin θ. Here M = 6.0 × 0.50 × sin 30° = 1.5 N·m, taking the direction as counterclockwise because the force is applied on that side."
+      "q": "اشرح ما هو عزم القوة، واحسب عزم قوة 6.0 N تؤثر بزاوية 30° على رافعة طولها 0.50 m حول الطرف الآخر.",
+      "a": "عزم القوة يقيس أثرها الدوراني حول محور: M = F × d، حيث d المسافة العمودية من المحور إلى خط عمل القوة. وإذا أثرت القوة بزاوية θ مع الرافعة، فالمركبة العمودية على الرافعة وحدها هي التي تديرها، إذن M = F × L × sin θ. وهنا M = 6.0 × 0.50 × sin 30° = 1.5 N·m، ويكون اتجاه الدوران عكس عقارب الساعة لأن القوة مؤثرة من ذلك الجانب."
     }
   ]
 }

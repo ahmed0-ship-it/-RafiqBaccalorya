@@ -2,97 +2,97 @@
   "id": "chemistry-1-8",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Properties of Solutions",
-  "lang": "en",
-  "unitBook": "Lesson 1-8 — Properties of Solutions",
-  "title": "اختبر نفسك — Properties of Solutions",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 37–42",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "خواص المحاليل (Properties of Solutions)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-8 — خواص المحاليل",
+  "title": "اختبر نفسك — خواص المحاليل",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 37–42",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Glucose dissolves readily in water but is largely insoluble in hexane. Which explanation best accounts for this?",
+      "lang": "ar",
+      "q": "الجلكوز يذوب بسهولة في الماء لكنه شبه غير ذائب في الهكسان. أي تفسير يوضح ذلك أفضل؟",
       "options": [
-        "Water and glucose have similar polarity.",
-        "Glucose and water are non-polar.",
-        "Hexane and water form an ionic solvent.",
-        "Water contains ions."
+        "الماء والجلكوز لهما قطبية متشابهة.",
+        "الجلكوز والماء غير قطبيين.",
+        "الهكسان والماء يكوّنان مذيبًا أيونيًا.",
+        "الماء يحتوي على أيونات."
       ],
       "answer": 0,
-      "explain": "Like dissolves like: a polar solute dissolves in a polar solvent, so glucose dissolves in water and not in non-polar hexane.",
+      "explain": "«المثل يذيب المثل»: المذاب القطبي يذوب في مذيب قطبي، فالجلكوز يذوب في الماء ولا يذوب في الهكسان غير القطبي.",
       "ar": "المتشابه بيذيب المتشابه: الجلوكوز قطبي والمية قطبيه، فبيذوب فيها مش في الهكسان.",
-      "src": "Try — Q1 (p. 40)"
+      "src": "جرّب — س1 (ص. 40)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A student cools a saturated solution of potassium nitrate and observes crystals forming. Which process is occurring?",
+      "lang": "ar",
+      "q": "طلاب برّدوا محلولًا مشبعًا من نترات البوتاسيوم فلاحظوا تكوّن بلورات. أي عملية تحدث؟",
       "options": [
-        "Recrystallisation",
-        "Neutralisation",
-        "Sublimation",
-        "Ionisation"
+        "إعادة التبلور",
+        "التعادل",
+        "التسامي",
+        "التأين"
       ],
       "answer": 0,
-      "explain": "Cooling lowers the solubility, so the extra solute comes out of solution as crystals — recrystallisation.",
+      "explain": "التبريد يقلل الذوبانية فيخرج المذاب الزائد من المحلول في صورة بلورات، وهذه هي إعادة التبلور (recrystallisation).",
       "ar": "بالتبريد تقل الذائبية فيخرج الزائد بلورات = إعادة تبلور.",
-      "src": "Try — Q2 (p. 40)"
+      "src": "جرّب — س2 (ص. 40)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Henry's law states that, at constant temperature, the solubility of a gas in a liquid is:",
+      "lang": "ar",
+      "q": "قانون هنري ينص على أن ذوبانية غاز في سائل عند درجة حرارة ثابتة:",
       "options": [
-        "directly proportional to the partial pressure of the gas",
-        "inversely proportional to the partial pressure of the gas",
-        "independent of the pressure",
-        "directly proportional to the volume of the liquid only"
+        "تتناسب طرديًا مع الضغط الجزئي للغاز",
+        "تتناسب عكسيًا مع الضغط الجزئي للغاز",
+        "لا تتأثر بالضغط",
+        "تتناسب طرديًا مع حجم السائل فقط"
       ],
       "answer": 0,
-      "explain": "Doubling the partial pressure of the gas doubles the amount dissolved at the same temperature.",
+      "explain": "مضاعفة الضغط الجزئي للغاز تضاعف الكمية المذابة عند نفس درجة الحرارة.",
       "ar": "قانون هنري: ذائبية الغاز بتتناسب طرديًا مع ضغطه الجزئي عند ثبات الحرارة.",
-      "src": "Lesson text (p. 40)"
+      "src": "نص الدرس (ص. 40)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "The solubility of most solids in water increases as the temperature rises.",
+      "lang": "ar",
+      "q": "ذوبانية معظم المواد الصلبة في الماء تزداد بارتفاع درجة الحرارة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. For most solids the dissolving process takes in heat, so raising the temperature raises the solubility.",
+      "explain": "صح. في معظم المواد الصلبة تمتص عملية الذوبان حرارة، فرفع درجة الحرارة يرفع الذوبانية.",
       "ar": "صح — ذائبية معظم الأملاح بتزيد بارتفاع الحرارة.",
-      "src": "Lesson text (p. 38)"
+      "src": "نص الدرس (ص. 38)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A saturated solution at a given temperature is one that:",
+      "lang": "ar",
+      "q": "المحلول المشبع عند درجة حرارة معينة هو الذي:",
       "options": [
-        "contains the maximum amount of solute that can dissolve at that temperature",
-        "contains more solute than it can dissolve",
-        "contains no solute at all",
-        "contains exactly half the maximum amount of solute"
+        "يحتوي على أكبر كمية مذاب يمكن أن تذوب عند تلك الدرجة",
+        "يحتوي على كمية مذاب أكبر من قدرته على الإذابة",
+        "لا يحتوي على أي مذاب",
+        "يحتوي على نصف أكبر كمية مذاب فقط"
       ],
       "answer": 0,
-      "explain": "A saturated solution holds the maximum solute possible at that temperature; extra solute stays undissolved.",
+      "explain": "المحلول المشبع يحمل أكبر كمية مذاب ممكنة عند تلك الدرجة، وأي مذاب زائد يبقى غير مذاب.",
       "ar": "المحلول المشبع فيه أقصى كمية مذابة عند درجة الحرارة دي.",
-      "src": "Lesson text (p. 38)"
+      "src": "نص الدرس (ص. 38)"
     }
   ],
   "essays": [
     {
-      "q": "State Henry's law and use it: at 20 °C, 5.58 × 10⁻³ mol of oxygen dissolves in 1.0 L of water under a partial pressure of 1.0 × 10⁵ Pa. How many grams of oxygen dissolve in 1.5 L of water at the same temperature under 2.0 × 10⁵ Pa? (O = 16)",
-      "a": "Henry's law: at constant temperature the solubility of a gas is directly proportional to its partial pressure. Doubling the pressure to 2.0 × 10⁵ Pa doubles the solubility to 1.12 × 10⁻² mol per litre, so 1.5 L holds 1.5 × 1.12 × 10⁻² ≈ 1.7 × 10⁻² mol. The mass is 1.7 × 10⁻² × 32 ≈ 0.54 g of oxygen."
+      "q": "اذكر قانون هنري وطبّقه: عند 20 °C يذوب 5.58 × 10⁻³ مول من الأكسجين في 1.0 L ماء تحت ضغط جزئي 1.0 × 10⁵ Pa. كم جرامًا من الأكسجين تذوب في 1.5 L ماء عند نفس درجة الحرارة وتحت 2.0 × 10⁵ Pa؟ (O = 16)",
+      "a": "قانون هنري: عند درجة حرارة ثابتة تتناسب ذوبانية الغاز طرديًا مع ضغطه الجزئي. مضاعفة الضغط إلى 2.0 × 10⁵ Pa تضاعف الذوبانية إلى 1.12 × 10⁻² مول لكل لتر، إذن 1.5 L تحتوي 1.5 × 1.12 × 10⁻² ≈ 1.7 × 10⁻² مول. والكتلة = 1.7 × 10⁻² × 32 ≈ 0.54 جم أكسجين."
     }
   ]
 }

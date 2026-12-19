@@ -2,51 +2,51 @@
   "id": "physics-2-3",
   "subject": "physics",
   "unit": "2",
-  "lesson": "The Simple Pendulum",
-  "lang": "en",
-  "unitBook": "Lesson 2-3 — The Simple Pendulum",
-  "title": "اختبر نفسك — The Simple Pendulum",
-  "book": "Physics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 90–95",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "البندول البسيط (The Simple Pendulum)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — البندول البسيط",
+  "title": "اختبر نفسك — البندول البسيط",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 90–95",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the period of a simple pendulum with a 5.0 m thread? (π = 3.14, g = 9.8 m/s²)",
+      "lang": "ar",
+      "q": "ما الزمن الدوري لبندول بسيط طول خيطه 5.0 m؟ (π = 3.14، g = 9.8 m/s²)",
       "options": [
-        "4.5 s",
-        "2.2 s",
-        "1.4 s",
-        "10 s"
+        "4.5 ث",
+        "2.2 ث",
+        "1.4 ث",
+        "10 ث"
       ],
       "answer": 0,
-      "explain": "T = 2π√(L/g) = 2π√(5.0/9.8) = 2π × 0.714 ≈ 4.5 s.",
+      "explain": "T = 2π√(L/g) = 2π√(5.0/9.8) = 2π × 0.714 ≈ 4.5 ث.",
       "ar": "T = ٢π√(L/g) = ٢π × ٠.٧١٤ ≈ ٤.٥ ثانية.",
-      "src": "Exercise (a) (p. 95)"
+      "src": "تمرين (أ) (ص. 95)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the period of a simple pendulum with a 7.2 m thread? (π = 3.14, g = 9.8 m/s²)",
+      "lang": "ar",
+      "q": "ما الزمن الدوري لبندول بسيط طول خيطه 7.2 m؟ (π = 3.14، g = 9.8 m/s²)",
       "options": [
-        "5.4 s",
-        "2.7 s",
-        "7.2 s",
-        "3.8 s"
+        "5.4 ث",
+        "2.7 ث",
+        "7.2 ث",
+        "3.8 ث"
       ],
       "answer": 0,
-      "explain": "T = 2π√(7.2/9.8) = 2π × 0.857 ≈ 5.4 s.",
+      "explain": "T = 2π√(7.2/9.8) = 2π × 0.857 ≈ 5.4 ث.",
       "ar": "T = ٢π√(٧.٢/٩.٨) ≈ ٥.٤ ثانية.",
-      "src": "Exercise (b) (p. 95)"
+      "src": "تمرين (ب) (ص. 95)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "By what factor does the period of a simple pendulum change if its thread length is doubled?",
+      "lang": "ar",
+      "q": "بأي معامل يتغير الزمن الدوري لبندول بسيط إذا تضاعف طول خيطه؟",
       "options": [
         "√2",
         "2",
@@ -54,61 +54,61 @@
         "4"
       ],
       "answer": 0,
-      "explain": "T ∝ √L, so doubling L multiplies the period by √2.",
+      "explain": "T ∝ √L، فمضاعفة L تضرب الزمن الدوري في √2.",
       "ar": "T ∝ √L، فلو الطول اتضاعف الدورة بتتضرب في √٢.",
-      "src": "Exercise (c)(ii) (p. 95)"
+      "src": "تمرين (ج)(ii) (ص. 95)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "By what factor does the period change if the mass of the bob is quadrupled?",
+      "lang": "ar",
+      "q": "بأي معامل يتغير الزمن الدوري إذا صارت كتلة الكرة أربعة أمثالها؟",
       "options": [
-        "It does not change",
+        "لا يتغير",
         "4",
         "2",
         "1/4"
       ],
       "answer": 0,
-      "explain": "The period of a simple pendulum does not depend on the bob mass, so the factor is 1.",
+      "explain": "الزمن الدوري للبندول البسيط لا يعتمد على كتلة الكرة، فالمعامل 1.",
       "ar": "الدورة مش بتعتمد على كتلة الكرة، فمفيش تغيير.",
-      "src": "Exercise (c)(iii) (p. 95)"
+      "src": "تمرين (ج)(iii) (ص. 95)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A simple pendulum has a 2.0 m thread. What is its period, and what happens to it if the bob is replaced by one of twice the mass? (π = 3.14, g = 9.8 m/s²)",
+      "lang": "ar",
+      "q": "بندول بسيط طول خيطه 2.0 m. ما زمنه الدوري، وماذا يحدث له إذا استُبدلت الكرة بأخرى كتلتها ضعفها؟ (π = 3.14، g = 9.8 m/s²)",
       "options": [
-        "2.8 s and the period stays the same",
-        "2.8 s and the period doubles",
-        "1.4 s and the period stays the same",
-        "2.0 s and the period halves"
+        "2.8 ث ويبقى الزمن الدوري كما هو",
+        "2.8 ث ويتضاعف الزمن الدوري",
+        "1.4 ث ويبقى الزمن الدوري كما هو",
+        "2.0 ث وينخفض الزمن الدوري إلى النصف"
       ],
       "answer": 0,
-      "explain": "T = 2π√(2.0/9.8) = 2π × 0.452 ≈ 2.8 s, and the period is independent of the bob mass, so it is unchanged.",
+      "explain": "T = 2π√(2.0/9.8) = 2π × 0.452 ≈ 2.8 ث، والزمن الدوري مستقل عن كتلة الكرة، فيبقى كما هو.",
       "ar": "T = ٢π√(٢/٩.٨) ≈ ٢.٨ ثانية، والدورة مش بتتغير بتغيير الكتلة.",
-      "src": "Exam-style question (p. 95)"
+      "src": "سؤال بنمط الامتحان (ص. 95)"
     },
     {
       "n": 6,
       "type": "tf",
-      "lang": "en",
-      "q": "For small angles the restoring force on a pendulum bob is proportional to its displacement, which is why the motion is simple harmonic.",
+      "lang": "ar",
+      "q": "عند الزوايا الصغيرة تتناسب قوة الإرجاع المؤثرة على كرة البندول مع إزاحتها، ولهذا تكون الحركة توافقية بسيطة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The tangential component is F = −mg sin θ, and for small θ, sin θ ≈ x/L, so F = −(mg/L)x with effective constant k = mg/L.",
+      "explain": "صح. المركبة المماسية F = −mg sin θ، وعند θ الصغيرة sin θ ≈ x/L، إذن F = −(mg/L)x بثابت فعال k = mg/L.",
       "ar": "صح — لزوايا صغيرة sin θ ≈ x/L، فالقوة بتبقى متناسبة مع الإزاحة.",
-      "src": "Lesson question answered (p. 95)"
+      "src": "سؤال الدرس محلولًا (ص. 95)"
     }
   ],
   "essays": [
     {
-      "q": "Derive the period of a simple pendulum and explain why neither the mass of the bob nor a small change in amplitude affects it.",
-      "a": "The weight's tangential component provides the restoring force, F = −mg sin θ. For small angles sin θ ≈ x/L, so F ≈ −(mg/L)x, which has the SHM form F = −kx with effective force constant k = mg/L. Substituting into T = 2π√(m/k) gives T = 2π√(L/g). The mass m cancels, so the period does not depend on the bob mass, and the small-angle approximation made the restoring force proportional to displacement regardless of how big that displacement is within the small-angle range, so the period is approximately independent of amplitude. For L = 2.0 m, T = 2π√(2.0/9.8) ≈ 2.8 s."
+      "q": "استنتج الزمن الدوري لبندول بسيط واشرح لماذا لا تؤثر فيه كتلة الكرة ولا تغير صغير في السعة.",
+      "a": "المركبة المماسية للوزن توفر قوة الإرجاع، F = −mg sin θ. وعند الزوايا الصغيرة sin θ ≈ x/L، إذن F ≈ −(mg/L)x، وهي على صورة الحركة التوافقية البسيطة F = −kx بثابت قوة فعال k = mg/L. وبالتعويض في T = 2π√(m/k) نحصل على T = 2π√(L/g). وتُختصر الكتلة m، فلا يعتمد الزمن الدوري على كتلة الكرة؛ وتقريب الزاوية الصغيرة جعل قوة الإرجاع متناسبة مع الإزاحة أيًا كان مقدارها داخل نطاق الزوايا الصغيرة، فالزمن الدوري مستقل تقريبًا عن السعة. وعند L = 2.0 m يكون T = 2π√(2.0/9.8) ≈ 2.8 ث."
     }
   ]
 }

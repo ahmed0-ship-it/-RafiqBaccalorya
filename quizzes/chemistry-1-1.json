@@ -2,19 +2,19 @@
   "id": "chemistry-1-1",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Changes of State",
-  "lang": "en",
-  "unitBook": "Lesson 1-1 — Changes of State",
-  "title": "اختبر نفسك — Changes of State",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 1–6",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "تغيرات الحالة (Changes of State)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — تغيرات الحالة",
+  "title": "اختبر نفسك — تغيرات الحالة",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 1–6",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which substance is expected to have the highest boiling point?",
+      "lang": "ar",
+      "q": "أي المواد يُتوقع أن تكون أعلى نقطة غليان؟",
       "options": [
         "CH₄",
         "H₂S",
@@ -22,45 +22,45 @@
         "CO₂"
       ],
       "answer": 2,
-      "explain": "Water forms hydrogen bonds between its molecules, so extra energy is needed to separate them, which raises the boiling point.",
+      "explain": "الماء يكوّن روابط هيدروجينية (hydrogen bonds) بين جزيئاته، فتحتاج طاقة إضافية لفصلها، وده يرفع نقطة الغليان.",
       "ar": "المية أعلى نقطة غليان لأن بين جزيئاتها روابط هيدروجينية محتاجة طاقة أكبر للفصل.",
-      "src": "Exercise — Choose the correct answer, Q1 (p. 5)"
+      "src": "تمرين — اختر الإجابة الصحيحة، س1 (ص. 5)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A scientist observes that substance X melts at a much higher temperature than substance Y. What can be inferred?",
+      "lang": "ar",
+      "q": "لاحظ عالم أن المادة X تنصهر عند درجة حرارة أعلى بكثير من المادة Y. ماذا يمكن أن نستنتج؟",
       "options": [
-        "Substance X has stronger attractive forces.",
-        "Substance X contains fewer particles.",
-        "Substance X has a lower molecular mass.",
-        "Substance X contains more gas particles."
+        "قوى التجاذب في المادة X أقوى.",
+        "المادة X تحتوي على عدد أقل من الجزيئات.",
+        "الكتلة الجزيئية للمادة X أقل.",
+        "المادة X تحتوي على عدد أكبر من جزيئات الغاز."
       ],
       "answer": 0,
-      "explain": "A higher melting point means more energy is needed to overcome the forces between the particles, so those forces are stronger.",
+      "explain": "نقطة الانصهار الأعلى معناها أننا محتاجين طاقة أكبر للتغلب على القوى بين الجزيئات، يعني القوى أقوى.",
       "ar": "نقطة انصهار أعلى معناها قوى تجاذب أقوى بين الجزيئات.",
-      "src": "Exercise — Choose the correct answer, Q2 (p. 5)"
+      "src": "تمرين — اختر الإجابة الصحيحة، س2 (ص. 5)"
     },
     {
       "n": 3,
       "type": "tf",
-      "lang": "en",
-      "q": "While a solid is melting, the temperature stays constant even though heat is still being added.",
+      "lang": "ar",
+      "q": "أثناء انصهار الجسم الصلب تبقى درجة الحرارة ثابتة رغم استمرار إضافة الحرارة.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The added heat (latent heat of fusion) is used to overcome the attractive forces between particles, not to raise the temperature.",
+      "explain": "صح. الحرارة المضافة (الحرارة الكامنة للانصهار latent heat of fusion) تُستخدم في التغلب على قوى التجاذب بين الجزيئات، مش في رفع درجة الحرارة.",
       "ar": "صح — الحرارة المستهلكة في الانصهار بتتكسر بيها القوى بين الجزيئات، فالحرارة ثابتة.",
-      "src": "Lesson text — heating curve (pp. 4–5)"
+      "src": "نص الدرس — منحنى التسخين (ص. 4–5)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "How much heat is needed to melt 36 g of ice at 0 °C? (heat of fusion of water = 6.0 kJ/mol; H = 1, O = 16)",
+      "lang": "ar",
+      "q": "ما كمية الحرارة اللازمة لصهر 36 جم من الجليد عند 0 °C؟ (حرارة الانصهار للماء = 6.0 kJ/mol؛ H = 1، O = 16)",
       "options": [
         "6 kJ",
         "12 kJ",
@@ -68,29 +68,29 @@
         "36 kJ"
       ],
       "answer": 1,
-      "explain": "36 g ÷ 18 g/mol = 2.0 mol, and 2.0 mol × 6.0 kJ/mol = 12 kJ.",
+      "explain": "36 جم ÷ 18 جم/مول = 2.0 مول، و2.0 مول × 6.0 kJ/مول = 12 kJ.",
       "ar": "٣٦ جم ÷ ١٨ = ٢ مول، × ٦ كيلوجول = ١٢ كيلوجول.",
-      "src": "Worked example (p. 2)"
+      "src": "مثال محلول (ص. 2)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "Water has a much lower molecular mass than H₂Te, yet water boils at a higher temperature.",
+      "lang": "ar",
+      "q": "الكتلة الجزيئية للماء أقل بكثير من H₂Te، ومع ذلك يغلي الماء عند درجة حرارة أعلى.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Molecular mass alone cannot explain boiling points; the hydrogen bonds between water molecules make its boiling point higher.",
+      "explain": "صح. الكتلة الجزيئية وحدها لا تفسر نقاط الغليان؛ الروابط الهيدروجينية بين جزيئات الماء هي التي ترفع نقطة غليانه.",
       "ar": "صح — كتلة الجزيء لوحدها مش بتفسّر الغليان، الروابط الهيدروجينية في المية هي السبب.",
-      "src": "Challenge Your Thinking (p. 6)"
+      "src": "تحدي التفكير (ص. 6)"
     }
   ],
   "essays": [
     {
-      "q": "How many kJ of heat are required to heat 9.0 g of ice at 0 °C to water at 80 °C? Answer to two significant figures. (Heat of fusion of ice = 6.0 kJ/mol, specific heat capacity of water = 4.2 J/(g·K), H = 1, O = 16.)",
-      "a": "9.0 g ÷ 18 g/mol = 0.50 mol, so melting needs 0.50 × 6.0 = 3.0 kJ. Heating the water from 0 °C to 80 °C needs 9.0 × 4.2 × 80 = 3024 J = 3.0 kJ. Total = 3.0 + 3.0 = 6.0 kJ (two significant figures)."
+      "q": "ما كمية الحرارة بالكيلوجول اللازمة لتسخين 9.0 جم من الجليد عند 0 °C إلى ماء عند 80 °C؟ اكتب الإجابة برقمين معنويين. (حرارة انصهار الجليد = 6.0 kJ/mol، والحرارة النوعية للماء = 4.2 J/(g·K)، H = 1، O = 16.)",
+      "a": "9.0 جم ÷ 18 جم/مول = 0.50 مول، إذن الانصهار يحتاج 0.50 × 6.0 = 3.0 kJ. وتسخين الماء من 0 °C إلى 80 °C يحتاج 9.0 × 4.2 × 80 = 3024 J = 3.0 kJ. الإجمالي = 3.0 + 3.0 = 6.0 kJ (برقمين معنويين)."
     }
   ]
 }

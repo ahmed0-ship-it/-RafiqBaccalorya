@@ -3,82 +3,82 @@
   "subject": "programming",
   "unit": "3",
   "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
-  "lang": "en",
-  "unitBook": "Lesson 3-3",
+  "lang": "ar",
+  "unitBook": "الدرس 3-3",
   "title": "اختبر نفسك — أساسيات تكنولوجيا الواجهة الأمامية",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 69–75",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 69–75",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does HTML do in a web page?",
+      "lang": "ar",
+      "q": "ماذا تفعل لغة HTML في صفحة الويب؟",
       "options": [
-        "It defines the structure — headings, paragraphs and links",
-        "It adds colours and fonts",
-        "It adds behaviour and interactivity",
-        "It stores the data"
+        "تحدد البنية: العناوين والفقرات والروابط",
+        "تضيف الألوان والخطوط",
+        "تضيف السلوك والتفاعل",
+        "تخزن البيانات"
       ],
       "answer": 0,
-      "explain": "« HTML builds the structure — the headings, paragraphs, and links, like the frame of a building. »",
+      "explain": "HTML تبني البنية، أي العناوين والفقرات والروابط، مثل هيكل المبنى.",
       "ar": "HTML: الهيكل.",
-      "src": "Point!, p. 70"
+      "src": "ملاحظة مهمة (ص. 70)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does CSS do?",
+      "lang": "ar",
+      "q": "ماذا تفعل لغة CSS؟",
       "options": [
-        "It adds the appearance — colours, layout and fonts",
-        "It defines the structure",
-        "It adds behaviour and interactivity",
-        "It sends requests to the server"
+        "تضيف المظهر: الألوان والتنسيق والخطوط",
+        "تحدد البنية",
+        "تضيف السلوك والتفاعل",
+        "ترسل الطلبات إلى الخادم"
       ],
       "answer": 0,
-      "explain": "« CSS adds the appearance — colours, layout, and fonts, like a building's interior. »",
+      "explain": "CSS تضيف المظهر، أي الألوان والتنسيق والخطوط، مثل تشطيب المبنى من الداخل.",
       "ar": "CSS: الشكل والألوان.",
-      "src": "p. 70"
+      "src": "ص. 70"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does JavaScript add to a page?",
+      "lang": "ar",
+      "q": "ماذا تضيف JavaScript إلى الصفحة؟",
       "options": [
-        "Behaviour and interactivity",
-        "Structure",
-        "Appearance",
-        "Data storage"
+        "السلوك والتفاعل",
+        "البنية",
+        "المظهر",
+        "تخزين البيانات"
       ],
       "answer": 0,
-      "explain": "« JavaScript adds behavior — search boxes that respond, buttons that count, screens that update. »",
+      "explain": "JavaScript تضيف السلوك: خانات بحث تستجيب، وأزرار تعدّ، وشاشات تتحدث.",
       "ar": "JavaScript: السلوك والتفاعل.",
-      "src": "p. 70"
+      "src": "ص. 70"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is semantic HTML?",
+      "lang": "ar",
+      "q": "ما هي HTML الدلالية (semantic HTML)؟",
       "options": [
-        "Describing each part of a page with tags that indicate its meaning",
-        "Using only colours to describe a page",
-        "Writing all the code in JavaScript",
-        "Storing the page in a database"
+        "وصف كل جزء من الصفحة بوسوم تدل على معناه",
+        "استخدام الألوان وحدها لوصف الصفحة",
+        "كتابة كل الكود بلغة JavaScript",
+        "تخزين الصفحة في قاعدة بيانات"
       ],
       "answer": 0,
-      "explain": "« Semantic HTML … the concept of describing each part of a web page using element names (tags) that indicate their meaning. »",
+      "explain": "HTML الدلالية هي فكرة وصف كل جزء من صفحة الويب بأسماء عناصر (وسوم) تدل على معناه.",
       "ar": "HTML الدلالي: تاجات بمعنى.",
-      "src": "p. 71"
+      "src": "ص. 71"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tag is used for navigation?",
+      "lang": "ar",
+      "q": "أي وسم يُستخدم للتنقل؟",
       "options": [
         "<nav>",
         "<header>",
@@ -86,125 +86,125 @@
         "<footer>"
       ],
       "answer": 0,
-      "explain": "« Use <header> at the top, <nav> for navigation, <main> for the body, and <footer> at the bottom. »",
+      "explain": "استخدم <header> في الأعلى، و<nav> للتنقل، و<main> للمتن، و<footer> في الأسفل.",
       "ar": "<nav> للتنقل.",
-      "src": "p. 71"
+      "src": "ص. 71"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is a benefit of semantic HTML?",
+      "lang": "ar",
+      "q": "أي مما يلي فائدة من فوائد HTML الدلالية؟",
       "options": [
-        "Improved accessibility — screen readers can understand the structure",
-        "It makes the page load without a server",
-        "It encrypts the page",
-        "It replaces CSS"
+        "تحسين إمكانية الوصول، لأن قارئات الشاشة تستطيع فهم البنية",
+        "تجعل الصفحة تعمل بدون خادم",
+        "تشفّر الصفحة",
+        "تستبدل CSS"
       ],
       "answer": 0,
-      "explain": "Benefit ①: improved accessibility, because screen reader software can correctly understand the structure of the page.",
+      "explain": "الفائدة الأولى: تحسين إمكانية الوصول، لأن برامج قارئات الشاشة تستطيع فهم بنية الصفحة فهمًا صحيحًا.",
       "ar": "فايدة: الوصولية (accessibility).",
-      "src": "p. 71"
+      "src": "ص. 71"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is responsive design?",
+      "lang": "ar",
+      "q": "ما هو التصميم المتجاوب (responsive design)؟",
       "options": [
-        "A concept in which the layout is automatically adjusted according to different screen sizes",
-        "A design that uses only one colour",
-        "A design that works only on PCs",
-        "A design without images"
+        "فكرة يُعدَّل فيها التنسيق تلقائيًا وفق أحجام الشاشات المختلفة",
+        "تصميم يستخدم لونًا واحدًا فقط",
+        "تصميم يعمل على الكمبيوتر فقط",
+        "تصميم بلا صور"
       ],
       "answer": 0,
-      "explain": "Worked Example C: responsive design adjusts the layout according to different screen sizes.",
+      "explain": "التصميم المتجاوب يعدّل التنسيق وفق أحجام الشاشات المختلفة.",
       "ar": "تصميم يتظبط على كل الشاشات.",
-      "src": "Worked Example, p. 72"
+      "src": "مثال محلول (ص. 72)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does using a framework provide?",
+      "lang": "ar",
+      "q": "ماذا يوفر استخدام إطار عمل (framework)؟",
       "options": [
-        "It removes the need to write all the code from scratch",
-        "It replaces HTML completely",
-        "It encrypts the page",
-        "It stores the data"
+        "يرفع الحاجة إلى كتابة كل الكود من الصفر",
+        "يستبدل HTML تمامًا",
+        "يشفّر الصفحة",
+        "يخزن البيانات"
       ],
       "answer": 0,
-      "explain": "Worked Example D: a framework eliminates the need to write all code from scratch and allows efficient development.",
+      "explain": "إطار العمل يلغي الحاجة إلى كتابة كل الكود من الصفر ويتيح تطويرًا أكثر كفاءة.",
       "ar": "الفريمورك بيوفر كتابة كل حاجة من الصفر.",
-      "src": "Worked Example, p. 72"
+      "src": "مثال محلول (ص. 72)"
     },
     {
       "n": 9,
       "type": "mcq",
-      "lang": "en",
-      "q": "What does SEO mean?",
+      "lang": "ar",
+      "q": "ماذا يعني اختصار SEO؟",
       "options": [
-        "Being found by search engines",
-        "Secure encryption online",
-        "A type of server error",
-        "A JavaScript framework"
+        "أن تجدك محركات البحث",
+        "تشفير آمن عبر الإنترنت",
+        "نوع من أخطاء الخادم",
+        "إطار عمل للـJavaScript"
       ],
       "answer": 0,
-      "explain": "Key terms: SEO — being found by search engines.",
+      "explain": "المصطلحات الأساسية: SEO — أن تجدك محركات البحث.",
       "ar": "SEO: ظهور في محركات البحث.",
-      "src": "Key Terms, p. 74"
+      "src": "المصطلحات الأساسية (ص. 74)"
     },
     {
       "n": 10,
       "type": "tf",
-      "lang": "en",
-      "q": "CSS is a technology that adds behaviour to a web page.",
+      "lang": "ar",
+      "q": "CSS تقنية تضيف السلوك إلى صفحة الويب.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — CSS adds appearance; JavaScript adds behaviour.",
+      "explain": "خطأ — CSS تضيف المظهر، وJavaScript تضيف السلوك.",
       "ar": "غلط — CSS للشكل.",
-      "src": "Worked Example, p. 72"
+      "src": "مثال محلول (ص. 72)"
     },
     {
       "n": 11,
       "type": "tf",
-      "lang": "en",
-      "q": "HTML is a technology that defines the structure (skeleton) of a web page.",
+      "lang": "ar",
+      "q": "HTML تقنية تحدد البنية (الهيكل) لصفحة الويب.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — HTML is the structure.",
+      "explain": "صح — HTML هي البنية.",
       "ar": "صح.",
-      "src": "Worked Example, p. 72"
+      "src": "مثال محلول (ص. 72)"
     },
     {
       "n": 12,
       "type": "mcq",
-      "lang": "en",
-      "q": "Fill in the blank: « … the concept of adjusting the layout according to different screen sizes such as PCs, smartphones and tablets is called ( d ). »",
+      "lang": "ar",
+      "q": "أكمل الفراغ: «فكرة تعديل التنسيق وفق أحجام الشاشات المختلفة مثل الكمبيوتر والهواتف الذكية والأجهزة اللوحية تسمى ( د ).»",
       "options": [
-        "responsive design",
-        "semantic HTML",
-        "an API",
-        "a status code"
+        "التصميم المتجاوب",
+        "HTML الدلالية",
+        "واجهة برمجة API",
+        "رمز الحالة"
       ],
       "answer": 0,
-      "explain": "The Exercise passage defines (d) as responsive design.",
+      "explain": "نص التمرين يعرّف البند (د) بأنه التصميم المتجاوب.",
       "ar": "responsive design.",
-      "src": "Exercise, p. 75"
+      "src": "تمرين (ص. 75)"
     }
   ],
   "essays": [
     {
-      "q": "A school club wants a page with a sign-up counter that works on phones and is easy for screen readers. Recommend how to separate HTML, CSS and JavaScript, and give two reasons for the separation.",
-      "a": "The three technologies should be separated by role. HTML holds the content and structure: a <header> with the club name, a <nav> for the menu, a <main> containing the sign-up form and the counter, and a <footer> for contact details — using semantic tags rather than plain boxes. CSS holds the appearance: colours, spacing and layout, plus a responsive design that adjusts the layout to phone, tablet and PC widths. JavaScript holds the behaviour: it reads the form, sends the sign-up with a POST request, and updates the counter without reloading the page. Two reasons for separating them: each part can be changed without breaking the others, so a new colour scheme or a new rule does not touch the structure; and semantic HTML plus separate CSS improves accessibility, because a screen reader can understand the structure of the page and announce the counter correctly."
+      "q": "يريد نادي مدرسي صفحة فيها عدّاد للتسجيل يعمل على الهواتف ويسهل على قارئات الشاشة. اقترح كيف تفصل بين HTML وCSS وJavaScript، وأعطِ سببين لهذا الفصل.",
+      "a": "يجب فصل التقنيات الثلاث بحسب الدور. فـHTML تحمل المحتوى والبنية: <header> فيه اسم النادي، و<nav> للقائمة، و<main> يحتوي نموذج التسجيل والعداد، و<footer> لبيانات التواصل، باستخدام وسوم دلالية لا مربعات عادية. وCSS تحمل المظهر: الألوان والمسافات والتنسيق، مع تصميم متجاوب يعدّل التنسيق لعرض الهاتف والجهاز اللوحي والكمبيوتر. وJavaScript تحمل السلوك: تقرأ النموذج، وترسل التسجيل بطلب POST، وتحدّث العداد دون إعادة تحميل الصفحة. وسببان للفصل: كل جزء يمكن تغييره دون كسر الآخرين، فتغيير الألوان أو قاعدة جديدة لا يمس البنية؛ وHTML الدلالية مع CSS منفصلة تحسّن إمكانية الوصول، لأن قارئ الشاشة يستطيع فهم بنية الصفحة وإعلان العداد إعلانًا صحيحًا."
     }
   ]
 }

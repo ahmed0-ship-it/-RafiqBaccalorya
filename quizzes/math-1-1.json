@@ -2,19 +2,19 @@
   "id": "math-1-1",
   "subject": "math",
   "unit": "1",
-  "lesson": "نظرية ذات الحدين ونظرية متعددة الحدود",
-  "lang": "en",
-  "unitBook": "Lesson 1-1 — نظرية ذات الحدين ونظرية متعددة الحدود",
+  "lesson": "نظرية ذات الحدين ونظرية متعددة الحدود (Binomial and Multinomial Theorems)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — نظرية ذات الحدين ونظرية متعددة الحدود",
   "title": "اختبر نفسك — نظرية ذات الحدين ونظرية متعددة الحدود",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 4–9",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 4–9",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of x⁴y⁴ in the expansion of (2x − y)⁸?",
+      "lang": "ar",
+      "q": "ما معامل x⁴y⁴ في مفكوك (2x − y)⁸؟",
       "options": [
         "1120",
         "70",
@@ -22,15 +22,15 @@
         "17920"
       ],
       "answer": 0,
-      "explain": "The term is ⁸C₄ (2x)⁴ (−y)⁴ = 70 × 16x⁴ × y⁴ = 1120x⁴y⁴.",
+      "explain": "الحد هو ⁸C₄ (2x)⁴ (−y)⁴ = 70 × 16x⁴ × y⁴ = 1120x⁴y⁴.",
       "ar": "المعامل = ⁸C₄ × ٢⁴ = ٧٠ × ١٦ = ١١٢٠.",
-      "src": "Exercise 1(a) (p. 6)"
+      "src": "تمرين 1(أ) (ص. 6)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of ab³ in the expansion of (3a + b)⁴?",
+      "lang": "ar",
+      "q": "ما معامل ab³ في مفكوك (3a + b)⁴؟",
       "options": [
         "12",
         "4",
@@ -38,15 +38,15 @@
         "54"
       ],
       "answer": 0,
-      "explain": "The term with a¹b³ is ⁴C₁ (3a)¹ b³ = 4 × 3ab³ = 12ab³.",
+      "explain": "الحد الذي فيه a¹b³ هو ⁴C₁ (3a)¹ b³ = 4 × 3ab³ = 12ab³.",
       "ar": "المعامل = ⁴C₁ × ٣ = ١٢.",
-      "src": "Exercise 1(b) (p. 6)"
+      "src": "تمرين 1(ب) (ص. 6)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of x³y² in the expansion of (x − 4y)⁵?",
+      "lang": "ar",
+      "q": "ما معامل x³y² في مفكوك (x − 4y)⁵؟",
       "options": [
         "160",
         "−160",
@@ -54,15 +54,15 @@
         "−640"
       ],
       "answer": 0,
-      "explain": "⁵C₂ x³ (−4y)² = 10 × 16 = 160, positive because the power of −4y is even.",
+      "explain": "⁵C₂ x³ (−4y)² = 10 × 16 = 160، والإشارة موجبة لأن أُس (−4y) زوجي.",
       "ar": "⁵C₂ × (−٤)² = ١٠ × ١٦ = ١٦٠ (الإشارة موجبة لأن الأس زوجي).",
-      "src": "Exercise 1(c) (p. 6)"
+      "src": "تمرين 1(ج) (ص. 6)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of x⁶ in the expansion of (2x² − 1)⁶?",
+      "lang": "ar",
+      "q": "ما معامل x⁶ في مفكوك (2x² − 1)⁶؟",
       "options": [
         "−160",
         "160",
@@ -70,15 +70,15 @@
         "−20"
       ],
       "answer": 0,
-      "explain": "x⁶ comes from (2x²)³, so the term is ⁶C₃ (2x²)³ (−1)³ = 20 × 8x⁶ × (−1) = −160x⁶.",
+      "explain": "x⁶ يأتي من (2x²)³، فالحد هو ⁶C₃ (2x²)³ (−1)³ = 20 × 8x⁶ × (−1) = −160x⁶.",
       "ar": "⁶C₃ × ٢³ × (−١)³ = ٢٠ × ٨ × (−١) = −١٦٠.",
-      "src": "Exercise 1(g) (p. 6)"
+      "src": "تمرين 1(ز) (ص. 6)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of x⁴y²z in the expansion of (x + y + z)⁷?",
+      "lang": "ar",
+      "q": "ما معامل x⁴y²z في مفكوك (x + y + z)⁷؟",
       "options": [
         "105",
         "42",
@@ -86,15 +86,15 @@
         "140"
       ],
       "answer": 0,
-      "explain": "By the multinomial theorem the coefficient is 7!/(4!2!1!) = 105.",
+      "explain": "بنظرية متعددة الحدود (multinomial theorem) يكون المعامل 7!/(4!2!1!) = 105.",
       "ar": "٧!/(٤!٢!١!) = ١٠٥.",
-      "src": "Exercise 1(a) (p. 8)"
+      "src": "تمرين 1(أ) (ص. 8)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the coefficient of a²b³c² in the expansion of (a + 2b − 3c)⁷?",
+      "lang": "ar",
+      "q": "ما معامل a²b³c² في مفكوك (a + 2b − 3c)⁷؟",
       "options": [
         "15120",
         "210",
@@ -104,13 +104,13 @@
       "answer": 0,
       "explain": "7!/(2!3!2!) × (1)² × (2)³ × (−3)² = 210 × 8 × 9 = 15120.",
       "ar": "٢١٠ × ٨ × ٩ = ١٥١٢٠.",
-      "src": "Exercise 3(a) (p. 8)"
+      "src": "تمرين 3(أ) (ص. 8)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "If (1 + x)⁵ = a + bx + cx² + dx³ + ex⁴ + fx⁵, what is a + b + c + d + e + f?",
+      "lang": "ar",
+      "q": "إذا كان (1 + x)⁵ = a + bx + cx² + dx³ + ex⁴ + fx⁵، فما a + b + c + d + e + f؟",
       "options": [
         "32",
         "16",
@@ -118,15 +118,15 @@
         "31"
       ],
       "answer": 0,
-      "explain": "Putting x = 1 makes every term a coefficient, so the sum is (1 + 1)⁵ = 32.",
+      "explain": "التعويض بـx = 1 يجعل كل حد معاملًا، فالمجموع = (1 + 1)⁵ = 32.",
       "ar": "عوّض x = ١ فالمجموع = ٢⁵ = ٣٢.",
-      "src": "Challenge (p. 6)"
+      "src": "تحدٍّ (ص. 6)"
     }
   ],
   "essays": [
     {
-      "q": "State how the binomial and multinomial theorems give the coefficient of a chosen term without expanding, and use them to find the coefficient of x⁴y²z in (x + y + z)⁷ and of x⁶ in (2x² − 1)⁶.",
-      "a": "In (a + b)ⁿ the term containing aⁿ⁻ʳbʳ is ⁿCᵣ aⁿ⁻ʳ bʳ, where ⁿCᵣ = n!/(r!(n−r)!) counts the ways of choosing r factors of b. In (a + b + c)ⁿ the term containing aᵖb^q c^r is (n!/(p!q!r!)) aᵖ b^q c^r, with p + q + r = n. For (x + y + z)⁷ with x⁴y²z: p = 4, q = 2, r = 1, so the coefficient is 7!/(4!2!1!) = 105. For x⁶ in (2x² − 1)⁶ we need (x²)³, so r = 3: ⁶C₃ (2x²)³ (−1)³ = 20 × 8 × (−1) = −160."
+      "q": "اذكر كيف تعطي نظرية ذات الحدين ونظرية متعددة الحدود معامل حد معين دون فك القوسين، واستخدمهما في إيجاد معامل x⁴y²z في (x + y + z)⁷ ومعامل x⁶ في (2x² − 1)⁶.",
+      "a": "في (a + b)ⁿ يكون الحد الذي يحتوي aⁿ⁻ʳbʳ هو ⁿCᵣ aⁿ⁻ʳ bʳ، حيث ⁿCᵣ = n!/(r!(n−r)!) يحسب عدد طرق اختيار r عاملًا من b. وفي (a + b + c)ⁿ يكون الحد الذي يحتوي aᵖb^q c^r هو (n!/(p!q!r!)) aᵖ b^q c^r، مع p + q + r = n. ولـ(x + y + z)⁷ مع x⁴y²z يكون p = 4 وq = 2 وr = 1، فالمعامل 7!/(4!2!1!) = 105. ولـx⁶ في (2x² − 1)⁶ نحتاج (x²)³، إذن r = 3، ويكون ⁶C₃ (2x²)³ (−1)³ = 20 × 8 × (−1) = −160."
     }
   ]
 }

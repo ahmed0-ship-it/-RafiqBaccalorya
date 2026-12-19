@@ -2,97 +2,97 @@
   "id": "chemistry-1-5",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Ideal Gas Equation",
-  "lang": "en",
-  "unitBook": "Lesson 1-5 — Ideal Gas Equation",
-  "title": "اختبر نفسك — Ideal Gas Equation",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 22–25",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "معادلة الغاز المثالي (Ideal Gas Equation)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-5 — معادلة الغاز المثالي",
+  "title": "اختبر نفسك — معادلة الغاز المثالي",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 22–25",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why is the value of the gas constant R the same for all ideal gases?",
+      "lang": "ar",
+      "q": "لماذا تكون قيمة ثابت الغاز R واحدة لكل الغازات المثالية؟",
       "options": [
-        "Because all gases behave the same way under the same conditions.",
-        "Because all gases have the same colour under the same conditions.",
-        "Because all gases have the same mass under the same conditions.",
-        "Because all gases have the same density under the same conditions."
+        "لأن كل الغازات تسلك السلوك نفسه تحت الظروف نفسها.",
+        "لأن كل الغازات لها اللون نفسه تحت الظروف نفسها.",
+        "لأن كل الغازات لها الكتلة نفسها تحت الظروف نفسها.",
+        "لأن كل الغازات لها الكثافة نفسها تحت الظروف نفسها."
       ],
       "answer": 0,
-      "explain": "R comes from the ideal gas model, which treats every gas the same way: the same number of moles occupies the same volume at the same pressure and temperature.",
+      "explain": "الثابت R ناتج من نموذج الغاز المثالي الذي يعامل كل غاز بالطريقة نفسها: العدد نفسه من المولات يشغل الحجم نفسه عند الضغط ودرجة الحرارة نفسيهما.",
       "ar": "R ثابت لكل الغازات لأن كل الغازات المثالية بتتصرف بنفس الطريقة عند نفس الظروف.",
-      "src": "Exercise — Q1 (p. 25)"
+      "src": "تمرين — س1 (ص. 25)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "A chemist measures the mass, pressure, volume and temperature of an unknown gas to calculate its molar mass. Which quantity is needed in addition to P, V and T?",
+      "lang": "ar",
+      "q": "كيميائي قاس كتلة غاز مجهول وضغطه وحجمه ودرجة حرارته ليحسب كتلته المولية. أي كمية يحتاجها بالإضافة إلى P وV وT؟",
       "options": [
-        "The mass of the gas sample",
-        "The atomic radius",
-        "The colour of the gas",
-        "The density of water"
+        "كتلة عينة الغاز",
+        "نصف قطر الذرة",
+        "لون الغاز",
+        "كثافة الماء"
       ],
       "answer": 0,
-      "explain": "Molar mass = mass ÷ number of moles, and the moles come from PV = nRT, so the mass of the sample is needed.",
+      "explain": "الكتلة المولية = الكتلة ÷ عدد المولات، والمولات نحسبها من PV = nRT، فمحتاجين كتلة العينة.",
       "ar": "الكتلة المولية = الكتلة ÷ عدد المولات، فمحتاج كتلة العينة.",
-      "src": "Exercise — Q2 (p. 25)"
+      "src": "تمرين — س2 (ص. 25)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "1.2 g of a volatile substance is completely vaporised to 1.2 L at 77 °C and 1.0 × 10⁵ Pa. What is its relative molecular mass? (R = 8.3 × 10³ Pa·L/(K·mol))",
+      "lang": "ar",
+      "q": "1.2 جم من مادة متطايرة تتبخر تمامًا إلى 1.2 L عند 77 °C و1.0 × 10⁵ Pa. ما كتلتها الجزيئية النسبية؟ (R = 8.3 × 10³ Pa·L/(K·mol))",
       "options": [
-        "About 29",
-        "About 12",
-        "About 44",
-        "About 60"
+        "حوالي 29",
+        "حوالي 12",
+        "حوالي 44",
+        "حوالي 60"
       ],
       "answer": 0,
-      "explain": "n = PV/RT = (1.0 × 10⁵ × 1.2) / (8.3 × 10³ × 350) ≈ 0.041 mol, so M = 1.2 / 0.041 ≈ 29.",
+      "explain": "n = PV/RT = (1.0 × 10⁵ × 1.2) / (8.3 × 10³ × 350) ≈ 0.041 مول، إذن M = 1.2 / 0.041 ≈ 29.",
       "ar": "n = PV/RT ≈ ٠.٠٤١ مول، والكتلة المولية ≈ ١.٢ ÷ ٠.٠٤١ ≈ ٢٩.",
-      "src": "Answer the following questions, Q2(a) (p. 25)"
+      "src": "أجب عن الأسئلة التالية، س2(أ) (ص. 25)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "In PV = nRT the temperature must be expressed in kelvin.",
+      "lang": "ar",
+      "q": "في المعادلة PV = nRT يجب التعبير عن درجة الحرارة بالكلفن.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The equation uses absolute temperature, so Celsius must be converted (T = t + 273).",
+      "explain": "صح. المعادلة تستخدم درجة الحرارة المطلقة، فلازم تحويل السلزيوس (T = t + 273).",
       "ar": "صح — لازم الحرارة بالكلفن، T = t + 273.",
-      "src": "Lesson text (p. 23)"
+      "src": "نص الدرس (ص. 23)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A gas has a density of 2.4 g/L at 27 °C and 1.00 × 10⁵ Pa. What is its relative molecular mass?",
+      "lang": "ar",
+      "q": "كثافة غاز 2.4 جم/لتر عند 27 °C و1.00 × 10⁵ Pa. ما كتلته الجزيئية النسبية؟",
       "options": [
-        "About 60",
-        "About 24",
-        "About 30",
-        "About 120"
+        "حوالي 60",
+        "حوالي 24",
+        "حوالي 30",
+        "حوالي 120"
       ],
       "answer": 0,
       "explain": "M = dRT/P = (2.4 × 8.3 × 10³ × 300) / 1.00 × 10⁵ ≈ 60.",
       "ar": "M = الكثافة × R × T ÷ الضغط ≈ ٦٠.",
-      "src": "Answer the following questions, Q2(c) (p. 25)"
+      "src": "أجب عن الأسئلة التالية، س2(ج) (ص. 25)"
     }
   ],
   "essays": [
     {
-      "q": "A gas sample of mass 7.6 g occupies 4.15 L at 17 °C and 2.32 × 10⁵ Pa. Find its relative molecular mass. (R = 8.3 × 10³ Pa·L/(K·mol))",
-      "a": "Convert the temperature to kelvin: 17 + 273 = 290 K. From PV = nRT, n = (2.32 × 10⁵ × 4.15) / (8.3 × 10³ × 290) ≈ 0.40 mol. Then M = m/n = 7.6 / 0.40 = 19 g/mol, so the relative molecular mass is about 19."
+      "q": "عينة غاز كتلتها 7.6 جم تشغل 4.15 L عند 17 °C و2.32 × 10⁵ Pa. أوجد كتلتها الجزيئية النسبية. (R = 8.3 × 10³ Pa·L/(K·mol))",
+      "a": "نحوّل درجة الحرارة إلى كلفن: 17 + 273 = 290 K. ومن PV = nRT، n = (2.32 × 10⁵ × 4.15) / (8.3 × 10³ × 290) ≈ 0.40 مول. ثم M = m/n = 7.6 / 0.40 = 19 جم/مول، فالكتلة الجزيئية النسبية حوالي 19."
     }
   ]
 }

@@ -2,35 +2,35 @@
   "id": "chemistry-1-4",
   "subject": "chemistry",
   "unit": "1",
-  "lesson": "Gas Laws",
-  "lang": "en",
-  "unitBook": "Lesson 1-4 — Gas Laws",
-  "title": "اختبر نفسك — Gas Laws",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 17–21",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "قوانين الغازات (Gas Laws)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — قوانين الغازات",
+  "title": "اختبر نفسك — قوانين الغازات",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 17–21",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "A balloon is cooled while the pressure remains constant. According to Charles's law:",
+      "lang": "ar",
+      "q": "يُبرَّد بالون مع بقاء الضغط ثابتًا. وفقًا لقانون شارل:",
       "options": [
-        "the volume increases",
-        "the volume decreases",
-        "the pressure increases",
-        "the number of moles increases"
+        "يزداد الحجم",
+        "يقل الحجم",
+        "يزداد الضغط",
+        "يزداد عدد المولات"
       ],
       "answer": 1,
-      "explain": "At constant pressure the volume is directly proportional to the absolute temperature, so cooling lowers the volume.",
+      "explain": "عند ضغط ثابت يتناسب الحجم طرديًا مع درجة الحرارة المطلقة، فالتبريد يقلل الحجم.",
       "ar": "عند ضغط ثابت الحجم يتناسب طرديًا مع الحرارة المطلقة، فالتبريد بيقلل الحجم.",
-      "src": "Exercise — Q1 (p. 20)"
+      "src": "تمرين — س1 (ص. 20)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "4.0 L of a gas at 1.0 × 10⁵ Pa is compressed to 2.0 × 10⁵ Pa at constant temperature. What is the new volume?",
+      "lang": "ar",
+      "q": "4.0 L من غاز عند 1.0 × 10⁵ Pa تُضغط إلى 2.0 × 10⁵ Pa عند درجة حرارة ثابتة. ما الحجم الجديد؟",
       "options": [
         "1.0 L",
         "2.0 L",
@@ -38,15 +38,15 @@
         "8.0 L"
       ],
       "answer": 1,
-      "explain": "Boyle's law: P₁V₁ = P₂V₂, so 1.0 × 10⁵ × 4.0 = 2.0 × 10⁵ × V₂, giving V₂ = 2.0 L.",
+      "explain": "قانون بويل (Boyle's law): P₁V₁ = P₂V₂، إذن 1.0 × 10⁵ × 4.0 = 2.0 × 10⁵ × V₂، ومنها V₂ = 2.0 L.",
       "ar": "قانون بويل: الضغط × الحجم ثابت، فالحجم يبقى ٢ لتر.",
-      "src": "Try (a) (p. 20)"
+      "src": "جرّب (أ) (ص. 20)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "2.00 L of a gas at 27 °C and 2.0 × 10⁵ Pa is expanded to 2.50 L at constant pressure. What is the new temperature in °C?",
+      "lang": "ar",
+      "q": "2.00 L من غاز عند 27 °C و2.0 × 10⁵ Pa تتمدد إلى 2.50 L عند ضغط ثابت. ما درجة الحرارة الجديدة بالسلزيوس؟",
       "options": [
         "102 °C",
         "75 °C",
@@ -54,29 +54,29 @@
         "150 °C"
       ],
       "answer": 0,
-      "explain": "V₁/T₁ = V₂/T₂ with T in kelvin: 2.00/300 = 2.50/T₂, so T₂ = 375 K = 102 °C.",
+      "explain": "V₁/T₁ = V₂/T₂ مع درجة الحرارة بالكلفن: 2.00/300 = 2.50/T₂، إذن T₂ = 375 K = 102 °C.",
       "ar": "٢/٣٠٠ = ٢.٥/T، فـ T = ٣٧٥ كلفن = ١٠٢ °م.",
-      "src": "Try (b) (p. 20)"
+      "src": "جرّب (ب) (ص. 20)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "In gas-law calculations the temperature must be expressed in kelvin.",
+      "lang": "ar",
+      "q": "في حسابات قوانين الغازات يجب التعبير عن درجة الحرارة بالكلفن.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The laws are proportional to absolute temperature, so Celsius values must be converted to kelvin first.",
+      "explain": "صح. القوانين تتناسب مع درجة الحرارة المطلقة، فلازم تحويل السلزيوس إلى كلفن أولًا.",
       "ar": "صح — القوانين بتعتمد على الحرارة المطلقة، فلازم نحول لكلفن.",
-      "src": "Equation box (p. 18)"
+      "src": "صندوق المعادلات (ص. 18)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "A gas at 0 °C and 1.0 × 10⁵ Pa is heated to 97 °C at constant volume. What is the new pressure?",
+      "lang": "ar",
+      "q": "غاز عند 0 °C و1.0 × 10⁵ Pa يُسخَّن إلى 97 °C عند حجم ثابت. ما الضغط الجديد؟",
       "options": [
         "1.4 × 10⁵ Pa",
         "1.0 × 10⁵ Pa",
@@ -84,15 +84,15 @@
         "3.6 × 10⁴ Pa"
       ],
       "answer": 0,
-      "explain": "P₁/T₁ = P₂/T₂: 1.0 × 10⁵/273 = P₂/370, so P₂ ≈ 1.36 × 10⁵ ≈ 1.4 × 10⁵ Pa.",
+      "explain": "P₁/T₁ = P₂/T₂: 1.0 × 10⁵/273 = P₂/370، إذن P₂ ≈ 1.36 × 10⁵ ≈ 1.4 × 10⁵ Pa.",
       "ar": "P/٢٧٣ = P₂/٣٧٠، فـ P₂ ≈ ١.٤ × ١٠⁵ باسكال.",
-      "src": "Try (c) (p. 20)"
+      "src": "جرّب (ج) (ص. 20)"
     }
   ],
   "essays": [
     {
-      "q": "State Boyle's law, Charles's law and the combined gas law, and explain when you use each one.",
-      "a": "Boyle's law: at constant temperature, P₁V₁ = P₂V₂ (volume is inversely proportional to pressure). Charles's law: at constant pressure, V₁/T₁ = V₂/T₂ (volume is directly proportional to absolute temperature). The combined gas law, P₁V₁/T₁ = P₂V₂/T₂, is used when pressure, volume and temperature all change. Choose the law by which quantities change and which stay constant, and always convert the temperature to kelvin."
+      "q": "اذكر قانون بويل وقانون شارل وقانون الغازات المجمّع، ووضّح متى تستخدم كل قانون.",
+      "a": "قانون بويل: عند درجة حرارة ثابتة P₁V₁ = P₂V₂ (الحجم يتناسب عكسيًا مع الضغط). قانون شارل: عند ضغط ثابت V₁/T₁ = V₂/T₂ (الحجم يتناسب طرديًا مع درجة الحرارة المطلقة). قانون الغازات المجمّع P₁V₁/T₁ = P₂V₂/T₂ يُستخدم عندما يتغير الضغط والحجم ودرجة الحرارة معًا. اختار القانون حسب الكميات التي تتغير والتي تبقى ثابتة، وحوّل درجة الحرارة إلى الكلفن دائمًا."
     }
   ]
 }

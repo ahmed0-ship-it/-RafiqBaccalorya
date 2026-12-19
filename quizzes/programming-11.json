@@ -3,192 +3,192 @@
   "subject": "programming",
   "unit": "4",
   "lesson": "أنواع الوسائط وخصائصها",
-  "lang": "en",
-  "unitBook": "Lesson 4-1",
+  "lang": "ar",
+  "unitBook": "الدرس 4-1",
   "title": "اختبر نفسك — أنواع الوسائط وخصائصها",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 76–81",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 76–81",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which medium reaches millions of people at once but only in one direction?",
+      "lang": "ar",
+      "q": "أي وسيط يصل إلى ملايين الناس في وقت واحد لكن في اتجاه واحد فقط؟",
       "options": [
-        "TV",
-        "A website",
-        "SNS",
-        "A form"
+        "التلفزيون",
+        "الموقع الإلكتروني",
+        "شبكات التواصل الاجتماعي",
+        "النموذج الإلكتروني"
       ],
       "answer": 0,
-      "explain": "« TV reaches millions at once but only one way. »",
+      "explain": "التلفزيون يصل إلى الملايين في وقت واحد لكن في اتجاه واحد فقط.",
       "ar": "التليفزيون: ملايين بس في اتجاه واحد.",
-      "src": "Point!, p. 77"
+      "src": "ملاحظة مهمة (ص. 77)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which medium conveys sound only?",
+      "lang": "ar",
+      "q": "أي وسيط ينقل الصوت فقط؟",
       "options": [
-        "Radio",
-        "TV",
-        "A website",
-        "A newspaper"
+        "الراديو",
+        "التلفزيون",
+        "الموقع الإلكتروني",
+        "الجريدة"
       ],
       "answer": 0,
-      "explain": "« Radio can be received almost anywhere but conveys sound only. »",
+      "explain": "الراديو يمكن استقباله في أي مكان تقريبًا لكنه ينقل الصوت فقط.",
       "ar": "الراديو: صوت بس.",
-      "src": "p. 77"
+      "src": "ص. 77"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which medium lasts on paper without the Internet?",
+      "lang": "ar",
+      "q": "أي وسيط يبقى على الورق بدون إنترنت؟",
       "options": [
-        "A newspaper",
-        "A website",
-        "SNS",
-        "A web application"
+        "الجريدة",
+        "الموقع الإلكتروني",
+        "شبكات التواصل الاجتماعي",
+        "تطبيق الويب"
       ],
       "answer": 0,
-      "explain": "« A newspaper lasts on paper without the Internet. »",
+      "explain": "الجريدة تبقى على الورق بدون إنترنت.",
       "ar": "الجريدة: ورق بدون إنترنت.",
-      "src": "p. 77"
+      "src": "ص. 77"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which of these is a strength of a website?",
+      "lang": "ar",
+      "q": "أي مما يلي من نقاط قوة الموقع الإلكتروني؟",
       "options": [
-        "It combines text, images and video, and can be updated at any time",
-        "It reaches everyone without an Internet connection",
-        "It only conveys sound",
-        "It cannot respond to users"
+        "يجمع النص والصور والفيديو ويمكن تحديثه في أي وقت",
+        "يصل إلى الجميع بدون اتصال بالإنترنت",
+        "ينقل الصوت فقط",
+        "لا يستطيع الاستجابة للمستخدمين"
       ],
       "answer": 0,
-      "explain": "« A website combines text, images, and video, updates at any time, and can even respond through forms. »",
+      "explain": "الموقع الإلكتروني يجمع النص والصور والفيديو، ويُحدَّث في أي وقت، ويستطيع حتى الاستجابة عبر النماذج.",
       "ar": "الموقع: نص وصور وفيديو وبيتحدّث في أي وقت.",
-      "src": "p. 77"
+      "src": "ص. 77"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which medium spreads news the fastest of all, according to the lesson?",
+      "lang": "ar",
+      "q": "أي وسيط ينشر الأخبار أسرع من الجميع وفق الدرس؟",
       "options": [
-        "SNS (social networking services)",
-        "A newspaper",
-        "TV",
-        "Radio"
+        "شبكات التواصل الاجتماعي",
+        "الجريدة",
+        "التلفزيون",
+        "الراديو"
       ],
       "answer": 0,
-      "explain": "« … while SNS spreads news the fastest of all. »",
+      "explain": "شبكات التواصل الاجتماعي تنشر الأخبار أسرع من الجميع.",
       "ar": "السوشيال ميديا أسرع انتشارًا.",
-      "src": "p. 77"
+      "src": "ص. 77"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is a constraint of a website?",
+      "lang": "ar",
+      "q": "أي مما يلي قيد من قيود الموقع الإلكتروني؟",
       "options": [
-        "It normally requires an Internet connection unless the page is cached",
-        "It cannot show images",
-        "It cannot be updated",
-        "It reaches only one person"
+        "يحتاج عادةً إلى اتصال بالإنترنت إلا إذا كانت الصفحة مخزنة مؤقتًا",
+        "لا يستطيع عرض الصور",
+        "لا يمكن تحديثه",
+        "يصل إلى شخص واحد فقط"
       ],
       "answer": 0,
-      "explain": "Constraints of websites: normally requires an Internet connection (unless the page is cached); information does not reach users unless they actively access it; display and loading speed may differ by device and network.",
+      "explain": "قيود المواقع: تحتاج عادةً اتصالًا بالإنترنت إلا إذا كانت الصفحة مخزنة مؤقتًا؛ ولا تصل المعلومات إلى المستخدمين إلا إذا دخلوا إليه بأنفسهم؛ وقد يختلف العرض وسرعة التحميل حسب الجهاز والشبكة.",
       "ar": "محدودية: محتاج إنترنت إلا لو الصفحة مخزّنة.",
-      "src": "p. 78"
+      "src": "ص. 78"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which is another constraint of a website?",
+      "lang": "ar",
+      "q": "أي مما يلي قيد آخر من قيود الموقع الإلكتروني؟",
       "options": [
-        "Information does not reach users unless they actively access it",
-        "It cannot contain video",
-        "It cannot be updated at any time",
-        "It cannot use forms"
+        "لا تصل المعلومات إلى المستخدمين إلا إذا دخلوا إليه بأنفسهم",
+        "لا يمكن أن يحتوي فيديو",
+        "لا يمكن تحديثه في أي وقت",
+        "لا يمكن استخدام النماذج فيه"
       ],
       "answer": 0,
-      "explain": "Constraint ②: information does not reach users unless they actively access it.",
+      "explain": "القيد الثاني: لا تصل المعلومات إلى المستخدمين إلا إذا دخلوا إلى الموقع بأنفسهم.",
       "ar": "المعلومة مش بتوصل غير لما المستخدم يدخل.",
-      "src": "p. 78"
+      "src": "ص. 78"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "Why may a website display differently for different users?",
+      "lang": "ar",
+      "q": "لماذا قد يظهر الموقع الإلكتروني بشكل مختلف لدى مستخدمين مختلفين؟",
       "options": [
-        "Because display and loading speed may differ depending on the user's device and network environment",
-        "Because the text changes automatically",
-        "Because the database edits the page",
-        "Because HTML has no structure"
+        "لأن العرض وسرعة التحميل قد يختلفان حسب جهاز المستخدم وبيئة شبكته",
+        "لأن النص يتغير تلقائيًا",
+        "لأن قاعدة البيانات تعدل الصفحة",
+        "لأن HTML بلا بنية"
       ],
       "answer": 0,
-      "explain": "Constraint ③: display and loading speed may differ depending on the user's device and network environment.",
+      "explain": "القيد الثالث: قد يختلف العرض وسرعة التحميل حسب جهاز المستخدم وبيئة شبكته.",
       "ar": "الجهاز والشبكة بيأثروا على العرض والسرعة.",
-      "src": "p. 78"
+      "src": "ص. 78"
     },
     {
       "n": 9,
       "type": "tf",
-      "lang": "en",
-      "q": "TV is a one-way medium from sender to receiver.",
+      "lang": "ar",
+      "q": "التلفزيون وسيط في اتجاه واحد من المرسل إلى المستقبل.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — TV reaches many people but only one way.",
+      "explain": "صح — التلفزيون يصل إلى كثيرين لكن في اتجاه واحد فقط.",
       "ar": "صح.",
-      "src": "Solution, p. 79"
+      "src": "الحل (ص. 79)"
     },
     {
       "n": 10,
       "type": "tf",
-      "lang": "en",
-      "q": "A website normally requires an Internet connection.",
+      "lang": "ar",
+      "q": "الموقع الإلكتروني يحتاج عادةً إلى اتصال بالإنترنت.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — unless the page is cached.",
+      "explain": "صح — إلا إذا كانت الصفحة مخزنة مؤقتًا.",
       "ar": "صح.",
-      "src": "Solution, p. 79"
+      "src": "الحل (ص. 79)"
     },
     {
       "n": 11,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which medium allows detailed information to be viewed at any time?",
+      "lang": "ar",
+      "q": "أي وسيط يتيح الاطلاع على معلومات مفصلة في أي وقت؟",
       "options": [
-        "A website",
-        "A newspaper",
-        "TV",
-        "Radio"
+        "الموقع الإلكتروني",
+        "الجريدة",
+        "التلفزيون",
+        "الراديو"
       ],
       "answer": 0,
-      "explain": "Solution (2) a: a website allows detailed information to be viewed at any time.",
+      "explain": "الموقع الإلكتروني يتيح الاطلاع على معلومات مفصلة في أي وقت.",
       "ar": "الموقع: تفاصيل في أي وقت.",
-      "src": "Solution, p. 79"
+      "src": "الحل (ص. 79)"
     }
   ],
   "essays": [
     {
-      "q": "A public library must choose its main channel for announcing events. Compare a website with TV, radio and SNS, then recommend a media plan and justify it for three audience groups: a family with no home Internet, a student, and the librarian.",
-      "a": "Each medium has a different strength. TV reaches millions at once but only one way and at a fixed time; radio is received almost anywhere but conveys sound only; a newspaper lasts on paper without the Internet but cannot be updated; SNS spreads news the fastest; a website combines text, images and video, can be updated at any time and can take registrations through a form, but it needs an Internet connection and the information only reaches people who actively visit it. For the family with no home Internet the website is a drawback, so a printed notice in the library and a radio announcement matter; the student will use the website and SNS, where updates and registration are fastest; the librarian needs the website as the master record, with an events page updated once and reused everywhere. My plan: the website is the main channel and the source of truth, SNS carries each new event outward, and print plus radio cover people who are not online."
+      "q": "على مكتبة عامة أن تختار قناتها الأساسية للإعلان عن فعالياتها. قارن بين الموقع الإلكتروني والتلفزيون والراديو وشبكات التواصل الاجتماعي، ثم اقترح خطة إعلامية وبررها لثلاث فئات: أسرة بلا إنترنت في المنزل، وطالب، وأمين المكتبة.",
+      "a": "لكل وسيط نقطة قوة مختلفة. فالتلفزيون يصل إلى الملايين في وقت واحد لكن في اتجاه واحد وفي وقت محدد؛ والراديو يُستقبل في أي مكان تقريبًا لكنه ينقل الصوت فقط؛ والجريدة تبقى على الورق بدون إنترنت لكنها لا تُحدَّث؛ وشبكات التواصل الاجتماعي تنشر الأخبار أسرع من غيرها؛ والموقع الإلكتروني يجمع النص والصور والفيديو ويمكن تحديثه في أي وقت ويستطيع استقبال التسجيلات عبر نموذج، لكنه يحتاج اتصالًا بالإنترنت ولا تصل معلوماته إلا لمن يدخل إليه فعلًا. وبالنسبة للأسرة التي لا يوجد لديها إنترنت في المنزل يشكل الموقع عائقًا، فتهمها لافتة مطبوعة في المكتبة وإعلان في الراديو؛ والطالب سيستخدم الموقع وشبكات التواصل الاجتماعي حيث التحديث والتسجيل أسرع؛ وأمين المكتبة يحتاج الموقع ليكون السجل الأصل الذي تُحدَّث فيه صفحة الفعاليات مرة واحدة وتُستخدم في كل مكان. وخطتي: الموقع هو القناة الأساسية ومرجع المعلومة، وشبكات التواصل الاجتماعي تنشر كل فعالية جديدة إلى الخارج، والمطبوعات والراديو تغطي من ليسوا على الإنترنت."
     }
   ]
 }

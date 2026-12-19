@@ -2,19 +2,19 @@
   "id": "chemistry-2-6",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
-  "lang": "en",
-  "unitBook": "Lesson 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
-  "title": "اختبر نفسك — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 91–96",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "التحليل الكهربي (2) — كمية الكهربية وخلية تحليلية مزدوجة (Quantity of Electricity)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-6 — التحليل الكهربي (2): كمية الكهربية",
+  "title": "اختبر نفسك — التحليل الكهربي (2): كمية الكهربية",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 91–96",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which equation directly relates current and time to the quantity of electricity?",
+      "lang": "ar",
+      "q": "أي معادلة تربط التيار والزمن بكمية الكهربية مباشرة؟",
       "options": [
         "Q = It",
         "PV = nRT",
@@ -22,79 +22,79 @@
         "Δt = Km"
       ],
       "answer": 0,
-      "explain": "The charge passed equals the current multiplied by the time it flows.",
+      "explain": "الشحنة المارّة تساوي شدة التيار مضروبة في زمن مروره.",
       "ar": "الشحنة = شدة التيار × الزمن.",
-      "src": "Try — Q1 (p. 96)"
+      "src": "جرّب — س1 (ص. 96)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "In copper electrorefining, the impure copper acts as the:",
+      "lang": "ar",
+      "q": "في تنقية النحاس كهربيًا، يعمل النحاس غير النقي كـ:",
       "options": [
-        "anode",
-        "cathode",
-        "electrolyte",
-        "salt bridge"
+        "أنود",
+        "كاثود",
+        "إلكتروليت",
+        "قنطرة ملح"
       ],
       "answer": 0,
-      "explain": "The impure copper is oxidised at the anode, and pure copper is deposited at the cathode.",
+      "explain": "النحاس غير النقي يتأكسد عند الأنود، والنحاس النقي يترسب عند الكاثود.",
       "ar": "النحاس غير النقي بيتأكسد عند الأنود، والنقي بيترسب عند الكاثود.",
-      "src": "Try — Q2 (p. 96)"
+      "src": "جرّب — س2 (ص. 96)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A current of 10 A flows for 32 minutes and 10 seconds. How many moles of electrons pass? (F = 9.65 × 10⁴ C/mol)",
+      "lang": "ar",
+      "q": "تيار شدته 10 A يمر لمدة 32 دقيقة و10 ثوانٍ. كم مول إلكترونات يمر؟ (F = 9.65 × 10⁴ C/mol)",
       "options": [
-        "0.20 mol",
-        "0.10 mol",
-        "0.40 mol",
-        "2.0 mol"
+        "0.20 مول",
+        "0.10 مول",
+        "0.40 مول",
+        "2.0 مول"
       ],
       "answer": 0,
-      "explain": "t = 1930 s, so Q = 10 × 1930 = 19300 C, and n = 19300 / 9.65 × 10⁴ ≈ 0.20 mol.",
+      "explain": "t = 1930 ثانية، إذن Q = 10 × 1930 = 19300 C، وn = 19300 / 9.65 × 10⁴ ≈ 0.20 مول.",
       "ar": "الزمن ١٩٣٠ ثانية، والشحنة ١٩٣٠٠ كولوم، والمولات ≈ ٠.٢٠.",
-      "src": "Try — Q3(a) (p. 96)"
+      "src": "جرّب — س3(أ) (ص. 96)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "In that experiment, electrode A is the cathode in copper(II) sulfate solution. What is its mass change? (Cu = 64)",
+      "lang": "ar",
+      "q": "في هذه التجربة، القطب A هو الكاثود في محلول كبريتات النحاس(II). ما تغير كتلته؟ (Cu = 64)",
       "options": [
-        "+6.4 g",
-        "−6.4 g",
-        "+12.8 g",
-        "±0 g"
+        "+6.4 جم",
+        "−6.4 جم",
+        "+12.8 جم",
+        "±0 جم"
       ],
       "answer": 0,
-      "explain": "0.20 mol of electrons deposits 0.10 mol of copper, and 0.10 × 64 = 6.4 g, so the cathode gains 6.4 g.",
+      "explain": "0.20 مول إلكترونات ترسب 0.10 مول نحاس، و0.10 × 64 = 6.4 جم، فيزداد الكاثود 6.4 جم.",
       "ar": "٠.٢ مول إلكترونات بترسّب ٠.١ مول نحاس = ٦.٤ جم زيادة.",
-      "src": "Try — Q3(c) (p. 96)"
+      "src": "جرّب — س3(ج) (ص. 96)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the second cell (sodium sulfate solution), what volume of gas is released at electrode C at 0 °C and 1.013 × 10⁵ Pa?",
+      "lang": "ar",
+      "q": "في الخلية الثانية (محلول كبريتات الصوديوم)، ما حجم الغاز المتحرر عند القطب C عند 0 °C و1.013 × 10⁵ Pa؟",
       "options": [
-        "1.12 L of oxygen",
-        "2.24 L of oxygen",
-        "1.12 L of hydrogen",
-        "2.24 L of chlorine"
+        "1.12 L أكسجين",
+        "2.24 L أكسجين",
+        "1.12 L هيدروجين",
+        "2.24 L كلور"
       ],
       "answer": 0,
-      "explain": "0.20 mol of electrons gives 0.05 mol of O₂, and 0.05 × 22.4 = 1.12 L at standard conditions.",
+      "explain": "0.20 مول إلكترونات تعطي 0.05 مول O₂، و0.05 × 22.4 = 1.12 L عند الظروف القياسية.",
       "ar": "٠.٢ مول إلكترونات = ٠.٠٥ مول أكسجين، × ٢٢.٤ = ١.١٢ لتر.",
-      "src": "Try — Q3(d) (p. 96)"
+      "src": "جرّب — س3(د) (ص. 96)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the quantity of electricity is used to calculate the mass deposited at an electrode, using a current of 10 A for 1930 s in copper(II) sulfate solution. (F = 9.65 × 10⁴ C/mol, Cu = 64)",
-      "a": "First find the charge: Q = It = 10 × 1930 = 19300 C. Then the moles of electrons: n = Q/F = 19300 / 9.65 × 10⁴ ≈ 0.20 mol. The cathode reaction is Cu²⁺ + 2e⁻ → Cu, so two moles of electrons deposit one mole of copper: 0.20 mol of electrons gives 0.10 mol of copper, and 0.10 × 64 = 6.4 g of copper is deposited on the cathode."
+      "q": "اشرح كيف تُستخدم كمية الكهربية في حساب الكتلة المترسبة عند قطب، باستخدام تيار 10 A لمدة 1930 ثانية في محلول كبريتات النحاس(II). (F = 9.65 × 10⁴ C/mol، Cu = 64)",
+      "a": "أولًا نحسب الشحنة: Q = It = 10 × 1930 = 19300 C. ثم عدد مولات الإلكترونات: n = Q/F = 19300 / 9.65 × 10⁴ ≈ 0.20 مول. وتفاعل الكاثود هو Cu²⁺ + 2e⁻ → Cu، أي أن مولين من الإلكترونات يرسّبان مولًا من النحاس: فـ0.20 مول إلكترونات تعطي 0.10 مول نحاس، و0.10 × 64 = 6.4 جم نحاس تترسب على الكاثود."
     }
   ]
 }

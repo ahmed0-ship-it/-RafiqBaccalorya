@@ -2,95 +2,95 @@
   "id": "chemistry-2-12",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Salt and Aqueous Solution",
-  "lang": "en",
-  "unitBook": "Lesson 2-12 — Salt and Aqueous Solution",
-  "title": "اختبر نفسك — Salt and Aqueous Solution",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 124–129",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الأملاح والمحاليل المائية (Salt and Aqueous Solution)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-12 — الأملاح والمحاليل المائية",
+  "title": "اختبر نفسك — الأملاح والمحاليل المائية",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 124–129",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In a buffer made of acetic acid and sodium acetate, why does adding a little H⁺ hardly change the pH?",
+      "lang": "ar",
+      "q": "في محلول منظم (buffer) مكوّن من حمض الأسيتيك وأسيتات الصوديوم، لماذا لا يغيّر إضافة قليل من H⁺ الأس الهيدروجيني إلا قليلًا؟",
       "options": [
-        "The added H⁺ reacts with CH₃COO⁻ to form acetic acid molecules.",
-        "The added H⁺ reacts with water to form OH⁻.",
-        "The added H⁺ is neutralised by Na⁺ ions.",
-        "The buffer stops all ion movement."
+        "أيونات H⁺ المضافة تتفاعل مع CH₃COO⁻ لتكوين جزيئات حمض الأسيتيك.",
+        "أيونات H⁺ المضافة تتفاعل مع الماء لتكوين OH⁻.",
+        "أيونات H⁺ المضافة تعادلها أيونات Na⁺.",
+        "المحلول المنظم يوقف حركة الأيونات كلها."
       ],
       "answer": 0,
-      "explain": "The acetate ions mop up the added hydrogen ions, converting them into undissociated acetic acid, so [H⁺] barely rises.",
+      "explain": "أيونات الأسيتات تلتقط أيونات الهيدروجين المضافة وتحولها إلى حمض أسيتيك غير متأين، فلا يكاد [H⁺] يرتفع.",
       "ar": "أيونات الأسيتات بتتفاعل مع H⁺ المضاف وتكوّن حمض أسيتيك غير متأين، فتركيز H⁺ ما يزيدش.",
-      "src": "Worked example (i) (p. 128)"
+      "src": "مثال محلول (i) (ص. 128)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the same buffer, what happens when a little OH⁻ is added?",
+      "lang": "ar",
+      "q": "في المحلول المنظم نفسه، ماذا يحدث عند إضافة قليل من OH⁻؟",
       "options": [
-        "It reacts with acetic acid molecules to form water and acetate ions.",
-        "It reacts with sodium ions to form sodium hydroxide.",
-        "It is stored unchanged in the solution.",
-        "It doubles the pH at once."
+        "تتفاعل مع جزيئات حمض الأسيتيك لتكوين ماء وأيونات أسيتات.",
+        "تتفاعل مع أيونات الصوديوم لتكوين هيدروكسيد صوديوم.",
+        "تُخزَّن في المحلول كما هي.",
+        "تضاعف الأس الهيدروجيني فورًا."
       ],
       "answer": 0,
-      "explain": "The acid in the buffer neutralises the added hydroxide: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O, so [OH⁻] hardly rises.",
+      "explain": "الحمض في المحلول المنظم يعادل الهيدروكسيد المضاف: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O، فلا يكاد [OH⁻] يرتفع.",
       "ar": "الحمض في المحلول المنظم بيعادل OH⁻ المضاف ويكوّن ماء وأسيتات.",
-      "src": "Worked example (ii) (p. 128)"
+      "src": "مثال محلول (ii) (ص. 128)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "A salt of a strong acid and a strong base, such as NaCl, dissolves to give:",
+      "lang": "ar",
+      "q": "ملح حمض قوي وقاعدة قوية، مثل NaCl، يعطي عند ذوبانه:",
       "options": [
-        "a neutral solution",
-        "an acidic solution",
-        "a basic solution",
-        "a buffer solution"
+        "محلولًا متعادلًا",
+        "محلولًا حمضيًا",
+        "محلولًا قاعديًا",
+        "محلولًا منظمًا"
       ],
       "answer": 0,
-      "explain": "Neither ion hydrolyses appreciably, so the solution stays neutral.",
+      "explain": "لا يتأين أي من الأيونين تأينًا مائيًا يُذكر، فيبقى المحلول متعادلًا.",
       "ar": "لا الأيون الموجب ولا السالب بيتحلل مائيًا، فالمحلول متعادل.",
-      "src": "Lesson text (p. 125)"
+      "src": "نص الدرس (ص. 125)"
     },
     {
       "n": 4,
       "type": "tf",
-      "lang": "en",
-      "q": "A mixture of equimolar ammonia and ammonium chloride acts as a buffer.",
+      "lang": "ar",
+      "q": "خليط من الأمونيا وكلوريد الأمونيوم بمولات متساوية يعمل كمحلول منظم.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The weak base and its conjugate acid pair resist changes in pH in the same way as an acid buffer.",
+      "explain": "صح. القاعدة الضعيفة وحمضها المرافق يقاومان تغير الأس الهيدروجيني بالطريقة نفسها التي يعمل بها المنظم الحمضي.",
       "ar": "صح — القاعدة الضعيفة وملحها بيعملوا محلول منظم.",
-      "src": "Worked example (p. 128)"
+      "src": "مثال محلول (ص. 128)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "A salt of a weak acid and a strong base gives a basic solution.",
+      "lang": "ar",
+      "q": "ملح حمض ضعيف وقاعدة قوية يعطي محلولًا قاعديًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. The anion hydrolyses and produces hydroxide ions, so the solution is basic.",
+      "explain": "صح. الأنيون يتأين مائيًا وينتج أيونات هيدروكسيد، فيكون المحلول قاعديًا.",
       "ar": "صح — الأنيون بيتحلل مائيًا وينتج أيونات هيدروكسيد، فالمحلول قاعدي.",
-      "src": "Lesson text (p. 126)"
+      "src": "نص الدرس (ص. 126)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how an acidic buffer works, using a mixture of acetic acid and sodium acetate, and why it keeps the pH almost constant when small amounts of acid or base are added.",
-      "a": "The buffer contains a weak acid (CH₃COOH) and its conjugate base (CH₃COO⁻ from the salt) in comparable amounts. When a small amount of H⁺ is added, it reacts with the acetate ions: CH₃COO⁻ + H⁺ → CH₃COOH, so the hydrogen ion concentration hardly rises. When a small amount of OH⁻ is added, it reacts with the acetic acid molecules: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O, so the hydroxide concentration hardly rises. Because both species are present in reserve, the pH changes only very slightly."
+      "q": "اشرح كيف يعمل المحلول المنظم الحمضي، باستخدام خليط من حمض الأسيتيك وأسيتات الصوديوم، ولماذا يحفظ الأس الهيدروجيني ثابتًا تقريبًا عند إضافة كميات صغيرة من حمض أو قاعدة.",
+      "a": "يحتوي المحلول المنظم على حمض ضعيف (CH₃COOH) وقاعدته المرافقة (CH₃COO⁻ من الملح) بكميات متقاربة. وعند إضافة كمية صغيرة من H⁺ يتفاعل مع أيونات الأسيتات: CH₃COO⁻ + H⁺ → CH₃COOH، فلا يكاد تركيز أيون الهيدروجين يرتفع. وعند إضافة كمية صغيرة من OH⁻ يتفاعل مع جزيئات حمض الأسيتيك: CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O، فلا يكاد تركيز الهيدروكسيد يرتفع. ولأن النوعين موجودان بكميات احتياطية، يتغير الأس الهيدروجيني تغيرًا صغيرًا جدًا."
     }
   ]
 }

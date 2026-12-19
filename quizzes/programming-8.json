@@ -3,208 +3,208 @@
   "subject": "programming",
   "unit": "3",
   "lesson": "البنية العامة لتطبيقات الويب",
-  "lang": "en",
-  "unitBook": "Lesson 3-1",
+  "lang": "ar",
+  "unitBook": "الدرس 3-1",
   "title": "اختبر نفسك — البنية العامة لتطبيقات الويب",
-  "book": "Programming and Artificial Intelligence — Egyptian Baccalaureate, 2nd Year, Part One",
-  "pages": "pp. 56–62",
-  "exercises": "Lesson exercises",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "pages": "ص. 56–62",
+  "exercises": "تمارين الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is a web application?",
+      "lang": "ar",
+      "q": "ما هو تطبيق الويب (web application)؟",
       "options": [
-        "A program you use through your browser, with nothing to install",
-        "A program installed only on the server",
-        "A printed web page",
-        "A type of database"
+        "برنامج تستخدمه عبر المتصفح دون أي تثبيت",
+        "برنامج يُثبَّت على الخادم فقط",
+        "صفحة ويب مطبوعة",
+        "نوع من قواعد البيانات"
       ],
       "answer": 0,
-      "explain": "« … you are using a web application — a program you use through your browser, with nothing to install. »",
+      "explain": "تطبيق الويب برنامج تستخدمه عبر المتصفح دون أي تثبيت.",
       "ar": "تطبيق ويب: برنامج بتستخدمه من المتصفح من غير تثبيت.",
-      "src": "Point!, p. 57"
+      "src": "ملاحظة مهمة (ص. 57)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier is the screen component that users interact with directly?",
+      "lang": "ar",
+      "q": "أي طبقة هي مكوّن الشاشة الذي يتفاعل معه المستخدم مباشرة؟",
       "options": [
-        "Frontend",
-        "Backend",
-        "Database",
-        "Server"
+        "الواجهة الأمامية (frontend)",
+        "الخلفية (backend)",
+        "قاعدة البيانات",
+        "الخادم"
       ],
       "answer": 0,
-      "explain": "Solution: the frontend is the screen component that users see and interact with.",
+      "explain": "الحل: الواجهة الأمامية هي مكوّن الشاشة الذي يراه المستخدم ويتفاعل معه.",
       "ar": "الواجهة (frontend) هي الشاشة.",
-      "src": "Worked Example, p. 59"
+      "src": "مثال محلول (ص. 59)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier is responsible for server-side processing that users do not see?",
+      "lang": "ar",
+      "q": "أي طبقة مسؤولة عن المعالجة من جانب الخادم التي لا يراها المستخدم؟",
       "options": [
-        "Backend",
-        "Frontend",
-        "Database",
-        "Browser"
+        "الخلفية (backend)",
+        "الواجهة الأمامية",
+        "قاعدة البيانات",
+        "المتصفح"
       ],
       "answer": 0,
-      "explain": "Solution: the backend is the part responsible for server-side processing users do not see.",
+      "explain": "الحل: الخلفية هي الجزء المسؤول عن المعالجة من جانب الخادم التي لا يراها المستخدم.",
       "ar": "الخلفية (backend) هي المعالجة المخفية.",
-      "src": "p. 59"
+      "src": "ص. 59"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier organizes, stores and manages data?",
+      "lang": "ar",
+      "q": "أي طبقة تنظم البيانات وتخزنها وتديرها؟",
       "options": [
-        "Database",
-        "Frontend",
-        "Backend",
-        "Firewall"
+        "قاعدة البيانات",
+        "الواجهة الأمامية",
+        "الخلفية",
+        "الجدار الناري"
       ],
       "answer": 0,
-      "explain": "Solution: a database is a system that organizes, stores and manages data.",
+      "explain": "الحل: قاعدة البيانات نظام ينظم البيانات ويخزنها ويديرها.",
       "ar": "قاعدة البيانات بتحفظ وتنظّم.",
-      "src": "p. 59"
+      "src": "ص. 59"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the product-search example, what does the backend do?",
+      "lang": "ar",
+      "q": "في مثال البحث عن منتج، ماذا تفعل الخلفية؟",
       "options": [
-        "It searches the database for products that match the criteria",
-        "It displays the results on the screen",
-        "It receives the keywords from the user",
-        "It stores the customer's password"
+        "تبحث في قاعدة البيانات عن المنتجات المطابقة للمعايير",
+        "تعرض النتائج على الشاشة",
+        "تستقبل الكلمات المفتاحية من المستخدم",
+        "تخزن كلمة مرور العميل"
       ],
       "answer": 0,
-      "explain": "Step ③: the backend searches the database for products that match the criteria; the frontend displays the results.",
+      "explain": "الخطوة ③: الخلفية تبحث في قاعدة البيانات عن المنتجات المطابقة، والواجهة الأمامية تعرض النتائج.",
       "ar": "الباك إند بيدوّر في قاعدة البيانات.",
-      "src": "Point!, p. 58"
+      "src": "ملاحظة مهمة (ص. 58)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which statement most appropriately describes the three-tier architecture?",
+      "lang": "ar",
+      "q": "أي عبارة تصف البنية ثلاثية الطبقات وصفًا أنسب؟",
       "options": [
-        "In response to user actions, the frontend, backend and database cooperate to perform processing",
-        "The frontend stores and manages data",
-        "The backend is the part users interact with in the browser",
-        "The database displays screens to users"
+        "استجابةً لأفعال المستخدم تتعاون الواجهة الأمامية والخلفية وقاعدة البيانات في تنفيذ المعالجة",
+        "الواجهة الأمامية تخزن البيانات وتديرها",
+        "الخلفية هي الجزء الذي يتفاعل معه المستخدم في المتصفح",
+        "قاعدة البيانات تعرض الشاشات للمستخدمين"
       ],
       "answer": 0,
-      "explain": "The three tiers cooperate: the frontend collects input, the backend processes, the database returns data.",
+      "explain": "الطبقات الثلاث تتعاون: الواجهة الأمامية تجمع المدخلات، والخلفية تعالج، وقاعدة البيانات تعيد البيانات.",
       "ar": "التلات طبقات بتتعاون.",
-      "src": "Exercise, p. 62"
+      "src": "تمرين (ص. 62)"
     },
     {
       "n": 7,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier does a product listing page belong to?",
+      "lang": "ar",
+      "q": "صفحة عرض المنتجات تنتمي إلى أي طبقة؟",
       "options": [
-        "Frontend",
-        "Backend",
-        "Database",
-        "None of these"
+        "الواجهة الأمامية",
+        "الخلفية",
+        "قاعدة البيانات",
+        "لا شيء من هذه"
       ],
       "answer": 0,
-      "explain": "A page the user sees and interacts with is the frontend.",
+      "explain": "الصفحة التي يراها المستخدم ويتفاعل معها هي الواجهة الأمامية.",
       "ar": "صفحة العرض = frontend.",
-      "src": "Exercise, p. 60"
+      "src": "تمرين (ص. 60)"
     },
     {
       "n": 8,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier does stock checking processing belong to?",
+      "lang": "ar",
+      "q": "معالجة التحقق من المخزون تنتمي إلى أي طبقة؟",
       "options": [
-        "Backend",
-        "Frontend",
-        "Database",
-        "Browser"
+        "الخلفية",
+        "الواجهة الأمامية",
+        "قاعدة البيانات",
+        "المتصفح"
       ],
       "answer": 0,
-      "explain": "Processing that runs on the server is the backend.",
+      "explain": "المعالجة التي تجري على الخادم هي الخلفية.",
       "ar": "فحص المخزون = backend.",
-      "src": "Exercise, p. 60"
+      "src": "تمرين (ص. 60)"
     },
     {
       "n": 9,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier does the storage of order history belong to?",
+      "lang": "ar",
+      "q": "تخزين سجل الطلبات ينتمي إلى أي طبقة؟",
       "options": [
-        "Database",
-        "Frontend",
-        "Backend",
-        "Operating system"
+        "قاعدة البيانات",
+        "الواجهة الأمامية",
+        "الخلفية",
+        "نظام التشغيل"
       ],
       "answer": 0,
-      "explain": "Stored data belongs to the database tier.",
+      "explain": "البيانات المخزنة تنتمي إلى طبقة قاعدة البيانات.",
       "ar": "تخزين الطلبات = database.",
-      "src": "Exercise, p. 60"
+      "src": "تمرين (ص. 60)"
     },
     {
       "n": 10,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which tier does payment processing belong to?",
+      "lang": "ar",
+      "q": "معالجة الدفع تنتمي إلى أي طبقة؟",
       "options": [
-        "Backend",
-        "Frontend",
-        "Database",
-        "Screen"
+        "الخلفية",
+        "الواجهة الأمامية",
+        "قاعدة البيانات",
+        "الشاشة"
       ],
       "answer": 0,
-      "explain": "Payment processing is server-side logic: the backend.",
+      "explain": "معالجة الدفع منطق من جانب الخادم، أي الخلفية.",
       "ar": "معالجة الدفع = backend.",
-      "src": "Exercise, p. 60"
+      "src": "تمرين (ص. 60)"
     },
     {
       "n": 11,
       "type": "tf",
-      "lang": "en",
-      "q": "The backend runs on the server, not in the user's browser.",
+      "lang": "ar",
+      "q": "الخلفية تعمل على الخادم لا في متصفح المستخدم.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 0,
-      "explain": "True — the backend is the hidden server-side processing.",
+      "explain": "صح — الخلفية هي المعالجة الخفية من جانب الخادم.",
       "ar": "صح.",
-      "src": "Solution, p. 59"
+      "src": "الحل (ص. 59)"
     },
     {
       "n": 12,
       "type": "tf",
-      "lang": "en",
-      "q": "The database has the role of displaying screens to users.",
+      "lang": "ar",
+      "q": "قاعدة البيانات لها دور عرض الشاشات للمستخدمين.",
       "options": [
-        "True",
-        "False",
-        "Not mentioned"
+        "صح",
+        "خطأ",
+        "غير مذكور"
       ],
       "answer": 1,
-      "explain": "False — displaying screens is the frontend's role; the database stores and manages data.",
+      "explain": "خطأ — عرض الشاشات دور الواجهة الأمامية، أما قاعدة البيانات فتحفظ البيانات وتديرها.",
       "ar": "غلط — العرض وظيفة الواجهة.",
-      "src": "Exercise, p. 62"
+      "src": "تمرين (ص. 62)"
     }
   ],
   "essays": [
     {
-      "q": "Trace how a search on an online shopping site moves through the three tiers, from the moment the user types the keywords to the moment the results appear. Name each tier and its role at each step.",
-      "a": "The user types keywords into the search box, and the frontend — the screen component the user interacts with directly — receives that input. The frontend then sends the keywords to the backend, which is the hidden processing that runs on the server rather than in the browser. The backend queries the database, the system that organizes, stores and manages the data, asking for the products that match the criteria. The database returns the data of the matching products to the backend, which organizes the results, for example by relevance or price, and returns them to the frontend. Finally the frontend displays the results on the user's screen. No single tier could do the job alone: the frontend cannot search millions of records, the backend cannot store them permanently, and the database cannot show anything to a person."
+      "q": "تتبّع كيف يمر البحث في موقع تسوق إلكتروني عبر الطبقات الثلاث، من لحظة كتابة المستخدم للكلمات المفتاحية حتى ظهور النتائج. اذكر كل طبقة ودورها في كل خطوة.",
+      "a": "يكتب المستخدم كلمات مفتاحية في خانة البحث، فتستقبل الواجهة الأمامية، وهي مكوّن الشاشة الذي يتفاعل معه المستخدم مباشرة، هذا المدخل. ثم ترسل الواجهة الأمامية الكلمات إلى الخلفية، وهي المعالجة الخفية التي تجري على الخادم لا في المتصفح. وتستعلم الخلفية من قاعدة البيانات، وهي النظام الذي ينظم البيانات ويخزنها ويديرها، عن المنتجات المطابقة للمعايير. وتعيد قاعدة البيانات بيانات المنتجات المطابقة إلى الخلفية، التي ترتب النتائج مثلًا حسب الصلة أو السعر وتعيدها إلى الواجهة الأمامية. وأخيرًا تعرض الواجهة الأمامية النتائج على شاشة المستخدم. ولا تستطيع طبقة واحدة القيام بالمهمة وحدها: فالواجهة الأمامية لا تستطيع البحث في ملايين السجلات، والخلفية لا تستطيع تخزينها تخزينًا دائمًا، وقاعدة البيانات لا تستطيع عرض شيء لإنسان."
     }
   ]
 }

@@ -2,35 +2,35 @@
   "id": "chemistry-2-3",
   "subject": "chemistry",
   "unit": "2",
-  "lesson": "Electrochemical Cell (1) (Daniell Cell)",
-  "lang": "en",
-  "unitBook": "Lesson 2-3 — Electrochemical Cell (1) (Daniell Cell)",
-  "title": "اختبر نفسك — Electrochemical Cell (1) (Daniell Cell)",
-  "book": "Chemistry — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 76–80",
-  "exercises": "End-of-lesson exercises",
+  "lesson": "الخلية الكهروكيميائية (1) — خلية دانيال (Daniell Cell)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — الخلية الكهروكيميائية (1): خلية دانيال",
+  "title": "اختبر نفسك — الخلية الكهروكيميائية (1): خلية دانيال",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 76–80",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "In the Daniell cell, Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s), which electrode is the anode?",
+      "lang": "ar",
+      "q": "في خلية دانيال Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)، أي قطب هو الأنود؟",
       "options": [
-        "Zinc, where oxidation takes place",
-        "Copper, where oxidation takes place",
-        "Zinc, where reduction takes place",
-        "Copper, where reduction takes place"
+        "الزنك، حيث تحدث الأكسدة",
+        "النحاس، حيث تحدث الأكسدة",
+        "الزنك، حيث يحدث الاختزال",
+        "النحاس، حيث يحدث الاختزال"
       ],
       "answer": 0,
-      "explain": "Zinc is the more reactive metal, so it loses electrons and is oxidised: that is the anode.",
+      "explain": "الزنك أنشط فلزًا، فيفقد إلكترونات ويتأكسد، وهو الأنود (anode).",
       "ar": "الزنك هو الأنود لأنه بيتأكسد (بيفقد إلكترونات).",
-      "src": "Try (b) (p. 80)"
+      "src": "جرّب (ب) (ص. 80)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "What is the reaction at the copper electrode of the Daniell cell?",
+      "lang": "ar",
+      "q": "ما التفاعل الذي يحدث عند قطب النحاس في خلية دانيال؟",
       "options": [
         "Cu²⁺ + 2e⁻ → Cu",
         "Cu → Cu²⁺ + 2e⁻",
@@ -38,61 +38,61 @@
         "2H⁺ + 2e⁻ → H₂"
       ],
       "answer": 0,
-      "explain": "Copper ions gain electrons at the cathode and are deposited as copper metal.",
+      "explain": "أيونات النحاس تكتسب إلكترونات عند الكاثود وتترسب في صورة نحاس فلزي.",
       "ar": "أيونات النحاس بتكتسب إلكترونات وتترسب نحاس عند الكاثود.",
-      "src": "Try (c) (p. 80)"
+      "src": "جرّب (ج) (ص. 80)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "In which direction do electrons flow in the connecting wire of the Daniell cell?",
+      "lang": "ar",
+      "q": "في أي اتجاه تتحرك الإلكترونات في السلك الواصل في خلية دانيال؟",
       "options": [
-        "From zinc to copper",
-        "From copper to zinc",
-        "In both directions at once",
-        "They do not flow at all"
+        "من الزنك إلى النحاس",
+        "من النحاس إلى الزنك",
+        "في الاتجاهين معًا",
+        "لا تتحرك إطلاقًا"
       ],
       "answer": 0,
-      "explain": "Electrons are released at the zinc anode and travel through the wire to the copper cathode.",
+      "explain": "الإلكترونات تتحرر عند أنود الزنك وتسير في السلك إلى كاثود النحاس.",
       "ar": "الإلكترونات بتخرج من الزنك (الأنود) وتمشي في السلك للنحاس.",
-      "src": "Try (d) (p. 80)"
+      "src": "جرّب (د) (ص. 80)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Which cell produces the higher EMF: Zn | Zn²⁺ || Cu²⁺ | Cu or Mg | Mg²⁺ || Cu²⁺ | Cu?",
+      "lang": "ar",
+      "q": "أي خلية تعطي قوة دافعة كهربية أعلى: Zn | Zn²⁺ || Cu²⁺ | Cu أم Mg | Mg²⁺ || Cu²⁺ | Cu؟",
       "options": [
-        "The magnesium-copper cell, because magnesium is more reactive than zinc",
-        "The zinc-copper cell, because zinc is more reactive than magnesium",
-        "They are equal because both use copper",
-        "Neither, because both cells are dead"
+        "خلية الماغنسيوم والنحاس، لأن الماغنسيوم أنشط من الزنك",
+        "خلية الزنك والنحاس، لأن الزنك أنشط من الماغنسيوم",
+        "متساويتان لأن كلتيهما تستخدم النحاس",
+        "لا هذه ولا تلك، لأن الخليتين ميتتان"
       ],
       "answer": 0,
-      "explain": "The greater the difference in reactivity between the two metals, the larger the EMF, and magnesium is further from copper than zinc is.",
+      "explain": "كلما زاد فرق النشاط بين الفلزين زادت القوة الدافعة الكهربية (EMF)، والماغنسيوم أبعد عن النحاس من الزنك.",
       "ar": "كل ما الفرق في النشاط أكبر، القوة الدافعة الكهربية أكبر، والماغنيسيوم أبعد عن النحاس من الزنك.",
-      "src": "Problem-solving (p. 80)"
+      "src": "حل المشكلات (ص. 80)"
     },
     {
       "n": 5,
       "type": "tf",
-      "lang": "en",
-      "q": "The salt bridge completes the circuit and keeps each solution electrically neutral.",
+      "lang": "ar",
+      "q": "قنطرة الملح تكمل الدائرة وتحفظ تعادل كل محلول كهربيًا.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. Ions move through the salt bridge to balance the charge produced by the electrode reactions.",
+      "explain": "صح. تنتقل الأيونات عبر قنطرة الملح لموازنة الشحنة الناتجة عن تفاعلات الأقطاب.",
       "ar": "صح — أيونات الملح بتتحرك عشان تحافظ على التعادل الكهربي في المحلولين.",
-      "src": "Lesson text (pp. 76–78)"
+      "src": "نص الدرس (ص. 76–78)"
     }
   ],
   "essays": [
     {
-      "q": "Write the reactions at the two electrodes of the Daniell cell and the overall cell reaction, and explain why the cell stops working after a long time.",
-      "a": "At the anode (zinc): Zn → Zn²⁺ + 2e⁻ (oxidation). At the cathode (copper): Cu²⁺ + 2e⁻ → Cu (reduction). The overall reaction is Zn + Cu²⁺ → Zn²⁺ + Cu. The cell stops when the zinc is used up, when the copper ions are depleted, or when the zinc solution becomes saturated and the ions can no longer be supplied, so the difference in potential disappears."
+      "q": "اكتب التفاعلين عند قطبي خلية دانيال والتفاعل الكلي، واشرح لماذا تتوقف الخلية عن العمل بعد فترة طويلة.",
+      "a": "عند الأنود (الزنك): Zn → Zn²⁺ + 2e⁻ (أكسدة). وعند الكاثود (النحاس): Cu²⁺ + 2e⁻ → Cu (اختزال). والتفاعل الكلي: Zn + Cu²⁺ → Zn²⁺ + Cu. وتتوقف الخلية عند استهلاك الزنك أو نفاد أيونات النحاس أو تشبع محلول الزنك بحيث لا يعود قادرًا على إمداد الأيونات، فيختفي فرق الجهد."
     }
   ]
 }

@@ -2,35 +2,35 @@
   "id": "math-3-2",
   "subject": "math",
   "unit": "3",
-  "lesson": "المعادلات التربيعية",
-  "lang": "en",
-  "unitBook": "Lesson 3-2 — المعادلات التربيعية",
+  "lesson": "المعادلات التربيعية (Quadratic Equations)",
+  "lang": "ar",
+  "unitBook": "الدرس 3-2 — المعادلات التربيعية",
   "title": "اختبر نفسك — المعادلات التربيعية",
-  "book": "Mathematics — Grade XI (Egyptian Baccalaureate) — Part One",
-  "pages": "pp. 115–131",
-  "exercises": "End-of-lesson exercises",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "pages": "ص. 115–131",
+  "exercises": "تمارين نهاية الدرس",
   "items": [
     {
       "n": 1,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x² + 49 = 0.",
+      "lang": "ar",
+      "q": "حل x² + 49 = 0.",
       "options": [
         "x = ±7i",
         "x = ±7",
-        "x = 7i only",
-        "No solution"
+        "x = 7i فقط",
+        "لا يوجد حل"
       ],
       "answer": 0,
-      "explain": "x² = −49, and since i² = −1, x = ±√49 · i = ±7i.",
+      "explain": "x² = −49، وبما أن i² = −1 فإن x = ±√49 · i = ±7i.",
       "ar": "x² = −٤٩، فـ x = ±٧i.",
-      "src": "Exercise 1(a) (p. 117)"
+      "src": "تمرين 1(أ) (ص. 117)"
     },
     {
       "n": 2,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve 9x² − 4 = 0.",
+      "lang": "ar",
+      "q": "حل 9x² − 4 = 0.",
       "options": [
         "x = ±2/3",
         "x = ±3/2",
@@ -38,15 +38,15 @@
         "x = ±2"
       ],
       "answer": 0,
-      "explain": "9x² = 4 gives x² = 4/9, so x = ±2/3.",
+      "explain": "9x² = 4 تعطي x² = 4/9، إذن x = ±2/3.",
       "ar": "x² = ٤/٩، فـ x = ±٢/٣.",
-      "src": "Exercise 1(b) (p. 117)"
+      "src": "تمرين 1(ب) (ص. 117)"
     },
     {
       "n": 3,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve (x − 2)² = 5.",
+      "lang": "ar",
+      "q": "حل (x − 2)² = 5.",
       "options": [
         "x = 2 ± √5",
         "x = −2 ± √5",
@@ -54,15 +54,15 @@
         "x = ±√5"
       ],
       "answer": 0,
-      "explain": "Taking the square root of both sides gives x − 2 = ±√5, so x = 2 ± √5.",
+      "explain": "بأخذ الجذر التربيعي للطرفين: x − 2 = ±√5، إذن x = 2 ± √5.",
       "ar": "x − ٢ = ±√٥، فـ x = ٢ ± √٥.",
-      "src": "Exercise 1(c) (p. 117)"
+      "src": "تمرين 1(ج) (ص. 117)"
     },
     {
       "n": 4,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve x² + x + 1 = 0.",
+      "lang": "ar",
+      "q": "حل x² + x + 1 = 0.",
       "options": [
         "x = (−1 ± i√3)/2",
         "x = (−1 ± √3)/2",
@@ -70,15 +70,15 @@
         "x = −1 ± i√3"
       ],
       "answer": 0,
-      "explain": "The discriminant is 1 − 4 = −3, so x = [−1 ± √(−3)]/2 = (−1 ± i√3)/2.",
+      "explain": "المميز 1 − 4 = −3، إذن x = [−1 ± √(−3)]/2 = (−1 ± i√3)/2.",
       "ar": "المميز −٣، فـ x = (−١ ± i√٣)/٢.",
-      "src": "Exercise 1(g) (p. 117)"
+      "src": "تمرين 1(ز) (ص. 117)"
     },
     {
       "n": 5,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve (x + 4)² = −18.",
+      "lang": "ar",
+      "q": "حل (x + 4)² = −18.",
       "options": [
         "x = −4 ± 3i√2",
         "x = −4 ± 3√2",
@@ -86,15 +86,15 @@
         "x = −4 ± i√18/2"
       ],
       "answer": 0,
-      "explain": "x + 4 = ±√(−18) = ±3i√2, so x = −4 ± 3i√2.",
+      "explain": "x + 4 = ±√(−18) = ±3i√2، إذن x = −4 ± 3i√2.",
       "ar": "x + ٤ = ±٣i√٢، فـ x = −٤ ± ٣i√٢.",
-      "src": "Exercise 2(b) (p. 117)"
+      "src": "تمرين 2(ب) (ص. 117)"
     },
     {
       "n": 6,
       "type": "mcq",
-      "lang": "en",
-      "q": "Solve 3x² − 4x − 1 = 0.",
+      "lang": "ar",
+      "q": "حل 3x² − 4x − 1 = 0.",
       "options": [
         "x = (2 ± √7)/3",
         "x = (4 ± √7)/6",
@@ -104,27 +104,27 @@
       "answer": 0,
       "explain": "x = [4 ± √(16 + 12)]/6 = [4 ± √28]/6 = [4 ± 2√7]/6 = (2 ± √7)/3.",
       "ar": "x = (٤ ± ٢√٧)/٦ = (٢ ± √٧)/٣.",
-      "src": "Exercise 2(d) (p. 117)"
+      "src": "تمرين 2(د) (ص. 117)"
     },
     {
       "n": 7,
       "type": "tf",
-      "lang": "en",
-      "q": "A quadratic equation with a negative discriminant has two complex conjugate roots.",
+      "lang": "ar",
+      "q": "المعادلة التربيعية التي مميزها سالب لها جذران مركبان مترافقان.",
       "options": [
         "صح",
         "خطأ"
       ],
       "answer": 0,
-      "explain": "Correct. When b² − 4ac < 0, √(b² − 4ac) is imaginary, so the roots are a conjugate pair of complex numbers.",
+      "explain": "صح. عندما b² − 4ac < 0 يكون √(b² − 4ac) تخيليًا، فيكون الجذران زوجًا مترافقًا من الأعداد المركبة.",
       "ar": "صح — المميز السالب بيدي جذرين مركبين مترافقين.",
-      "src": "Lesson text (p. 115)"
+      "src": "نص الدرس (ص. 115)"
     }
   ],
   "essays": [
     {
-      "q": "Explain how the discriminant decides the type of roots of a quadratic equation, and solve x² + x + 1 = 0.",
-      "a": "For ax² + bx + c = 0 the quadratic formula gives x = [−b ± √(b² − 4ac)]/(2a), so the discriminant Δ = b² − 4ac decides the nature of the roots: if Δ > 0 there are two distinct real roots, if Δ = 0 one repeated real root, and if Δ < 0 the square root is imaginary and the two roots are complex conjugates. For x² + x + 1 = 0, Δ = 1 − 4 = −3, so x = [−1 ± √(−3)]/2 = (−1 ± i√3)/2. Both roots have the same real part −1/2 and opposite imaginary parts, and their sum is −1 and their product is 1, as Vieta's relations require."
+      "q": "اشرح كيف يحدد المميز نوع جذور المعادلة التربيعية، وحل x² + x + 1 = 0.",
+      "a": "في ax² + bx + c = 0 تعطي الصيغة التربيعية x = [−b ± √(b² − 4ac)]/(2a)، فالمميز Δ = b² − 4ac يحدد نوع الجذور: إذا كان Δ > 0 فجذران حقيقيان مختلفان، وإذا كان Δ = 0 فجذر حقيقي مكرر، وإذا كان Δ < 0 فالجذر التربيعي تخيلي والجذران مركبان مترافقان. وفي x² + x + 1 = 0 يكون Δ = 1 − 4 = −3، إذن x = [−1 ± √(−3)]/2 = (−1 ± i√3)/2. وللجذرين الجزء الحقيقي نفسه −1/2 وجزآن تخيليان متعاكسان، ومجموعهما −1 وحاصل ضربهما 1، كما تقتضي علاقات فييت."
     }
   ]
 }
