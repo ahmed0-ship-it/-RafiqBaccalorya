@@ -5946,7 +5946,13 @@ window.__CONTENT__ = {
       source: route === "#plan" ? "plan" : "study"
     }).then(function (row) {
       if (!row || !row.$id) onFail();
-    }).catch(function () { /* مش مسجل دخول أو مفيش نت */ onFail(); });
+    }).catch(function () {
+      /* لو الصف اتعمل فعلًا بس الرد رجع بخطأ، بنزامن بدل ما نضيف نسخة محلية مكررة */
+      var again = window.RAFIQ_REM;
+      if (again && typeof again.sync === "function") {
+        again.sync().then(function (n) { if (!n) onFail(); }).catch(function () { onFail(); });
+      } else { onFail(); }
+    });
   }
   function shareTelegram() {
     window.open("https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
