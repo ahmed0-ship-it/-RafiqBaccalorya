@@ -8981,7 +8981,268 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-<script src="ai.js?v=2" defer></script>
+<script src="ai.js?v=3" defer></script>
+<script>/* RB-CERT-V3 — شهادة تخرج من المنصة نفسها (canvas، من غير أي مكتبة خارجية) */
+(function () {
+  var v = document.getElementById("view-certificate");
+  if (!v) return;
+  if (document.getElementById("rb3")) return;
+
+  var st = document.createElement("style");
+  st.textContent =
+    "#view-certificate .request-card,#view-certificate .note,#pf-cert{display:none!important}" +
+    "#rb3{display:grid;gap:12px;max-width:680px;margin:0 auto}" +
+    "#rb3 label{display:grid;gap:6px;font-weight:600}" +
+    "#rb3 select{padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.45);background:#141414;color:#f5f5f5;font:inherit}" +
+    "#rb3 .rb3-name{padding:10px 12px;border-radius:10px;border:1px dashed rgba(212,175,55,.55);color:#e8c86a;font-weight:700}" +
+    "#rb3 canvas{width:100%;height:auto;border-radius:14px;border:1px solid rgba(212,175,55,.35);display:block;background:#0a0a0a}" +
+    "#rb3 .rb3-row{display:grid;gap:10px;grid-template-columns:1fr 1fr}" +
+    "@media(max-width:520px){#rb3 .rb3-row{grid-template-columns:1fr}}";
+  document.head.appendChild(st);
+
+  /* نشيل بقايا نسخة الطلب القديمة لو موجودة */
+  ["rb-cert-form", "rb-cert-card", "rb-cert-print-wrap"].forEach(function (id) {
+    var n = document.getElementById(id);
+    if (n && n.parentNode) {
+      var p = n.parentNode;
+      n.parentNode.removeChild(n);
+      if (p && p.className && p.className.indexOf("rule") !== -1 && !p.children.length && p.parentNode) p.parentNode.removeChild(p);
+    }
+  });
+
+  var head = v.querySelector(".page-head p");
+  if (head) head.textContent = "استخرج شهادتك بنفسك: اسمك من حسابك، اختار المادة، والشهادة تطلع لك على طول وتنزّلها صورة PNG.";
+
+  var SUBS = [
+    ["arabic", "اللغة العربية"], ["english", "English"], ["history", "التاريخ"],
+    ["finance", "الثقافة المالية"], ["programming", "البرمجة"], ["chemistry", "الكيمياء"],
+    ["physics", "الفيزياء"], ["math", "الرياضيات"], ["accounting", "المحاسبة"],
+    ["business", "إدارة الأعمال"], ["psychology", "علم النفس والاجتماع"],
+    ["french", "الفرنساوي"], ["german", "الألماني"], ["italian", "الإيطالي"]
+  ];
+  var AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
+
+  function myName() {
+    try { if (window.RAFIQ && window.RAFIQ.myName) return String(window.RAFIQ.myName() || "").trim(); } catch (e) {}
+    return "";
+  }
+  function todayAr() {
+    var d = new Date();
+    return d.getDate() + " " + AR_MONTHS[d.getMonth()] + " " + d.getFullYear();
+  }
+
+  var wrap = document.createElement("div");
+  wrap.id = "rb3";
+  wrap.innerHTML =
+    '<label>الاسم على الشهادة<div class="rb3-name" id="rb3-name">—</div></label>' +
+    '<div class="rb3-row">' +
+      '<label>المادة<select id="rb3-subj">' + SUBS.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + "</option>"; }).join("") + "</select></label>" +
+      '<label>التاريخ<div class="rb3-name" id="rb3-date">' + todayAr() + "</div></label>" +
+    "</div>" +
+    '<button type="button" class="btn btn-gold btn-block" id="rb3-go">استخرج الشهادة</button>' +
+    '<canvas id="rb3-canvas" width="1400" height="990" hidden></canvas>' +
+    '<button type="button" class="btn btn-ghost btn-block" id="rb3-again" hidden>نزّل الشهادة تاني</button>' +
+    '<p class="note" id="rb3-note" hidden>لو التنزيل مفتحش، دوس مطوّل على الصورة واختار «حفظ الصورة».</p>';
+  v.appendChild(wrap);
+
+  var nameEl = document.getElementById("rb3-name");
+  var subjEl = document.getElementById("rb3-subj");
+  var cv = document.getElementById("rb3-canvas");
+  var goBtn = document.getElementById("rb3-go");
+  var againBtn = document.getElementById("rb3-again");
+  var note = document.getElementById("rb3-note");
+
+  function paintName() {
+    var n = myName();
+    nameEl.textContent = n || "—";
+    if (!n) nameEl.textContent = "سجّل دخولك الأول عشان اسمك يطلع على الشهادة";
+  }
+  paintName();
+  setInterval(paintName, 2000);
+
+  function logoImage() {
+    return new Promise(function (res) {
+      try {
+        var sym = document.querySelector("#logoMark");
+        if (!sym) return res(null);
+        var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">' + sym.innerHTML + "</svg>";
+        var img = new Image();
+        img.onload = function () { res(img); };
+        img.onerror = function () { res(null); };
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      } catch (e) { res(null); }
+    });
+  }
+
+  function draw(name, subjectLabel, dateText) {
+    var ctx = cv.getContext("2d");
+    var W = cv.width, H = cv.height;
+    var GOLD = "#d4af37", GOLD2 = "#f0d27a", INK = "#0a0a0a";
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    ctx.direction = "rtl";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "alphabetic";
+
+    /* خلفية سوداء + وهج ذهبي خفيف */
+    ctx.fillStyle = INK;
+    ctx.fillRect(0, 0, W, H);
+    var g = ctx.createRadialGradient(W / 2, H * 0.28, 60, W / 2, H * 0.28, W * 0.75);
+    g.addColorStop(0, "rgba(212,175,55,0.16)");
+    g.addColorStop(1, "rgba(212,175,55,0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, W, H);
+
+    /* إطار مزدوج */
+    ctx.strokeStyle = GOLD;
+    ctx.lineWidth = 6;
+    ctx.strokeRect(34, 34, W - 68, H - 68);
+    ctx.strokeStyle = "rgba(212,175,55,0.55)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(52, 52, W - 104, H - 104);
+
+    /* زوايا */
+    [[34, 34], [W - 34, 34], [34, H - 34], [W - 34, H - 34]].forEach(function (p) {
+      ctx.save();
+      ctx.translate(p[0], p[1]);
+      ctx.rotate(Math.PI / 4);
+      ctx.fillStyle = GOLD;
+      ctx.fillRect(-11, -11, 22, 22);
+      ctx.restore();
+    });
+
+    var fam = '"Tajawal","Cairo",system-ui,sans-serif';
+
+    /* الشعار */
+    return logoImage().then(function (img) {
+      if (img) {
+        var size = 128;
+        ctx.drawImage(img, W / 2 - size / 2, 92, size, size);
+      }
+      ctx.fillStyle = GOLD2;
+      ctx.font = "600 26px " + fam;
+      try { ctx.letterSpacing = "6px"; } catch (e) {}
+      ctx.fillText("منصة رفيق البكالوريا", W / 2, 268);
+      try { ctx.letterSpacing = "0px"; } catch (e) {}
+
+      ctx.fillStyle = GOLD;
+      ctx.font = "800 72px " + fam;
+      ctx.fillText("شهادة تقدير", W / 2, 372);
+
+      ctx.strokeStyle = "rgba(212,175,55,0.75)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 150, 404);
+      ctx.lineTo(W / 2 + 150, 404);
+      ctx.stroke();
+
+      ctx.fillStyle = "#e8e8e8";
+      ctx.font = "500 30px " + fam;
+      ctx.fillText("تشهد منصة رفيق البكالوريا بأن", W / 2, 470);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "800 74px " + fam;
+      ctx.fillText(name, W / 2, 570);
+      var nw = Math.min(ctx.measureText(name).width + 120, W - 300);
+      ctx.strokeStyle = "rgba(212,175,55,0.8)";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - nw / 2, 596);
+      ctx.lineTo(W / 2 + nw / 2, 596);
+      ctx.stroke();
+
+      ctx.fillStyle = "#e8e8e8";
+      ctx.font = "500 32px " + fam;
+      ctx.fillText("قد أتمّ دراسة مادة", W / 2, 660);
+      ctx.fillStyle = GOLD;
+      ctx.font = "800 46px " + fam;
+      ctx.fillText(subjectLabel, W / 2, 720);
+
+      ctx.fillStyle = "#cfcfcf";
+      ctx.font = "400 26px " + fam;
+      ctx.fillText("باجتهاد ومثابرة، وأظهر التزامًا واضحًا في المذاكرة والمراجعة.", W / 2, 784);
+      ctx.fillText("نتمنى له دوام التوفيق والنجاح في خطواته القادمة.", W / 2, 824);
+
+      /* الختم */
+      var cx = 210, cy = H - 170, r = 74;
+      ctx.strokeStyle = GOLD;
+      ctx.lineWidth = 4;
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, r - 10, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = GOLD;
+      ctx.font = "700 22px " + fam;
+      ctx.fillText("ختم", cx, cy - 8);
+      ctx.fillText("المنصة", cx, cy + 26);
+
+      /* التاريخ */
+      ctx.textAlign = "right";
+      ctx.direction = "rtl";
+      ctx.fillStyle = "#e8e8e8";
+      ctx.font = "500 26px " + fam;
+      ctx.fillText(dateText, W - 120, H - 150);
+      ctx.fillStyle = "rgba(212,175,55,0.85)";
+      ctx.font = "600 20px " + fam;
+      ctx.fillText("شهادة صادرة من منصة رفيق البكالوريا", W - 120, H - 112);
+      ctx.textAlign = "center";
+      return true;
+    });
+  }
+
+  function fileName(label) {
+    return "شهادة-رفيق-البكالوريا-" + label.replace(/[\\/:*?"<>|]+/g, "") + ".png";
+  }
+
+  function download(label) {
+    try {
+      var url = cv.toDataURL("image/png");
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = fileName(label);
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  var busy = false;
+  function make() {
+    if (busy) return;
+    var name = myName();
+    if (!name) {
+      nameEl.textContent = "سجّل دخولك الأول عشان اسمك يطلع على الشهادة";
+      return;
+    }
+    var label = subjEl.options[subjEl.selectedIndex].text;
+    var dateText = todayAr();
+    busy = true;
+    goBtn.disabled = true;
+    goBtn.textContent = "بيتجهز…";
+    var ready = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    ready.then(function () { return draw(name, label, dateText); }).then(function () {
+      cv.hidden = false;
+      againBtn.hidden = false;
+      note.hidden = false;
+      download(label);
+      goBtn.disabled = false;
+      goBtn.textContent = "استخرج شهادة تانية";
+      busy = false;
+    }).catch(function () {
+      goBtn.disabled = false;
+      goBtn.textContent = "استخرج الشهادة";
+      busy = false;
+    });
+  }
+
+  goBtn.addEventListener("click", make);
+  againBtn.addEventListener("click", function () {
+    var label = subjEl.options[subjEl.selectedIndex].text;
+    if (!download(label)) note.hidden = false;
+  });
+})();
+</script>
 </body>
 </html>
 <style>
