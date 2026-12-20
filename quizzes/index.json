@@ -1479,7 +1479,7 @@
   "unitBook": "الدرس الأول العلم بين القانون والضمير",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-01-l1.json",
-  "count": 6
+  "count": 20
  },
  {
   "id": "arabic-02-l1",
@@ -1490,7 +1490,7 @@
   "unitBook": "الدرس الثاني الخلق جوهر الفضيلة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-02-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-03-l1",
@@ -1501,7 +1501,7 @@
   "unitBook": "الدرس الثالث العلم نور (نص شعري)",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-03-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q1",
@@ -1512,7 +1512,7 @@
   "unitBook": "الأسماء الخمسة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q2",
@@ -1523,7 +1523,7 @@
   "unitBook": "تابع الأسماء الخمسة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q2.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q3",
@@ -1534,7 +1534,7 @@
   "unitBook": "تطبيق على الأسماء الخمسة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q3.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q4",
@@ -1545,7 +1545,7 @@
   "unitBook": "الممنوع من الصرف وعلل منعه",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q4.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q5",
@@ -1556,7 +1556,7 @@
   "unitBook": "تابع الممنوع من الصرف وعلل منعه",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q5.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q6",
@@ -1567,7 +1567,7 @@
   "unitBook": "تطبيق على الممنوع من الصرف",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q6.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q7",
@@ -1578,7 +1578,7 @@
   "unitBook": "النعت والبدل والفرق بينهما",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q7.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-q8",
@@ -1589,7 +1589,7 @@
   "unitBook": "العطف",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-q8.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-04-l1",
@@ -1600,7 +1600,7 @@
   "unitBook": "الدرس الأول التقنية وصناعة الرأي العام",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-04-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-05-l1",
@@ -1611,7 +1611,7 @@
   "unitBook": "الدرس الثاني بين الذوق والعقل",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-05-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-06-l1",
@@ -1622,7 +1622,7 @@
   "unitBook": "الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-06-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-07-l1",
@@ -1633,7 +1633,7 @@
   "unitBook": "الدرس الأول حقوق الإنسان بين العالمية والخصوصية",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-07-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-08-l1",
@@ -1644,7 +1644,7 @@
   "unitBook": "الدرس الثاني الحرية الفكرية",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-08-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-09-l1",
@@ -1655,7 +1655,7 @@
   "unitBook": "الدرس الثالث يا أخي الإنسان (نص شعري)",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-09-l1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-s1",
@@ -1666,7 +1666,7 @@
   "unitBook": "الأساليب الخبرية والإنشائية",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-s1.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-s2",
@@ -1677,7 +1677,7 @@
   "unitBook": "الإيجاز والإطناب",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-s2.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-s3",
@@ -1688,7 +1688,7 @@
   "unitBook": "التاء المربوطة والمبسوطة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-s3.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-s4",
@@ -1699,7 +1699,7 @@
   "unitBook": "الهمزة المتوسطة والمتطرفة",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-s4.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "arabic-s5",
@@ -1710,7 +1710,7 @@
   "unitBook": "همزة الوصل والقطع",
   "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
   "file": "quizzes/arabic-s5.json",
-  "count": 6
+  "count": 7
  },
  {
   "id": "english-1-1",
@@ -1721,7 +1721,7 @@
   "unitBook": "Lesson 1-1 — Social Media and Self-Image",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-1-1.json",
-  "count": 6
+  "count": 14
  },
  {
   "id": "english-1-2",
@@ -1732,7 +1732,7 @@
   "unitBook": "Lesson 1-2 — Exploring Modern Lifestyles",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-1-2.json",
-  "count": 6
+  "count": 34
  },
  {
   "id": "english-1-3",
@@ -1743,7 +1743,7 @@
   "unitBook": "Lesson 1-3 — Whose Responsibility Is It",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-1-3.json",
-  "count": 6
+  "count": 13
  },
  {
   "id": "english-1-4",
@@ -1754,7 +1754,7 @@
   "unitBook": "Lesson 1-4 — Understanding Mental Health",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-1-4.json",
-  "count": 6
+  "count": 31
  },
  {
   "id": "english-2-1",
@@ -1765,7 +1765,7 @@
   "unitBook": "Lesson 2-1 — Screen Time and Young People",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-2-1.json",
-  "count": 6
+  "count": 15
  },
  {
   "id": "english-2-2",
@@ -1776,7 +1776,7 @@
   "unitBook": "Lesson 2-2 — Creative Arts as Leisure Activities",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-2-2.json",
-  "count": 6
+  "count": 25
  },
  {
   "id": "english-2-3",
@@ -1787,7 +1787,7 @@
   "unitBook": "Lesson 2-3 — Sport and Physical Activity as Leisure",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-2-3.json",
-  "count": 6
+  "count": 28
  },
  {
   "id": "english-2-4",
@@ -1798,7 +1798,7 @@
   "unitBook": "Lesson 2-4 — Not Exactly a Relaxing Day",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-2-4.json",
-  "count": 6
+  "count": 17
  },
  {
   "id": "english-3-1",
@@ -1809,7 +1809,7 @@
   "unitBook": "Lesson 3-1 — Sites of Memory",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-3-1.json",
-  "count": 14
+  "count": 31
  },
  {
   "id": "english-3-2",
@@ -1820,7 +1820,7 @@
   "unitBook": "Lesson 3-2 — The Museum as a Storyteller",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-3-2.json",
-  "count": 12
+  "count": 19
  },
  {
   "id": "english-3-3",
@@ -1831,7 +1831,7 @@
   "unitBook": "Lesson 3.3 — The Viral Past",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-3-3.json",
-  "count": 13
+  "count": 29
  },
  {
   "id": "english-3-4",
@@ -1842,7 +1842,7 @@
   "unitBook": "Lesson 3.4 — Social Media and Historical Events",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-3-4.json",
-  "count": 14
+  "count": 28
  },
  {
   "id": "english-4-1",
@@ -1853,7 +1853,7 @@
   "unitBook": "Lesson 4.1 — Food Waste",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-4-1.json",
-  "count": 15
+  "count": 29
  },
  {
   "id": "english-4-2",
@@ -1864,7 +1864,7 @@
   "unitBook": "Lesson 4.2 — Beyond the Brand",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-4-2.json",
-  "count": 15
+  "count": 30
  },
  {
   "id": "english-4-3",
@@ -1875,7 +1875,7 @@
   "unitBook": "Lesson 4.3 — Digital Consumption",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-4-3.json",
-  "count": 15
+  "count": 38
  },
  {
   "id": "english-4-4",
@@ -1886,7 +1886,7 @@
   "unitBook": "Lesson 4.4 — Black Friday and Sales Culture",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-4-4.json",
-  "count": 14
+  "count": 26
  },
  {
   "id": "english-5-1",
@@ -1897,7 +1897,7 @@
   "unitBook": "Lesson 5.1 — The Climate Crisis",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-5-1.json",
-  "count": 26
+  "count": 48
  },
  {
   "id": "english-5-2",
@@ -1908,7 +1908,7 @@
   "unitBook": "Lesson 5.2 — Renewable Energy - Powering a Sustainable Future",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-5-2.json",
-  "count": 21
+  "count": 33
  },
  {
   "id": "english-5-3",
@@ -1919,7 +1919,7 @@
   "unitBook": "Lesson 5.3 — Greening Projects in Egypt",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-5-3.json",
-  "count": 24
+  "count": 45
  },
  {
   "id": "english-5-4",
@@ -1930,7 +1930,7 @@
   "unitBook": "Lesson 5.4 — Individual and Collective Actions",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-5-4.json",
-  "count": 20
+  "count": 35
  },
  {
   "id": "english-review-a",
@@ -1941,7 +1941,7 @@
   "unitBook": "Consolidation Review A",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-review-a.json",
-  "count": 22
+  "count": 43
  },
  {
   "id": "english-review-b",
@@ -1952,7 +1952,7 @@
   "unitBook": "Consolidation Review B",
   "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
   "file": "quizzes/english-review-b.json",
-  "count": 45
+  "count": 79
  },
  {
   "id": "german-1",
@@ -3884,5 +3884,16 @@
   "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول — كتاب التقييمات",
   "file": "quizzes/math-u4-l3-ar.json",
   "count": 10
+ },
+ {
+  "id": "english-story-1",
+  "subject": "english",
+  "unit": "story",
+  "lesson": "القصة — The Lost World",
+  "lang": "en",
+  "unitBook": "Story — The Lost World",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — Performance Tasks and Assessments (Story)",
+  "file": "quizzes/english-story-1.json",
+  "count": 87
  }
 ]
