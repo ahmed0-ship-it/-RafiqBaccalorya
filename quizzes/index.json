@@ -1267,7 +1267,7 @@
   "unitBook": "الدرس 2-9 — Refraction and Total Internal Reflection of Light",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-9.json",
-  "count": 18,
+  "count": 36,
   "lessonEn": "Refraction and Total Internal Reflection of Light"
  },
  {
@@ -1279,7 +1279,7 @@
   "unitBook": "الدرس 2-10 — Lenses and Images",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-10.json",
-  "count": 7,
+  "count": 16,
   "lessonEn": "Lenses and Images"
  },
  {
@@ -1291,7 +1291,7 @@
   "unitBook": "الدرس 2-11 — Young’s Double-Slit Experiment",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-11.json",
-  "count": 7,
+  "count": 9,
   "lessonEn": "Young’s Double-Slit Experiment"
  },
  {
