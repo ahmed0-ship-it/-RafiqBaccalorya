@@ -1063,7 +1063,7 @@
   "unitBook": "الدرس 1-4 — Moment of a Force",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-4.json",
-  "count": 14,
+  "count": 28,
   "lessonEn": "Moment of a Force"
  },
  {
@@ -1075,7 +1075,7 @@
   "unitBook": "الدرس 1-5 — Equilibrium of Forces",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-5.json",
-  "count": 11,
+  "count": 14,
   "lessonEn": "Equilibrium of Forces"
  },
  {
@@ -1087,7 +1087,7 @@
   "unitBook": "الدرس 1-6 — Power and Efficiency",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-6.json",
-  "count": 6,
+  "count": 14,
   "lessonEn": "Power and Efficiency"
  },
  {
