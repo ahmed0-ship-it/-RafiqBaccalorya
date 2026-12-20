@@ -171,6 +171,8 @@
     'max-height:none;border:0;border-radius:0;background:transparent;box-shadow:none;display:flex}' +
     '#rafiq-ai.rai-page .rai-head{position:static;border-bottom:1px solid var(--line-soft);padding-inline:4px}' +
     '#view-assistant .page-head{display:none}' +
+    'body.rai-page-open .topbar{position:fixed;top:0;inset-inline:0;z-index:60;background:var(--topbar-bg)}' +
+
     '#rafiq-ai.rai-page{overflow:hidden}' +
     '#rafiq-ai.rai-page .rai-body{overflow-y:auto;flex:1 1 auto;min-height:0;padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-chips{padding-inline:4px}' +
@@ -911,6 +913,12 @@
   /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة،
      ولما الكيبورد يفتح بنقصّ الارتفاع بمقداره — فالخانة تفضل ملزوقة فوقه بالظبط.
      (شغال في المتصفح وفي WebView بتاع الأندرويد، ومن غير fixed لأن أي transform في الأب بيكسره) */
+  function syncHeaderPin() {
+    var on = !!(pageHost && !pageHost.hidden && !pageHost.hasAttribute('hidden'));
+    document.body.classList.toggle('rai-page-open', on);
+    var h = document.querySelector('header.topbar') || document.querySelector('.topbar');
+    document.body.style.paddingTop = on && h ? Math.round(h.getBoundingClientRect().height) + 'px' : '';
+  }
   function tabBarHeight() {
     var t = document.querySelector('.tabbar');
     if (!t) return 0;
@@ -919,6 +927,7 @@
   }
   function applyKeyboard() {
     if (!pageHost) return;
+    syncHeaderPin();
     var kb = kbHeight();
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
     /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
@@ -944,7 +953,10 @@
     /* الصفحة ممكن تترسم بعد شوية (الراوتر/الخطوط)، فبنعيد الحساب كام مرة */
     [120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(applyKeyboard, t); });
     window.addEventListener('load', function () { setTimeout(applyKeyboard, 300); });
-    window.addEventListener('hashchange', function () { setTimeout(applyKeyboard, 350); });
+    window.addEventListener('hashchange', function () {
+      syncHeaderPin();
+      setTimeout(applyKeyboard, 350);
+    });
   }
 
   if (!pageHost) {
