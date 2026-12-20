@@ -245,12 +245,174 @@
       "explain": "The table gives this exact sentence as the example of fronting a time/place phrase; the normal order is “Food waste is a serious problem in Egypt.”",
       "ar": "عبارة مكان في الأول = fronting لعبارة زمان/مكان.",
       "src": "Fronting table (p. 108)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Food that remains after a meal and can still be eaten is called ........... .",
+      "options": [
+        "storage",
+        "leftover food",
+        "brand loyalty",
+        "digital data"
+      ],
+      "answer": 1,
+      "explain": "Food remaining after a meal that can still be eaten is leftover food.",
+      "ar": "leftover food",
+      "src": "Class Performance (pp. 50–51)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the formal report, “significantly” most nearly means ............ .",
+      "options": [
+        "in an important or noticeable way",
+        "without any change",
+        "in a confusing way",
+        "only for a short time"
+      ],
+      "answer": 0,
+      "explain": "Significantly means in an important or noticeable way.",
+      "ar": "in an important or noticeable way",
+      "src": "Class Performance (pp. 50–51)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence uses fronting correctly to emphasize a cause?",
+      "options": [
+        "Bread goes bad quickly as a result of poor storage.",
+        "As a result of poor storage, bread goes bad quickly.",
+        "As a result poor storage, bread quickly goes bad.",
+        "Bread as a result of poor storage goes bad quickly."
+      ],
+      "answer": 1,
+      "explain": "Fronting moves the cause phrase to the start of the sentence, followed by a comma.",
+      "ar": "As a result of poor storage, bread goes bad quickly.",
+      "src": "Class Performance (pp. 50–51)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Ahmed’s generosity was clear when he gave up several free afternoons to help an elderly neighbor repair his home.” What does “generosity” mean in this context?",
+      "options": [
+        "Being patient when a task takes a long time",
+        "Being willing to follow another person’s advice",
+        "Being kind and willing to give a lot to others",
+        "Being confident when making difficult decisions"
+      ],
+      "answer": 2,
+      "explain": "Generosity is being kind and willing to give a lot to others.",
+      "ar": "Being kind and willing to give a lot to others",
+      "src": "Class Performance (pp. 50–51)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- Food remaining after a meal is (leftover food / storage / digital data / brand loyalty).",
+      "options": [
+        "leftover food",
+        "storage",
+        "digital data",
+        "brand loyalty"
+      ],
+      "answer": 0,
+      "explain": "Food remaining after a meal is leftover food.",
+      "ar": "leftover food",
+      "src": "Weekly Assessment — Group A (p. 53)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Repeatedly choosing the same company shows brand (loyalty / urgency / storage / consumption).",
+      "options": [
+        "loyalty",
+        "urgency",
+        "storage",
+        "consumption"
+      ],
+      "answer": 0,
+      "explain": "Repeatedly choosing the same company shows brand loyalty.",
+      "ar": "loyalty",
+      "src": "Weekly Assessment — Group A (p. 53)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct fronting:",
+      "options": [
+        "As a result of poor storage, bread goes bad quickly.",
+        "As a result poor storage, bread quickly goes bad."
+      ],
+      "answer": 0,
+      "explain": "The fronted cause phrase keeps its preposition and is followed by a comma.",
+      "ar": "As a result of poor storage, bread goes bad quickly.",
+      "src": "Weekly Assessment — Group A (p. 53)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- “Significantly” means (in an important or noticeable way / without change / confusingly / briefly).",
+      "options": [
+        "in an important or noticeable way",
+        "without change",
+        "confusingly",
+        "briefly"
+      ],
+      "answer": 0,
+      "explain": "Significantly means in an important or noticeable way.",
+      "ar": "in an important or noticeable way",
+      "src": "Weekly Assessment — Group A (p. 53)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- A brand can connect products with feelings, identity and (belonging / excavation / accuracy / chronology).",
+      "options": [
+        "belonging",
+        "excavation",
+        "accuracy",
+        "chronology"
+      ],
+      "answer": 0,
+      "explain": "A brand connects products with feelings, identity and belonging.",
+      "ar": "belonging",
+      "src": "Weekly Assessment — Group A (p. 53)"
     }
   ],
   "essays": [
     {
       "q": "Summarise the causes of food waste in Egyptian homes and the report's recommendations, then evaluate which recommendation would have the biggest impact and why.",
       "a": "The formal report “The Causes of Food Waste in Egyptian Homes” finds three causes. First, families buy more food than they can use; during Ramadan the wish to show generosity is a valued tradition, but poor planning means more food is prepared than needed. Second, food is stored incorrectly, because many homes lack good refrigerators or dry storage, so bread, fruit and vegetables go bad faster, and bread waste alone is a major issue. Third, people are confused by package dates: “best before” only warns that taste or quality may change, while “use by” is the date after which food is no longer safe. The recommendations are that schools teach shopping and storage from an early age, that shops be required to give leftover food to food banks, and that labels make the difference between the two dates clear. The conclusion stresses that these changes do not cost a lot of money and could reduce waste significantly within a few years. In my view the education recommendation has the biggest impact, because habits learned at school travel home and last for life, whereas food banks and clearer labels only deal with waste after the buying decision has already been made."
+    },
+    {
+      "q": "Find the word or phrase in the text that could meaningfully replace: 1. confusion  2. leftover  3. recommendation  4. generosity  5. reduce  6. significantly",
+      "a": "1. confusion: “uncertainty”. 2. leftover: “remaining food”. 3. recommendation: “useful suggestions”. 4. generosity: “kindness”. 5. reduce: “decrease”. 6. significantly: “noticeably” (in an important or noticeable way).",
+      "src": "Class Performance (pp. 50–51)"
+    },
+    {
+      "q": "Write a 150–180-word formal report about food waste in your school, home, or community. • Identify two main causes. • Give two realistic recommendations. • End with a clear conclusion. • Use at least one example of fronting.",
+      "a": "Sample answer (about 165 words): This report examines food waste in our school canteen and suggests two ways of reducing it. Two main causes were identified. First, portions are served without regard to appetite, so much of what is placed on trays is returned untouched. Second, dates on packaged items are often misunderstood: pupils throw away food that is still safe because they confuse “best before” with “use by”. As a result of poor storage in warm classrooms, some food also spoils before it is eaten. Two recommendations follow. The canteen should offer two portion sizes so that pupils take only what they will eat, and it should display a clear explanation of the two date labels beside the shelves. Leftovers that are still safe could be offered to a local food bank with the school's permission. In conclusion, food waste in the school is significant but not unavoidable; smaller portions and clearer information would reduce it noticeably within one term, and both measures cost very little.",
+      "src": "Home Assessment (p. 51)"
+    },
+    {
+      "q": "Group A — B. A family buys more food than it needs, misunderstands “best before” labels, and throws away safe leftovers. Identify two causes of waste and give one realistic recommendation.",
+      "a": "Cause one: buying more food than the family needs, so surplus spoils before it is eaten. Cause two: misunderstanding “best before” labels, which leads them to throw away food that is still safe. A realistic recommendation is to shop from a written list once a week, plan meals first, and keep a clear note near the fridge explaining that “best before” is about quality while “use by” is about safety.",
+      "src": "Weekly Assessment — Group A (p. 53)"
+    },
+    {
+      "q": "Group A — C. JRE: Do brand names influence teenagers more than product quality? State your judgment, give one reason, and support it with an example.",
+      "a": "Judgment: yes, brand names influence most teenagers more than quality. Reason: a brand answers a social need, the need to belong and to be seen as part of a group, and that need is stronger at this age than a careful comparison of materials. Example: a teenager may choose a well-known hoodie that is thinner and more expensive over a warmer, cheaper one with no label, because the label is what his friends recognise.",
+      "src": "Weekly Assessment — Group A (p. 53)"
     }
   ]
 }

@@ -103,12 +103,86 @@
       "explain": "False. From the text's viewpoint responsibility is not abandoned by the individual — it is supported and shared by the structures around them.",
       "ar": "غلط — المسؤولية مشتركة بين الفرد والهياكل حواليه.",
       "src": "Text (p. 30)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Actions can improve health, even if change takes time.” This belief best shows ............",
+      "options": [
+        "self-efficacy",
+        "social comparison",
+        "highlight-reel effect",
+        "sedentary behavior"
+      ],
+      "answer": 0,
+      "explain": "Believing that one's own actions can produce change is self-efficacy.",
+      "ar": "self-efficacy",
+      "src": "Class Performance (p. 8)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which situation is a structural barrier?",
+      "options": [
+        "A student chooses not to bring sneakers.",
+        "A neighborhood has no safe pavement or affordable sports facility.",
+        "A teenager prefers reading to football.",
+        "A family reminds a child to sleep earlier."
+      ],
+      "answer": 1,
+      "explain": "A structural barrier is in the environment, not in personal choice.",
+      "ar": "A neighborhood has no safe pavement or affordable sports facility.",
+      "src": "Class Performance (p. 8)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which example is a nudge?",
+      "options": [
+        "Banning every drink except water.",
+        "Placing free water stations beside school entrances.",
+        "Punishing students who buy snacks.",
+        "Removing all choice from the cafeteria."
+      ],
+      "answer": 1,
+      "explain": "A nudge gently encourages a better choice without removing freedom or using force.",
+      "ar": "Placing free water stations beside school entrances.",
+      "src": "Class Performance (p. 8)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Agency refers to a person’s ability to ............",
+      "options": [
+        "make choices and take independent action",
+        "copy the behavior of influencers",
+        "avoid all social expectations",
+        "control other people’s decisions"
+      ],
+      "answer": 0,
+      "explain": "Agency is the ability to make one's own decisions and act on them.",
+      "ar": "make choices and take independent action",
+      "src": "Class Performance (p. 8)"
     }
   ],
   "essays": [
     {
       "q": "Is health mainly a personal responsibility or a shared one? Answer using the text's ideas about internal locus of control, structural barriers, advertising and nudges.",
       "a": "The text argues that responsibility is shared rather than either purely personal or purely structural. Personal responsibility matters: an internal locus of control — the belief that your own actions influence what happens to you — supports agency and well-being. But the individual does not choose in a vacuum. Structural barriers shape the options: taxes on high sugar drinks, restrictions on junk food advertising near schools and national campaigns for physical activity all change the environment around the choice. Advertising complicates the idea of free choice further, because it persuades people to want certain products before they decide. Richard Thaler's idea of a nudge captures the middle ground: small, well-designed changes to the context of a decision can shift behaviour without restricting freedom. So responsibility is not abandoned by the individual; it is supported and shared by the structures around them."
+    },
+    {
+      "q": "Find the words or phrases from the text that could meaningfully replace: 1. agency  2. nudge  3. resilience  4. self-efficacy  5. structural barriers",
+      "a": "1. agency: “the ability to make one’s own decisions and take action”. 2. nudge: “a gentle push … to encourage better choices without removing freedom”. 3. resilience: “the ability to recover and adapt” after difficulties. 4. self-efficacy: “confidence in their ability to succeed”. 5. structural barriers: “obstacles in their environment, such as expensive sports facilities or unsafe neighborhoods”.",
+      "src": "Class Performance (p. 8)"
+    },
+    {
+      "q": "Your local community plans to introduce one project that will make healthy choices easier for young people. Possible projects include opening school playgrounds after classes, providing affordable healthy meals, or creating safe walking and cycling areas. Write a 150–180 word analytical essay explaining which project should be chosen and who should be responsible for making it successful.",
+      "a": "Sample answer (about 165 words): Of the three projects, creating safe walking and cycling areas should be chosen first. The other two depend on habits young people already have, while safe routes remove a structural barrier that stops them moving at all: many teenagers would walk or cycle to school, clubs and friends’ homes if the streets were safe, but broken pavements and heavy traffic leave them dependent on cars and buses. Because the barrier is in the environment, the change reaches everyone in the area, not only those who already care about fitness. Responsibility should be shared. The local council must fund and maintain the routes, lighting and crossings; schools should map safe routes and encourage pupils to use them; families and students must actually use the routes and report dangers. A project that opens playgrounds only serves those who attend that school, and cheap meals help nutrition but not activity, so safe routes give the widest and most lasting benefit.",
+      "src": "Home Assessment (p. 9)"
     }
   ]
 }

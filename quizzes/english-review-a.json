@@ -358,6 +358,166 @@
       "explain": "The text says a short practice before presenting helps students feel ready, so practice replaces rehearsal.",
       "ar": "rehearsal = practice.",
       "src": "Review A, question 8.6 (p. 73)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: «الحدود الواضحة لاستخدام الشاشات قد تساعد المراهقين على حماية نومهم دون أن تمنعهم تمامًا من الاستفادة من التكنولوجيا.»",
+      "options": [
+        "Clear screen-time boundaries may help teenagers protect their sleep without completely preventing them from benefiting from technology.",
+        "Clear screens prevent teenagers from sleeping and using technology.",
+        "Teenagers must avoid all technology in order to protect their sleep.",
+        "Screen-time boundaries are useful only when teenagers stop using devices permanently."
+      ],
+      "answer": 0,
+      "explain": "Option a keeps every element of the Arabic: boundaries, protecting sleep, without preventing benefit from technology.",
+      "ar": "Clear screen-time boundaries may help teenagers protect their sleep without completely preventing them from benefiting from technology.",
+      "src": "Review 1 — Units 1 & 2 (p. 31)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: “A structural barrier may limit a young person’s choices even when that person is highly motivated to live healthily.”",
+      "options": [
+        "قد يساعد الحافز القوي الشباب على التغلب بسهولة على جميع المشكلات الصحية والاجتماعية.",
+        "قد يحد عائق هيكلي من اختيارات الشباب حتى عندما يكون لديهم دافع قوي لاتباع نمط حياة صحي.",
+        "قد تمنع قلة الدافع الشباب من اتخاذ أي قرارات تتعلق بمستقبلهم المهني.",
+        "قد تمنح العوائق الاجتماعية الشباب مزيدًا من الخيارات لاتباع أسلوب حياة أكثر صحة."
+      ],
+      "answer": 1,
+      "explain": "Only option b renders “structural barrier”, “limit choices” and “even when highly motivated”.",
+      "ar": "قد يحد عائق هيكلي من اختيارات الشباب حتى عندما يكون لديهم دافع قوي لاتباع نمط حياة صحي.",
+      "src": "Review 1 — Units 1 & 2 (p. 31)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A school places free water stations beside entrances while keeping other drinks available. This is best described as ............",
+      "options": [
+        "a structural barrier",
+        "a nudge",
+        "social comparison",
+        "withdrawal"
+      ],
+      "answer": 1,
+      "explain": "The school gently encourages a better choice without removing freedom, which is a nudge.",
+      "ar": "a nudge",
+      "src": "Review 1 — Units 1 & 2 (p. 31)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which statement is the most defensible analytical claim?",
+      "options": [
+        "Exercise solves every mental-health problem.",
+        "No teenager can manage screen time independently.",
+        "Regular physical activity can support well-being, although access and personal circumstances also matter.",
+        "Creative hobbies are always better than digital leisure."
+      ],
+      "answer": 2,
+      "explain": "It is hedged and qualified, while the others are absolute claims that evidence cannot support.",
+      "ar": "Regular physical activity can support well-being, although access and personal circumstances also matter.",
+      "src": "Review 1 — Units 1 & 2 (p. 31)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A student wants to join a sports club, but membership is expensive and there is no safe route from home. The strongest interpretation is that ............",
+      "options": [
+        "the student lacks resilience",
+        "the student faces structural barriers to participation",
+        "the student should simply become more competitive",
+        "the student is experiencing the highlight-reel effect"
+      ],
+      "answer": 1,
+      "explain": "Cost and lack of a safe route are barriers in the environment, not personal failings.",
+      "ar": "the student faces structural barriers to participation",
+      "src": "Review 1 — Units 1 & 2 (p. 31)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which evidence would most weaken the claim “all teenagers benefit equally from one fixed morning routine”?",
+      "options": [
+        "A large survey showing different sleep needs and family schedules",
+        "One influencer repeating the routine online",
+        "A photograph of a tidy desk",
+        "A slogan describing discipline as important"
+      ],
+      "answer": 0,
+      "explain": "A large survey showing different needs and schedules is direct evidence against a single routine for everyone.",
+      "ar": "A large survey showing different sleep needs and family schedules",
+      "src": "Review 1 — Units 1 & 2 (p. 32)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A teenager loses track of time while painting, feels challenged but capable, and finishes feeling satisfied. This most clearly illustrates ............",
+      "options": [
+        "flow",
+        "withdrawal",
+        "bias",
+        "sedentary behavior"
+      ],
+      "answer": 0,
+      "explain": "Complete absorption with loss of awareness of time, plus satisfaction, is flow.",
+      "ar": "flow",
+      "src": "Review 1 — Units 1 & 2 (p. 32)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (1)",
+      "options": [
+        "Students who set realistic boundaries often manage screen time more effectively.",
+        "Students which set realistic boundaries often manages screen time more effectively.",
+        "Setting realistic boundaries, screen time is managed the students more effectively.",
+        "Students set realistic boundaries often managing screen time more effectively."
+      ],
+      "answer": 0,
+      "explain": "“who” refers to people and the verb agrees with the plural subject “Students”.",
+      "ar": "Students who set realistic boundaries often manage screen time more effectively.",
+      "src": "Review 1 — grammar (p. 34)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (2)",
+      "options": [
+        "Choosing a fulfilling activity, teenagers may develop confidence and resilience.",
+        "Chosen a fulfilling activity, teenagers may develop confidence and resilience.",
+        "Teenagers choosing a fulfilling activity, they may develops confidence.",
+        "Choosing a fulfilling activity, confidence may develop teenagers."
+      ],
+      "answer": 0,
+      "explain": "The present-participle clause has the correct subject “teenagers” and a correct finite verb.",
+      "ar": "Choosing a fulfilling activity, teenagers may develop confidence and resilience.",
+      "src": "Review 1 — grammar (p. 34)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (3)",
+      "options": [
+        "If schools provided more affordable clubs, more students would be able to participate.",
+        "If schools would provide more affordable clubs, more students participate.",
+        "If schools provided more affordable clubs, more students will able to participate.",
+        "If schools provide more affordable clubs, more students would participated."
+      ],
+      "answer": 0,
+      "explain": "The second conditional pairs the past simple in the if-clause with “would + infinitive”.",
+      "ar": "If schools provided more affordable clubs, more students would be able to participate.",
+      "src": "Review 1 — grammar (p. 34)"
     }
   ],
   "essays": [
@@ -384,6 +544,31 @@
     {
       "q": "Review A, question 9: Write an essay of about 150–180 words on: “To what extent does social media affect teenagers' self-image?”",
       "a": "Model essay. Social media affects teenagers' self-image considerably, though the effect depends on how the platform is used. The pressure comes from comparison: as the Nadia text shows, a user who checks perfect-looking accounts every morning can begin to feel that her own ordinary life is uninteresting, and the highlight-reel effect makes other people's selected moments look like complete lives. Because the comparison is unfair, self-esteem falls even when nothing in the teenager's real life has changed. The effect is not one-way, however. Nadia's case also shows that the same platforms can support confidence when users follow realistic accounts, limit phone time and keep up face-to-face friendships, and that real confidence came from accepting herself rather than counting likes. On balance, social media affects self-image strongly but not permanently: the damage comes from unedited comparison, and the remedy lies in the accounts a teenager chooses to follow and the relationships outside the screen."
+    },
+    {
+      "q": "Find the word or phrase from the text that could meaningfully replace: 1. belief in one’s ability to succeed  2. ability to choose and act independently  3. barriers created by surrounding conditions  4. a gentle change that encourages a choice  5. completely absorbing and rewarding",
+      "a": "1. belief in one’s ability to succeed: “the confidence to change a habit” (self-efficacy). 2. ability to choose and act independently: “the power to make independent decisions” (agency). 3. barriers created by surrounding conditions: “obstacles created by cost, distance, or unsafe facilities” (structural barriers). 4. a gentle change that encourages a choice: “small changes in the environment can gently encourage healthier choices without removing freedom” (a nudge). 5. completely absorbing and rewarding: “an activity that is deeply rewarding can hold a person’s full attention” (flow).",
+      "src": "Review 1 — Units 1 & 2 (p. 32)"
+    },
+    {
+      "q": "Complete the sentences using the correct form of the word in brackets: 1. Support from family and friends can strengthen a teenager’s __________ after setbacks. (resilient) 2. Affordable facilities improve the __________ of physical activity for young people. (accessible) 3. A school art club can be highly __________ when students develop skills and confidence. (fulfil) 4. Clear information can __________ students to make more independent health choices. (power)",
+      "a": "1. resilience — noun after “a teenager’s”. 2. accessibility — noun after “the”. 3. fulfilling — adjective after “highly”. 4. empower — verb after “can”.",
+      "src": "Review 1 — Units 1 & 2 (p. 33)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 1. “Social-media posts often show selected moments rather than a complete picture. Repeated exposure may encourage viewers to compare ordinary life with idealized images.” Statement: “A curated account can affect self-image even if every individual post is factually true.”",
+      "a": "True. The effect comes from selection rather than falsehood: each post may be true, yet showing only selected moments creates idealized images that viewers compare their ordinary lives with, and that comparison is what affects self-image.",
+      "src": "Review 1 — Units 1 & 2 (p. 33)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 2. “Enjoyment is described as an important predictor of long-term participation in physical activity. Access, cost, and safe facilities can also influence whether teenagers remain active.” Statement: “If a teenager stops attending an expensive sports club, the only reasonable explanation is lack of motivation.”",
+      "a": "False. The passage names access, cost and safe facilities as influences on whether teenagers stay active, so an expensive club may simply be out of reach; lack of motivation is one possible explanation among several, not the only reasonable one.",
+      "src": "Review 1 — Units 1 & 2 (p. 33)"
+    },
+    {
+      "q": "Write a 150–180-word analytical essay answering the following question: “To what extent should schools and families help teenagers build healthy digital and leisure habits?” Discuss personal responsibility as well as structural support. Use relevant ideas from Units 1 and 2 and include a clear judgment.",
+      "a": "Sample answer (about 165 words): Schools and families should help a great deal, but they cannot replace personal responsibility. Teenagers do make their own choices, and ideas such as agency, mindfulness and clear screen-time boundaries only work when the young person decides to use them. Yet those choices are shaped by conditions the teenager does not control. A student cannot join a club that is too expensive or reach a sports centre with no safe route, and he cannot avoid constant comparison if every platform he opens shows curated highlights. This is why structural support matters: schools can offer free activities, later library hours and honest lessons about persuasive design, and families can set shared rules about phones at night and keep meals screen-free. The fairest judgment is that responsibility is shared. Adults should remove the barriers and teach the skills, and teenagers should then take charge of the habits themselves; without the first, the second is unfair, and without the second, the first achieves nothing.",
+      "src": "Review 1 — writing (p. 35)"
     }
   ]
 }

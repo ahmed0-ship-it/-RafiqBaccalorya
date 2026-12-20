@@ -246,12 +246,298 @@
       "explain": "The phrase bank lists “A significant drawback is that …” and “However, it is not without its flaws” under “Against”, while the other options are “For” phrases.",
       "ar": "عبارات الضد: A significant drawback is that…",
       "src": "Useful Phrases (p. 122)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence best develops a positive point in a review?",
+      "options": [
+        "The app has several sections.",
+        "The app became popular last year.",
+        "It helps users access information quickly.",
+        "The app loads slowly on many phones."
+      ],
+      "answer": 2,
+      "explain": "It names a concrete benefit for the user, which develops a positive point.",
+      "ar": "It helps users access information quickly.",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which conclusion is most suitable for a balanced review?",
+      "options": [
+        "Although it’s useful, it needs no improvement for users.",
+        "Although it’s useful, it suits all users equally well.",
+        "Although it’s useful, it should be avoided by most users.",
+        "Although it’s useful, I recommend it only to regular users."
+      ],
+      "answer": 3,
+      "explain": "It keeps the balance and limits the recommendation to a suitable audience.",
+      "ar": "Although it’s useful, I recommend it only to regular users.",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Don’t ............ for hours before sleeping. It may affect your rest.",
+      "options": [
+        "access",
+        "notify",
+        "concentrate",
+        "scroll"
+      ],
+      "answer": 3,
+      "explain": "To scroll is to move through content on a screen for a long time.",
+      "ar": "scroll",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "I use a fitness ............ to count my steps every day.",
+      "options": [
+        "notification",
+        "concentration",
+        "app",
+        "access"
+      ],
+      "answer": 2,
+      "explain": "A software program for a particular function is an app.",
+      "ar": "app",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- Moving through posts for a long time is to (scroll / notify / concentrate / purchase).",
+      "options": [
+        "scroll",
+        "notify",
+        "concentrate",
+        "purchase"
+      ],
+      "answer": 0,
+      "explain": "Moving through posts for a long time is scrolling.",
+      "ar": "scroll",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Fear of missing a possible benefit is (loss aversion / brand loyalty / food storage / digital literacy).",
+      "options": [
+        "loss aversion",
+        "brand loyalty",
+        "food storage",
+        "digital literacy"
+      ],
+      "answer": 0,
+      "explain": "Fear of missing a possible benefit is loss aversion.",
+      "ar": "loss aversion",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Use the correct form: 1- The app will ______ users when a new lesson is uploaded. (notification)",
+      "options": [
+        "notify",
+        "notification",
+        "notified",
+        "notifying"
+      ],
+      "answer": 0,
+      "explain": "A verb is needed after “will”: notify.",
+      "ar": "notify",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Use the correct form: 2- Shops ______ countdown clocks for years. (use – present perfect)",
+      "options": [
+        "have used",
+        "used",
+        "use",
+        "are using"
+      ],
+      "answer": 0,
+      "explain": "Present perfect with “for years”: have used.",
+      "ar": "have used",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- A software program designed for a particular function is an (app / notification / concentration / scroll).",
+      "options": [
+        "app",
+        "notification",
+        "concentration",
+        "scroll"
+      ],
+      "answer": 0,
+      "explain": "A software program designed for a particular function is an app.",
+      "ar": "app",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- To “fall for” a message means to (be tricked by it / verify it / reject it / ignore it).",
+      "options": [
+        "be tricked by it",
+        "verify it",
+        "reject it",
+        "ignore it"
+      ],
+      "answer": 0,
+      "explain": "To fall for something is to be tricked by it.",
+      "ar": "be tricked by it",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Use the correct form: 1- Good ______ is necessary when reading long texts online. (concentrate)",
+      "options": [
+        "concentration",
+        "concentrate",
+        "concentrated",
+        "concentrating"
+      ],
+      "answer": 0,
+      "explain": "A noun is needed after “Good”: concentration.",
+      "ar": "concentration",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Use the correct form: 2- Many shoppers ______ for loss-aversion tricks at least once. (fall – present perfect)",
+      "options": [
+        "have fallen",
+        "fell",
+        "fall",
+        "are falling"
+      ],
+      "answer": 0,
+      "explain": "Present perfect: have fallen.",
+      "ar": "have fallen",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- “Only three left!” creates (urgency / generosity / belonging / confusion).",
+      "options": [
+        "urgency",
+        "generosity",
+        "belonging",
+        "confusion"
+      ],
+      "answer": 0,
+      "explain": "A scarcity warning creates a sense of urgency.",
+      "ar": "urgency",
+      "src": "Weekly Assessment — Group C (p. 60)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- A balanced review should include (benefits and drawbacks / only praise / only complaints / no recommendation).",
+      "options": [
+        "benefits and drawbacks",
+        "only praise",
+        "only complaints",
+        "no recommendation"
+      ],
+      "answer": 0,
+      "explain": "A balanced review gives both benefits and drawbacks.",
+      "ar": "benefits and drawbacks",
+      "src": "Weekly Assessment — Group C (p. 60)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Use the correct form: 1- Stop ______ and finish your homework first. (scroll)",
+      "options": [
+        "scrolling",
+        "scroll",
+        "scrolled",
+        "to scroll"
+      ],
+      "answer": 0,
+      "explain": "“Stop” is followed by a gerund when the activity itself is stopped: stop scrolling.",
+      "ar": "scrolling",
+      "src": "Weekly Assessment — Group C (p. 60)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Use the correct form: 2- Researchers ______ that sale shoppers often spend more overall. (find – present perfect)",
+      "options": [
+        "have found",
+        "found",
+        "find",
+        "are finding"
+      ],
+      "answer": 0,
+      "explain": "Present perfect: have found.",
+      "ar": "have found",
+      "src": "Weekly Assessment — Group C (p. 60)"
     }
   ],
   "essays": [
     {
       "q": "Explain how apps capture attention, what the comparison table shows about different countries, and evaluate whether understanding how platforms work is enough to control your digital habits.",
       "a": "Platforms look free, but the opening of the lesson is blunt: they collect information about users' behaviour and interests, and they are carefully designed to keep people online longer through features that make it hard to stop scrolling. Infinite scroll and autoplay were not created by accident, and the data collected is sold to advertising companies, which is what the phrase “if you are not paying for the product, you are the product” captures. Research on notifications adds a sharper point: simply receiving one, even without opening it, can make it harder to focus, and students who keep their phones nearby while studying perform less well. The comparison table shows that different societies respond differently: Egypt has high social media use with WhatsApp, Instagram and TikTok popular, and the lesson it needs is digital literacy education; the USA shows high screen time and growing concern about mental health; China imposes strict app regulations and limits on gaming time for minors; South Korea combines very high screen time with government programs for digital balance. Understanding how platforms work is necessary but not sufficient. Knowledge makes manipulation visible, yet the features are designed to work faster than reflection, so awareness needs to be paired with rules that do not depend on willpower, such as keeping the phone out of reach while studying, turning off non-essential notifications, and treating attention as something with value."
+    },
+    {
+      "q": "Read the information, then decide whether the statement is true (T) or false (F) and justify your answer. A. “Setting daily time limits on social media apps helps people stay focused on their daily tasks and prevents hours from being wasted on mindless scrolling.” Statement: “Using time limits on social media apps prevents people from wasting hours on mindless scrolling and helps them stay focused.”",
+      "a": "True. The statement repeats the passage's two claims: time limits prevent hours being wasted on mindless scrolling and help people stay focused on their daily tasks.",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is true (T) or false (F) and justify your answer. B. “Turning off non-essential phone notifications throughout the day reduces constant digital distractions and improves concentration on important work or studies.” Statement: “Keeping all phone notifications turned on helps improve your concentration while studying or working.”",
+      "a": "False. The passage says turning non-essential notifications off reduces distractions and improves concentration, so keeping them all on does the opposite.",
+      "src": "Class Performance (p. 55)"
+    },
+    {
+      "q": "Write a 150–180-word review about a social media app or digital platform. • Name the app or platform and give your overall impression. • Describe at least two benefits, using specific examples. • Explain at least two drawbacks, including how design features may affect time or attention. • End with a clear recommendation and state who the app or platform is suitable for.",
+      "a": "Sample answer (about 165 words): I have used a short-video platform for a year, and my overall impression is that it is useful and exhausting in equal measure. The benefits are real: it gives access to information quickly, so a two-minute clip can explain a grammar point or a news event better than a page of text, and it lets small creators reach an audience without paying. The drawbacks come from its design. The feed loads endlessly, so there is no natural stopping point, and autoplay plus a steady stream of notifications keeps attention on the screen long after the useful clip has ended; I regularly lose half an hour without noticing. My recommendation is therefore conditional. With a daily time limit set in the phone's settings and non-essential notifications turned off, the platform is a good source of quick learning and is suitable for students who need short explanations. Without those limits it is suitable for no one who is trying to study.",
+      "src": "Home Assessment (p. 56)"
+    },
+    {
+      "q": "Group A — C. A shopping app sends repeated alerts saying “Only two left!” and shows a countdown clock. Explain two techniques used to create pressure and one action a mindful consumer could take.",
+      "a": "Technique one: the scarcity warning “Only two left!”, which makes the shopper fear that the item will be gone and so decides before thinking. Technique two: the countdown clock, which creates artificial time pressure and shuts down careful comparison. A mindful consumer could switch off the app's notifications and leave the item in the cart for a day, then decide whether it is still wanted when the pressure is gone.",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "q": "Group B — C. A student keeps every notification on while studying and scrolls until bedtime. Identify two likely problems and recommend two realistic changes.",
+      "a": "Problem one: constant notifications break concentration, so study takes longer and is remembered less well. Problem two: scrolling until bedtime shortens sleep, which lowers attention and mood the next day. Change one: turn off all non-essential notifications during study hours and keep the phone in another room. Change two: set a daily time limit on the app and a fixed hour after which the phone stays outside the bedroom.",
+      "src": "Weekly Assessment — Groups A and B (p. 59)"
+    },
+    {
+      "q": "Group C — C. A user likes an app because it gives quick access to information, but repeated alerts waste time and break concentration. Give one benefit, two drawbacks, and a suitable recommendation.",
+      "a": "Benefit: the app gives quick access to information, so a question can be answered in a minute instead of a search through pages. Drawback one: repeated alerts interrupt whatever the user is doing and waste time. Drawback two: they break concentration, so study or work has to be started again. Recommendation: keep the app for information but turn off non-essential notifications and set a daily time limit, which keeps the benefit and removes most of the cost.",
+      "src": "Weekly Assessment — Group C (p. 60)"
     }
   ]
 }

@@ -103,12 +103,367 @@
       "explain": "True. The book's application note says participial phrases present evidence efficiently while keeping the main claim in the main clause.",
       "ar": "صح — Participial phrase بتزود معلومات من غير ما تلخبط الجملة.",
       "src": "Grammar Focus (p. 24)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Doctors recommend regular exercise to counter the effects of a/an .......... routine.",
+      "options": [
+        "active",
+        "energetic",
+        "sedentary",
+        "mindful"
+      ],
+      "answer": 2,
+      "explain": "A sedentary routine is one with little physical activity, so exercise counters its effects.",
+      "ar": "sedentary",
+      "src": "Class Performance (p. 4)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Health experts recommend combining a/an .......... lifestyle with physical activity to combat the risks of a sedentary routine.",
+      "options": [
+        "biased",
+        "underestimated",
+        "balanced",
+        "mindless"
+      ],
+      "answer": 2,
+      "explain": "A balanced lifestyle is the healthy combination recommended alongside physical activity.",
+      "ar": "balanced",
+      "src": "Class Performance (p. 4)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Mindful consumption includes being aware of ............",
+      "options": [
+        "only the amount of food on a plate",
+        "food, media, products, and information we take in",
+        "only the number of hours spent studying",
+        "competitive sports results"
+      ],
+      "answer": 1,
+      "explain": "Mindful consumption covers everything we take in: food, media, products and information.",
+      "ar": "food, media, products, and information we take in",
+      "src": "Class Performance (p. 4)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does “well-being” mean?",
+      "options": [
+        "The ability to succeed in difficult tasks",
+        "A state of being healthy, comfortable, and happy",
+        "The habit of following a strict daily routine",
+        "A feeling of excitement caused by achievement"
+      ],
+      "answer": 1,
+      "explain": "Well-being means a state of being healthy, comfortable and happy.",
+      "ar": "A state of being healthy, comfortable, and happy",
+      "src": "Class Performance (p. 4)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (1)",
+      "options": [
+        "Students who sleep regularly often concentrate more effectively.",
+        "Students slept regularly often concentrate more effectively.",
+        "Students sleeping regularly often concentrate more effectively.",
+        "Sleeping regularly, concentration improves the students."
+      ],
+      "answer": 0,
+      "explain": "The relative clause “who sleep regularly” correctly modifies “Students” with a finite verb.",
+      "ar": "Students who sleep regularly often concentrate more effectively.",
+      "src": "Class Performance and Home Assessment (p. 5)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (2)",
+      "options": [
+        "Choosing balanced meals, teenagers can support steady energy levels.",
+        "Chosen balanced meals, teenagers can support steady energy levels.",
+        "Teenagers choosing balanced meals, they can support steady energy levels.",
+        "Choosing balanced meals, steady energy supports teenagers."
+      ],
+      "answer": 0,
+      "explain": "The participle clause “Choosing balanced meals” has the correct subject, “teenagers”.",
+      "ar": "Choosing balanced meals, teenagers can support steady energy levels.",
+      "src": "Class Performance and Home Assessment (p. 5)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (3)",
+      "options": [
+        "The habits, that reduce stress are different for each person.",
+        "The habits which reduce stress can be practiced daily.",
+        "The habits reducing stress, they can be practiced daily.",
+        "The habits which reducing stress can be practiced daily."
+      ],
+      "answer": 1,
+      "explain": "“which reduce stress” is a correct defining relative clause; a comma before “that” and a finite verb after “which reducing” are both wrong.",
+      "ar": "The habits which reduce stress can be practiced daily.",
+      "src": "Class Performance and Home Assessment (p. 5)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (4)",
+      "options": [
+        "Supported by family members, many teenagers maintain healthier routines.",
+        "Supporting by family members, many teenagers maintain healthier routines.",
+        "Supported family members, many teenagers, maintain healthier routines.",
+        "Many teenagers supported by family members, they maintain healthier routines."
+      ],
+      "answer": 0,
+      "explain": "The past-participle clause “Supported by family members” correctly modifies “many teenagers”.",
+      "ar": "Supported by family members, many teenagers maintain healthier routines.",
+      "src": "Class Performance and Home Assessment (p. 5)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- A post showing only perfect moments is (curated / sedentary / structural / measurable).",
+      "options": [
+        "curated",
+        "sedentary",
+        "structural",
+        "measurable"
+      ],
+      "answer": 0,
+      "explain": "A post that shows only perfect, selected moments is curated.",
+      "ar": "curated",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Comparing ordinary life with influencers’ best moments is (social comparison / mindfulness / agency / nutrition).",
+      "options": [
+        "social comparison",
+        "mindfulness",
+        "agency",
+        "nutrition"
+      ],
+      "answer": 0,
+      "explain": "Comparing one's ordinary life with others' best moments is social comparison.",
+      "ar": "social comparison",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Choose the correct form: 1- Students ______ regularly often concentrate better. (sleep / sleeping / slept / sleeps)",
+      "options": [
+        "sleep",
+        "sleeping",
+        "slept",
+        "sleeps"
+      ],
+      "answer": 0,
+      "explain": "A finite verb is needed in the relative clause “who sleep regularly”; “Students sleep regularly”.",
+      "ar": "sleep",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Choose the correct form: 2- ______ balanced meals, teenagers can support steady energy. (Choosing / Chosen / Choose / Chose)",
+      "options": [
+        "Choosing",
+        "Chosen",
+        "Choose",
+        "Chose"
+      ],
+      "answer": 0,
+      "explain": "An active present-participle clause is needed because the teenagers choose the meals.",
+      "ar": "Choosing",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- Paying careful attention to the present moment is (mindfulness / bias / agency / pressure).",
+      "options": [
+        "mindfulness",
+        "bias",
+        "agency",
+        "pressure"
+      ],
+      "answer": 0,
+      "explain": "Mindfulness is paying careful attention to the present moment.",
+      "ar": "mindfulness",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- A lifestyle with very little movement is (sedentary / curated / mindful / balanced).",
+      "options": [
+        "sedentary",
+        "curated",
+        "mindful",
+        "balanced"
+      ],
+      "answer": 0,
+      "explain": "A lifestyle with very little movement is sedentary.",
+      "ar": "sedentary",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Choose the correct form: 1- Teenagers ______ by supportive families may maintain healthier habits. (encouraged / encouraging / encourage / encourages)",
+      "options": [
+        "encouraged",
+        "encouraging",
+        "encourage",
+        "encourages"
+      ],
+      "answer": 0,
+      "explain": "A past participle is needed for the passive reduced relative clause “(who are) encouraged by supportive families”.",
+      "ar": "encouraged",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Choose the correct form: 2- The habits ______ reduce stress can be practiced daily. (which / where / when / whose)",
+      "options": [
+        "which",
+        "where",
+        "when",
+        "whose"
+      ],
+      "answer": 0,
+      "explain": "“which” is the relative pronoun that refers to “The habits” and is the subject of “reduce”.",
+      "ar": "which",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Language that strongly favors one side shows (bias / resilience / mindfulness / nutrition).",
+      "options": [
+        "bias",
+        "resilience",
+        "mindfulness",
+        "nutrition"
+      ],
+      "answer": 0,
+      "explain": "Language that strongly favours one side shows bias.",
+      "ar": "bias",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Food that provides the body with what it needs supports good (nutrition / comparison / advertising / isolation).",
+      "options": [
+        "nutrition",
+        "comparison",
+        "advertising",
+        "isolation"
+      ],
+      "answer": 0,
+      "explain": "Food that gives the body what it needs supports good nutrition.",
+      "ar": "nutrition",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Choose the correct form: 1- People ______ regularly may improve physical and mental well-being. (exercising / exercised / exercise / exercises)",
+      "options": [
+        "exercising",
+        "exercised",
+        "exercise",
+        "exercises"
+      ],
+      "answer": 0,
+      "explain": "A present participle is needed in the reduced relative clause “People (who exercise) regularly”.",
+      "ar": "exercising",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Choose the correct form: 2- ______ by family members, many teenagers maintain healthier routines. (Supported / Supporting / Support / Supports)",
+      "options": [
+        "Supported",
+        "Supporting",
+        "Support",
+        "Supports"
+      ],
+      "answer": 0,
+      "explain": "The teenagers receive the support, so a past participle is needed.",
+      "ar": "Supported",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
     }
   ],
   "essays": [
     {
       "q": "Use the vocabulary from the lesson to describe a healthy modern lifestyle, and show how participial phrases and relative clauses can make your writing more precise.",
       "a": "A healthy modern lifestyle depends on well-being, which the lesson defines as a state of being comfortable, healthy and happy. It means avoiding a sedentary routine that involves little physical movement, and practising mindfulness, which is paying careful attention to the present moment. It also means choosing fresh food over processed food, which has been changed from its natural state, often by adding sugar, salt or chemicals to make it last longer, and taking the advice of a nutritionist, a health expert who advises on what to eat. Participial phrases and relative clauses help to present this evidence efficiently: “Exercising regularly, people reduce the risk of serious diseases” packs the condition into a phrase before the main claim, and “a sedentary routine that involves little physical movement” defines the term inside the same sentence without a separate sentence."
+    },
+    {
+      "q": "Complete the following text with the appropriate structure: Teenagers (1) __________ (follow) regular sleep routines often concentrate better. (2) __________ (choose) balanced meals, they support steady energy throughout the day. Students (3) __________ (encourage) by their families may maintain healthier habits. A bedtime routine (4) __________ (reduce) late-night screen use can improve sleep quality. People (5) __________ (practice) mindfulness often manage stress more effectively.",
+      "a": "1. following (or “who follow”) — a participle/relative clause describing “Teenagers”. 2. Choosing — present participle clause with “they” as its subject. 3. encouraged — past participle in a passive reduced relative clause. 4. reducing (or “which reduces”) — participle/reduced relative clause describing “a bedtime routine”. 5. practising (practicing) — participle describing “People”.",
+      "src": "Class Performance and Home Assessment (p. 5)"
+    },
+    {
+      "q": "Group A — C. Read and answer: Mona follows accounts that show perfect routines. She now limits screen time and reminds herself that posts show selected moments. Why might these accounts affect her self-image? What shows that she is becoming a mindful user?",
+      "a": "The accounts may affect her self-image because they display only perfect routines, so she compares her ordinary days with selected highlights (social comparison) and may feel her own life is less successful. She shows she is becoming a mindful user because she has limited her screen time and reminds herself that posts show selected moments rather than real, complete lives.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "q": "Group A — D. JRE: Should teenagers be fully responsible for protecting their own well-being online? State a judgment, give a reason, and support it with one relevant detail.",
+      "a": "Judgment: No, teenagers should not be held fully responsible on their own. Reason: much of what affects them is designed into the platforms and shaped by the environment around them, not chosen by the teenager alone. Detail: addictive apps are built to encourage passive scrolling and to show curated highlights, which reduce attention spans and increase feelings of isolation, so families, schools and platforms must share the responsibility alongside the teenager's own mindful choices.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "q": "Group B — C. Read and answer: Omar sleeps five hours because he stays online late, but he walks to school and plays football twice a week. Identify one harmful habit and one positive habit. Explain one likely effect of each.",
+      "a": "Harmful habit: staying online late, so he sleeps only five hours. Likely effect: poor concentration and lower performance at school, with more stress and weaker immunity. Positive habit: walking to school and playing football twice a week. Likely effect: better fitness, mood and energy, which also helps his sleep and his ability to focus.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "q": "Group B — D. JRE: Which is more important for everyday well-being: balanced habits or online self-control? State a judgment, reason, and evidence/example.",
+      "a": "Judgment: balanced habits matter more, though the two work together. Reason: physical habits act on the body and mind every day, while online self-control mainly protects the time and attention those habits need. Example: a teenager who sleeps regularly, eats balanced meals and exercises twice a week keeps steady energy even on days of heavy phone use, whereas good screen discipline alone cannot replace sleep and activity.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "q": "Group C — C. Read and answer: Salma prepares healthy snacks and practices ten minutes of slow breathing before tests. She also spends late nights checking messages. Identify two supportive habits and one habit she should change. Explain briefly.",
+      "a": "Supportive habits: preparing healthy snacks (good nutrition) and practising ten minutes of slow breathing before tests (managing stress and staying mindful). The habit she should change is checking messages late at night, because it shortens her sleep, and short sleep lowers concentration, raises stress and weakens the benefit of her other good habits.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
+    },
+    {
+      "q": "Group C — D. JRE: Can social media support well-being and also create pressure at the same time? State a judgment, reasoning, and one supporting example.",
+      "a": "Judgment: Yes, it can do both at once. Reasoning: the same platforms that connect people and give access to useful health and study content also expose them to curated highlights and constant comparison. Example: a teenager who follows a fitness account may be motivated to exercise, yet the same feed of perfect bodies and routines may make her feel inadequate about her own progress.",
+      "src": "Weekly Assessment — Groups A, B, C (pp. 6–7)"
     }
   ]
 }

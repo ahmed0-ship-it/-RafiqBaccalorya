@@ -1,0 +1,671 @@
+{
+  "id": "english-story-1",
+  "subject": "english",
+  "unit": "story",
+  "lesson": "القصة — The Lost World",
+  "lang": "en",
+  "unitBook": "Story — The Lost World",
+  "title": "اختبر نفسك — القصة — The Lost World",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — Performance Tasks and Assessments (Story)",
+  "pages": "pp. 13–16, 27–28, 30, 34–35, 37, 46–49, 61–64, 67, 79–82, 87",
+  "exercises": "Story — class performance and home assessment",
+  "items": [
+    {
+      "n": 1,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The phrase “highlight-reel effect” is closest in meaning to (curated reality / complete picture / honest presentation / real image).",
+      "options": [
+        "curated reality",
+        "complete picture",
+        "honest presentation",
+        "real image"
+      ],
+      "answer": 0,
+      "explain": "The highlight-reel effect is a curated version of reality, showing only selected best moments.",
+      "ar": "curated reality",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 2,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Malone asks McArdle for a dangerous assignment mainly because he wants (a real challenge / a quiet job / to avoid reporting / to study zoology).",
+      "options": [
+        "a real challenge",
+        "a quiet job",
+        "to avoid reporting",
+        "to study zoology"
+      ],
+      "answer": 0,
+      "explain": "He wants a real challenge in order to prove his courage.",
+      "ar": "a real challenge",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 3,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct form: 1- Supportive relationships can strengthen a young person’s ...................... (resilient).",
+      "options": [
+        "resilience",
+        "resilient",
+        "resiliently",
+        "resiliency"
+      ],
+      "answer": 0,
+      "explain": "A noun is needed after “a young person’s”: resilience.",
+      "ar": "resilience",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 4,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Complete with the correct form: 2- The new ramp improved the ............................. (accessible) of the community sports center.",
+      "options": [
+        "accessibility",
+        "accessible",
+        "accessibly",
+        "access"
+      ],
+      "answer": 0,
+      "explain": "A noun is needed after “the”: accessibility.",
+      "ar": "accessibility",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 5,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- The ability to recover after difficulty is (resilience / bias / nutrition / agency).",
+      "options": [
+        "resilience",
+        "bias",
+        "nutrition",
+        "agency"
+      ],
+      "answer": 0,
+      "explain": "The ability to recover after difficulty is resilience.",
+      "ar": "resilience",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 6,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Challenger is known as brilliant but extremely (difficult / shy / careless / ordinary).",
+      "options": [
+        "difficult",
+        "shy",
+        "careless",
+        "ordinary"
+      ],
+      "answer": 0,
+      "explain": "Challenger is described as brilliant but extremely difficult in temperament.",
+      "ar": "difficult",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 1- ............ (choose) balanced meals, students support steady energy throughout the day.",
+      "options": [
+        "Choosing",
+        "Chosen",
+        "Choose",
+        "Chose"
+      ],
+      "answer": 0,
+      "explain": "An active present-participle clause is needed: Choosing balanced meals.",
+      "ar": "Choosing",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 2- The habits ______ reduce stress can be practiced daily. (which)",
+      "options": [
+        "which",
+        "where",
+        "when",
+        "whose"
+      ],
+      "answer": 0,
+      "explain": "“Which” is the relative pronoun acting as the subject of “reduce”.",
+      "ar": "which",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Personal pleasure is an important predictor of long-term sports (participation / isolation / withdrawal / screen dependence).",
+      "options": [
+        "participation",
+        "isolation",
+        "withdrawal",
+        "screen dependence"
+      ],
+      "answer": 0,
+      "explain": "Enjoyment predicts long-term sports participation.",
+      "ar": "participation",
+      "src": "Weekly Assessment — Chapter 2 (p. 30)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Challenger believes prehistoric animals survived because the plateau was (isolated / crowded / underwater / recently formed).",
+      "options": [
+        "isolated",
+        "crowded",
+        "underwater",
+        "recently formed"
+      ],
+      "answer": 0,
+      "explain": "Challenger argues the plateau's isolation protected the animals from newer species and hunters.",
+      "ar": "isolated",
+      "src": "Weekly Assessment — Chapter 2 (p. 30)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- Choosing details to include or exclude to shape understanding is (selective framing / conservation / chronology / excavation).",
+      "options": [
+        "selective framing",
+        "conservation",
+        "chronology",
+        "excavation"
+      ],
+      "answer": 0,
+      "explain": "Selecting details to shape understanding is selective framing.",
+      "ar": "selective framing",
+      "src": "Weekly Assessment — Chapter 3 (pp. 48–49)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Summerlee joins the expedition mainly to (test Challenger’s claims / support Challenger without question / write a newspaper article / avoid scientific debate).",
+      "options": [
+        "test Challenger’s claims",
+        "support Challenger without question",
+        "write a newspaper article",
+        "avoid scientific debate"
+      ],
+      "answer": 0,
+      "explain": "Summerlee joins in order to test the claims in person.",
+      "ar": "test Challenger’s claims",
+      "src": "Weekly Assessment — Chapter 3 (pp. 48–49)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 3- Museum objects arranged by time are in ______ order. (chronological / selective / fragile / viral)",
+      "options": [
+        "chronological",
+        "selective",
+        "fragile",
+        "viral"
+      ],
+      "answer": 0,
+      "explain": "Objects arranged by time are in chronological order.",
+      "ar": "chronological",
+      "src": "Weekly Assessment — Chapter 3 (pp. 48–49)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- A place preserving shared memories and identity is a (site of memory / viral claim / news report / hashtag).",
+      "options": [
+        "site of memory",
+        "viral claim",
+        "news report",
+        "hashtag"
+      ],
+      "answer": 0,
+      "explain": "A place that preserves shared memories and identity is a site of memory.",
+      "ar": "site of memory",
+      "src": "Weekly Assessment — Group C (p. 49)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Malone’s public volunteering can best be described as (courageous, impulsive, or both / purely scientific / completely cautious / unwilling).",
+      "options": [
+        "courageous, impulsive, or both",
+        "purely scientific",
+        "completely cautious",
+        "unwilling"
+      ],
+      "answer": 0,
+      "explain": "His volunteering was both courageous and impulsive, so the first option is the accurate description.",
+      "ar": "courageous, impulsive, or both",
+      "src": "Weekly Assessment — Group C (p. 49)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 3- An online collection of verified historical materials is a (digital archive / excavation / dynasty / concession).",
+      "options": [
+        "digital archive",
+        "excavation",
+        "dynasty",
+        "concession"
+      ],
+      "answer": 0,
+      "explain": "An online collection of verified historical materials is a digital archive.",
+      "ar": "digital archive",
+      "src": "Weekly Assessment — Group C (p. 49)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- To be balanced in a discussion, you should ______ the other side. (acknowledge / punish / purchase / force)",
+      "options": [
+        "acknowledge",
+        "punish",
+        "purchase",
+        "force"
+      ],
+      "answer": 0,
+      "explain": "A balanced discussion acknowledges the other side.",
+      "ar": "acknowledge",
+      "src": "Weekly Assessment — Chapter 4, Group A (p. 63)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- The explorers leave the Esmeralda because the river becomes unsuitable for a (steam launch / canoe / footpath / bridge).",
+      "options": [
+        "steam launch",
+        "canoe",
+        "footpath",
+        "bridge"
+      ],
+      "answer": 0,
+      "explain": "The river becomes too narrow and shallow for the steam launch, so they continue by canoe.",
+      "ar": "steam launch",
+      "src": "Weekly Assessment — Chapter 4, Group A (p. 63)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Wearing a club T-shirt may create a feeling of (belonging / preference / challenge / logo).",
+      "options": [
+        "belonging",
+        "preference",
+        "challenge",
+        "logo"
+      ],
+      "answer": 0,
+      "explain": "A club T-shirt can create a feeling of belonging.",
+      "ar": "belonging",
+      "src": "Weekly Assessment — Chapter 4, Group C (p. 64)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- The strange flying creature creates conflict because Challenger sees a pterodactyl while Summerlee remains (sceptical / loyal / trapped / generous).",
+      "options": [
+        "sceptical",
+        "loyal",
+        "trapped",
+        "generous"
+      ],
+      "answer": 0,
+      "explain": "Summerlee stays sceptical while Challenger identifies a pterodactyl.",
+      "ar": "sceptical",
+      "src": "Weekly Assessment — Chapter 4, Group C (p. 64)"
+    }
+  ],
+  "essays": [
+    {
+      "q": "Analyze how Gladys’s definition of courage influences Malone’s decision to seek danger. Does her influence encourage genuine growth, reckless behavior, or both?",
+      "a": "Gladys tells Malone that she can only love a man who has done something brave and faced danger, so courage in her sense means risking oneself in action rather than simply being good or loyal. Her definition pushes Malone to ask McArdle for a dangerous assignment instead of accepting safe reporting work, so her influence starts his journey and does produce growth, because he learns to act, to seek out Challenger and eventually to face real risk. It is also partly reckless: he wants danger for its own sake and for a woman's approval rather than for a purpose, and he takes risks before he has any experience to judge them, so her influence encourages both genuine growth and recklessness at once.",
+      "src": "Review 1 — Story: The Lost World, Chapters 1–2 (p. 34)"
+    },
+    {
+      "q": "Why is Malone’s deception in his letter to Challenger more than a simple lie? Explain how it reveals both resourcefulness and risk-taking.",
+      "a": "Malone writes to Challenger pretending to understand his scientific work so that the professor will agree to see him. It is more than a simple lie because it is a calculated strategy: he studies enough of Challenger's ideas to sound plausible, chooses the one approach that will get past a man who refuses ordinary interviewers, and accepts that he will be exposed the moment they meet. That shows resourcefulness, since he uses the professor's own vanity and interests as his way in, and risk-taking, since being caught would humiliate him and end the interview he needs.",
+      "src": "Review 1 — Story: The Lost World, Chapters 1–2 (p. 34)"
+    },
+    {
+      "q": "Challenger’s personality is aggressive, but his evidence becomes increasingly persuasive. Explain why a reader should separate the scientist’s behavior from the quality of his evidence.",
+      "a": "Challenger's behaviour is rude and bullying: he shouts, threatens to throw Malone out and treats disagreement as an insult. But behaviour and evidence are different questions. What makes his claim credible is the material he produces, the sketchbook drawing, the damaged photograph and the wing fragment, which can be examined and which fit together. If a reader rejected the claim only because the man is unpleasant, he would be judging the person rather than the proof; the correct method is to test the evidence itself, while treating the aggression as a fact about Challenger's character that explains why others resist him.",
+      "src": "Review 1 — Story: The Lost World, Chapters 1–2 (p. 35)"
+    },
+    {
+      "q": "JRE: By the end of Chapter 2, is Malone justified in believing Challenger? State your judgment, explain your reasoning, and support it with at least TWO specific pieces of evidence from the story.",
+      "a": "Judgment: Malone is justified in taking Challenger seriously, though not yet in believing everything he says. Reasoning: the claim is extraordinary, so it needs more than one man's word, but Challenger offers physical evidence that Malone can see and that would be hard to fake, and the evidence comes from more than one source. Evidence one: the sketchbook of Maple White, which shows a creature that resembles a prehistoric animal and which Challenger could not have drawn himself. Evidence two: the damaged photograph and the wing fragment, which support the sketchbook and give Malone objects he can examine rather than only a story. Because the pieces corroborate one another, Malone's decision to investigate further is reasonable, but belief in the plateau itself still depends on seeing it.",
+      "src": "Review 1 — Story: The Lost World, Chapters 1–2 (p. 35)"
+    },
+    {
+      "q": "Analyze why Summerlee joins the expedition even though he doubts Challenger. What does his decision reveal about scientific skepticism?",
+      "a": "Summerlee doubts Challenger's claim because the evidence is incomplete and the professor refuses to submit it to ordinary testing, yet he joins because a doubt that is never examined is worth nothing: the only way to settle the question is to go and look. His decision shows that scientific skepticism is not the same as disbelief. A true skeptic holds judgement open, asks for evidence and is willing to travel to obtain it, and is ready to accept the answer even if it contradicts his expectation.",
+      "src": "Review 2 — Story: The Lost World, Chapters 3–4 (p. 67)"
+    },
+    {
+      "q": "Explain how the public meeting changes Malone’s role from observer to participant. Why is his decision to volunteer both courageous and impulsive?",
+      "a": "At the meeting Malone goes as a reporter, there to record what others say and do, but when Challenger's claim is mocked and the expedition is left without a volunteer, Malone stands up and offers himself, so he moves from watching the story to becoming part of it. The decision is courageous because he accepts real danger in front of a hostile audience and gains nothing but risk; it is impulsive because he volunteers in the emotion of the moment, without preparation, equipment or any idea of what the journey demands.",
+      "src": "Review 2 — Story: The Lost World, Chapters 3–4 (p. 67)"
+    },
+    {
+      "q": "Analyze how the tree bridge turns scientific ambition into immediate physical danger. What does the episode reveal about the explorers’ priorities?",
+      "a": "The tree bridge looks like a natural way across, so the explorers use it in order to reach the plateau and confirm the claim, and it collapses or proves unstable under them, turning a scientific question into a fight for survival. The episode shows their priorities plainly: the ambition to be the first to verify the discovery drives them to cross before they have secured a way back, so curiosity outranks caution, and their learning is bought with physical risk rather than with careful preparation.",
+      "src": "Review 2 — Story: The Lost World, Chapters 3–4 (p. 67)"
+    },
+    {
+      "q": "Explain how Gladys’s idea of courage changes Malone’s plans for his future.",
+      "a": "Malone's plans were ordinary: he intended to keep working as a reporter, marry Gladys and settle into a quiet life. Gladys tells him that she can only admire a man who has faced danger and done something brave, so courage becomes the condition of her love. His plans therefore change completely: instead of waiting for a peaceful future he asks for a dangerous assignment, and the wish to prove himself replaces the wish to settle down.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 1) (p. 13)"
+    },
+    {
+      "q": "Why does Malone ask Mr McArdle to give him a dangerous assignment?",
+      "a": "He asks for it because Gladys has said she can only love a man who has faced real danger, so he needs a dangerous task to prove himself worthy of her. He also wants to escape the ordinary reporting work that makes him feel unremarkable, and a dangerous assignment is the quickest way to become the man she described.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 1) (p. 13)"
+    },
+    {
+      "q": "Explain why Malone writes to Professor Challenger as if he understands Challenger’s scientific work.",
+      "a": "Challenger is famous for refusing ordinary interviewers and for despising journalists, so a plain request would be rejected at once. By writing as a fellow student of science who understands and admires his work, Malone speaks to Challenger in the only language the professor respects, and so gets a reply and an invitation instead of a refusal.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 1) (p. 13)"
+    },
+    {
+      "q": "Analyze what Mr McArdle’s reaction to Malone’s request reveals about Malone’s attitude to danger.",
+      "a": "McArdle is an experienced editor and he reacts with amusement and disbelief, warning Malone that the assignment he is asking for is genuinely dangerous; when Malone insists, McArdle gives him the Challenger interview almost as a test. The reaction shows that Malone's attitude to danger is romantic rather than informed: he wants risk without knowing what it costs, and an older man's hesitation is exactly the measure of how little Malone has thought it through.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 1) (p. 13)"
+    },
+    {
+      "q": "JRE: Which part of Gladys’s definition of courage most strongly shapes Malone’s decision, and why? Give judgment, reasoning and at least two details from the chapter.",
+      "a": "Judgment: the part that shapes him most is her insistence that courage means doing something dangerous in action, not merely feeling brave. Reasoning: Malone already believes he is loyal and decent, but her definition tells him those qualities do not count, so he must go out and risk himself to become worthy in her eyes; that is what turns a settled reporter into a volunteer for a dangerous assignment. Detail one: he immediately asks McArdle for a dangerous job rather than waiting for a better story. Detail two: he writes to Challenger under a false scientific identity, which shows how far he will go once her definition has set the standard.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 1) (p. 13)"
+    },
+    {
+      "q": "How do Mrs Challenger’s warning and Challenger’s first appearance build suspense at the end of the chapter?",
+      "a": "Mrs Challenger meets Malone before he goes in and warns him that her husband is dangerous and that he should leave while he can, which tells the reader that something frightening is coming. Then Challenger appears: huge, bearded, loud and furious at having been tricked, and the contrast between the warning and the violence of the entrance makes the reader expect an explosion of temper. Suspense is built by the delay between the warning and the meeting, and by the way Challenger's appearance confirms every part of the warning.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 2) (p. 14)"
+    },
+    {
+      "q": "Evaluate Malone’s decision to use deception in order to get an interview with Challenger. Was his method acceptable? Give reasons.",
+      "a": "His method was not really acceptable. He lied about being a science student, so Challenger agreed to see him on a false basis, and the professor's rage when he discovers the trick shows that the deception cost him his dignity. It can be defended only weakly: Malone had no other way in, the interview served the public's interest, and no one was harmed in the end. But deception takes the other person's choice away, and in this case it also endangered the story he wanted, so the honest judgment is that the end did not justify the means.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 2) (p. 14)"
+    },
+    {
+      "q": "Evaluate Malone’s desire for adventure at this stage. Does it show maturity, impulsiveness, or both? Explain.",
+      "a": "It shows both, but impulsiveness dominates. It is mature in that he is willing to leave comfort and take a risk for something he believes matters, and he accepts the consequences of his own request. It is impulsive in that he wants danger before he knows anything about it, asks for it in a single conversation, prepares nothing, and measures the whole adventure by whether Gladys will admire him, which is a boy's reason rather than a man's.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 2) (p. 14)"
+    },
+    {
+      "q": "JRE: Is Malone truly ready for the kind of adventure he is seeking by the end of this chapter? Justify, reason, and use evidence from his behavior with McArdle, Tarp Henry, or Challenger.",
+      "a": "Judgment: no, he is not ready; he is only willing. Reasoning: readiness means knowing what the danger is, preparing for it and judging when to stop, and Malone does none of these: he seeks the adventure for Gladys's approval and relies on enthusiasm instead of preparation. Evidence: with McArdle he asks for a dangerous assignment without asking what it involves; with Tarp Henry he learns how violent and unpredictable Challenger is and still goes; with Challenger he is thrown out and shouted at, and he keeps coming back, which shows courage but also that he has no plan beyond getting in the door.",
+      "src": "Story — Chapter 1, A Dream of Adventure (Part 2) (p. 14)"
+    },
+    {
+      "q": "C. Story evidence. Give one detail showing that Malone is willing to take risks. Why does he pretend to be a science student when writing to Challenger?",
+      "a": "One detail: he asks McArdle for a dangerous assignment instead of accepting safe reporting work, even though he has no experience of danger. He pretends to be a science student because Challenger refuses ordinary journalists and respects only people who share his subject, so the false identity is the only way to be let in.",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "q": "D. JRE: Is Malone’s desire for adventure mature, impulsive, or both? Give judgment, reasoning, and one detail from Chapter 1.",
+      "a": "Judgment: it is both, but mostly impulsive. Reasoning: he is ready to accept risk and its consequences, which is mature, but he chooses danger without knowing anything about it and for the sake of a woman's approval, which is impulsive. Detail: he asks for a dangerous assignment in a single conversation with his editor and makes no preparation at all.",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "q": "D. JRE: Is Gladys a positive influence on Malone at the beginning of the story? Give judgment, reasoning, and one supporting detail.",
+      "a": "Judgment: she is not a positive influence at the beginning. Reasoning: her definition of courage makes Malone value himself only if he risks his life, so it pushes him toward danger for the wrong reason and gives him no room to be brave in ordinary ways. Detail: she tells him she could only love a man who has done something dangerous, and he immediately changes his whole future in order to satisfy that condition.",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "q": "C. Story evidence. Why does Malone want to get inside Challenger’s study? Give one detail that makes Challenger seem intimidating when Malone first sees him.",
+      "a": "Malone wants to get inside because the interview with Challenger is the assignment that will prove his courage and make his name. Challenger is intimidating at first sight: he is enormous, with a great beard and a furious expression, and he roars at Malone for having tricked his way in, so his physical size and temper fill the room before he says anything scientific.",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "q": "D. JRE: Was Malone justified in using deception to obtain the interview? Give judgment, reasoning, and evidence.",
+      "a": "Judgment: no, he was not justified. Reasoning: deception removes the other person's ability to choose whether to speak, and Challenger's rage shows the cost of being tricked. Evidence: Malone writes as a science student he is not, and when the lie is discovered Challenger threatens him and throws him out, so the method damaged both the man he deceived and the interview he wanted.",
+      "src": "Weekly Assessment — Chapter 1 (pp. 15–16)"
+    },
+    {
+      "q": "Why does Challenger invite Malone back into the house after their fight?",
+      "a": "Challenger is a man who respects anyone who stands up to him: Malone does not run away when he is shouted at, and that resistance wins his interest. He also needs an audience for his claim and a reporter who can carry it to the public, so he brings Malone back to show him the evidence rather than to apologise.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 1) (p. 27)"
+    },
+    {
+      "q": "Explain how Maple White’s sketchbook, the damaged photograph, and the wing fragment support Challenger’s claim.",
+      "a": "The sketchbook shows a creature drawn by an explorer who died before Challenger's claim was made, so it is independent testimony that something unknown was seen. The damaged photograph appears to show the same creature and gives the drawing a second, mechanical witness. The wing fragment is physical: it can be handled and examined, and it does not match any known bird. Each piece comes from a different kind of source, a drawing, an image and an object, so together they answer the objection that one man invented the story.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 1) (p. 27)"
+    },
+    {
+      "q": "Explain Challenger’s theory about how prehistoric animals could survive on the isolated plateau.",
+      "a": "Challenger argues that the plateau is cut off by cliffs on every side, so its animals have been separated from the rest of the world for millions of years. Without competition from newer species and without human hunters, the older forms were never wiped out, and the same isolation that kept them in also kept the outside world from seeing them.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 1) (p. 27)"
+    },
+    {
+      "q": "Analyze how Malone’s attitude changes from skepticism to growing belief during the chapter.",
+      "a": "Malone arrives as a journalist who assumes the professor is a fraud and expects to write a mocking piece. The evidence changes him step by step: the sketchbook interests him, the photograph surprises him, and the wing fragment, which he can hold, removes the easiest explanation that everything was invented. He does not become certain, and he still notices how unpleasant Challenger is, but by the end of the chapter his doubt has turned into a willingness to go and see for himself, which is belief in the only form the evidence allows.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 2) (p. 28)"
+    },
+    {
+      "q": "Why are the different pieces of evidence more convincing together than any one piece would be alone?",
+      "a": "Because they are independent and they agree. A drawing can be faked by one man, and so can a photograph, but a sketchbook from a dead explorer, a damaged photograph and a physical wing fragment do not come from the same moment or the same kind of source, so a single explanation would have to account for all three at once. When separate pieces corroborate each other, the chance that they are all a mistake or all a trick becomes much smaller.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 2) (p. 28)"
+    },
+    {
+      "q": "Evaluate Challenger’s decision to keep the exact location of the plateau secret. Was he justified? Give reasons.",
+      "a": "He was partly justified. A place that has kept prehistoric life alive for millions of years would be destroyed by a rush of hunters, collectors and tourists, and Challenger knows what happened to other rare sites once their position was published, so secrecy protects the discovery and the people who might go looking. Against that, secrecy keeps the claim unverifiable: other scientists cannot check it, and a scientist who asks to be believed must accept that his evidence be examined. The fairest judgment is that a temporary, controlled disclosure, shared with a scientific body rather than the public, would have served both purposes better than total secrecy.",
+      "src": "Story — Chapter 2, Professor Challenger’s Secret (Part 2) (p. 28)"
+    },
+    {
+      "q": "C. How does Malone’s attitude change during the chapter? Give two details Challenger shows him that contribute to this change.",
+      "a": "Malone begins as a sceptical reporter who expects to expose a fraud, and he ends the chapter believing that Challenger may be right and ready to test it himself. Detail one: Maple White's sketchbook, drawn by an explorer who died before the claim was made, gives independent testimony. Detail two: the wing fragment, which Malone can hold and which matches no known bird, turns the story into physical evidence.",
+      "src": "Weekly Assessment — Chapter 2 (p. 30)"
+    },
+    {
+      "q": "D. JRE: Can Challenger be a trustworthy scientist despite his aggressive behavior? Give judgment, reasoning, and evidence from the chapter.",
+      "a": "Judgment: yes, his science can be trusted even though his manners cannot. Reasoning: trustworthiness as a scientist depends on whether the evidence holds up when examined, not on whether the man is pleasant, and his rudeness is a fact about his character rather than about his data. Evidence: he produces the sketchbook, the photograph and the wing fragment, which can be checked by others, and he agrees to let Summerlee verify the claim in person, which is exactly what a scientist who trusts his evidence would do.",
+      "src": "Weekly Assessment — Chapter 2 (p. 30)"
+    },
+    {
+      "q": "Explain why Professor Summerlee agrees to test Challenger’s claims in person.",
+      "a": "Summerlee doubts the claim, but he is a scientist before he is a rival, and a doubt that is never tested proves nothing. He agrees to go because only direct examination of the plateau can settle the question, and because refusing would look like fear of being proved wrong; his skepticism is of the kind that demands evidence and then follows it.",
+      "src": "Story — Chapter 3, Part 1 (p. 46)"
+    },
+    {
+      "q": "How do Malone and Lord John Roxton become members of the expedition?",
+      "a": "Malone becomes a member by volunteering publicly at the meeting where Challenger's claim is mocked and the expedition is left without a volunteer, so his offer is accepted in front of the audience. Lord John Roxton, an experienced hunter and traveller, is recruited for the qualities the others lack: he knows how to travel in wild country, how to hunt and how to keep a party alive, and his reputation makes him the natural fourth member.",
+      "src": "Story — Chapter 3, Part 1 (p. 46)"
+    },
+    {
+      "q": "Explain why Challenger sends a blank sheet of paper and then appears in Manaos himself.",
+      "a": "The blank sheet is Challenger's way of testing his companions and of keeping control: it gives no information, so anyone who wants to know more must depend on him, and it also hides the route from anyone who might read the letter. He then appears in Manaos himself because he never intended to let the expedition set out without him; his absence was a test of their commitment and a way of arriving as the leader rather than as one member among four.",
+      "src": "Story — Chapter 3, Part 1 (p. 46)"
+    },
+    {
+      "q": "How do the four main members of the expedition bring different strengths to the team?",
+      "a": "Challenger supplies the theory, the evidence and the driving ambition that started the journey. Summerlee supplies the critical mind that tests every claim and stops the party from believing what it wants to believe. Lord John Roxton supplies practical skill and courage in the wild, from tracking to handling danger. Malone supplies youth, endurance and the ability to record and report what happens, which is how the discovery will reach the world. Each strength answers a weakness in the others.",
+      "src": "Story — Chapter 3, Part 2 (p. 47)"
+    },
+    {
+      "q": "Analyze how Malone’s final conversation with Gladys before leaving England shows a change in his motivation.",
+      "a": "Earlier Malone wanted danger only to win Gladys's admiration, and he measured the journey by her approval. In the last conversation he learns that she has married someone else, so the reason he set out has disappeared; instead of abandoning the trip he chooses to go anyway, which shows that the adventure has become his own purpose rather than a price paid for her love.",
+      "src": "Story — Chapter 3, Part 2 (p. 47)"
+    },
+    {
+      "q": "Evaluate Malone’s decision to volunteer publicly for the journey. Was it courageous, impulsive, or both? Explain.",
+      "a": "It was both. It was courageous because he stood up in a hostile hall and accepted a dangerous journey in front of people who doubted him, with nothing to gain but risk. It was impulsive because he decided in the emotion of the moment, with no preparation, no knowledge of the country and no idea of what the expedition required, so his courage was real but his judgment was not yet engaged.",
+      "src": "Story — Chapter 3, Part 2 (p. 47)"
+    },
+    {
+      "q": "Group A — B. Story evidence. How do Malone and Lord John become members of the expedition? Explain one way Challenger and Summerlee’s different personalities could strengthen the search for truth.",
+      "a": "Malone becomes a member by volunteering publicly when the expedition is left without a volunteer, and Lord John Roxton is recruited as the experienced traveller and hunter the party needs. Their different personalities strengthen the search for truth because Challenger pushes the claim forward with passion and evidence while Summerlee pulls it back with doubt and demands proof, so the expedition must test each step instead of believing or dismissing it.",
+      "src": "Weekly Assessment — Chapter 3 (pp. 48–49)"
+    },
+    {
+      "q": "Group A — C. JRE: Was forming a team with such different personalities a wise decision? Give judgment, reasoning, and evidence from at least two team members.",
+      "a": "Judgment: yes, it was wise, although it made the journey harder. Reasoning: a team of identical people would share the same blind spots, while a mixture of temperaments catches errors that any single member would miss. Evidence: Challenger's certainty drives the expedition forward and gives it its purpose, while Summerlee's skepticism forces every claim to be proved; Roxton's practical skill keeps both of them alive in the field, and Malone's reporting records what is found so that others can judge it.",
+      "src": "Weekly Assessment — Chapter 3 (pp. 48–49)"
+    },
+    {
+      "q": "Group C — B. Story evidence. How does Malone’s final conversation with Gladys show a change in his motivation? Why might Challenger’s secrecy create both advantages and problems?",
+      "a": "Malone learns that Gladys has married another man, so the reason he wanted danger, her admiration, no longer exists; he goes anyway, which shows that the journey has become his own purpose rather than a way to win her. Challenger's secrecy helps the expedition because it keeps the route and the discovery away from rivals and from a rush of hunters, but it also creates problems: the other members cannot prepare properly, they cannot check his plans, and the claim stays unverifiable for as long as no one else knows where the plateau is.",
+      "src": "Weekly Assessment — Group C (p. 49)"
+    },
+    {
+      "q": "Group C — C. JRE: Was Challenger’s decision to hide his plan to join the expedition sensible? Give judgment, reasoning, and evidence from Chapter 3.",
+      "a": "Judgment: it was sensible as a test, but not as a way of treating his companions. Reasoning: a blank sheet of paper shows who is committed enough to travel without knowing the details, and it keeps the route secret, which protects the discovery. Evidence: the others set out for Manaos on the strength of a blank page, and Challenger then appears in person to lead them, so his plan worked; but it left the party unprepared and dependent on him, which is a real cost to the trust a dangerous expedition needs.",
+      "src": "Weekly Assessment — Group C (p. 49)"
+    },
+    {
+      "q": "Explain why the explorers leave the Esmeralda and continue by canoe and later on foot.",
+      "a": "The Esmeralda cannot go further because the river becomes too narrow, shallow and obstructed for a ship, so the party must take to canoes to follow the water into the interior. When even the canoes can go no further, the river or the rapids end the water route, and the only way to reach the plateau is on foot through the forest, carrying what they can.",
+      "src": "Story — Chapter 4, Into the Unknown, Part 1 (p. 61)"
+    },
+    {
+      "q": "Explain how the explorers use the tree on the rock tower to reach the plateau.",
+      "a": "They find a tall tree growing beside the rock tower and cut it so that it falls across the gap, with its branches catching on the opposite side to hold it in place. The trunk becomes a bridge, and the party crosses it one at a time above the drop to reach the plateau, a route that works but leaves them with only one way back.",
+      "src": "Story — Chapter 4, Into the Unknown, Part 1 (p. 61)"
+    },
+    {
+      "q": "How are Zambo and Gomez presented as contrasting examples of loyalty and betrayal?",
+      "a": "Zambo, the African servant, stays loyal to the expedition: he carries, guards and waits for them, and he keeps faith even when he cannot follow them up the cliff. Gomez is the opposite: he joins the party while secretly intending to avenge a personal wrong, and his loyalty is a mask for betrayal. Placing them side by side shows that fidelity and treachery are not matters of position or origin but of choice.",
+      "src": "Story — Chapter 4, Into the Unknown, Part 2 (p. 62)"
+    },
+    {
+      "q": "Analyze how the sighting of the strange flying creature develops the conflict between evidence and scepticism.",
+      "a": "The flying creature is seen by the whole party at once, so it cannot be dismissed as one man's imagination, and it looks like an animal that should not exist. That turns the argument from opinion into observation: Summerlee can no longer call the claim fantasy, yet he still wants proof he can examine, while Challenger treats the sighting as confirmation. The conflict therefore deepens rather than ends, because a sighting is stronger than a story but still weaker than a specimen.",
+      "src": "Story — Chapter 4, Into the Unknown, Part 2 (p. 62)"
+    },
+    {
+      "q": "Evaluate the explorers’ decision to cross the tree bridge. Was the scientific goal worth the physical risk? Give reasons.",
+      "a": "The risk was enormous: a single fall would kill them, and the bridge also gave them only one route of retreat. Yet the goal was not trivial, since confirming the plateau would settle a scientific dispute that had cost Challenger his reputation and could change what the world knew about the past. The decision is defensible only because the party took it knowingly and with a plan to return, and it becomes indefensible when the return route is later lost, because at that point curiosity has turned into carelessness with their own lives.",
+      "src": "Story — Chapter 4, Into the Unknown, Part 2 (p. 62)"
+    },
+    {
+      "q": "Group A — B. Story evidence. Explain how the tree on the rock tower becomes a bridge. Why does the explorers’ success immediately turn into a crisis?",
+      "a": "The explorers cut a tall tree beside the rock tower so that it falls across the gap, its branches catching on the far side to hold it, and they cross the trunk one by one to reach the plateau. The success turns into a crisis because the bridge is their only way back: once they are across, the trunk is their single fragile route home, and when it is lost or blocked they are trapped on the plateau with no way down.",
+      "src": "Weekly Assessment — Chapter 4, Group A (p. 63)"
+    },
+    {
+      "q": "Group A — C. JRE: Who handles danger more responsibly during the journey: Lord John or Challenger? Justify your judgment with evidence from the chapter.",
+      "a": "Judgment: Lord John handles danger far more responsibly. Reasoning: he judges risk before acting, uses his experience of wild country, and takes charge of practical decisions such as the route and the crossing, while Challenger's judgment is ruled by his need to be proved right. Evidence: Roxton leads the party up the river and across the tree bridge with care for the order and safety of the group, whereas Challenger treats the danger as an insult to be argued with, and it is his certainty that pushes the party onto the plateau with no way back.",
+      "src": "Weekly Assessment — Chapter 4, Group A (p. 63)"
+    },
+    {
+      "q": "Group C — B. Story evidence. Why is crossing the tree bridge physically risky, and what does the decision reveal about the explorers’ commitment to their scientific goal?",
+      "a": "The crossing is risky because the bridge is a single felled trunk above a long drop, with nothing to hold on to and no second route if it moves or breaks. The decision shows that their commitment to the scientific goal is total: they are willing to put their lives on a piece of wood in order to see whether Challenger's claim is true, which is courage but also a commitment that leaves no margin for error.",
+      "src": "Weekly Assessment — Chapter 4, Group C (p. 64)"
+    },
+    {
+      "q": "Group C — C. JRE: Was crossing the tree bridge worth the physical risk? Give judgment, reasoning, and evidence from Chapter 4.",
+      "a": "Judgment: it was worth it only because the risk was taken knowingly and for a serious purpose. Reasoning: the claim could not be settled from below, the party had prepared a route, and the value of proving the plateau existed was great enough to justify a measured danger. Evidence: the explorers crossed in an organised way and reached the plateau, which gave them the proof they came for; but the same crossing became indefensible once the bridge was lost, because the risk had turned into being trapped with no plan for return.",
+      "src": "Weekly Assessment — Chapter 4, Group C (p. 64)"
+    },
+    {
+      "q": "Explain how the iguanodons provide strong evidence that Challenger’s story is true.",
+      "a": "The iguanodons are living animals, not drawings or fragments: the whole party sees a herd of creatures that should have been extinct for millions of years, grazing and moving in the open. Because they can be observed, counted and described, they remove the objection that the evidence was faked, and they show that the plateau really has kept prehistoric life alive.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 1 (p. 79)"
+    },
+    {
+      "q": "What happens at the pterodactyl swamp, and why are the explorers forced to escape quickly?",
+      "a": "At the swamp the party finds pterodactyls, the flying creatures they had only glimpsed before, and Challenger tries to approach them to obtain a specimen. The attempt provokes the animals, which attack, and the explorers are forced to flee quickly because the creatures are numerous, aggressive and able to strike from above, so staying would have meant serious injury or death.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 1 (p. 79)"
+    },
+    {
+      "q": "Analyze how Summerlee’s reaction to the prehistoric animals shows a change in his role as the expedition’s skeptic.",
+      "a": "Summerlee began as the doubter who treated Challenger's claim as fantasy and demanded proof, but when he sees the iguanodons he accepts what is in front of him and becomes a witness rather than a critic. His role does not disappear: he still asks for a specimen and examines details, but the doubt now works on the evidence instead of denying it, which is exactly what a responsible skeptic should do.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 2 (p. 80)"
+    },
+    {
+      "q": "How does the chapter present the lost world as both wonderful and dangerous?",
+      "a": "It is wonderful because it contains living animals that the rest of the world knows only as fossils, and the explorers are seeing something no scientist has seen before. It is dangerous because those same animals are large, wild and able to kill: the iguanodons can crush a man, the pterodactyls attack from above, and the explorers are trapped with no route home, so every wonder in the chapter is also a threat.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 2 (p. 80)"
+    },
+    {
+      "q": "Analyze the contrast between the scientists’ excitement and Lord John’s practical response during the pterodactyl encounter.",
+      "a": "The scientists react as men of theory: Challenger is excited because the creatures confirm his claim, and he wants to get closer and obtain a specimen, so his curiosity pulls the party toward the danger. Lord John reacts as a man of action: he reads the behaviour of the animals, sees that the party is exposed and orders a retreat, so his practical judgment saves lives while the scientists are still arguing about what they are looking at.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 2 (p. 80)"
+    },
+    {
+      "q": "JRE: Is scientific curiosity shown as a strength or a danger in this chapter? Justify, reasoning, and evidence from the iguanodons, pterodactyls, or the camp.",
+      "a": "Judgment: it is shown as a strength that becomes a danger when it is not governed by practical judgment. Reasoning: curiosity is what brought the expedition to the plateau and what turns a sighting into knowledge, but the same curiosity makes the scientists approach wild animals as if they were specimens in a case. Evidence: the iguanodons reward curiosity with the proof of a lifetime, yet at the pterodactyl swamp Challenger's wish to get closer provokes an attack, and only Roxton's decision to withdraw keeps the party alive.",
+      "src": "Story — Chapter 5, Trapped in the Lost World, Part 2 (p. 80)"
+    },
+    {
+      "q": "Group A — A. Choose the stronger argumentative move: (acknowledge an opposing view and refute it / ignore every opposing view). Then write one suitable cause-and-effect connector.",
+      "a": "The stronger move is to acknowledge an opposing view and refute it, because it shows the writer has considered the other side and still found a reason to disagree, which makes the argument harder to dismiss. A suitable cause-and-effect connector: therefore (also: consequently, as a result).",
+      "src": "Weekly Assessment — Chapter 5, Group A (p. 81)"
+    },
+    {
+      "q": "Group A — B. 1- A plan introduced to achieve a goal is an ______. 2- A modal expressing strong necessity is ______.",
+      "a": "1. initiative. 2. must (also: have to).",
+      "src": "Weekly Assessment — Chapter 5, Group A (p. 81)"
+    },
+    {
+      "q": "Group A — C. Story: What do the iguanodons prove, and how does Summerlee’s reaction show that his position has changed?",
+      "a": "The iguanodons prove that prehistoric animals are alive on the plateau, since the whole party observes a herd of creatures that should be extinct, which cannot be explained as a fake or a mistake. Summerlee's reaction shows the change: the expedition's skeptic accepts the animals as real and begins to examine them as evidence, so his doubt has moved from denying the claim to testing what he can now see.",
+      "src": "Weekly Assessment — Chapter 5, Group A (p. 81)"
+    },
+    {
+      "q": "Group A — D. JRE: Has Challenger’s scientific claim been convincingly proved by the discoveries in Chapter 5? Give judgment, reasoning, and at least two pieces of evidence.",
+      "a": "Judgment: yes, the claim is convincingly proved by the end of Chapter 5. Reasoning: proof requires observation that others can share and that cannot easily be invented, and the party now has exactly that, seen by four independent witnesses. Evidence one: the herd of living iguanodons, animals that should have been extinct for millions of years. Evidence two: the pterodactyls at the swamp, a second species of prehistoric animal seen by the whole party, which confirms the plateau as a whole rather than one lucky sighting.",
+      "src": "Weekly Assessment — Chapter 5, Group A (p. 81)"
+    },
+    {
+      "q": "Group C — A. Complete an argumentative structure: Claim → Reason/Evidence → ______ → Conclusion. Then write one suitable concluding phrase.",
+      "a": "The missing element is a concession (acknowledging and answering an opposing view), which comes before the conclusion. A suitable concluding phrase: “In conclusion,” (also: “On balance, therefore,”).",
+      "src": "Weekly Assessment — Group C (p. 82)"
+    },
+    {
+      "q": "Group C — B. 1- A general agreement is a ______. 2- The state of knowing about and understanding a particular issue is ______.",
+      "a": "1. consensus. 2. awareness.",
+      "src": "Weekly Assessment — Group C (p. 82)"
+    },
+    {
+      "q": "Group C — C. Story: What do the damaged supplies and the strange footprint suggest about the explorers’ situation?",
+      "a": "The damaged supplies suggest that the expedition can no longer rely on what it brought: food, ammunition or equipment have been lost or spoiled, so the party is dependent on the plateau itself. The strange footprint suggests that they are not alone and that something dangerous shares the ground with them, so the two details together turn the plateau from a discovery into a trap where survival, not science, becomes the first concern.",
+      "src": "Weekly Assessment — Group C (p. 82)"
+    },
+    {
+      "q": "Analyze how Malone changes from a young man seeking adventure partly to impress Gladys into a participant who must respond to genuine scientific and physical danger.",
+      "a": "Malone begins as a young reporter whose idea of courage comes from Gladys, so he asks for danger in order to be admired and treats the expedition as a way of proving himself. The journey changes the purpose of his courage: once Gladys is married, the reward disappears, yet he goes on, and on the plateau he has to act for the party rather than for a woman's opinion, carrying, recording and facing real animals and real enemies. By the end his bravery is measured by what the expedition needs, not by what someone at home will think.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    },
+    {
+      "q": "Challenger is difficult, secretive, and sometimes violent. Evaluate whether the evidence across Chapters 2–5 nevertheless establishes his scientific credibility.",
+      "a": "His scientific credibility is established even though his character is not. What he claims turns out to be true: the sketchbook, the damaged photograph and the wing fragment are confirmed by the iguanodons and the pterodactyls, which the whole party observes, and his theory that isolation preserved the plateau's animals is exactly what the journey proves. His secrecy and violence explain why others doubted him and make him unpleasant to work with, but they do not weaken the evidence, so the fair evaluation is that a bad-tempered man produced a sound scientific claim.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    },
+    {
+      "q": "Compare Summerlee’s skepticism before the expedition with his reaction to the prehistoric animals. What does this change suggest about responsible scientific doubt?",
+      "a": "Before the expedition Summerlee doubted the claim and treated it as fantasy, but he agreed to test it in person rather than simply deny it. When he sees the iguanodons he accepts them, and his doubt turns into examination of the animals and the conditions that keep them alive. The change suggests that responsible doubt is not a refusal to believe but a demand for evidence that is ready to change its mind when the evidence arrives.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    },
+    {
+      "q": "Contrast Gomez’s betrayal with Zambo’s loyalty. How do their actions change the meaning of courage and responsibility in the expedition?",
+      "a": "Zambo keeps faith with the party even when he cannot follow it, carrying and guarding and waiting, so his loyalty is quiet and unrewarded. Gomez joins the expedition while secretly working for his own revenge, so his presence endangers the people who trust him. Their contrast widens the meaning of courage: it is not only facing animals or cliffs, but also keeping a trust when no one is watching, and it shows that the greatest danger to the expedition comes not from the plateau but from a man who pretended to be a friend.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    },
+    {
+      "q": "Analyze the pterodactyl-swamp episode as a conflict between scientific curiosity and practical survival. Why is Lord John’s response important?",
+      "a": "At the swamp the scientists' curiosity and the party's survival pull in opposite directions: Challenger wants to approach the creatures and obtain a specimen, which is scientifically valuable but puts everyone within reach of aggressive animals. Lord John's response is important because he judges the situation in terms of risk rather than knowledge, orders the retreat and gets the party out, so his practical sense decides the outcome that the scientists' curiosity could not.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    },
+    {
+      "q": "JRE: By the end of Chapter 5, is scientific curiosity presented mainly as a strength, mainly as a danger, or as a quality that requires practical judgment? State your judgment, reasoning, and at least THREE specific details from the story.",
+      "a": "Judgment: curiosity is presented as a quality that requires practical judgment, since by itself it is neither simply a strength nor simply a danger. Reasoning: the same curiosity that produced the greatest scientific discovery of the story also repeatedly puts the party in danger, so its value depends on whether it is governed by caution. Detail one: curiosity brings the expedition to the plateau and the iguanodons prove the claim, which is a clear strength. Detail two: at the pterodactyl swamp the wish to get closer provokes an attack and forces a retreat. Detail three: the crossing of the tree bridge and the loss of the way back show that curiosity without a plan for survival can trap the curious.",
+      "src": "Final Review — Story: The Lost World, Chapters 1–5 (p. 87)"
+    }
+  ]
+}

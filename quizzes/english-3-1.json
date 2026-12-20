@@ -233,12 +233,191 @@
       "explain": "The table gives in + enclosed space / area, so “in the Hypostyle Hall” is correct.",
       "ar": "in + مكان مغلق: in the Hypostyle Hall.",
       "src": "Grammar in Context C (p. 81)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- A place preserving shared identity is a (site of memory / viral claim / archive post / report).",
+      "options": [
+        "site of memory",
+        "viral claim",
+        "archive post",
+        "report"
+      ],
+      "answer": 0,
+      "explain": "A place that preserves shared experiences and identity is a site of memory.",
+      "ar": "site of memory",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- A person who selects museum objects is a (curator / journalist / visitor / representative).",
+      "options": [
+        "curator",
+        "journalist",
+        "visitor",
+        "representative"
+      ],
+      "answer": 0,
+      "explain": "The curator selects and arranges the museum's objects.",
+      "ar": "curator",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 3- Karnak changed ______ the reigns of several pharaohs. (during / at / on / along)",
+      "options": [
+        "during",
+        "at",
+        "on",
+        "along"
+      ],
+      "answer": 0,
+      "explain": "“During” is the preposition of time used with a period such as reigns.",
+      "ar": "during",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- Objects arranged by time are in (chronological / selective / remarkable / accessible) order.",
+      "options": [
+        "chronological",
+        "selective",
+        "remarkable",
+        "accessible"
+      ],
+      "answer": 0,
+      "explain": "Objects arranged by time are in chronological order.",
+      "ar": "chronological",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- “Massive” is opposite in meaning to (tiny / enormous / ancient / impressive).",
+      "options": [
+        "tiny",
+        "enormous",
+        "ancient",
+        "impressive"
+      ],
+      "answer": 0,
+      "explain": "Massive means very large, so its opposite is tiny.",
+      "ar": "tiny",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 3- ______ its large size, the museum can guide visitors through a clear story. (Despite / Although / But / However)",
+      "options": [
+        "Despite",
+        "Although",
+        "But",
+        "However"
+      ],
+      "answer": 0,
+      "explain": "A noun phrase (“its large size”) follows, so “Despite” is the correct concession connector.",
+      "ar": "Despite",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Labels in several languages are (multilingual / colossal / selective / fragile).",
+      "options": [
+        "multilingual",
+        "colossal",
+        "selective",
+        "fragile"
+      ],
+      "answer": 0,
+      "explain": "Labels in several languages are multilingual.",
+      "ar": "multilingual",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Safeguarding objects for the future is (conservation / accumulation / framing / excavation).",
+      "options": [
+        "conservation",
+        "accumulation",
+        "framing",
+        "excavation"
+      ],
+      "answer": 0,
+      "explain": "Careful safeguarding of objects for the future is conservation.",
+      "ar": "conservation",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 3- ______ some visitors prefer smaller museums, large museums can offer wider collections. (Although / Despite / But / However)",
+      "options": [
+        "Although",
+        "Despite",
+        "But",
+        "However"
+      ],
+      "answer": 0,
+      "explain": "A clause follows (“some visitors prefer…”), so “Although” is correct.",
+      "ar": "Although",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
     }
   ],
   "essays": [
     {
       "q": "What makes a place a “site of memory”, and why do historical sites still matter? Use Karnak and the unit timeline as examples.",
       "a": "A site of memory is a place where a nation's identity and heritage are preserved in stone: it reflects the achievements of past civilizations and lets people understand their history more deeply, connect with the past and learn lessons that still influence society. Karnak is the model in this lesson — built and changed over about two thousand years, it is described in the recording as “a landscape of accumulated memory”, and its Hypostyle Hall was designed not simply to impress but to communicate that the pharaoh was the gods' representative on earth. The unit timeline shows the same idea across Egyptian memory: Narmer's unification and the first hieroglyphic records in 3100 BC, Alexander founding Alexandria in 332 BC, Champollion deciphering the Rosetta Stone in 1822, the Egyptian Museum founded in 1858, and the Grand Egyptian Museum opening on 4 November 2025. Sites matter because they are where each generation gives the past a new meaning, and because the prepositions we use about them — at the entrance, in the hall, along the avenue, during the reign, for two thousand years — carry exactly that sense of place, sequence and duration."
+    },
+    {
+      "q": "Write a 150–180-word analytical paragraph. Choose an Egyptian historical site. Describe where it is, explain its historical significance and the memory it preserves, and explain why it still matters today. Use at least THREE prepositional phrases of place and time.",
+      "a": "Sample answer (about 165 words): Karnak Temple stands on the east bank of the Nile at Luxor, in the south of Egypt. During the New Kingdom, and for more than a thousand years afterwards, successive pharaohs added halls, obelisks and gateways to it, so the site records the rise and fall of ruling dynasties in stone. Its most famous space, the Hypostyle Hall, was built in the reign of Seti I and completed by his son Ramesses II, and its massive columns still carry carved scenes of the pharaohs before the gods. The temple preserves the memory of a people who believed that the world itself was created on that ground, and of the labour of generations who built across centuries. Today it still matters because it teaches Egyptians where they come from, brings visitors from every continent, and shows that a shared past can hold a nation together; in that sense it remains a site of memory rather than only a monument.",
+      "src": "Home Assessment (p. 37)"
+    },
+    {
+      "q": "Group A — B. A museum arranges objects by date, provides labels in several languages, and protects fragile pieces in special cases. Identify two features that help the museum tell history clearly and explain why.",
+      "a": "Feature one: arranging objects by date. Chronological order lets visitors follow the rise and fall of events and see cause and effect instead of a random collection. Feature two: labels in several languages. Multilingual labels make the story accessible to every visitor, including foreign tourists, so the meaning of the objects is not limited to those who read one language. Protecting fragile pieces in special cases is valuable too, but it preserves the objects rather than explaining them.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "q": "Group A — C. JRE: Do museums preserve identity as well as objects? Give a judgment, reasoning, and one relevant example.",
+      "a": "Judgment: yes, museums preserve identity as well as objects. Reasoning: objects are chosen and explained in a way that tells a people's story, so visiting them teaches who we are and where we came from, not only what was made long ago. Example: a museum that displays the relics of a dynasty with captions in Arabic and other languages keeps the memory of that period alive for Egyptians and explains it to outsiders, so the collection carries a shared identity rather than merely stored treasure.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "q": "Group B — B. A historical site contains inscriptions from several periods. Guides explain how the site changed over centuries and why local people still value it. What makes it a site of memory? Give two details.",
+      "a": "It is a site of memory because it carries the record of more than one period: the inscriptions from several periods show how the place changed and how successive generations used it. And because local people still value it and guides explain that value, the site holds a living shared memory rather than only physical remains, so it preserves identity and not just stones.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "q": "Group B — C. JRE: Is chronological display the best way for a museum to tell a historical story? Give judgment, reasoning, and evidence/example.",
+      "a": "Judgment: chronological display is the best default way, but not the only good one. Reasoning: time order is the clearest structure for showing cause and effect, and most visitors arrive without a firm timeline, so dates give them a path to follow. Example: a hall that moves from the Old Kingdom to the New Kingdom lets a visitor see how burial customs changed, whereas the same objects grouped only by material would show variety without explaining development.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "q": "Group C — B. A museum displays ancient objects but gives no dates, explanations, or context. Explain two ways this could weaken the story visitors understand.",
+      "a": "First, without dates the visitor cannot see order or development, so objects that belong to different centuries look contemporary and the story of change is lost. Second, without explanations or context the visitor cannot know what an object was used for, who made it or why it mattered, so he supplies his own guesses and the museum's intended meaning is replaced by misunderstanding.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
+    },
+    {
+      "q": "Group C — C. JRE: Should historical sites be treated mainly as tourist attractions or as sites of memory? Give judgment, reasoning, and one example.",
+      "a": "Judgment: they should be treated mainly as sites of memory, with tourism as a support rather than the purpose. Reasoning: a site that is managed only for visitors risks being turned into a show, with reconstruction and commercial activity that damage the very evidence it holds, whereas a site of memory keeps the record intact and teaches the people who own it. Example: a temple whose walls are protected and explained to Egyptian schoolchildren keeps its meaning even when ticket sales fall, while a site rebuilt for photographs may earn more and teach less.",
+      "src": "Weekly Assessment — Groups A and B (p. 39)"
     }
   ]
 }

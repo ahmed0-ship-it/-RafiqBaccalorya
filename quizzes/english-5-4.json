@@ -326,6 +326,102 @@
       "explain": "Reporting Farida's warning shifts the present continuous back: “the river was changing rapidly”, with the reporting verb warn followed by that.",
       "ar": "التحويل الصحيح: was changing.",
       "src": "Text (p. 163); Speaking task (p. 165)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A strong will to finish a task is ............ .",
+      "options": [
+        "determination",
+        "communication",
+        "innovation",
+        "participation"
+      ],
+      "answer": 0,
+      "explain": "A strong will to finish a task is determination.",
+      "ar": "determination",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which action best represents eco-activism?",
+      "options": [
+        "organizing a community recycling campaign",
+        "ignoring local waste",
+        "increasing unnecessary consumption",
+        "avoiding all teamwork"
+      ],
+      "answer": 0,
+      "explain": "Organising a community recycling campaign is practical environmental action.",
+      "ar": "organizing a community recycling campaign",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which detail best shows that a project is affordable?",
+      "options": [
+        "It is discussed at a conference.",
+        "It uses solar energy.",
+        "Its materials cost less than 3000 Egyptian pounds, which is within the project’s stated budget.",
+        "It has a memorable name."
+      ],
+      "answer": 2,
+      "explain": "A concrete cost that fits the stated budget is the detail that proves affordability.",
+      "ar": "Its materials cost less than 3000 Egyptian pounds, which is within the project’s stated budget.",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Young environmental leaders can create change through ............ .",
+      "options": [
+        "innovation and community action",
+        "silence and isolation",
+        "waste and overconsumption",
+        "avoiding evidence"
+      ],
+      "answer": 0,
+      "explain": "Innovation combined with community action is how young leaders create change.",
+      "ar": "innovation and community action",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Gases released into the atmosphere are (emissions / initiatives / efficiency / awareness).",
+      "options": [
+        "emissions",
+        "initiatives",
+        "efficiency",
+        "awareness"
+      ],
+      "answer": 0,
+      "explain": "Gases released into the atmosphere are emissions.",
+      "ar": "emissions",
+      "src": "Weekly Assessment — Group C (p. 78)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- Young people working together on a campaign show (participation / isolation / indifference / waste).",
+      "options": [
+        "participation",
+        "isolation",
+        "indifference",
+        "waste"
+      ],
+      "answer": 0,
+      "explain": "Working together on a campaign shows participation.",
+      "ar": "participation",
+      "src": "Weekly Assessment — Group C (p. 78)"
     }
   ],
   "essays": [
@@ -340,6 +436,36 @@
     {
       "q": "Program plan task: Imagine you could organize a Young Eco-Leaders Summit at your own school. Using the four strands of the book's program, describe what you would add or change.",
       "a": "Model answer. Keep the four strands — Climate Science, Sustainable Cities, Eco-Activism and Green Technology — because they cover knowledge, place, voice and solution. Add a fifth slot, an audit hour: each team walks a part of the school with a checklist (lights left on, taps dripping, paper in the wrong bin, single-use plastic in the canteen) and reports numbers, because the book's own texts work by evidence, not slogans. Change the format so the Innovation Hub ends with one prototype built that day rather than an idea on paper, following Omar's example of a cheap rooftop device. Make the Media & Campaigns team publish a one-page leaflet using the leaflet features from lesson 5.2 — eye-catching headline, subheadings, bullet points, a call to action. Close with a commitment board where each participant writes one habit change and one policy request for the school, and set a date six weeks later to check whether it happened."
+    },
+    {
+      "q": "Find a word or phrase that could replace each word: 1. persistence  2. inexpensive  3. very well-placed  4. representative",
+      "a": "1. persistence → determination. 2. inexpensive → affordable. 3. very well-placed → well-positioned (strategically placed). 4. representative → delegate (someone chosen to speak or act for a group).",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "q": "Read and answer: A group of students designs a low-cost solar device, presents it at a youth summit, and then works with volunteers to install similar devices in their community. (1) What shows that the project combines innovation and collective action?",
+      "a": "The innovation is the low-cost solar device that the students designed themselves, a new solution rather than a copy of an existing one. The collective action is what follows: they present it at a youth summit and then work with volunteers to install similar devices in the community, so the idea is carried out by many hands and shared with others instead of staying with its inventors.",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "q": "Read and answer: A group of students designs a low-cost solar device, presents it at a youth summit, and then works with volunteers to install similar devices in their community. (2) What evidence would you need to evaluate whether the project is successful?",
+      "a": "I would need numbers before and after: how many devices were installed, how much electricity or fuel they replaced, and how much money the families saved. I would also want evidence of use, such as how many families still use the device after several months, and evidence of cost, such as the price per device compared with the budget, because a project that is abandoned or over budget cannot be called successful.",
+      "src": "Class Performance (p. 75)"
+    },
+    {
+      "q": "Prepare a short proposal for a school Eco-Leaders project. Include: the environmental problem, your proposed action, who will participate, evidence that the action is realistic, and how you will measure success.",
+      "a": "Sample proposal: Problem: our school throws away a large amount of paper and plastic every week, and the bins are not separated, so recyclable material goes to landfill. Proposed action: an Eco-Leaders team will place three labelled bins in each corridor, run a short assembly explaining what goes where, and arrange a weekly collection with a local recycler. Participants: twenty volunteer students from different classes, two science teachers as supervisors, and the school's cleaning staff, who will confirm what is collected. Realism: the bins cost little, the recycler collects free of charge, and a similar scheme already works in a neighbouring school. Measurement of success: we will weigh the separated waste each week for one term, compare it with the first week's baseline, and report the reduction to the school assembly every month.",
+      "src": "Home Assessment (p. 76)"
+    },
+    {
+      "q": "Group C — B. Complete: 1- The city has ______ improved waste management. Use an adverb of degree. 2- Community volunteers ______ plant trees in the neighborhood. Use an adverb of frequency.",
+      "a": "1. significantly (or greatly) — adverb of degree. 2. regularly (or often) — adverb of frequency.",
+      "src": "Weekly Assessment — Group C (p. 78)"
+    },
+    {
+      "q": "Group C — C. Read and evaluate. A city launches clean transport, recycling, and awareness projects, while residents change daily habits. Explain why both institutional and individual actions may be necessary.",
+      "a": "They are necessary together because each supplies what the other cannot. The city's projects provide the system: clean transport that exists to be used, bins that make recycling possible, and awareness campaigns that explain why it matters. The residents' habits decide whether that system works: a bus route no one takes and a bin no one separates waste into produce no benefit. So institutional action makes change possible and individual action makes it real.",
+      "src": "Weekly Assessment — Group C (p. 78)"
     }
   ]
 }

@@ -103,12 +103,150 @@
       "explain": "True. The final sentence should end with a memorable line that captures your key insight, and it can be funny, philosophical or both.",
       "ar": "صح — الجملة الأخيرة بتلخّص الفكرة وممكن تكون طريفة أو فلسفية.",
       "src": "Final sentence (p. 62)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the phrase “as the morning wore on”, the words “wore on” mean ............",
+      "options": [
+        "became more enjoyable",
+        "passed gradually",
+        "ended suddenly",
+        "shone brightly"
+      ],
+      "answer": 1,
+      "explain": "“Wore on” means time passed gradually.",
+      "ar": "passed gradually",
+      "src": "Class Performance (pp. 23–24)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "At sunset, the river shimmered as the breeze moved across the water. Which situation best illustrates the same effect?",
+      "options": [
+        "A glass bowl stayed completely clear under the kitchen light.",
+        "Silver threads in a curtain seemed to brighten and fade as the fabric moved in the breeze.",
+        "A torch sent one steady beam across the wall throughout the night.",
+        "A painted plate looked exactly the same when it was turned towards the window."
+      ],
+      "answer": 1,
+      "explain": "Shimmering is a changing brightness caused by movement, like silver threads brightening and fading in the breeze.",
+      "ar": "Silver threads in a curtain seemed to brighten and fade as the fabric moved in the breeze.",
+      "src": "Class Performance (pp. 23–24)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“With each pedal stroke, Hady pushed the bicycle farther up the steep road.” What does “pedal stroke” mean in this context?",
+      "options": [
+        "a sudden turn of the bicycle handlebars",
+        "a quick use of the bicycle brake",
+        "a complete journey made on a bicycle",
+        "a single push of a bicycle pedal"
+      ],
+      "answer": 3,
+      "explain": "A pedal stroke is one complete push of the pedal.",
+      "ar": "a single push of a bicycle pedal",
+      "src": "Class Performance (pp. 23–24)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which feature is most appropriate in a diary entry about a difficult leisure experience?",
+      "options": [
+        "A personal reflection on what the writer learned",
+        "A list of sources and references",
+        "Instructions written in the passive voice",
+        "Only factual information with no feelings"
+      ],
+      "answer": 0,
+      "explain": "A diary entry is personal, so reflection on feelings and lessons is the appropriate feature.",
+      "ar": "A personal reflection on what the writer learned",
+      "src": "Class Performance (pp. 23–24)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- A person who does very little exercise is (inactive / competitive / fulfilling / flexible).",
+      "options": [
+        "inactive",
+        "competitive",
+        "fulfilling",
+        "flexible"
+      ],
+      "answer": 0,
+      "explain": "A person who does very little exercise is inactive.",
+      "ar": "inactive",
+      "src": "Weekly Assessment — Group C (p. 26)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- A diary about a difficult leisure experience should include (personal reflection / only facts / references / passive instructions).",
+      "options": [
+        "personal reflection",
+        "only facts",
+        "references",
+        "passive instructions"
+      ],
+      "answer": 0,
+      "explain": "A diary is personal, so reflection on feelings and lessons belongs in it.",
+      "ar": "personal reflection",
+      "src": "Weekly Assessment — Group C (p. 26)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 1- The teams played ______ until the final whistle. (competitive)",
+      "options": [
+        "competitively",
+        "competitive",
+        "competition",
+        "competitor"
+      ],
+      "answer": 0,
+      "explain": "An adverb is needed to describe how they played: competitively.",
+      "ar": "competitively",
+      "src": "Weekly Assessment — Group C (p. 26)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 2- After Mariam ______ the trip, she felt a sense of achievement. (finish)",
+      "options": [
+        "finished",
+        "had finished",
+        "finishes",
+        "was finishing"
+      ],
+      "answer": 1,
+      "explain": "Past perfect is used after “After” for the earlier completed action.",
+      "ar": "had finished",
+      "src": "Weekly Assessment — Group C (p. 26)"
     }
   ],
   "essays": [
     {
       "q": "Write a short diary entry about a day that was “not exactly relaxing”, following the structure in the lesson: opening, story, turning point, ending, reflection, final sentence.",
       "a": "Friday, 12 December — Dear Diary, I am writing this on the balcony with aching legs, and the whole day feels like a story I did not plan. The opening: we set off at seven for a hike I had agreed to in a moment of enthusiasm. The story: the first hour was easy and full of jokes; we climbed steadily, took photographs and felt unstoppable. Then came the turning point: the path narrowed and the sun was directly overhead, and I wanted to stop — my legs were shaking and every step was heavier than the one before, while the others were already far ahead. The ending: when we finally reached the top I sat down and laughed, exhausted and satisfied at the same time, like a kettle that has boiled and gone quiet. Reflection: I learned that I keep going when I say the difficulty out loud instead of hiding it, and that leisure is not always rest — sometimes it is effort that leaves you lighter. Final sentence: not exactly a relaxing day, but exactly the day I needed."
+    },
+    {
+      "q": "Complete the text with the correct form of the verbs in brackets: Last Saturday, Mariam went on a long cycling trip. By the time she (1) __________ (reach) the river, the sun (2) __________ (rise). While she (3) __________ (cycle) beside the Nile, the heat grew stronger and she began to feel exhausted. She almost stopped, but her friend (4) __________ (encourage) her to continue. After she (5) __________ (finish) the trip, she felt a powerful sense of achievement.",
+      "a": "1. had reached — past perfect for the earlier of two past actions. 2. had risen — past perfect because the sun rose before she reached the river. 3. was cycling — past continuous for a background action in progress. 4. encouraged — simple past for a single completed action. 5. had finished — past perfect after “After” for the completed earlier action.",
+      "src": "Class Performance (pp. 23–24)"
+    },
+    {
+      "q": "Your school plans to introduce one project to encourage physical activity. Possible projects include free after-school sports clubs, activity sessions during breaks, a school fitness challenge, or comfortable walking and cycling routes. Write an analytical essay of (150–180) words explaining which project should be chosen and who should be responsible for making it successful.",
+      "a": "Sample answer (about 165 words): The project that should be chosen is activity sessions during breaks. The other options depend on students coming early, staying late or travelling on routes the school does not control, whereas break time is the one part of the day when every student is already there and free. Short sessions of walking, stretching or team games need little equipment, cost little, and reach the students who never join a club because they feel unfit or shy. Because the activity is brief and social, it can build the habit that makes the other projects possible later. Responsibility should be shared: the school must provide a safe space, simple equipment and a teacher or trained students to lead each session; students should suggest the activities so that they feel like their own; and parents should support participation by sending suitable clothes. A school fitness challenge rewards only those already able, and free clubs help only those who attend them, so break-time sessions give the widest benefit.",
+      "src": "Class Performance (pp. 23–24)"
     }
   ]
 }

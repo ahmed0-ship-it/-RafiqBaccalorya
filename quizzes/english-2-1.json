@@ -103,12 +103,107 @@
       "explain": "True. The table has a “Justify your answer” column, and the note explains what to write if a statement is Not Given.",
       "ar": "صح — لازم تبرر كل إجابة بدليل من النص.",
       "src": "True/False task (p. 44)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Leila has decided not to use a phone during meals or before bed. These rules are screen-time ............",
+      "options": [
+        "rehearsals",
+        "boundaries",
+        "comparisons",
+        "achievements"
+      ],
+      "answer": 1,
+      "explain": "Rules that set a clear limit on screen use are boundaries.",
+      "ar": "boundaries",
+      "src": "Class Performance (p. 17)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A game that creates a very strong need to continue playing may be described as ............",
+      "options": [
+        "addictive",
+        "mindful",
+        "fulfilling",
+        "authentic"
+      ],
+      "answer": 0,
+      "explain": "A game that creates a strong need to keep playing is addictive.",
+      "ar": "addictive",
+      "src": "Class Performance (p. 17)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is the most neutral?",
+      "options": [
+        "Screens always destroy teenagers’ social lives.",
+        "Every young person must completely avoid gaming for good.",
+        "A teenager may benefit from setting regular screen breaks.",
+        "Only irresponsible students spend time online chatting carelessly."
+      ],
+      "answer": 2,
+      "explain": "The other options use absolute or judgemental words; “may benefit” hedges the claim.",
+      "ar": "A teenager may benefit from setting regular screen breaks.",
+      "src": "Class Performance (p. 17)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which persuasive technique is used in “Do we really want screens to replace every face-to-face experience?”",
+      "options": [
+        "An intensifier",
+        "A rhetorical question",
+        "A hedging word",
+        "A word family"
+      ],
+      "answer": 1,
+      "explain": "The question is asked for effect rather than an answer, so it is a rhetorical question.",
+      "ar": "A rhetorical question",
+      "src": "Class Performance (p. 17)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“A mindful student thinks before sharing photos online.” The word “mindful” has an antonymous meaning to ............",
+      "options": [
+        "attentive",
+        "aware",
+        "thoughtful",
+        "careless"
+      ],
+      "answer": 3,
+      "explain": "Mindful means attentive and aware, so its opposite is careless.",
+      "ar": "careless",
+      "src": "Class Performance (p. 17)"
     }
   ],
   "essays": [
     {
       "q": "Summarise what the lesson says about screen time and young people's mental health, and explain how you decide whether a statement is True, False or Not Given.",
       "a": "The lesson looks at how screen time affects young people's well-being. It warns against overstating the evidence: the widely quoted seven-hour figure excludes school screen time, so it must not be presented as total screen use. Heavy social media use is linked to increased anxiety and loneliness, and taking regular breaks from screens can improve mood and sleep quality, but it would be wrong to claim that all forms of screen time are equally harmful. In the True/False/Not Given task you justify each answer with evidence from the text; if a statement is Not Given, you say in one line what the text would need to say for it to be true or false, and where in the text you looked. This trains the same skill as the vocabulary work: careful reading, clear boundaries and mindful use of screens."
+    },
+    {
+      "q": "Find the words or phrases from the text that could meaningfully replace: 1. fulfilling  2. mindful  3. withdraw  4. addictive  5. boundary",
+      "a": "1. fulfilling: “rewarding and gives people a real sense of achievement”. 2. mindful: “fully aware of this effect … mak[ing] deliberate choices”. 3. withdraw: “take a break from it for a while”. 4. addictive: “hard to stop using”. 5. boundary: “a clear limit, such as putting a phone outside the bedroom”.",
+      "src": "Class Performance (p. 17)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. A. “This research report explores how screen time affects teenagers’ mental health, self-image, and daily life. It examines the benefits of taking breaks from screens and finding a healthy balance between online and offline activities.” Statement: “The research report concludes that screens have zero impact on adolescent mental health or daily life.”",
+      "a": "False. The report explores how screen time affects teenagers’ mental health, self-image and daily life, which means it assumes and examines a real impact rather than concluding that the impact is zero.",
+      "src": "Home Assessment (p. 18)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. B. “Research consistently shows that taking regular breaks from screens can improve mood, concentration, and sleep quality. Outdoor activities and creative hobbies offer additional wellness benefits.” Statement: “Taking regular breaks from screens leads to decreased concentration and poorer sleep quality.”",
+      "a": "False. The passage states that regular breaks improve mood, concentration and sleep quality, which is the opposite of decreased concentration and poorer sleep.",
+      "src": "Home Assessment (p. 18)"
     }
   ]
 }

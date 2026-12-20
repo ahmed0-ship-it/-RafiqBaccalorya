@@ -389,6 +389,166 @@
       "explain": "The writing task asks for a 150–180 word argumentative paragraph about Egypt's Green Future, using degree adverbs to strengthen claims and frequency adverbs to describe how efforts are progressing.",
       "ar": "المطلوب: فقرة جدلية 150–180 كلمة عن مستقبل مصر الأخضر.",
       "src": "Writing Task (p. 161)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The state of knowing about and understanding an issue is ............ .",
+      "options": [
+        "awareness",
+        "recycling",
+        "emissions",
+        "efficiency"
+      ],
+      "answer": 0,
+      "explain": "Knowing about and understanding an issue is awareness.",
+      "ar": "awareness",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A plan or program introduced to achieve a specific goal is an ............ .",
+      "options": [
+        "initiative",
+        "emission",
+        "frequency",
+        "argument"
+      ],
+      "answer": 0,
+      "explain": "A plan introduced to achieve a goal is an initiative.",
+      "ar": "initiative",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Converting waste materials into new, reusable products is ............ .",
+      "options": [
+        "recycling",
+        "bleaching",
+        "consumption",
+        "extraction"
+      ],
+      "answer": 0,
+      "explain": "Converting waste into new products is recycling.",
+      "ar": "recycling",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The ability to meet present needs without harming future generations is ........... .",
+      "options": [
+        "sustainability",
+        "urgency",
+        "intensity",
+        "loyalty"
+      ],
+      "answer": 0,
+      "explain": "Meeting present needs without harming future generations is sustainability.",
+      "ar": "sustainability",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Egypt has significantly expanded clean-energy projects. What does “significantly” show here?",
+      "options": [
+        "degree",
+        "place",
+        "time only",
+        "manner only"
+      ],
+      "answer": 0,
+      "explain": "“Significantly” tells us the degree of the expansion.",
+      "ar": "degree",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Regularly” mainly shows ............ .",
+      "options": [
+        "frequency",
+        "cause",
+        "contrast",
+        "result"
+      ],
+      "answer": 0,
+      "explain": "“Regularly” shows how often something happens, that is, frequency.",
+      "ar": "frequency",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- Converting waste into reusable products is (recycling / emissions / efficiency / awareness).",
+      "options": [
+        "recycling",
+        "emissions",
+        "efficiency",
+        "awareness"
+      ],
+      "answer": 0,
+      "explain": "Converting waste into reusable products is recycling.",
+      "ar": "recycling",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- A strong will to finish a task is (determination / communication / participation / fraction).",
+      "options": [
+        "determination",
+        "communication",
+        "participation",
+        "fraction"
+      ],
+      "answer": 0,
+      "explain": "A strong will to finish a task is determination.",
+      "ar": "determination",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- A program introduced to achieve a goal is an (initiative / emission / frequency / consensus).",
+      "options": [
+        "initiative",
+        "emission",
+        "frequency",
+        "consensus"
+      ],
+      "answer": 0,
+      "explain": "A programme introduced to achieve a goal is an initiative.",
+      "ar": "initiative",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- Meeting present needs without harming future generations is (sustainability / urgency / bleaching / loss aversion).",
+      "options": [
+        "sustainability",
+        "urgency",
+        "bleaching",
+        "loss aversion"
+      ],
+      "answer": 0,
+      "explain": "Meeting present needs without harming future generations is sustainability.",
+      "ar": "sustainability",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
     }
   ],
   "essays": [
@@ -399,6 +559,51 @@
     {
       "q": "Writing task: Write an argumentative paragraph (150–180 words) about Egypt's Green Future, using degree adverbs to strengthen your claims and frequency adverbs to describe how environmental efforts are progressing.",
       "a": "Model paragraph. Egypt's green future is clearly within reach, although the pace must increase. The Benban Solar Park has significantly raised the country's clean electricity capacity, and the Green Cities Program regularly adds waste recycling, clean transport and energy efficiency projects in Cairo. Because these projects are supported by new laws on electronic waste, the environmental impact is considerably larger than scattered individual efforts alone. Some people argue that citizens should lead, and it is true that households must consistently change their habits; however, policy can create the systematic change that individuals cannot, as Benban shows. The Go Green Initiative frequently reminds citizens to cut plastic and recycle, and schools are increasingly teaching students about sustainability. In conclusion, government projects and daily habits together determine the outcome, and the country should greatly expand both if it intends to protect its future generations."
+    },
+    {
+      "q": "Complete with an appropriate adverb of degree or frequency: 1. Egypt has __________ expanded several clean-energy projects. (degree) 2. Schools __________ organize environmental awareness activities. (frequency) 3. Recycling can __________ reduce the amount of waste sent to landfills. (degree)",
+      "a": "1. significantly (or considerably) — adverb of degree. 2. regularly (or often) — adverb of frequency. 3. significantly (or greatly) — adverb of degree.",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "q": "JRE: To what extent does Benban Solar Park help protect the environment? Justify, give reasoning, and evidence.",
+      "a": "Justify: it helps to a large extent. Reasoning: the park produces electricity from sunlight instead of burning gas or oil, so each unit of power it supplies replaces emissions of carbon dioxide that would otherwise strengthen the greenhouse effect, and it does so without using scarce water. Evidence: Benban is one of Egypt's major clean-energy projects, and its scale means it can displace a meaningful share of fossil-fuel generation while also reducing dependence on imported fuel.",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "q": "Write a 150–180 word argumentative paragraph about: “Government projects are more effective than individual actions in protecting Egypt’s environment.” Use clear claims, supporting evidence/examples from green projects in Egypt, a concession, and adverbials of degree/frequency.",
+      "a": "Sample answer (about 165 words): Government projects are considerably more effective than individual actions in protecting Egypt's environment. A single household that recycles regularly saves a small amount of waste, but a national initiative can change the waste system itself: recycling programmes, clean-energy plants and public transport reach millions of people at once, and they act constantly rather than when a person remembers. Benban Solar Park is the clearest evidence, since one state project supplies clean electricity on a scale no collection of households could match, and it significantly reduces the emissions produced for each unit of power. It is true that individual habits matter, and that a project fails if citizens ignore it, so personal action is not worthless. Yet the size of the effect is unequal: individuals can support a system, but only the government can build one, which is why public investment remains the more effective instrument.",
+      "src": "Class Performance and Home Assessment (p. 74)"
+    },
+    {
+      "q": "Group A — B. Complete: 1- Egypt has ______ expanded clean-energy projects. Choose an adverb of degree. 2- Schools ______ organize awareness activities. Choose an adverb of frequency.",
+      "a": "1. significantly (or considerably) — adverb of degree. 2. regularly (or often) — adverb of frequency.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "q": "Group A — C. A youth team runs a recycling campaign every month and measures how much waste is collected. Explain one strength of the project and one piece of evidence that could show its effectiveness.",
+      "a": "Strength: the project repeats every month and measures its own results, so it builds a habit instead of a single event and can show whether it is working. Evidence of effectiveness: the weight of waste collected each month over several months, showing an increase in collected recyclable material and a matching fall in the waste sent to landfill.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "q": "Group A — D. JRE: Are government projects more effective than individual actions in Egypt? Give judgment, reasoning, and evidence/example.",
+      "a": "Judgment: government projects are more effective, though individual actions are still needed. Reasoning: only the state can build the systems that decide how much pollution a country produces, because plants, transport and waste collection need capital and legal power that individuals do not have. Example: Benban Solar Park supplies clean electricity on a national scale, while an individual who installs one solar heater helps his own household but cannot change the grid.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "q": "Group B — B. Complete: 1- Recycling can ______ reduce waste sent to landfills. Use an adverb of degree. 2- Volunteers ______ meet to clean the local area. Use an adverb of frequency.",
+      "a": "1. significantly (or considerably) — adverb of degree. 2. regularly (or often) — adverb of frequency.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "q": "Group B — C. Students build an inexpensive solar device and train families to use it. Identify the innovation, the collective action, and one way to measure the project’s impact.",
+      "a": "The innovation is the inexpensive solar device the students designed. The collective action is training families to use it, which spreads the solution through the community rather than keeping it with its inventors. Impact could be measured by counting how many families use the device after a few months and how much electricity or fuel each household saved.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
+    },
+    {
+      "q": "Group B — D. JRE: To what extent can young people lead environmental change in their communities? Give judgment, reasoning, and evidence.",
+      "a": "Judgment: young people can lead change to a considerable extent, within limits. Reasoning: they have time, energy and knowledge of their own neighbourhoods, and they can start small projects that adults ignore, but they lack money and formal authority, so lasting change needs adults to adopt what they begin. Evidence: students who design a low-cost solar device and train families to use it can change the habits of a whole street, yet the project only survives if the school or the local council keeps supporting it.",
+      "src": "Weekly Assessment — Groups A and B (pp. 77–78)"
     }
   ]
 }

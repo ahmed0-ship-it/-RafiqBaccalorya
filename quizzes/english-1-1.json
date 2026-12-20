@@ -103,12 +103,91 @@
       "explain": "False. The revision is “Social media presents certain risks that may warrant guidelines for teenagers”: it hedges both the risk and the response.",
       "ar": "غلط — النسخة المعدّلة بتقول «مخاطر معينة قد تستدعي إرشادات».",
       "src": "Language in Context (p. 17)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A lifestyle account shows only carefully selected achievements and removes ordinary moments. The account is best described as ............",
+      "options": [
+        "balanced",
+        "curated",
+        "private",
+        "unrelated"
+      ],
+      "answer": 1,
+      "explain": "Curated means carefully selected and arranged, which fits an account that keeps only chosen achievements.",
+      "ar": "curated",
+      "src": "Class Performance (p. 3)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Hind begins to judge her ordinary school day against influencers' holiday photographs. This is an example of ............",
+      "options": [
+        "social comparison",
+        "mindful consumption",
+        "structural support",
+        "personal agency"
+      ],
+      "answer": 0,
+      "explain": "Judging one's own life against others' selected highlights is social comparison.",
+      "ar": "social comparison",
+      "src": "Class Performance (p. 3)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is the most neutral?",
+      "options": [
+        "Anyone who rests is lazy.",
+        "This routine is absolutely perfect for everyone.",
+        "Some students may find an early routine helpful.",
+        "Only unsuccessful people miss a workout."
+      ],
+      "answer": 2,
+      "explain": "The other three use absolute or judgemental wording; “Some students may find” hedges and avoids overgeneralisation.",
+      "ar": "Some students may find an early routine helpful.",
+      "src": "Class Performance (p. 3)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which persuasive technique is used in “Can any teenager realistically maintain this routine every day?”",
+      "options": [
+        "An intensifier",
+        "A rhetorical question",
+        "An absolute word",
+        "A relative clause"
+      ],
+      "answer": 1,
+      "explain": "The question is asked for effect, not for an answer, so it is a rhetorical question.",
+      "ar": "A rhetorical question",
+      "src": "Class Performance (p. 3)"
     }
   ],
   "essays": [
     {
       "q": "Explain the difference between biased and hedged (neutral) language, and rewrite this sentence in neutral, hedged language: “Social media destroys teenagers' confidence.”",
       "a": "Biased language states an opinion as if it were established fact: it uses absolute words like all, everyone, always, completely and destroys, and it leaves no room for counter-evidence. Hedged or neutral language reports what the evidence supports and marks how strong that support is, using expressions such as some research suggests, may, could, certain types of, and tends to. A neutral rewrite of “Social media destroys teenagers' confidence” is: “Research indicates that excessive social media use may negatively affect some teenagers' self-esteem.” The claim is still critical, but it is limited to excessive use, to some teenagers, and to a possible effect, which is what the evidence can actually support."
+    },
+    {
+      "q": "Find the words or phrases from the text that could meaningfully replace: 1. rhetorical question  2. bias  3. curated  4. the highlight-reel effect  5. intensifier",
+      "a": "1. rhetorical question: “a question for effect rather than an answer”. 2. bias: “one-sidedness, using language that strongly supports one point of view”. 3. curated: “carefully selected”. 4. the highlight-reel effect: “a tendency to show only the best moments”. 5. intensifier: “an emphasis word, such as ‘extremely,’ used to make an opinion sound stronger”.",
+      "src": "Class Performance (p. 3)"
+    },
+    {
+      "q": "Read the statement and the claim, then say whether the claim is true or false and justify your answer: “In today’s fast-changing world, social media plays a major role in shaping how teenagers think, feel, and see themselves, while creating unrealistic expectations and pressure.” Claim: “Social media platforms have no impact on how teenagers view themselves or handle daily pressures.”",
+      "a": "False. The passage states that social media plays a major role in shaping how teenagers think, feel and see themselves, and that it creates unrealistic expectations and pressure, so it does affect how they view themselves and handle daily pressures.",
+      "src": "Home Assessment (p. 4)"
+    },
+    {
+      "q": "Read the statement and the claim, then say whether the claim is true or false and justify your answer: “Excessive use of addictive social media applications often leads to passive scrolling, reduced attention spans, and increased feelings of social isolation among users.” Claim: “Addictive social media applications actively enhance user attention spans and eliminate feelings of isolation.”",
+      "a": "False. The passage says excessive use leads to reduced attention spans and increased feelings of social isolation, which is the opposite of the claim that they enhance attention spans and eliminate isolation.",
+      "src": "Home Assessment (p. 4)"
     }
   ]
 }

@@ -246,12 +246,170 @@
       "explain": "The matching list gives loyalty = always choosing the same brand and not wanting to change.",
       "ar": "loyalty = تفضل نفس البراند ومش عايز تغيّر.",
       "src": "Vocabulary 5 (p. 114)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A strong preference for repeatedly buying products from the same company is called brand ............ .",
+      "options": [
+        "storage",
+        "loyalty",
+        "urgency",
+        "consumption"
+      ],
+      "answer": 1,
+      "explain": "Repeatedly buying from the same company shows brand loyalty.",
+      "ar": "loyalty",
+      "src": "Class Performance (pp. 51–52)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“A brand is more than a logo.” This means it ............ .",
+      "options": [
+        "guarantees that every product is high quality",
+        "connects products with feelings, identity, and belonging",
+        "always makes a product less expensive",
+        "prevents consumers from comparing products"
+      ],
+      "answer": 1,
+      "explain": "A brand carries feelings, identity and belonging, not only a visual mark.",
+      "ar": "connects products with feelings, identity, and belonging",
+      "src": "Class Performance (pp. 51–52)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence would work best as an introduction to an opinion article about daily fitness?",
+      "options": [
+        "First of all, regular workouts boost endurance.",
+        "Today, physical activity is a major public focus.",
+        "However, keeping a workout routine is quite hard.",
+        "In short, small habits lead to major results."
+      ],
+      "answer": 1,
+      "explain": "It introduces the topic broadly; the others are body or concluding sentences.",
+      "ar": "Today, physical activity is a major public focus.",
+      "src": "Class Performance (pp. 51–52)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence provides an example supporting the first main reason why balanced diets matter?",
+      "options": [
+        "Overall, nutritious eating enhances daily energy levels.",
+        "Some critics argue that organic foods are too expensive.",
+        "For instance, eating fresh vegetables strengthens the immune system.",
+        "Another factor is that proper hydration improves mental focus."
+      ],
+      "answer": 2,
+      "explain": "“For instance” introduces a concrete example, which is what the question asks for.",
+      "ar": "For instance, eating fresh vegetables strengthens the immune system.",
+      "src": "Class Performance and Home Assessment (p. 52)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which sentence is most suitable for beginning the second supporting Body Paragraph of an essay on fitness?",
+      "options": [
+        "To begin with, regular training builds physical strength.",
+        "However, maintaining a steady gym routine can feel inconvenient.",
+        "In conclusion, healthy choices yield lasting benefits.",
+        "Furthermore, getting enough hours of sleep enhances daily focus."
+      ],
+      "answer": 3,
+      "explain": "“Furthermore” opens a second supporting point; “To begin with” opens the first.",
+      "ar": "Furthermore, getting enough hours of sleep enhances daily focus.",
+      "src": "Class Performance and Home Assessment (p. 52)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- A formal report recommendation should tell readers what (should be done / happened first / the writer personally likes / a logo looks like).",
+      "options": [
+        "should be done",
+        "happened first",
+        "the writer personally likes",
+        "a logo looks like"
+      ],
+      "answer": 0,
+      "explain": "A recommendation in a formal report says what should be done.",
+      "ar": "should be done",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- The opposite of “resist” is (surrender / loyalty / preference / belonging).",
+      "options": [
+        "surrender",
+        "loyalty",
+        "preference",
+        "belonging"
+      ],
+      "answer": 0,
+      "explain": "To resist is to hold out against something; its opposite is to surrender.",
+      "ar": "surrender",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Complete with the correct form: My brother ______ simple designs to clothes with large names. (preference)",
+      "options": [
+        "prefers",
+        "preference",
+        "preferred",
+        "preferring"
+      ],
+      "answer": 0,
+      "explain": "The third-person singular present verb “prefers” is needed.",
+      "ar": "prefers",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
     }
   ],
   "essays": [
     {
       "q": "“A brand is not just a logo.” To what extent do you agree, using evidence from the article, and explain how awareness of brand culture can make consumers freer.",
       "a": "The article argues strongly that a brand is far more than a logo: it is a set of feelings and ideas, and the strongest brands build those feelings more carefully and more consistently than smaller companies can. The evidence is everywhere in the text. A shoe brand that writes “Just Do It” sells not only shoes but the idea that the wearer is stronger and more determined; a phone shown in a clean white room sells simplicity and elegance; and the cereal box carries a cartoon bird that has outlived many of the brands around it. Companies invest more in brand-building than in almost anything else because a well-known brand is more valuable than any single product, and they spend more on emotional storytelling than on describing what the product does. Brain research supports the point: seeing a favourite logo activates the part of the brain linked to personal identity, so choosing one product over another is a statement about who we are or want to be — which is why a branded item can cost more even when the quality gap is small. I therefore agree to a large extent, while noting that not everyone is equally influenced. The article's practical answer is awareness: understanding how brands work helps us avoid blind loyalty, where we buy on emotion rather than quality, and the more aware we are of how brands shape our thinking, the better and freer our choices can become."
+    },
+    {
+      "q": "Complete the sentences using the correct form of the words in brackets: 1. Many young people want to __________ (belonging) to a group through the clothes they wear. 2. Good service can make customers more __________ (loyalty) to a shop. 3. My brother __________ (preference) simple designs to clothes with large names on them. 4. It was difficult to __________ (resistance) the offer because the price was very low.",
+      "a": "1. belong — the verb needed after “to”. 2. loyal — the adjective needed after “more”. 3. prefers — the third-person singular present verb needed as the sentence's main verb. 4. resist — the verb needed after “to”.",
+      "src": "Class Performance and Home Assessment (p. 52)"
+    },
+    {
+      "q": "Write a 150–180 word opinion article on: “Do brand names influence teenagers more than product quality?” Include a short headline, a clear opinion, two reasons with examples or evidence, one concession, and a strong conclusion.",
+      "a": "Sample answer (about 170 words): Headline: The label on the sleeve. Brand names influence many teenagers more than quality does, and the reason is social rather than practical. First, a brand answers the question “who am I?”: a pupil who wears a known label is accepted by a group, while the same pupil in an unnamed shirt of better quality may be left outside it, so belonging, not fabric, decides the purchase. Second, brands work through feelings and identity rather than information: a logo that is linked to music and sport carries a promise of confidence that a plain product never makes. Admittedly, quality still matters, and a teenager who has once had a cheap item fall apart will compare more carefully next time. Yet that lesson is often overruled by the pressure to fit in. The conclusion is uncomfortable but clear: as long as acceptance is measured by labels, brand names will beat quality for most teenagers, and only a change in what we admire will change what they buy.",
+      "src": "Class Performance and Home Assessment (p. 52)"
+    },
+    {
+      "q": "Group B — B. A school canteen records large amounts of untouched food each day. Suggest two possible causes and two practical actions the school could take.",
+      "a": "Cause one: portions are too large for the pupils, so food is left on trays. Cause two: the break is short and crowded, so pupils buy quickly and leave what they cannot finish. Action one: offer two portion sizes and let pupils choose. Action two: place a clearly labelled bin for untouched packaged food and pass it to a local food bank with the school's permission, while displaying simple posters about planning what to buy.",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
+    },
+    {
+      "q": "Group B — C. JRE: Should consumers resist brand pressure when a cheaper unbranded product has the same quality? Give judgment, reasoning, and an example.",
+      "a": "Judgment: yes, they should resist. Reasoning: paying more for the same quality means paying for a label rather than for use, and the habit grows until the label, not the product, decides what is bought. Example: an unbranded school bag that is as strong and as comfortable as a famous one costs a third of the price; choosing it leaves money for something the family actually needs.",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
+    },
+    {
+      "q": "Group C — B. A shopper chooses an expensive branded item because friends wear it, although an unbranded item is equally useful. Explain the influence of brand culture and one way to make a more mindful choice.",
+      "a": "Brand culture works by turning a product into a sign of belonging: the shopper buys acceptance into the group rather than fabric or quality, and fear of standing out makes the expensive choice feel necessary. A mindful choice would be to delay the purchase for a day, compare the two items on quality and price, and ask whether the difference lies in the product or only in the label, then decide with that answer in view.",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
+    },
+    {
+      "q": "Group C — C. JRE: Can mindful consumption help teenagers make freer choices? Give judgment, reasoning, and one relevant example.",
+      "a": "Judgment: yes, mindful consumption makes choices freer. Reasoning: much of what feels like a free choice is a reaction to pressure, an alert, a countdown clock or a friend's new jacket, and pausing to notice the pressure restores the ability to decide. Example: a teenager who turns off sale alerts and waits a day before buying often finds the item was never wanted, and keeps both the money and the choice.",
+      "src": "Weekly Assessment — Groups B and C (p. 54)"
     }
   ]
 }

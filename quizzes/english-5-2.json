@@ -343,6 +343,102 @@
       "explain": "The gap-fill reads “the move away from (2) fossil fuels is no longer just an environmental choice but an economic one.”",
       "ar": "التحول بعيد عن الوقود الأحفوري.",
       "src": "Green Energy podcast gap-fill (pp. 152–153)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Solar photovoltaic panels convert sunlight into ............ .",
+      "options": [
+        "electricity",
+        "fossil fuel",
+        "coal",
+        "natural gas"
+      ],
+      "answer": 0,
+      "explain": "Solar panels convert sunlight into electricity.",
+      "ar": "electricity",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Wind turbines harness the ............ energy of wind.",
+      "options": [
+        "kinetic",
+        "chemical",
+        "nuclear",
+        "stored"
+      ],
+      "answer": 0,
+      "explain": "Wind turbines capture the kinetic energy of moving air.",
+      "ar": "kinetic",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which source uses the Earth’s heat?",
+      "options": [
+        "hydro",
+        "solar",
+        "geothermal",
+        "wind"
+      ],
+      "answer": 2,
+      "explain": "Geothermal energy comes from the Earth's internal heat.",
+      "ar": "geothermal",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which modal best gives a recommendation?",
+      "options": [
+        "should",
+        "might",
+        "could",
+        "can"
+      ],
+      "answer": 0,
+      "explain": "“Should” is the modal used for advice and recommendation.",
+      "ar": "should",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which modal completes the sentence to show a weak possibility? It ______ rain later.",
+      "options": [
+        "might",
+        "must",
+        "should",
+        "ought to"
+      ],
+      "answer": 0,
+      "explain": "“Might” expresses a weak possibility.",
+      "ar": "might",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which feature is essential in an informational leaflet?",
+      "options": [
+        "an eye-catching headline",
+        "a long fictional plot",
+        "dialogue between characters",
+        "a secret ending"
+      ],
+      "answer": 0,
+      "explain": "An informational leaflet needs an eye-catching headline; the other options belong to fiction.",
+      "ar": "an eye-catching headline",
+      "src": "Class Performance (pp. 70–71)"
     }
   ],
   "essays": [
@@ -353,6 +449,26 @@
     {
       "q": "Writing task: Design an informational leaflet for your school about one renewable energy source, using the key features: an eye-catching headline, subheadings, bullet points, a call to action, a friendly tone and visuals.",
       "a": "Model leaflet. Headline: “What if our school ran on sunshine?” Subheading: Solar power in one minute. Bullet points: photovoltaic panels on the roof turn sunlight into electricity with no fuel and no smoke; the cost of solar has dropped sharply, which is why projects such as Benban Solar Park now power Egyptian homes; panels work best on sunny days, and battery storage is what makes the power available after sunset. Subheading: Why it matters here. Bullet points: Egypt receives strong sunlight most of the year; the electricity comes from the sun rather than imported fuel, so the money stays in the country; a school roof is space that is otherwise unused. Subheading: What we are asking. Bullet points: sign the petition for a solar study on the science block roof; join the energy club on Sundays; tell one friend one fact from this leaflet. Call to action: “Switch to solar thinking today — start by switching off one light you do not need.” Friendly tone, short sentences, and one diagram of a panel feeding a battery."
+    },
+    {
+      "q": "Complete with a suitable modal verb: 1. Wind farms __________ generate enough electricity when supported by proper infrastructure. (ability/capacity) 2. Governments __________ invest more in renewable energy. (advice/recommendation) 3. Electric vehicles __________ become the global standard within a decade, although this is not certain. (possibility) 4. Governments __________ act quickly when environmental damage becomes severe. (strong necessity)",
+      "a": "1. can — ability/capacity. 2. should — advice/recommendation. 3. might (or could) — possibility. 4. must — strong necessity.",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "q": "Read and answer: Benban Solar Park is one of Egypt’s major clean-energy projects. Solar power can reduce dependence on fossil fuels, but renewable-energy systems also require investment, infrastructure, and reliable storage. (1) Give one environmental advantage of solar power.",
+      "a": "Solar power produces electricity without burning fossil fuels, so it reduces carbon dioxide emissions and dependence on coal, oil and gas, which slows the strengthening of the greenhouse effect.",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "q": "Read and answer: Benban Solar Park is one of Egypt’s major clean-energy projects. Solar power can reduce dependence on fossil fuels, but renewable-energy systems also require investment, infrastructure, and reliable storage. (2) Why may infrastructure and storage be important in the energy transition?",
+      "a": "Because the sun does not shine at night and the wind does not always blow, the electricity must be stored so that supply continues when generation stops, and the grid must be able to carry power from where it is produced to where it is used. Without that infrastructure and storage, renewable plants would produce energy that cannot reach consumers reliably, so the transition would stall.",
+      "src": "Class Performance (pp. 70–71)"
+    },
+    {
+      "q": "Create the written content for an informational leaflet titled: “Power Your Future with Renewable Energy”. Include: an eye-catching headline, two subheadings, concise bullet points, at least two modal verbs, and a clear call to action.",
+      "a": "Sample leaflet: Headline: The sun is already sending your electricity — are you collecting it? Subheading 1: Why switch now? • Solar panels turn sunlight into electricity with no fuel and no smoke. • Wind turbines capture the kinetic energy of moving air, even at night. • You can cut your bill and your carbon emissions at the same time. Subheading 2: What can you do this month? • You should ask your school or building manager about a small solar installation. • You could compare two suppliers before you decide. • You must check the maintenance contract carefully. Call to action: Start with one panel, one question, one bill you change — visit your local energy office today and ask what your roof can do.",
+      "src": "Class Performance (pp. 70–71)"
     }
   ]
 }

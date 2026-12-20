@@ -195,12 +195,86 @@
       "explain": "The text says multilingual labels, interactive screens and guided tours make the experience enjoyable and accessible.",
       "ar": "لافتات متعددة اللغات وشاشات تفاعلية وجولات مرشدة.",
       "src": "A Journey Through Time (p. 83)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A person who selects, organizes, and explains objects in a museum is a ............",
+      "options": [
+        "representative",
+        "curator",
+        "journalist",
+        "visitor"
+      ],
+      "answer": 1,
+      "explain": "The curator selects, organises and explains the museum's objects.",
+      "ar": "curator",
+      "src": "Class Performance (p. 37)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
+      "options": [
+        "selective",
+        "chronological",
+        "remarkable",
+        "accessible"
+      ],
+      "answer": 1,
+      "explain": "Chronological order follows the order in which events happened.",
+      "ar": "chronological",
+      "src": "Class Performance (p. 37)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which word describes something that is available in several different languages?",
+      "options": [
+        "multilingual",
+        "colossal",
+        "interactive",
+        "breathtaking"
+      ],
+      "answer": 0,
+      "explain": "Multilingual means available in several languages.",
+      "ar": "multilingual",
+      "src": "Class Performance (p. 37)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which expression is most suitable for introducing an opposite perspective in a discursive paragraph?",
+      "options": [
+        "In my opinion,",
+        "On the other hand,",
+        "In conclusion,",
+        "For example,"
+      ],
+      "answer": 1,
+      "explain": "“On the other hand” introduces a contrasting perspective.",
+      "ar": "On the other hand,",
+      "src": "Class Performance (p. 37)"
     }
   ],
   "essays": [
     {
       "q": "“One museum cannot tell every story from Egypt's rich past.” Discuss how the GEM tries to be more than a place for displaying artifacts, and what a single museum cannot do.",
       "a": "The GEM opened to the public on 4 November 2025 and has been described as the largest archaeological museum in the world: near the Pyramids of Giza, covering 45,000 square meters, housing more than 100,000 artifacts, with the complete collection of Tutankhamun displayed together for the first time and a Grand Staircase of 87 colossal royal statues in chronological order. It is more than a display space because curators make narrative decisions — what to show, how to arrange it, which stories to tell — and the journey runs from prehistory through the great dynasties so visitors understand how the civilization developed step by step. Education is central: school trips, workshops and special programmes, plus multilingual labels, interactive screens and guided tours, make it accessible and give Egyptian students a hands-on connection with their heritage. Conservation laboratories, where experts study and restore objects with the latest technology, add the scientific role. Yet the counter-view in the lesson is fair: one museum cannot tell every story from Egypt's rich past. The GEM represents the depth and variety of ancient Egyptian life as far as it can, but its collection continues to grow and it cannot stand in for the Coptic Museum, the Islamic Art Museum or Alexandria's multi-era displays."
+    },
+    {
+      "q": "Complete the text with the correct concession connectors: (1) __________ (Despite) the Grand Egyptian Museum is modern, it presents thousands of years of Egyptian history. (2) __________ (But) its enormous size, visitors can follow a clear journey through the displays. (3) __________ (However) one museum cannot tell every story from Egypt’s past, the GEM presents a remarkable selection of artifacts. (4) __________ (Although), some visitors may prefer smaller museums. (5) __________ (However) the museum is still developing, its educational value is already clear.",
+      "a": "1. Although — a clause follows (“the GEM is modern”). 2. Despite — a noun phrase follows (“its enormous size”). 3. Although — a clause follows (“one museum cannot tell every story”). 4. However — a sentence adverb followed by a comma before the contrast. 5. Although — a clause follows (“the museum is still developing”).",
+      "src": "Class Performance (p. 37)"
+    },
+    {
+      "q": "Find the word or phrase in the text that could meaningfully replace: 1. artifact  2. curator  3. dynasty  4. conservation  5. accessible  6. chronological",
+      "a": "1. artifact: “ancient relics and treasures”. 2. curator: “the keeper of the collection [who] makes careful decisions about which objects to display and how to arrange them”. 3. dynasty: “successive ruling families”. 4. conservation: “careful safeguarding”. 5. accessible: “welcoming and easy to use for everyone”. 6. chronological: “time-ordered”.",
+      "src": "Home Assessment (p. 38)"
     }
   ]
 }

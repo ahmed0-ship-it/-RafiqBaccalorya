@@ -103,12 +103,319 @@
       "explain": "True. The self-assessment lists agency, self-efficacy, structural barriers, locus of control, nudge and disempowering as the unit's key vocabulary.",
       "ar": "صح — من مفردات الوحدة.",
       "src": "Self-Assessment (p. 37)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which factor is most likely to weaken a claim based on a school survey?",
+      "options": [
+        "A clearly described sample",
+        "A very small or unrepresentative sample",
+        "A question about stress",
+        "A table showing percentages"
+      ],
+      "answer": 1,
+      "explain": "A small or unrepresentative sample makes it unsafe to generalise the findings.",
+      "ar": "A very small or unrepresentative sample",
+      "src": "Class Performance (p. 9)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Why might access to counselling affect mental health outcomes?",
+      "options": [
+        "Support is useful only for top-performing students.",
+        "Students cannot manage stress in any other way.",
+        "Students need a realistic opportunity to seek guidance when problems arise.",
+        "Counselling removes all academic demands."
+      ],
+      "answer": 2,
+      "explain": "Access matters because students need a realistic chance to get help when problems appear.",
+      "ar": "Students need a realistic opportunity to seek guidance when problems arise.",
+      "src": "Class Performance (p. 9)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A sedentary lifestyle with little physical movement can harm health. The word “sedentary” means “............”.",
+      "options": [
+        "energetic",
+        "active",
+        "inactive",
+        "mindful"
+      ],
+      "answer": 2,
+      "explain": "Sedentary means inactive, with very little physical movement.",
+      "ar": "inactive",
+      "src": "Class Performance (p. 9)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A __________ is a health expert who gives advice on diet and nutrition.",
+      "options": [
+        "nutritionist",
+        "curator",
+        "representative",
+        "psychologist"
+      ],
+      "answer": 0,
+      "explain": "A nutritionist is the health expert who advises on diet and nutrition.",
+      "ar": "nutritionist",
+      "src": "Class Performance (p. 9)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The workshop aims to __________ students to take control of their financial future.",
+      "options": [
+        "weaken",
+        "empower",
+        "restrain",
+        "deprive"
+      ],
+      "answer": 1,
+      "explain": "To empower someone is to give them the confidence and power to act for themselves.",
+      "ar": "empower",
+      "src": "Class Performance and Home Assessment (p. 10)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- The power to make choices and act independently is (agency / bias / nutrition / isolation).",
+      "options": [
+        "agency",
+        "bias",
+        "nutrition",
+        "isolation"
+      ],
+      "answer": 0,
+      "explain": "Agency is the power to make choices and act independently.",
+      "ar": "agency",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- A barrier in the environment that limits genuine choice is a (structural barrier / highlight reel / rhetorical question / intensifier).",
+      "options": [
+        "structural barrier",
+        "highlight reel",
+        "rhetorical question",
+        "intensifier"
+      ],
+      "answer": 0,
+      "explain": "An environmental barrier that limits real choice is a structural barrier.",
+      "ar": "structural barrier",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Complete with the correct form: 1- If schools ______ counselling, more students may ask for help. (offer)",
+      "options": [
+        "offer",
+        "offered",
+        "had offered",
+        "offering"
+      ],
+      "answer": 0,
+      "explain": "First conditional: “If schools offer …, more students may ask …”.",
+      "ar": "offer",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Complete with the correct form: 2- If support had been available earlier, some students ______ pressure better. (manage)",
+      "options": [
+        "would manage",
+        "would have managed",
+        "will manage",
+        "had managed"
+      ],
+      "answer": 1,
+      "explain": "Third conditional: “If … had been available …, … would have managed”.",
+      "ar": "would have managed",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- Belief in one’s ability to succeed is (self-efficacy / social comparison / sedentary behavior / bias).",
+      "options": [
+        "self-efficacy",
+        "social comparison",
+        "sedentary behavior",
+        "bias"
+      ],
+      "answer": 0,
+      "explain": "Belief in one's own ability to succeed is self-efficacy.",
+      "ar": "self-efficacy",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- The ability to recover after difficulty is (resilience / curation / nutrition / pressure).",
+      "options": [
+        "resilience",
+        "curation",
+        "nutrition",
+        "pressure"
+      ],
+      "answer": 0,
+      "explain": "The ability to recover and adapt after difficulty is resilience.",
+      "ar": "resilience",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Complete with the correct form: 1- If teenagers exercise regularly, they ______ less stressed. (feel)",
+      "options": [
+        "feel",
+        "will feel",
+        "felt",
+        "would feel"
+      ],
+      "answer": 1,
+      "explain": "First conditional with a future result: “If teenagers exercise …, they will feel less stressed”.",
+      "ar": "will feel",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Complete with the correct form: 2- If the survey ______ a larger sample, its results would be more reliable. (include)",
+      "options": [
+        "includes",
+        "included",
+        "had included",
+        "including"
+      ],
+      "answer": 1,
+      "explain": "Second conditional (unreal present): “If the survey included …, its results would be more reliable”.",
+      "ar": "included",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- A gentle policy that encourages a choice without forcing it is a (nudge / bias / comparison / claim).",
+      "options": [
+        "nudge",
+        "bias",
+        "comparison",
+        "claim"
+      ],
+      "answer": 0,
+      "explain": "A nudge gently encourages a choice without forcing it.",
+      "ar": "nudge",
+      "src": "Weekly Assessment — Group C (p. 12)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- A health expert who advises about diet is a (nutritionist / curator / representative / journalist).",
+      "options": [
+        "nutritionist",
+        "curator",
+        "representative",
+        "journalist"
+      ],
+      "answer": 0,
+      "explain": "A nutritionist advises about diet and nutrition.",
+      "ar": "nutritionist",
+      "src": "Weekly Assessment — Group C (p. 12)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 1- If students ______ access to guidance, they may seek help earlier. (have)",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "answer": 0,
+      "explain": "First conditional: “If students have access …, they may seek help earlier”.",
+      "ar": "have",
+      "src": "Weekly Assessment — Group C (p. 12)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — B. Complete with the correct form: 2- If more students had taken part, the findings ______ more convincing. (be)",
+      "options": [
+        "would be",
+        "would have been",
+        "will be",
+        "had been"
+      ],
+      "answer": 1,
+      "explain": "Third conditional: “If … had taken part …, the findings would have been more convincing”.",
+      "ar": "would have been",
+      "src": "Weekly Assessment — Group C (p. 12)"
     }
   ],
   "essays": [
     {
       "q": "Write about mental health support in school life using conditional structures, and explain why asking for help early matters.",
       "a": "Conditional structures let us talk about mental health support at different levels of reality. For a general truth we use the zero conditional: if teenagers exercise regularly, they improve their mood and concentration. For a real possibility in the future we use the first conditional: if the school opens a counselling room, students will get help earlier. For an imagined present we use the second conditional: if social media were less popular, teenagers would feel less pressure. And to look back at what did not happen we use the third conditional: if schools had offered health support earlier, fewer students would have suffered stress. Asking for help early matters because the earlier a difficulty is named, the smaller the pressure becomes; resilience is the ability to recover and keep going, and it grows when students have agency, self-efficacy and someone to turn to rather than feeling disempowered."
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. A. “Modern teenagers are experiencing pressure from multiple aspects of daily life. Academic demands, social expectations, and consistent exposure to digital media significantly affect how teenagers think, feel, and behave.” Statement: “Teenagers experience zero stress from academic demands or social expectations.”",
+      "a": "False. The passage says academic demands, social expectations and constant exposure to digital media significantly affect how teenagers think, feel and behave, so stress from those sources is real, not zero.",
+      "src": "Class Performance and Home Assessment (p. 10)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. B. “The school health survey data reveals critical insights into adolescent well-being. The findings indicate that academic exam periods are primary triggers for high stress levels reported among teenagers.” Statement: “Exam periods have no impact on the stress levels reported by students in the survey.”",
+      "a": "False. The survey findings describe academic exam periods as primary triggers for high stress levels, which means they have a strong impact rather than no impact.",
+      "src": "Class Performance and Home Assessment (p. 10)"
+    },
+    {
+      "q": "Complete the text with the correct form of the verbs in brackets: Our school is considering a peer-support program. If trained students (1) __________ (meet) younger students weekly, some learners may feel less isolated. If the school (2) __________ (provide) a private room, more students would probably ask for help. Last year, several students struggled alone; if support (3) __________ (be) available earlier, they might have managed the pressure more effectively. If the program begins next month, teachers (4) __________ (collect) anonymous feedback. The results would be more reliable if a larger number of students (5) __________ (take) part.",
+      "a": "1. meet — first conditional with “may feel”. 2. provided — second conditional (unreal present) with “would ask”. 3. had been — third conditional (unreal past) with “might have managed”. 4. will collect — first conditional with a future result. 5. took — second conditional with “would be more reliable”.",
+      "src": "Class Performance and Home Assessment (p. 10)"
+    },
+    {
+      "q": "Group A — C. A school survey on stress questioned only twelve students from one class, then claimed all teenagers experience the same level of stress. Identify the weakness and explain why the conclusion should be treated cautiously.",
+      "a": "The weakness is the sample: twelve students from a single class are a very small and unrepresentative group, so they cannot stand for all teenagers. The conclusion should be treated cautiously because the results may reflect only that class, that age group or that school, and chance or local conditions could explain them. Generalising from such a sample is unsafe; a larger, more varied sample is needed before claiming that all teenagers experience the same level of stress.",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "q": "Group A — D. JRE: Should schools share responsibility for students’ mental well-being? Give judgment, reasoning, and evidence/example.",
+      "a": "Judgment: Yes, schools should share the responsibility. Reasoning: students spend much of their week at school, and much of their stress comes from academic demands, exams and social pressures inside it, so the school is part of the cause and must be part of the answer. Example: a school that trains peer supporters, offers counselling and gives a private room for students to ask for help reduces isolation and helps learners cope, which no amount of individual effort alone can achieve.",
+      "src": "Weekly Assessment — Groups A and B (p. 11)"
+    },
+    {
+      "q": "Group C — C. A school reports that counselling reduced stress, but gives no information about the number of students surveyed or how they were selected. What evidence is missing, and how does this affect the claim?",
+      "a": "The missing evidence is about the sample: how many students were surveyed, how they were chosen, and whether they represent the whole school. Without it the claim cannot be checked, because a small or self-selected group (for example only students who already wanted counselling) may report less stress for reasons unrelated to the counselling itself. The claim should therefore be treated as provisional until the number, selection method and comparison group are given.",
+      "src": "Weekly Assessment — Group C (p. 12)"
+    },
+    {
+      "q": "Group C — D. JRE: Which is more effective for student well-being: personal coping habits or school support? Justify with reasoning and one example.",
+      "a": "Judgment: school support is more effective, because it reaches students who have not yet built coping habits. Reasoning: personal habits depend on knowledge, time and stability that not every student has, while school support changes the conditions for everyone and can teach those habits. Example: a school that provides counselling and a peer-support programme reaches a student who is struggling silently at home, whereas that student may never discover breathing or time-management techniques on his own.",
+      "src": "Weekly Assessment — Group C (p. 12)"
     }
   ]
 }

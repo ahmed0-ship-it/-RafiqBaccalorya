@@ -105,12 +105,245 @@
       "explain": "The matching list gives rehearsal = a practice session for a performance before the real event.",
       "ar": "rehearsal = تمرين قبل العرض.",
       "src": "Vocabulary 6 (p. 50)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Ali has become completely absorbed in chess. This means Ali ............",
+      "options": [
+        "is ignoring chess to focus on tennis",
+        "is giving all his attention to chess",
+        "is forced to play chess",
+        "rarely plays chess"
+      ],
+      "answer": 1,
+      "explain": "To be absorbed in something is to give it all your attention.",
+      "ar": "is giving all his attention to chess",
+      "src": "Class Performance (p. 18)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A practice session held before a public performance is called a ............",
+      "options": [
+        "rehearsal",
+        "boundary",
+        "pedal stroke",
+        "comparison"
+      ],
+      "answer": 0,
+      "explain": "A rehearsal is a practice session held before a public performance.",
+      "ar": "rehearsal",
+      "src": "Class Performance (p. 18)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches “authentic” as used here?",
+      "options": [
+        "genuine and true to its original character or source",
+        "modern and changed to suit current popular tastes",
+        "unusual and difficult for most people to recognize",
+        "valuable mainly because it is expensive or difficult to find"
+      ],
+      "answer": 0,
+      "explain": "Authentic means genuine and true to its original character or source.",
+      "ar": "genuine and true to its original character or source",
+      "src": "Class Performance (p. 18)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The ability to adjust ideas and try different solutions is called ............",
+      "options": [
+        "cognitive flexibility",
+        "social comparison",
+        "withdrawal",
+        "screen dependence"
+      ],
+      "answer": 0,
+      "explain": "Cognitive flexibility is the ability to adjust ideas and try different solutions.",
+      "ar": "cognitive flexibility",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (1)",
+      "options": [
+        "Students enjoy to create art in their free time.",
+        "Students enjoy creating art in their free time.",
+        "Students enjoy create art in their free time.",
+        "Students enjoying art in their free time."
+      ],
+      "answer": 1,
+      "explain": "“Enjoy” is followed by a gerund: enjoy creating.",
+      "ar": "Students enjoy creating art in their free time.",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (2)",
+      "options": [
+        "Nour decided joining the school orchestra.",
+        "Nour decided to join the school orchestra.",
+        "Nour decided join the school orchestra.",
+        "Nour decided to joining the school orchestra."
+      ],
+      "answer": 1,
+      "explain": "“Decide” is followed by the to-infinitive: decided to join.",
+      "ar": "Nour decided to join the school orchestra.",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (3)",
+      "options": [
+        "Lina remembered bringing her violin to the rehearsal.",
+        "Lina remembered to bring her violin to the rehearsal.",
+        "Lina remembered bring her violin to the rehearsal.",
+        "Lina remembered to bringing her violin to the rehearsal."
+      ],
+      "answer": 1,
+      "explain": "“Remember to bring” means remembering a duty to do something, which is the pattern the exercise tests; “remembered bringing” is grammatical but means recalling a past action.",
+      "ar": "Lina remembered to bring her violin to the rehearsal.",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- A clear limit on device use is a (boundary / rehearsal / achievement / comparison).",
+      "options": [
+        "boundary",
+        "rehearsal",
+        "achievement",
+        "comparison"
+      ],
+      "answer": 0,
+      "explain": "A clear limit on device use is a boundary.",
+      "ar": "boundary",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Complete absorption in a meaningful activity is (flow / withdrawal / screen dependence / boundary).",
+      "options": [
+        "flow",
+        "withdrawal",
+        "screen dependence",
+        "boundary"
+      ],
+      "answer": 0,
+      "explain": "Complete absorption in a meaningful activity is flow.",
+      "ar": "flow",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- A game that creates a strong need to keep playing may be (addictive / authentic / mindful / fulfilling).",
+      "options": [
+        "addictive",
+        "authentic",
+        "mindful",
+        "fulfilling"
+      ],
+      "answer": 0,
+      "explain": "A strong need to keep playing is the mark of an addictive game.",
+      "ar": "addictive",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- A practice before a performance is a (rehearsal / boundary / comparison / withdrawal).",
+      "options": [
+        "rehearsal",
+        "boundary",
+        "comparison",
+        "withdrawal"
+      ],
+      "answer": 0,
+      "explain": "A practice before a performance is a rehearsal.",
+      "ar": "rehearsal",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 1- Being fully aware and deliberate is (mindful / addictive / careless / passive).",
+      "options": [
+        "mindful",
+        "addictive",
+        "careless",
+        "passive"
+      ],
+      "answer": 0,
+      "explain": "Being fully aware and deliberate is being mindful.",
+      "ar": "mindful",
+      "src": "Weekly Assessment — Group C (p. 21)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group C — A. Choose the correct answer: 2- The ability to adjust ideas and try new solutions is (cognitive flexibility / screen dependence / withdrawal / comparison).",
+      "options": [
+        "cognitive flexibility",
+        "screen dependence",
+        "withdrawal",
+        "comparison"
+      ],
+      "answer": 0,
+      "explain": "Cognitive flexibility is the ability to adjust ideas and try new solutions.",
+      "ar": "cognitive flexibility",
+      "src": "Weekly Assessment — Group C (p. 21)"
     }
   ],
   "essays": [
     {
       "q": "Why are creative arts valuable leisure activities for teenagers? Use the article's ideas about the brain, identity, collaboration and failure.",
       "a": "Creative arts are valuable because they work on several levels at once. Cognitively, they engage mental processes such as thinking, understanding and learning, and they ask for flexibility — the ability to adapt to new situations. For teenagers they matter especially because identity is being formed: making something authentic of your own lets you explore who you are and try on different versions of yourself without risk. Socially, creative collaboration brings the benefits of working with others, rehearsing and performing together, so leisure becomes shared rather than solitary. And the arts make room for embracing failure: a sketch, a scene or a rehearsal can go wrong and be revised, which teaches that mistakes are part of learning. That is why the lesson asks you to evaluate whether embracing failure is a real benefit of creative work."
+    },
+    {
+      "q": "Read the post, then answer: Maya sketches for an hour or two on several evenings each week and attends a school drama rehearsal every Thursday. She often becomes completely absorbed in both activities. She also enjoys writing short stories, but she frequently compares her work with other students’ work and sometimes gives up when her first idea is not successful. (1) Identify two habits that support Maya’s creative development and explain how each one may help her.",
+      "a": "Habit one: sketching for an hour or two on several evenings each week. It gives her regular, repeated practice, which builds skill and lets ideas develop over time. Habit two: attending a drama rehearsal every Thursday. It gives her a fixed appointment with other people, so she practises performance, receives feedback and keeps a commitment, which supports both discipline and confidence.",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "q": "Read the post, then answer: Which of Maya’s habits is most likely to help her enter a state of flow? Explain using one detail.",
+      "a": "Sketching is the habit most likely to lead to flow, because she becomes completely absorbed in it and can work on it for an hour or two at a time. That long, uninterrupted absorption in a task she chooses is exactly the state of flow; a weekly rehearsal is shorter and shared with others, so it is less likely to produce the same deep absorption.",
+      "src": "Class Performance and Home Assessment (p. 19)"
+    },
+    {
+      "q": "Group A — B. Karim plays an online game every evening. He has started setting a one-hour limit and spends the rest of his leisure time learning guitar. Explain how the limit may help him and why learning guitar could be a fulfilling activity.",
+      "a": "The one-hour limit helps him because it stops the game from filling the whole evening: he keeps the pleasure of playing without the passive scrolling and late nights that harm sleep and concentration, and the boundary protects time for other things. Learning guitar can be fulfilling because it is an active, meaningful activity that gives a real sense of achievement as his skill improves, unlike a game that rewards him continuously without leaving him with a new ability.",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "q": "Group B — B. Read the post, then answer: Maya sketches for an hour or two on several evenings each week and attends a school drama rehearsal every Thursday. She often becomes completely absorbed in both activities. She also enjoys writing short stories, but she frequently compares her work with other students’ work and sometimes gives up when her first idea is not successful. (1) Identify two habits that support Maya’s creative development and explain how each one may help her.",
+      "a": "Habit one: regular sketching for an hour or two on several evenings, which builds skill through steady practice and gives her time to become completely absorbed. Habit two: the weekly drama rehearsal, which adds commitment, teamwork and feedback from others, and so develops performance skills and confidence that sketching alone cannot give.",
+      "src": "Weekly Assessment — Groups A and B (p. 20)"
+    },
+    {
+      "q": "Group C — B. Mariam writes stories and attends drama rehearsals, but she often compares her work with classmates and gives up after mistakes. Identify two strengths and recommend one change, using evidence from the profile.",
+      "a": "Two strengths: she writes stories, which gives her regular creative practice, and she attends drama rehearsals, which adds teamwork and performance experience. The change to recommend is to stop measuring her work against her classmates and to treat a mistake as part of the process: instead of giving up, she could finish a draft, note one thing to improve, and try a second version. The evidence is that she gives up after mistakes precisely because she compares her work with classmates, so removing the comparison would let her strengths do their work.",
+      "src": "Weekly Assessment — Group C (p. 21)"
     }
   ]
 }

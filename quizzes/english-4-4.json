@@ -228,12 +228,122 @@
       "explain": "Not Given. The article describes countdown clocks as a trick but never mentions any country banning them.",
       "ar": "غير مذكور — مفيش كلام عن حظر العدّادات.",
       "src": "True/False 5 (p. 125)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (1)",
+      "options": [
+        "He has write a report for the manager.",
+        "He have written a report for the manager.",
+        "He has written a report for the manager.",
+        "He has writing a report for the manager."
+      ],
+      "answer": 2,
+      "explain": "Present perfect needs “has” with a third-person singular subject plus the past participle “written”.",
+      "ar": "He has written a report for the manager.",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (2)",
+      "options": [
+        "The local library have received many new books this week.",
+        "The local library has received many new books this week.",
+        "The local library has receive many new books this week.",
+        "The local library has been receive many new books this week."
+      ],
+      "answer": 1,
+      "explain": "A singular subject takes “has”, and the past participle “received” is required.",
+      "ar": "The local library has received many new books this week.",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (3)",
+      "options": [
+        "The science project have been sign by the teacher.",
+        "The science project has been sign by the teacher.",
+        "The science project have signed by the teacher.",
+        "The science project has been signed by the teacher."
+      ],
+      "answer": 3,
+      "explain": "Present perfect passive: “has been” plus the past participle “signed”.",
+      "ar": "The science project has been signed by the teacher.",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the second paragraph, the author states that online shopping offers “24/7 availability.” What does this phrase mean in the context of e-commerce?",
+      "options": [
+        "Products are usually delivered to your door within 24 to 7 hours.",
+        "Online stores are open and accessible at all times, day and night, without closing.",
+        "Consumers should wait 24 hours before buying 7 different items.",
+        "Online customer service is only available during specific days of the week."
+      ],
+      "answer": 1,
+      "explain": "24/7 availability means the store is open and accessible at all times.",
+      "ar": "Online stores are open and accessible at all times, day and night, without closing.",
+      "src": "Home Assessment — reading passage (pp. 57–58)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "In the final paragraph, financial experts advise consumers to “curb” impulse buying. Which word is the best synonym for “curb” in this context?",
+      "options": [
+        "Encourage",
+        "Control",
+        "Ignore",
+        "Celebrate"
+      ],
+      "answer": 1,
+      "explain": "To curb impulse buying is to control or restrain it.",
+      "ar": "Control",
+      "src": "Home Assessment — reading passage (pp. 57–58)"
     }
   ],
   "essays": [
     {
       "q": "Explain the three tricks the article describes, then evaluate whether sale events help consumers save money or encourage unnecessary spending, using evidence from the article.",
       "a": "The article's answer is that sale events are built to make us spend more while feeling clever. The first trick is loss aversion, illustrated by a jacket priced at 400 LE under a sign reading “Was 800 LE, Now 400 LE, Save 50%!”. The jacket was not needed, but the brain reads not buying as losing the chance to save 400 pounds, even though nothing has been lost; not buying something feels like a loss. The second is urgency, created by phrases such as “Only 3 left in stock!”, which make you feel you must decide immediately or miss the chance. The third works through other people: when you see many people buying something, you assume it must be a good idea, and countdown clocks add pressure by forcing a quick decision before you have time to think carefully. All three work together to push you towards buying. The evidence on results is striking: research has found that people who shop during sales spend more overall than people who do not, so the feeling of saving is an illusion, and the writer's conclusion is blunt — the sale is not designed to save you money but to make you spend more and feel happy about it. Sale shoppers are therefore partly responsible for their own overspending, but the tricks are engineered precisely to bypass that responsibility, which is why knowing them is the practical defence: plan the purchase before the sale, judge the product rather than the sign, and treat urgency as a warning rather than a reason."
+    },
+    {
+      "q": "Find the words or phrases in the text that are antonyms of: 1. aversion  2. waste  3. purchase. Text: At the winter clearance fair, Rahma felt a deep attraction to the heavy winter coats, so she stayed awhile. Her brother reminded her that a real disadvantage is wasting money on unnecessary items, but others value clever spending and save cash gradually. Mariam chose careful planning instead of impulsiveness and checked store prices thoroughly. Because of this, she sold nothing old, bought only what she budgeted for, and avoided debt.",
+      "a": "1. aversion — antonym: “attraction” (“felt a deep attraction”). 2. waste — antonym: “save” (“save cash gradually”). 3. purchase — antonym: “sold” (“she sold nothing old”).",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is true (T) or false (F) and justify your answer. A. “Loss aversion is a psychological trick where a price drop creates the false impression of a financial loss if an unnecessary item is left unpurchased.” Statement: “Shoppers driven by loss aversion are primarily trying to maximize their actual utility rather than avoiding perceived losses.”",
+      "a": "False. Loss aversion means the shopper is trying to avoid a perceived loss, not to maximise actual utility; the passage describes the sense of loss as a false impression created by the price drop.",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is true (T) or false (F) and justify your answer. B. “Retailers implement scarcity indicators, such as limited stock warnings and active countdown clocks, to bypass rational evaluation through artificial time pressure.” Statement: “Countdown clocks are deployed primarily to give consumers adequate time to review product specifications before committing funds.”",
+      "a": "False. The passage says countdown clocks are scarcity indicators used to bypass rational evaluation through artificial time pressure, not to give consumers time to review specifications.",
+      "src": "Class Performance (pp. 56–57)"
+    },
+    {
+      "q": "Explain how the social aspect of shopping in the past differs from the experience of modern online shopping.",
+      "a": "In the past, shopping was a social and physical experience: families visited local markets and busy department stores, examined goods by hand and talked directly with merchants. Modern online shopping is convenient but mostly solitary, done alone on a screen where millions of products are a click away, so the human contact and the physical inspection of goods have largely disappeared.",
+      "src": "Home Assessment — reading passage (pp. 57–58)"
+    },
+    {
+      "q": "Justify why financial experts recommend a “24-hour waiting period” for non-essential items, using evidence from the text about online retail strategies.",
+      "a": "They recommend it because online retailers deliberately create urgency: targeted algorithms and personalised advertisements are designed to produce a sense of false urgency and push buyers to spend quickly, and the extreme ease of buying leads to impulse purchasing and unexpected debt. A 24-hour wait removes the pressure of the moment, so the buyer can judge whether the item is really needed instead of reacting to a countdown or an alert.",
+      "src": "Home Assessment — reading passage (pp. 57–58)"
+    },
+    {
+      "q": "Give reasons why online retailers rely on “targeted algorithms and personalized advertisements.”",
+      "a": "They rely on them to attract and keep consumers: the algorithms show each shopper the products he is most likely to want, which raises the chance of a sale, and personalised advertisements create the sense of urgency that pushes buyers to spend quickly. In a market where every store is only a click away, that targeting is how a retailer holds attention against its competitors.",
+      "src": "Home Assessment — reading passage (pp. 57–58)"
     }
   ]
 }

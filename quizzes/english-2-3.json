@@ -103,12 +103,238 @@
       "explain": "True. The individual presentation task asks you to argue for or against “Physical education should be compulsory every day in Egyptian secondary schools”, with two arguments and one counter-argument.",
       "ar": "صح — مهمة التحدث بتطلب حجتين وحجة مضادة.",
       "src": "Speaking (p. 56)"
+    },
+    {
+      "n": 7,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
+      "options": [
+        "inactive",
+        "flexible",
+        "fulfilling",
+        "competitive"
+      ],
+      "answer": 0,
+      "explain": "Spending the day sitting with very little exercise means being inactive.",
+      "ar": "inactive",
+      "src": "Home Assessment (p. 23)"
+    },
+    {
+      "n": 8,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Many people now have access to computers and the internet.” What does “access” mean in this context?",
+      "options": [
+        "the opportunity or right to use something",
+        "the responsibility for taking care of something",
+        "the ability to repair or improve something",
+        "the ownership or possession of something"
+      ],
+      "answer": 0,
+      "explain": "Access means the opportunity or right to use something, not ownership.",
+      "ar": "the opportunity or right to use something",
+      "src": "Home Assessment (p. 23)"
+    },
+    {
+      "n": 9,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which situation is an access barrier to sport?",
+      "options": [
+        "A student prefers swimming to basketball.",
+        "A student prefers exercising at a different time.",
+        "A student cannot afford the club fee and has no safe transport to the sports centre.",
+        "A family encourages regular movement."
+      ],
+      "answer": 2,
+      "explain": "Cost and lack of safe transport are barriers in the environment that block access to sport.",
+      "ar": "A student cannot afford the club fee and has no safe transport to the sports centre.",
+      "src": "Home Assessment (p. 23)"
+    },
+    {
+      "n": 10,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- The opportunity or right to use a facility is (access / enjoyment / flow / withdrawal).",
+      "options": [
+        "access",
+        "enjoyment",
+        "flow",
+        "withdrawal"
+      ],
+      "answer": 0,
+      "explain": "Access is the opportunity or right to use something.",
+      "ar": "access",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 11,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- “Wore on” means (passed gradually / ended suddenly / shone brightly / became easier).",
+      "options": [
+        "passed gradually",
+        "ended suddenly",
+        "shone brightly",
+        "became easier"
+      ],
+      "answer": 0,
+      "explain": "“Wore on” describes time passing gradually.",
+      "ar": "passed gradually",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 12,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Complete with the correct form: 1- Regular activity has a ______ effect on health. (significance)",
+      "options": [
+        "significant",
+        "significance",
+        "significantly",
+        "signify"
+      ],
+      "answer": 0,
+      "explain": "An adjective is needed before the noun “effect”: a significant effect.",
+      "ar": "significant",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — B. Complete with the correct form: 2- By the time Hady reached the river, the sun ______. (rise)",
+      "options": [
+        "rose",
+        "had risen",
+        "has risen",
+        "was rising"
+      ],
+      "answer": 1,
+      "explain": "Past perfect is used for the earlier action after “By the time … reached”.",
+      "ar": "had risen",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- “Psychological” is closest in meaning to (mental / physical / material / bodily).",
+      "options": [
+        "mental",
+        "physical",
+        "material",
+        "bodily"
+      ],
+      "answer": 0,
+      "explain": "Psychological relates to the mind, so the closest meaning is mental.",
+      "ar": "mental",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- A single push of a bicycle pedal is a (pedal stroke / rehearsal / boundary / comparison).",
+      "options": [
+        "pedal stroke",
+        "rehearsal",
+        "boundary",
+        "comparison"
+      ],
+      "answer": 0,
+      "explain": "One complete push of the pedal is a pedal stroke.",
+      "ar": "pedal stroke",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Complete with the correct form: 1- Schools should encourage students to ______ in physical activity. (participation)",
+      "options": [
+        "participate",
+        "participation",
+        "participating",
+        "participant"
+      ],
+      "answer": 0,
+      "explain": "A verb is needed after “to”: participate in.",
+      "ar": "participate",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — B. Complete with the correct form: 2- While Mariam ______ beside the Nile, the heat grew stronger. (cycle)",
+      "options": [
+        "cycled",
+        "was cycling",
+        "cycles",
+        "had cycled"
+      ],
+      "answer": 1,
+      "explain": "Past continuous is used for the action in progress when another action happened.",
+      "ar": "was cycling",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
     }
   ],
   "essays": [
     {
       "q": "Explain what word families are and use the “act” family to show how the same root changes grammatical category; then argue for or against daily compulsory physical education.",
       "a": "A word family is a group of words that share the same root but belong to different grammatical categories, which is why recognising it helps you understand new words and use them correctly. From the root “act” we get the noun action, the verb act, the adjective active and the adverb actively; the same pattern gives significance/significant, participation/participate, competition/competitive/competitively, and enjoyment/enjoyable. Choosing the right member depends on the grammar of the sentence: “Sport has a significant impact” needs an adjective, while “The game was played competitively” needs an adverb. On the speaking task, one can argue that daily physical education should be compulsory because it builds a habit of activity and supports mental health, with two arguments and one counter-argument about timetables and students who already play sport outside school."
+    },
+    {
+      "q": "Find the words or phrases from the text that could meaningfully replace: 1. access  2. enjoyment  3. inactive  4. life skills  5. psychological benefits",
+      "a": "1. access: “the right to enter safe places to walk and do affordable activities”. 2. enjoyment: “pleasure”. 3. inactive: “sedentary”. 4. life skills: “practical skills, such as planning, cooperating, and solving small problems”. 5. psychological benefits: “mental-health benefits”.",
+      "src": "Class Performance (p. 22)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. A. “Sport is one of the most beneficial leisure activities for young people. It improves physical health and mental well-being while building lifelong habits.” Statement: “Sport has zero impact on physical health or mental well-being.”",
+      "a": "False. The passage says sport improves physical health and mental well-being and builds lifelong habits, so its impact is positive and strong, not zero.",
+      "src": "Class Performance (p. 22)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. B. “Many teenagers today become less active due to excessive screen time and rising academic pressures, creating a modern movement crisis.” Statement: “Screen time and academic pressures encourage teenagers to become much more physically active.”",
+      "a": "False. The passage says excessive screen time and rising academic pressures make teenagers less active and create a movement crisis, which is the opposite of making them more active.",
+      "src": "Class Performance (p. 22)"
+    },
+    {
+      "q": "Complete the sentences using the correct form of the word in brackets: 1. Regular exercise has a ..................... (significance) effect on teenagers’ mental health. 2. Schools should encourage every student to ..................... (participation) in physical activity. 3. The final match was highly ..................... (compete) until the final whistle.",
+      "a": "1. significant — the adjective needed before the noun “effect”. 2. participate — the verb needed after “to”. 3. competitive — the adjective needed after “highly”.",
+      "src": "Home Assessment (p. 23)"
+    },
+    {
+      "q": "Group A — C. A student wants to join a sports club, but it is expensive and far from home. He starts using a safe walking route near school instead. Identify the access barrier and explain why the alternative may support long-term participation.",
+      "a": "The access barrier is the cost of the club fee together with the distance from home, which makes regular attendance difficult. The walking route near school is a good alternative because it removes both barriers: it costs nothing and it is close enough to use often. Because it is easy, cheap and repeatable, the student can keep it up week after week, and regular repetition is what turns activity into a long-term habit.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "q": "Group A — D. JRE: Is enjoyment more important than competition for keeping teenagers physically active? Give judgment, reasoning, and one example.",
+      "a": "Judgment: yes, enjoyment matters more than competition for most teenagers. Reasoning: people repeat what they enjoy, while competition discourages those who lose or feel they are not good enough, so competition can end participation rather than sustain it. Example: a teenager who dislikes competitive matches but enjoys walking with friends will keep walking for years, while one who joins a team, loses often and feels judged may stop within weeks.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "q": "Group B — C. Nour enjoys cycling, but there are no safe routes near her home. Her school offers a free after-school walking club. Explain the structural access problem and how the school program may help.",
+      "a": "The structural problem is in the environment: there are no safe routes near her home, so her wish to cycle cannot become a regular activity, whatever her motivation. The school programme helps because it removes that barrier for her: the activity happens at school, in a safe place, at no cost, and with other people. She can therefore be active regularly and keep her interest alive until safe routes exist.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "q": "Group B — D. JRE: Should schools invest in making physical leisure activities more accessible? Give judgment, reasoning, and evidence/example.",
+      "a": "Judgment: yes, schools should invest in accessibility. Reasoning: schools already have the space, the equipment and the students in one place, so the same money reaches many teenagers and removes barriers that families cannot remove alone. Example: a free after-school club or activity sessions during breaks let a student who cannot afford a private club or travel across the city take part, and regular participation there builds the habit that lasts after school ends.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "q": "Group C — C. Omar joins a free football club but dislikes constant competition. He enjoys walking with friends much more and does it regularly. What does this suggest about enjoyment and long-term participation?",
+      "a": "It suggests that enjoyment, not competition, keeps participation going. Omar stays with walking because he enjoys it and does it with friends, while the competitive club, although free and available, does not hold him. Access alone is not enough: activity continues when the person likes it and feels comfortable in it, so programmes should offer non-competitive choices as well as teams.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
+    },
+    {
+      "q": "Group C — D. JRE: Can a difficult physical leisure experience still be meaningful? Give judgment, reasoning, and one relevant example.",
+      "a": "Judgment: yes, a difficult experience can be meaningful. Reasoning: effort and discomfort create a sense of achievement that easy activity cannot, and they teach the person what he can endure. Example: Mariam’s long cycling trip in great heat almost made her stop, yet after she finished she felt a powerful sense of achievement, and the memory of finishing is what makes her willing to try again.",
+      "src": "Weekly Assessment — Groups A and B (p. 25)"
     }
   ]
 }

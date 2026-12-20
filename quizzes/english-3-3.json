@@ -211,12 +211,197 @@
       "explain": "The table defines conspiracy framing as suggesting official suppression of truth.",
       "ar": "اتهام العلم بإخفاء الحقيقة = تأطير تآمري.",
       "src": "Media Analysis table (p. 92)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Rahma, don’t trust some viral posts; they may contain false claims even if they are widely liked and shared by thousands. Which meaning best matches “claims” as used here?",
+      "options": [
+        "Statements that ask people to accept or support something",
+        "statements that something is true, even without proof",
+        "verified and scientifically proven research facts",
+        "formal job applications submitted to a company"
+      ],
+      "answer": 1,
+      "explain": "A claim is a statement that something is true, which may be made without proof.",
+      "ar": "statements that something is true, even without proof",
+      "src": "Class Performance (p. 41)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The new exhibition was a significant addition to the museum. What does “significant” mean in this context?",
+      "options": [
+        "small and unimportant",
+        "secret and hidden from view",
+        "great or important enough to be noticed",
+        "temporary and lasting for only a moment"
+      ],
+      "answer": 2,
+      "explain": "Significant means great or important enough to be noticed.",
+      "ar": "great or important enough to be noticed",
+      "src": "Class Performance (p. 41)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The word “trivial” in “The dispute was a trivial matter that didn’t affect our friendship.” means ............",
+      "options": [
+        "the dispute was crucial",
+        "the dispute was serious",
+        "the dispute was not serious or significant",
+        "the dispute was influential"
+      ],
+      "answer": 2,
+      "explain": "Trivial means not serious or significant.",
+      "ar": "the dispute was not serious or significant",
+      "src": "Class Performance (p. 41)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“The post made a claim that the match will be replayed. Fans waited for an official announcement but in vain.” Based on the sentence above, what does “claim” mean?",
+      "options": [
+        "A statement that something is true.",
+        "A request for someone to take action.",
+        "A warning about a possible problem.",
+        "A detailed account of an event."
+      ],
+      "answer": 0,
+      "explain": "Here a claim is a statement that something is true, which still needs official confirmation.",
+      "ar": "A statement that something is true.",
+      "src": "Class Performance (p. 41)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- A statement presented as true is a (claim / priority / decade / construction).",
+      "options": [
+        "claim",
+        "priority",
+        "decade",
+        "construction"
+      ],
+      "answer": 0,
+      "explain": "A statement presented as true is a claim.",
+      "ar": "claim",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- A delicate object easily damaged is (fragile / submerged / accurate / remarkable).",
+      "options": [
+        "fragile",
+        "submerged",
+        "accurate",
+        "remarkable"
+      ],
+      "answer": 0,
+      "explain": "A delicate object easily damaged is fragile.",
+      "ar": "fragile",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 3- Saving verified reports for future use creates a (digital archive / selective framing / hashtag / excavation).",
+      "options": [
+        "digital archive",
+        "selective framing",
+        "hashtag",
+        "excavation"
+      ],
+      "answer": 0,
+      "explain": "Saving verified reports for future use creates a digital archive.",
+      "ar": "digital archive",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- A difference that is important or noticeable is (significant / trivial / private / narrow).",
+      "options": [
+        "significant",
+        "trivial",
+        "private",
+        "narrow"
+      ],
+      "answer": 0,
+      "explain": "An important or noticeable difference is significant.",
+      "ar": "significant",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- Photos, maps, and notes provide (documentation / excavation / tradition / submersion).",
+      "options": [
+        "documentation",
+        "excavation",
+        "tradition",
+        "submersion"
+      ],
+      "answer": 0,
+      "explain": "Photos, maps and notes provide documentation.",
+      "ar": "documentation",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 3- Showing only selected details to shape understanding is (selective framing / citizen journalism / archive / accuracy).",
+      "options": [
+        "selective framing",
+        "citizen journalism",
+        "archive",
+        "accuracy"
+      ],
+      "answer": 0,
+      "explain": "Showing only selected details to shape understanding is selective framing.",
+      "ar": "selective framing",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
     }
   ],
   "essays": [
     {
       "q": "Why is viral history not always true history? Explain the role of platforms and emotion, and evaluate whether media literacy is enough.",
       "a": "Viral history is not automatically true history because the thing that makes content spread is emotion, not accuracy. Platforms are designed to promote engagement, and research consistently shows engagement is driven by surprise, pride, nostalgia or strong reaction, so a claim that the Great Pyramid was built in a single decade by fifty engineers travels further than the careful correction that it took decades and tens of thousands of workers. Scale and speed have no real relationship to truth, and in Egypt the damage is greater because ancient heritage is bound up with national identity: myths distort how people understand who they are and where they come from. The remedy the writer proposes is media literacy — the developed habit of questioning sources, checking dates and consulting multiple perspectives — which lets citizens separate the past that happened from the past that merely trends. It is necessary but probably not sufficient: literacy depends on time, education and the platforms' own incentives, so it needs to be paired with source-checking by institutions and by readers who slow down before sharing."
+    },
+    {
+      "q": "Find the word or phrase from the text that could meaningfully replace: 1. claims  2. prioritize  3. literacy  4. verify  5. significant",
+      "a": "1. claims: “historical statements” (statements that something is true). 2. prioritize: “make accuracy one of their main priorities”. 3. literacy: “media awareness”. 4. verify: “confirm details”. 5. significant: “important” (the text speaks of platforms giving “importance” to engaging content).",
+      "src": "Class Performance and Home Assessment (p. 42)"
+    },
+    {
+      "q": "Complete the sentences using the correct form of the words in brackets: 1. Before sharing historical content, students should __________ (verificate) the source and date. 2. Strong __________ (literate) helps users recognize emotional or misleading posts. 3. Reliable researchers work __________ (consistency) when checking historical evidence. 4. False historical __________ (claimed) may spread quickly when they provoke emotion.",
+      "a": "1. verify — the verb needed after “should”. 2. literacy — the noun needed after “Strong”. 3. consistently — the adverb needed to describe how they work. 4. claims — the plural noun needed as the subject of “may spread”.",
+      "src": "Class Performance and Home Assessment (p. 42)"
+    },
+    {
+      "q": "Group A — B. Read and evaluate. A viral post about an archaeological find shows dramatic images, gives no source, and asks users to share immediately. Identify two warning signs and explain why each matters.",
+      "a": "Warning sign one: the post gives no source. Without a source the reader cannot check who found the object, where, or whether specialists have seen it, so the claim cannot be verified. Warning sign two: it asks users to share immediately. Urgency is a technique that pushes people to spread a claim before checking it, which is exactly how false stories about the past travel fastest; the two signs together show emotion is doing the work that evidence should do.",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "q": "Group A — C. JRE: Can social media help preserve history while also spreading misinformation? Give judgment, reasoning, and one example.",
+      "a": "Judgment: yes, both happen at the same time. Reasoning: the same platforms that let an ordinary witness document a discovery within minutes also reward whatever provokes emotion, and an emotional claim about the past needs no evidence to travel. Example: a student's live video of an excavation can preserve a record of the moment for a digital archive, while the same video, posted before experts identify the find, can start a false story about what was discovered.",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
+    },
+    {
+      "q": "Group B — B. Read and evaluate. A student posts a live video of a discovery before experts confirm what it is. Later, the school saves only verified information. Identify one benefit and one risk of the student’s post, and one good media-literacy action.",
+      "a": "Benefit: the post documents the discovery at the moment it happened, which becomes a real-time record that researchers may later use. Risk: because the find had not been identified, viewers may accept a wrong explanation and repeat it as fact. Good media-literacy action: the school should verify the information before saving or sharing it, and label the archive entry with its source and date so the difference between the first video and the confirmed account stays clear.",
+      "src": "Weekly Assessment — Groups A and B (p. 44)"
     }
   ]
 }

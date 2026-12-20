@@ -422,6 +422,150 @@
       "explain": "The table and the Remember box both say the concluding sentence restates your opinion in different words and must NOT introduce a new idea or copy it word for word.",
       "ar": "الخاتمة تعيد صياغة الرأي بدون فكرة جديدة.",
       "src": "p. 148 and Remember box (p. 149)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The greenhouse effect happens when gases in the atmosphere ............ heat.",
+      "options": [
+        "trap",
+        "recycle",
+        "remove",
+        "divide"
+      ],
+      "answer": 0,
+      "explain": "Greenhouse gases trap heat in the atmosphere.",
+      "ar": "trap",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The variety of plant and animal life in an area is called ............ .",
+      "options": [
+        "intensity",
+        "biodiversity",
+        "fraction",
+        "consensus"
+      ],
+      "answer": 1,
+      "explain": "The variety of plant and animal life is biodiversity.",
+      "ar": "biodiversity",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A general agreement among a group of people is a ............ .",
+      "options": [
+        "consensus",
+        "hurricane",
+        "fraction",
+        "bleaching"
+      ],
+      "answer": 0,
+      "explain": "A general agreement among a group is a consensus.",
+      "ar": "consensus",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The process in which oceans become more acidic is called ............ .",
+      "options": [
+        "acidification",
+        "irrigation",
+        "adaptation",
+        "conservation"
+      ],
+      "answer": 0,
+      "explain": "Oceans becoming more acidic is acidification.",
+      "ar": "acidification",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which connector is followed by a noun phrase?",
+      "options": [
+        "because",
+        "since",
+        "due to",
+        "therefore"
+      ],
+      "answer": 2,
+      "explain": "“Due to” is followed by a noun phrase; “because” and “since” take clauses.",
+      "ar": "due to",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 1- An area with many different kinds of plants and animals has rich ______. (biodiversity / intensity / fraction / consensus)",
+      "options": [
+        "biodiversity",
+        "intensity",
+        "fraction",
+        "consensus"
+      ],
+      "answer": 0,
+      "explain": "Many different kinds of plants and animals means rich biodiversity.",
+      "ar": "biodiversity",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group A — A. Choose the correct answer: 2- Which modal verb is most commonly used to give advice or make a recommendation? (should / might / can / could)",
+      "options": [
+        "should",
+        "might",
+        "can",
+        "could"
+      ],
+      "answer": 0,
+      "explain": "“Should” is the modal of advice and recommendation.",
+      "ar": "should",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 1- A general agreement is a (consensus / hurricane / fraction / bleaching).",
+      "options": [
+        "consensus",
+        "hurricane",
+        "fraction",
+        "bleaching"
+      ],
+      "answer": 0,
+      "explain": "A general agreement is a consensus.",
+      "ar": "consensus",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Group B — A. Choose the correct answer: 2- Geothermal energy uses (Earth’s heat / moving water / sunlight / coal).",
+      "options": [
+        "Earth’s heat",
+        "moving water",
+        "sunlight",
+        "coal"
+      ],
+      "answer": 0,
+      "explain": "Geothermal energy comes from the Earth's heat.",
+      "ar": "Earth’s heat",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
     }
   ],
   "essays": [
@@ -436,6 +580,56 @@
     {
       "q": "Writing task: Write a structured argumentative paragraph (150–180 words) about an environmental issue of your choice. Include a clear topic sentence, a clear cause-and-effect relationship, at least TWO cause-and-effect structures from the table, and a concluding sentence that reinforces your argument.",
       "a": "Model paragraph. There is no doubt that food waste is one of the most wasteful habits in modern cities. Households buy more than they need, store food badly and misunderstand date labels, so edible food is thrown away every day. Because of this careless planning, perfectly good bread, vegetables and milk end up in bins while farmers use land, water and fuel to produce food that nobody eats. As a result, the waste does not only cost families money; it also produces methane in landfills and raises emissions that heat the planet. Although some people believe that individual habits are too small to matter, the total effect of millions of kitchens is enormous, and small changes such as planning meals, buying less and storing food correctly cost nothing. In conclusion, reducing food waste is the cheapest environmental action a family can take, and it should start this week, not next year."
+    },
+    {
+      "q": "Complete with a suitable cause-and-effect connector: 1. __________ the planet is warming, glaciers are melting faster than ever. 2. Extreme heat is increasing; .............................., crop yields are falling. 3. __________ changing rainfall patterns, many fertile regions are becoming increasingly arid. 4. Habitats are shifting and temperatures are changing. __________, many species struggle to adapt.",
+      "a": "1. Because (or Since) — a clause follows. 2. therefore (or consequently) — a result follows after the semicolon. 3. Due to — a noun phrase follows. 4. Consequently (or Therefore) — a result follows.",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. “Human activity, especially the burning of fossil fuels, releases large amounts of carbon dioxide. These emissions strengthen the greenhouse effect and raise global temperatures.” Statement: “Burning fossil fuels has no connection with the rise in global temperatures.”",
+      "a": "False. The passage says burning fossil fuels releases large amounts of carbon dioxide, that these emissions strengthen the greenhouse effect and that this raises global temperatures, so there is a direct connection.",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. Statement: “The effects of climate change are limited to weather and do not affect ecosystems or food.”",
+      "a": "False. The passage says climate change can increase extreme weather, but it also shows effects beyond weather: shifting habitats, species that struggle to adapt and falling crop yields, which means ecosystems and food are affected.",
+      "src": "Class Performance (pp. 69–70)"
+    },
+    {
+      "q": "Write a 150–180-word argumentative paragraph about: “Humans are mainly responsible for climate change.” State a clear claim, support it with reasons/evidence, acknowledge an opposing view, and use at least two cause-and-effect connectors.",
+      "a": "Sample answer (about 165 words): Humans are mainly responsible for climate change, and the evidence lies in the gases we release. Burning coal, oil and gas pours large amounts of carbon dioxide into the atmosphere, and because these emissions strengthen the greenhouse effect, global temperatures rise. Consequently, glaciers melt faster, sea levels climb and extreme heat becomes more frequent. Deforestation adds to the problem, since fewer trees means less carbon dioxide is absorbed, and intensive farming releases methane, so several human activities push in the same direction. It is true that volcanic eruptions and natural cycles also affect the climate, and that a single cold winter can make the claim look doubtful, yet these natural factors cannot explain the steady rise that began with industrialisation. The conclusion is therefore clear: natural causes exist, but the scale and speed of recent warming follow the growth of human emissions, which makes human activity the main cause and gives governments and individuals a real duty to act.",
+      "src": "Home Assessment (p. 70)"
+    },
+    {
+      "q": "Group A — B. 1- Rewrite using a cause connector: “The ice melts. Sea levels rise.” 2- Complete: Battery storage technology ______ solve intermittency, but this is not certain.",
+      "a": "1. Because the ice melts, sea levels rise. (Also acceptable: Since the ice melts, sea levels rise. / The ice melts; therefore, sea levels rise.) 2. might (or could) — a weak possibility is needed, since the sentence says it is not certain.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "q": "Group A — C. JRE: Should governments invest urgently in renewable energy? Justify your judgment, give reasoning, and support it with evidence/example.",
+      "a": "Judgment: yes, governments should invest urgently. Reasoning: the change is expensive and slow, and only governments can fund the grid, storage and large plants that private buyers will not build, while the cost of delay, in heat, water shortage and crop loss, is paid by everyone. Example: Benban Solar Park shows what state-backed investment can achieve, since a single government project added a large share of clean electricity that no individual household could have produced alone.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "q": "Group B — B. 1- Complete: ______ the planet is warming, glaciers are melting faster. 2- Schools ______ consider installing solar panels. (recommendation)",
+      "a": "1. Because (or Since) — a clause follows. 2. should — the modal of recommendation.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "q": "Group B — C. JRE: Can renewable energy significantly reduce the effects of the climate crisis? Give judgment, reasoning, and a relevant example.",
+      "a": "Judgment: yes, it can reduce them significantly, though not remove them. Reasoning: most greenhouse emissions come from burning fossil fuels for electricity, so replacing that source attacks the cause rather than the symptom. Example: large solar plants such as Benban cut the carbon dioxide released per unit of electricity, which slows the strengthening of the greenhouse effect, although the emissions already in the atmosphere will keep temperatures rising for years.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "q": "Group C — B. 1- Complete: ______ the extreme heat, crops failed. 2- Solar energy ______ power entire cities by 2050. (possibility/potential)",
+      "a": "1. Due to — a noun phrase follows. 2. could (or may / might) — possibility and potential.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
+    },
+    {
+      "q": "Group C — C. JRE: Which is more important for a sustainable energy future: technology or public action? Give judgment, reasoning, and evidence/example.",
+      "a": "Judgment: both are needed, but public action is more important, because technology without demand changes nothing. Reasoning: panels and turbines exist already, yet they are installed only when people, schools and businesses choose them and when voters accept the cost. Example: a city where households install solar water heaters and separate waste reduces emissions far more than a pilot plant that no one adopts, so public habits decide whether the technology delivers.",
+      "src": "Weekly Assessment — Groups A and B (p. 72)"
     }
   ]
 }

@@ -725,6 +725,278 @@
       "explain": "The text describes time-ordered displays that help visitors trace the rise and fall of ruling families, so time-ordered replaces chronological.",
       "ar": "chronological = time-ordered.",
       "src": "Review B, question 8.6 (p. 139)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: «لا ينبغي أن نثق في الادعاءات (المشاهدات) لمجرد أنها انتشرت على نطاق واسع؛ فالمصدر والتاريخ والأدلة أكثر أهمية من عدد المشاهدات.»",
+      "options": [
+        "We should not trust claims merely because it has gone viral; the source, date, and evidence matter more than the number of views.",
+        "We should trust every claim once it receives enough views online.",
+        "The number of views is stronger evidence than sources, dates, or expert comments.",
+        "Claims become accurate automatically when people share them widely."
+      ],
+      "answer": 0,
+      "explain": "Option a keeps both parts: not trusting a claim because it went viral, and the source, date and evidence mattering more than views.",
+      "ar": "We should not trust claims merely because it has gone viral; the source, date, and evidence matter more than the number of views.",
+      "src": "Review 2 — Units 3 & 4 (p. 65)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: “Selective framing can influence public understanding by showing some details while leaving out evidence that might change the interpretation.”",
+      "options": [
+        "يمكن أن يساعد عرض جميع المعلومات بالتساوي الجمهور على الوصول إلى تفسير واحد صحيح.",
+        "يمكن أن يؤثر عرض المعلومات بشكل انتقائي على فهم الجمهور، وذلك من خلال إظهار بعض التفاصيل مع إغفال أدلة قد تغيّر تفسير الموضوع.",
+        "يمكن أن يؤدي تكرار المعلومات الخاطئة إلى جعل الجمهور يرفض جميع الأدلة المتاحة حول الموضوع.",
+        "يمكن أن يساعد حذف التفاصيل غير المهمة على تقديم المعلومات للجمهور بصورة أكثر دقة وموضوعية."
+      ],
+      "answer": 1,
+      "explain": "Option b is the only one that keeps “selective framing”, “influence understanding” and “leaving out evidence”.",
+      "ar": "يمكن أن يؤثر عرض المعلومات بشكل انتقائي على فهم الجمهور، وذلك من خلال إظهار بعض التفاصيل مع إغفال أدلة قد تغيّر تفسير الموضوع.",
+      "src": "Review 2 — Units 3 & 4 (p. 65)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: «قد تدفع مؤشرات الندرة والعد التنازلي بعض المستهلكين إلى الشراء قبل أن يقارنوا الأسعار أو يسألوا أنفسهم إن كانوا يحتاجون المنتج فعلًا.»",
+      "options": [
+        "Scarcity indicators and countdown clocks may push some consumers to buy before comparing prices or asking whether they actually need the product.",
+        "Scarcity indicators always help consumers compare prices more carefully.",
+        "Countdown clocks remove emotional pressure from purchasing decisions.",
+        "Consumers use scarcity indicators to plan their spending more carefully."
+      ],
+      "answer": 0,
+      "explain": "Option a matches the Arabic exactly: scarcity indicators and countdown clocks may push consumers to buy before comparing prices or asking whether they need the product.",
+      "ar": "Scarcity indicators and countdown clocks may push some consumers to buy before comparing prices or asking whether they actually need the product.",
+      "src": "Review 2 — Units 3 & 4 (p. 65)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which action best demonstrates media literacy?",
+      "options": [
+        "Sharing a claim because a friend posted it",
+        "Checking the source, date, evidence, and other reliable accounts before reposting",
+        "Trusting a video because it has dramatic music",
+        "Rejecting every online source without examining it"
+      ],
+      "answer": 1,
+      "explain": "Media literacy means checking source, date and evidence before sharing.",
+      "ar": "Checking the source, date, evidence, and other reliable accounts before reposting",
+      "src": "Review 2 — Units 3 & 4 (p. 66)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A customer repeatedly buys the same brand because its logo is connected with identity and belonging. This best illustrates ............",
+      "options": [
+        "brand loyalty",
+        "excavation",
+        "documentation",
+        "conservation"
+      ],
+      "answer": 0,
+      "explain": "Repeated buying tied to identity and belonging is brand loyalty.",
+      "ar": "brand loyalty",
+      "src": "Review 2 — Units 3 & 4 (p. 66)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "en",
+      "q": "“Only two left — sale ends in three minutes!” mainly attempts to create ............",
+      "options": [
+        "accuracy and patience",
+        "urgency and loss aversion",
+        "chronological order",
+        "conservation awareness"
+      ],
+      "answer": 1,
+      "explain": "Scarcity plus a countdown creates urgency and loss aversion.",
+      "ar": "urgency and loss aversion",
+      "src": "Review 2 — Units 3 & 4 (p. 66)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which evidence would make a historical online claim most credible?",
+      "options": [
+        "Millions of views",
+        "An anonymous caption",
+        "Dates, expert comments, photographs, and links to a verifiable archive",
+        "A dramatic soundtrack"
+      ],
+      "answer": 2,
+      "explain": "Dates, expert comments, photographs and archive links are verifiable evidence; views and music are not.",
+      "ar": "Dates, expert comments, photographs, and links to a verifiable archive",
+      "src": "Review 2 — Units 3 & 4 (p. 66)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: «يمكن للمؤسسات أن توسّع نطاق الاختيار الحقيقي من خلال إزالة العوائق، لكن الأفراد ما زالوا مسؤولين عن القرارات التي يتخذونها داخل تلك الفرص.»",
+      "options": [
+        "Institutions can widen genuine choice by removing barriers, but individuals are still responsible for the decisions they make within those opportunities.",
+        "Institutions are fully responsible for every personal decision once barriers are removed.",
+        "Individuals have no responsibility when schools or governments provide support.",
+        "Removing barriers means forcing everyone to make exactly the same choice."
+      ],
+      "answer": 0,
+      "explain": "Option a keeps both halves of the Arabic: institutions widening choice and individuals remaining responsible.",
+      "ar": "Institutions can widen genuine choice by removing barriers, but individuals are still responsible for the decisions they make within those opportunities.",
+      "src": "Final Review — Units 1–5: translation (p. 83)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: “Renewable energy can reduce dependence on fossil fuels, although large-scale transition also requires investment, infrastructure, and reliable storage.”",
+      "options": [
+        "يمكن للطاقة المتجددة أن تقلل الاعتماد على الوقود الأحفوري، رغم أن التحول واسع النطاق يتطلب أيضًا الاستثمار والبنية التحتية والتخزين الموثوق.",
+        "لا تحتاج الطاقة المتجددة إلى بنية تحتية أو استثمار لأنها تعمل تلقائيًا في كل الظروف.",
+        "يزداد الاعتماد على الوقود الأحفوري كلما توسع استخدام الطاقة المتجددة.",
+        "التخزين الموثوق يجعل التحول إلى الطاقة المتجددة غير ممكن."
+      ],
+      "answer": 0,
+      "explain": "Only option a keeps the concession: renewable energy reduces dependence although the transition needs investment, infrastructure and storage.",
+      "ar": "يمكن للطاقة المتجددة أن تقلل الاعتماد على الوقود الأحفوري، رغم أن التحول واسع النطاق يتطلب أيضًا الاستثمار والبنية التحتية والتخزين الموثوق.",
+      "src": "Final Review — Units 1–5: translation (p. 83)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Choose the correct translation: “Scientific curiosity can lead to important discoveries, but evidence from the story also shows that curiosity without practical caution may create serious danger.”",
+      "options": [
+        "قد يقود الفضول العلمي إلى اكتشافات مهمة، لكن أدلة القصة تُظهر أيضًا أن الفضول دون حذر عملي قد يخلق خطرًا جسيمًا.",
+        "الفضول العلمي لا يؤدي أبدًا إلى اكتشافات مهمة في القصة.",
+        "الحذر العملي يمنع كل اكتشاف علمي في القصة.",
+        "أدلة القصة تُظهر أن الفضول آمن دائمًا ولا يحتاج إلى حذر."
+      ],
+      "answer": 0,
+      "explain": "Option a keeps both the positive side of curiosity and the warning that curiosity without caution can create serious danger.",
+      "ar": "قد يقود الفضول العلمي إلى اكتشافات مهمة، لكن أدلة القصة تُظهر أيضًا أن الفضول دون حذر عملي قد يخلق خطرًا جسيمًا.",
+      "src": "Final Review — Units 1–5: translation (p. 83)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A post about climate change gives no source but uses alarming images and absolute claims. The most appropriate first response is to ............",
+      "options": [
+        "share it quickly because the issue is urgent",
+        "verify the source, evidence, date, and relevant expert information",
+        "reject climate science completely",
+        "judge it only by the number of views"
+      ],
+      "answer": 1,
+      "explain": "Checking source, evidence, date and expert information is the media-literacy response.",
+      "ar": "verify the source, evidence, date, and relevant expert information",
+      "src": "Final Review — Units 1–5 (p. 84)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "en",
+      "q": "A city installs solar panels, improves public transport, and runs recycling campaigns while residents change daily habits. This most strongly supports the claim that ............",
+      "options": [
+        "only individual action matters",
+        "environmental change may require both institutional and individual action",
+        "technology alone solves environmental problems",
+        "awareness campaigns make infrastructure unnecessary"
+      ],
+      "answer": 1,
+      "explain": "Institutional projects plus changed habits support the claim that both are needed.",
+      "ar": "environmental change may require both institutional and individual action",
+      "src": "Final Review — Units 1–5 (p. 84)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Which option is the strongest evidence-based conclusion?",
+      "options": [
+        "All digital platforms are harmful.",
+        "Renewable energy is perfect and has no limitations.",
+        "Different problems require evaluation of evidence, context, benefits, limitations, and responsibility.",
+        "Popular choices are usually the most reliable choices."
+      ],
+      "answer": 2,
+      "explain": "It is qualified and evidence-based; the others are absolute or appeal to popularity.",
+      "ar": "Different problems require evaluation of evidence, context, benefits, limitations, and responsibility.",
+      "src": "Final Review — Units 1–5 (p. 84)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "en",
+      "q": "The variety of plant and animal life in an area is called ............",
+      "options": [
+        "biodiversity",
+        "urgency",
+        "resilience",
+        "chronology"
+      ],
+      "answer": 0,
+      "explain": "The variety of plant and animal life is biodiversity.",
+      "ar": "biodiversity",
+      "src": "Final Review — Units 1–5 (p. 84)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (1)",
+      "options": [
+        "If support had been available earlier, some students might have managed the pressure more effectively.",
+        "If support had been available earlier, some students might managed the pressure more effectively.",
+        "If support was available earlier, some students might have manage the pressure.",
+        "If support had available earlier, students might have managed more effective."
+      ],
+      "answer": 0,
+      "explain": "Third conditional: “had been available” in the if-clause and “might have managed” in the result.",
+      "ar": "If support had been available earlier, some students might have managed the pressure more effectively.",
+      "src": "Final Review — grammar, present perfect and writing (p. 86)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (2)",
+      "options": [
+        "Despite its enormous size, the museum can guide visitors through a clear chronological route.",
+        "Although its enormous size, the museum can guide visitors through a clear route.",
+        "Despite the museum is enormous, visitors can follow a clear route.",
+        "Although of its enormous size, visitors can follow a clear route."
+      ],
+      "answer": 0,
+      "explain": "“Despite” is followed by a noun phrase (“its enormous size”).",
+      "ar": "Despite its enormous size, the museum can guide visitors through a clear chronological route.",
+      "src": "Final Review — grammar, present perfect and writing (p. 86)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "en",
+      "q": "Only one sentence in each group is grammatically correct. Choose it: (3)",
+      "options": [
+        "Only after examining the evidence did the researchers revise their conclusion.",
+        "Only after examining the evidence the researchers did revise their conclusion.",
+        "Only after did the researchers examine the evidence revise their conclusion.",
+        "Only after examining did the evidence researchers revised their conclusion."
+      ],
+      "answer": 0,
+      "explain": "After a fronted “Only after …” clause, the auxiliary comes before the subject: did the researchers revise.",
+      "ar": "Only after examining the evidence did the researchers revise their conclusion.",
+      "src": "Final Review — grammar, present perfect and writing (p. 86)"
     }
   ],
   "essays": [
@@ -751,6 +1023,61 @@
     {
       "q": "Review B, writing task (option 3): Write an essay of about 150–180 words on: “Reducing food waste at school”.",
       "a": "Model essay. Reducing food waste at school is achievable because most of the waste comes from planning rather than from hunger. Food is often wasted because people buy more than they need, store it badly or misunderstand date labels, and a school canteen repeats those mistakes at scale when it cooks for an expected number of students who never arrive. The first step is measurement: count what is thrown away for one week, and the pattern becomes visible. The second is adjustment: smaller portions with the option of a second serving, a share table for unopened items, and clear storage so that leftovers are used the next day instead of discarded. Teaching makes the change last, because students who understand date labels and portion size carry the habit home. Finally, donation programs, which several supermarkets have already introduced, show that surplus can be redirected rather than binned. None of these steps is expensive; each one depends on the school deciding that the waste is worth counting."
+    },
+    {
+      "q": "Complete the sentences using the correct form of the word in brackets: 1. Historical reports should present evidence with __________ rather than exaggeration. (accurate) 2. Digital archives can support the long-term __________ of fragile objects and records. (conserve) 3. Strong media __________ helps users question emotional or misleading claims. (literate) 4. Retailers often use psychological pressure to influence consumer __________. (choose) 5. A careful shopper is less likely to make an __________ purchase under time pressure. (impulse)",
+      "a": "1. accuracy — noun after “with”. 2. conservation — noun after “the long-term”. 3. literacy — noun after “Strong media”. 4. choice — noun after “consumer”. 5. impulsive — adjective before “purchase”.",
+      "src": "Review 2 — Units 3 & 4 (p. 66)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 1. “A museum report includes photographs, dates, expert comments, and links to a digital archive, while a viral video gives no source or date.” Statement: “The viral video and the museum report provide equally strong evidence because both discuss the same site.”",
+      "a": "False. Both may discuss the same site, but the strength of evidence depends on what supports it: the museum report offers photographs, dates, expert comments and archive links that can be checked, while the viral video offers no source and no date, so the two are not equally strong.",
+      "src": "Review 2 — True/False (p. 67)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 2. “Loss aversion can make people feel that not buying a discounted item means losing a benefit, even when they did not need the item.” Statement: “Loss aversion can encourage unnecessary spending by changing how a shopper perceives the decision.”",
+      "a": "True. The passage says loss aversion makes people feel that not buying means losing a benefit even when they do not need the item, so the way the decision is perceived, as a possible loss rather than an unnecessary purchase, is exactly what encourages unnecessary spending.",
+      "src": "Review 2 — True/False (p. 67)"
+    },
+    {
+      "q": "Write 150–180 words. Write a discursive essay: “People make better decisions when they slow down and verify information rather than respond to emotional pressure.” Discuss the statement using BOTH historical/media examples from Unit 3 and consumer examples from Unit 4. Give a balanced conclusion.",
+      "a": "Sample answer (about 170 words): Slowing down and checking information does lead to better decisions, in the media and in the market alike. In the historical case, a viral post about an archaeological find can reach millions with a dramatic image and no source, and the correction that follows is seen by almost nobody; a reader who waits, checks the date and looks for expert comment avoids passing on a false story about his own country's past. In the consumer case, retailers build urgency into their pages, with countdown clocks and “only two left” warnings, precisely because a rushed shopper does not compare prices or ask whether he needs the item at all, and a single day's delay is usually enough to end the impulse. There is a limit, however: speed is sometimes necessary, and verification can become an excuse for endless hesitation. The balanced conclusion is that delay should be routine for any decision that costs money or spreads a claim, and that the habit of checking is worth more than any single purchase.",
+      "src": "Review 2 — writing (p. 68)"
+    },
+    {
+      "q": "Find the word or phrase from the text that could meaningfully replace: 1. carefully selected to present an ideal image  2. trustworthy documented information  3. false pressure to act immediately  4. ability to continue over time",
+      "a": "1. carefully selected to present an ideal image: “a perfectly curated post”. 2. trustworthy documented information: “reliable records”. 3. false pressure to act immediately: “artificial urgency”. 4. ability to continue over time: “long-term sustainability”.",
+      "src": "Final Review — Units 1–5 (p. 84)"
+    },
+    {
+      "q": "Complete the sentences using the correct form of the word in brackets: 1. Community support can increase young people’s sense of __________ and participation. (belong) 2. Historical researchers should value __________ when presenting evidence. (accurate) 3. Investment in clean transport may improve environmental __________ over time. (sustain) 4. Supportive relationships can strengthen emotional __________ during difficult periods. (resilient) 5. Public campaigns can raise environmental __________ without removing individual choice. (aware)",
+      "a": "1. belonging — noun after “sense of”. 2. accuracy — noun after “value”. 3. sustainability — noun after “environmental”. 4. resilience — noun after “emotional”. 5. awareness — noun after “environmental”.",
+      "src": "Final Review — word forms and True/False (p. 85)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 1. “Burning fossil fuels releases greenhouse gases that strengthen the greenhouse effect and contribute to rising global temperatures.” Statement: “Reducing fossil-fuel dependence can be relevant to climate action because emissions are connected with warming.”",
+      "a": "True. If burning fossil fuels releases greenhouse gases that strengthen the greenhouse effect and raise temperatures, then reducing dependence on them reduces those emissions and is therefore relevant to climate action.",
+      "src": "Final Review — word forms and True/False (p. 85)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 2. “A school survey based on a very small, unrepresentative sample may not justify a broad conclusion about all teenagers.” Statement: “A claim becomes reliable automatically if it is expressed confidently, even when the sample is weak.”",
+      "a": "False. Confidence in the wording says nothing about the evidence: a small, unrepresentative sample cannot support a broad conclusion however confidently the claim is stated.",
+      "src": "Final Review — word forms and True/False (p. 85)"
+    },
+    {
+      "q": "Read the information, then decide whether the statement is True (T) or False (F) and justify your answer. 3. “Creative hobbies may support flow and resilience, while clear screen-time boundaries can protect sleep and attention.” Statement: “The book presents healthy leisure as a choice between completely rejecting technology and using screens without limits.”",
+      "a": "False. The book recommends boundaries and balance, not two extremes: it shows that leisure can include screens used deliberately, alongside creative hobbies and clear limits, so it does not present the choice as total rejection or unlimited use.",
+      "src": "Final Review — word forms and True/False (p. 85)"
+    },
+    {
+      "q": "Complete these sentences with the correct present perfect form of the verbs between brackets: 1. Schools __________ (introduce) several programs to support student well-being in recent years. 2. Digital platforms __________ (change) the way people receive information and advertising. 3. Museums __________ (develop) new ways to preserve and share historical records. 4. Many communities __________ (begin) investing in renewable-energy projects. 5. Researchers __________ (find) that evidence and context are essential when evaluating broad claims.",
+      "a": "1. have introduced. 2. have changed. 3. have developed. 4. have begun. 5. have found.",
+      "src": "Final Review — grammar, present perfect and writing (p. 86)"
+    },
+    {
+      "q": "Write 150–180 words. Write an argumentative essay: “The most effective solutions to modern problems combine informed individual choices with responsible institutional action.” Discuss this statement using relevant ideas from at least THREE units. Include a clear position, evidence/examples, a concession to an opposing view, and a concluding judgment.",
+      "a": "Sample answer (about 175 words): The most effective solutions do combine informed individual choices with responsible institutional action, because each repairs a different part of the problem. Institutions can change conditions: a school that opens a free sports club, a city that builds safe walking routes, or a state that invests in solar plants such as Benban removes barriers that no single person can remove. Informed individuals then decide whether those conditions are used, and their habits decide the result: a recycling scheme fails if nobody separates waste, and a clean-energy grid saves little if consumption keeps rising. Media literacy shows the same pattern, since platforms and schools can label sources, but a reader must still slow down and verify before sharing a viral claim about the past. Admittedly, personal responsibility can be used as an excuse for doing nothing, which is why the institutional half is not optional. The judgment is therefore balanced but firm: individual effort without structural support is unfair, structural support without individual habit is wasted, and only the two together produce lasting change.",
+      "src": "Final Review — grammar, present perfect and writing (p. 86)"
     }
   ]
 }
