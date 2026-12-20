@@ -1027,7 +1027,7 @@
   "unitBook": "الدرس 1-1 — Velocity Vectors and Relative Velocity",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-1.json",
-  "count": 5,
+  "count": 24,
   "lessonEn": "Velocity Vectors and Relative Velocity"
  },
  {
@@ -1039,7 +1039,7 @@
   "unitBook": "الدرس 1-2 — Horizontal Projectile Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-2.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Horizontal Projectile Motion"
  },
  {
@@ -1051,7 +1051,7 @@
   "unitBook": "الدرس 1-3 — Projectile Motion at an Angle",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-3.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Projectile Motion at an Angle"
  },
  {
@@ -1063,7 +1063,7 @@
   "unitBook": "الدرس 1-4 — Moment of a Force",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-4.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Moment of a Force"
  },
  {
@@ -1075,7 +1075,7 @@
   "unitBook": "الدرس 1-5 — Equilibrium of Forces",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-5.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Equilibrium of Forces"
  },
  {
@@ -1087,7 +1087,7 @@
   "unitBook": "الدرس 1-6 — Power and Efficiency",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-6.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Power and Efficiency"
  },
  {
@@ -1099,7 +1099,7 @@
   "unitBook": "الدرس 1-7 — Momentum and Impulse",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-7.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Momentum and Impulse"
  },
  {
@@ -1111,7 +1111,7 @@
   "unitBook": "الدرس 1-8 — The Law of Conservation of Momentum",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-8.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "The Law of Conservation of Momentum"
  },
  {
@@ -1123,7 +1123,7 @@
   "unitBook": "الدرس 1-9 — Momentum and Mechanical Energy",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-9.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Momentum and Mechanical Energy"
  },
  {
@@ -1135,7 +1135,7 @@
   "unitBook": "الدرس 1-10 — Uniform Circular Motion and Centripetal Force",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-10.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Uniform Circular Motion and Centripetal Force"
  },
  {
@@ -1147,7 +1147,7 @@
   "unitBook": "الدرس 1-11 — Circular Motion: Horizontal and Vertical",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-11.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Circular Motion: Horizontal and Vertical"
  },
  {
@@ -1159,7 +1159,7 @@
   "unitBook": "الدرس 1-12 — Kepler’s Laws and Universal Gravitation",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-12.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Kepler’s Laws and Universal Gravitation"
  },
  {
@@ -1171,7 +1171,7 @@
   "unitBook": "الدرس 2-1 — Simple Harmonic Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-1.json",
-  "count": 5,
+  "count": 6,
   "lessonEn": "Simple Harmonic Motion"
  },
  {
@@ -1183,7 +1183,7 @@
   "unitBook": "الدرس 2-2 — The Mass–Spring Oscillator",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-2.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "The Mass–Spring Oscillator"
  },
  {
@@ -1195,7 +1195,7 @@
   "unitBook": "الدرس 2-3 — The Simple Pendulum",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-3.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "The Simple Pendulum"
  },
  {
@@ -1207,7 +1207,7 @@
   "unitBook": "الدرس 2-4 — Sine Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-4.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Sine Waves"
  },
  {
@@ -1219,7 +1219,7 @@
   "unitBook": "الدرس 2-5 — Wave Interference and Standing Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-5.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Wave Interference and Standing Waves"
  },
  {
@@ -1231,7 +1231,7 @@
   "unitBook": "الدرس 2-6 — Refraction of Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-6.json",
-  "count": 7,
+  "count": 8,
   "lessonEn": "Refraction of Waves"
  },
  {
@@ -1243,7 +1243,7 @@
   "unitBook": "الدرس 2-7 — Interference of Sound",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-7.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Interference of Sound"
  },
  {
@@ -1255,7 +1255,7 @@
   "unitBook": "الدرس 2-8 — The Doppler Effect",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-8.json",
-  "count": 7,
+  "count": 8,
   "lessonEn": "The Doppler Effect"
  },
  {
@@ -1267,7 +1267,7 @@
   "unitBook": "الدرس 2-9 — Refraction and Total Internal Reflection of Light",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-9.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Refraction and Total Internal Reflection of Light"
  },
  {
@@ -1279,7 +1279,7 @@
   "unitBook": "الدرس 2-10 — Lenses and Images",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-10.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Lenses and Images"
  },
  {
@@ -1291,7 +1291,7 @@
   "unitBook": "الدرس 2-11 — Young’s Double-Slit Experiment",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-11.json",
-  "count": 6,
+  "count": 7,
   "lessonEn": "Young’s Double-Slit Experiment"
  },
  {
