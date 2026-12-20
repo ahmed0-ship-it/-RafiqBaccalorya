@@ -968,6 +968,19 @@
       window.visualViewport.addEventListener('scroll', applyKeyboard);
     }
     window.addEventListener('resize', applyKeyboard);
+    /* أي سكرول للصفحة نفسها (مش لمنطقة الرسائل) بيترجّع صفر فورًا،
+       فالخانة تفضل ملزوقة في آخر الشاشة حتى لو حاجة حاولت تحرّك الصفحة */
+    function keepPinned() {
+      if (!document.body.classList.contains('rai-page-open')) return;
+      if (window.scrollY || document.documentElement.scrollTop || document.body.scrollTop) {
+        window.scrollTo(0, 0);
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+        applyKeyboard();
+      }
+    }
+    window.addEventListener('scroll', keepPinned, { passive: true });
+    document.addEventListener('focusin', function () { setTimeout(keepPinned, 60); setTimeout(keepPinned, 320); });
     window.addEventListener('orientationchange', function () { setTimeout(applyKeyboard, 200); });
     /* الصفحة ممكن تترسم بعد شوية (الراوتر/الخطوط)، فبنعيد الحساب كام مرة */
     [120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(applyKeyboard, t); });
