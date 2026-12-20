@@ -925,11 +925,33 @@
   }
   /* هل الكيبورد مفتوح؟ بنقارن بأكبر ارتفاع شاشة شفناه والكيبورد مقفول.
      الرقم ده بيستخدم بس لفرق 6px، مش لتحديد مكان الخانة. */
+  /* ===== قرار "الكيبورد مفتوح ولا لأ" =====
+     المشكلة اللي كانت بتخليها تشتغل مرة ومرة: أول قياس ممكن يوصل بعد ما الكيبورد
+     فتح خلاص، فكان بيعتبر الارتفاع المصغّر هو "الارتفاع الأصلي" ويفضل فاكر إن
+     الكيبورد مقفول. الحل: مرجع محفوظ على الجهاز + latching (مايفكّش غير لما الشاشة
+     ترجع لحجمها الأصلي فعلًا). */
+  var KB_BASE_KEY = 'rafiq.kb.base.v1';
+  var kbLatch = false;
+  function loadKbBase() {
+    try {
+      var o = JSON.parse(localStorage.getItem(KB_BASE_KEY) || 'null');
+      if (o && Math.abs((o.w || 0) - (window.innerWidth || 0)) < 40 && o.b > 300) return o.b;
+    } catch (e) {}
+    return 0;
+  }
+  function saveKbBase(b) {
+    try { localStorage.setItem(KB_BASE_KEY, JSON.stringify({ w: window.innerWidth || 0, b: Math.round(b) })); } catch (e) {}
+  }
   function kbIsOpen(vb) {
-    var base = Math.max(closedH || 0, window.__raiBaseH || 0, window.innerHeight || 0);
-    var open = base - vb > 100;
-    if (!open) { closedH = Math.max(window.innerHeight || 0, vb); window.__raiBaseH = closedH; }
-    return open;
+    if (!closedH) { closedH = loadKbBase() || 0; }
+    var base = Math.max(closedH || 0, window.__raiBaseH || 0, 0);
+    if (!base) { base = window.innerHeight || vb || 0; }
+    /* الشاشة بقت أكبر من المرجع (شريط عنوان اتخفى) → المرجع يتحدّث */
+    if (vb > base) { base = vb; closedH = base; window.__raiBaseH = base; saveKbBase(base); }
+    var diff = base - vb;
+    if (diff > 90) kbLatch = true;
+    else if (diff < 40) kbLatch = false;
+    return kbLatch;
   }
   /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة.
      (من غير fixed لأن أي transform في الأب بيكسره) */
@@ -981,7 +1003,9 @@
       lastAvail = avail;
       lastVb = vb;
       panel.style.height = avail + 'px';
-      panel.style.maxHeight = avail + 'px';
+      /* سقف مستقل عن حساباتنا: 100dvh بيتحرك مع الشاشة اللي المتصفح صغّرها،
+         فلو أي إشارة وصلت متأخر العمود ما ينزلش تحت الكيبورد */
+      panel.style.maxHeight = 'calc(100dvh - ' + top + 'px - ' + (kbOpen ? 0 : tabBarHeight()) + 'px)';
       /* أول ما الكيبورد يفتح، ننزّل الرسائل لآخرها */
       if (kbOpen && wasClosed && state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
     }
@@ -1156,6 +1180,15 @@
     open: openPanel,
     close: closePanel,
     setChatReset: setChatReset,
+    _kbProbe: function () {
+      var vv = window.visualViewport;
+      return {
+        baseline: closedH, latched: kbLatch, innerH: window.innerHeight,
+        vvH: vv ? Math.round(vv.height) : null, vvTop: vv ? Math.round(vv.offsetTop) : null,
+        visibleBottom: visibleBottom(), panelBottom: Math.round(panel.getBoundingClientRect().bottom),
+        panelH: Math.round(panel.offsetHeight), shift: pinShift
+      };
+    },
     clearChat: function () { state.msgs = []; try { localStorage.removeItem(STORE); } catch (e) {} paint(); },
     ask: function (t) { openPanel(); send(t); },
     /* تذكير جوه المساعد: بيضيف رسالة تذكير جاهزة (من غير أي نداء للموديل) */
