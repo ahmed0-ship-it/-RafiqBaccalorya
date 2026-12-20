@@ -1,0 +1,56 @@
+{
+ "id": "business-l5-en",
+ "subject": "business",
+ "unit": "5",
+ "lesson": "الإدارة والقيادة",
+ "lang": "en",
+ "unitBook": "Unit 5",
+ "title": "Practice Question Bank — الإدارة والقيادة",
+ "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+ "pages": "Unit 5 Practice Question Bank",
+ "exercises": "C. Multiple Choice",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Checking finished pastries before delivery is an example of which management function?",
+   "options": [
+    "Planning",
+    "Organizing",
+    "Leading",
+    "Controlling"
+   ],
+   "answer": 3,
+   "explain": "Checking output against the standard is controlling."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which leadership style gives employees the most independence?",
+   "options": [
+    "Autocratic",
+    "Democratic",
+    "Laissez-faire",
+    "Controlling"
+   ],
+   "answer": 2,
+   "explain": "Laissez-faire leadership leaves decisions to employees with minimal direction."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A sudden equipment failure requiring an immediate decision is best described as:",
+   "options": [
+    "A routine decision",
+    "A non-routine decision",
+    "Not a decision at all",
+    "A planning function"
+   ],
+   "answer": 1,
+   "explain": "A sudden equipment failure is unexpected and needs a non-routine decision."
+  }
+ ]
+}

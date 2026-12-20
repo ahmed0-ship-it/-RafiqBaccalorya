@@ -1,0 +1,56 @@
+{
+ "id": "business-l1-en",
+ "subject": "business",
+ "unit": "1",
+ "lesson": "مدخل إلى الأعمال وغايتها",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Practice Question Bank — مدخل إلى الأعمال وغايتها",
+ "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+ "pages": "Unit 1 Practice Question Bank",
+ "exercises": "C. Multiple Choice",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following best defines a stakeholder?",
+   "options": [
+    "Anyone who owns shares in a company",
+    "Any individual or group affected by a business",
+    "Only the employees of a business",
+    "Only the customers of a business"
+   ],
+   "answer": 1,
+   "explain": "A stakeholder is any individual or group affected by a business — owners, employees, customers, suppliers and the community alike."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A farm growing wheat belongs to which sector?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": 0,
+   "explain": "Growing wheat is a primary-sector activity: it takes raw materials directly from nature."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which is an example of a want rather than a need?",
+   "options": [
+    "Drinking water",
+    "A branded pair of trainers",
+    "Basic clothing",
+    "Shelter"
+   ],
+   "answer": 1,
+   "explain": "Needs are essential for survival (water, basic clothing, shelter); a branded pair of trainers improves quality of life, so it is a want."
+  }
+ ]
+}

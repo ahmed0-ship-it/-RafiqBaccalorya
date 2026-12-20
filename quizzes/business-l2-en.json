@@ -1,0 +1,56 @@
+{
+ "id": "business-l2-en",
+ "subject": "business",
+ "unit": "2",
+ "lesson": "أنواع منظمات الأعمال",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Practice Question Bank — أنواع منظمات الأعمال",
+ "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+ "pages": "Unit 2 Practice Question Bank",
+ "exercises": "C. Multiple Choice",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which structure exposes the owner to unlimited personal liability?",
+   "options": [
+    "Company",
+    "Sole trader",
+    "Public shareholder",
+    "Cooperative only"
+   ],
+   "answer": 1,
+   "explain": "A sole trader is not a separate legal entity, so the owner is personally liable for the business's debts."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the main benefit of forming a company rather than staying a sole trader?",
+   "options": [
+    "No need to keep records",
+    "Limited liability and access to capital",
+    "No taxes are paid",
+    "Faster daily decision-making"
+   ],
+   "answer": 1,
+   "explain": "Forming a company gives limited liability and opens access to capital from shareholders."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "In a partnership, profits and losses are typically:",
+   "options": [
+    "Kept entirely by one partner",
+    "Shared between partners",
+    "Paid to the government",
+    "Not allowed to be shared"
+   ],
+   "answer": 1,
+   "explain": "Partners share profits and losses according to the partnership agreement."
+  }
+ ]
+}

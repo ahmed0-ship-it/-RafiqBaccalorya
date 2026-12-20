@@ -1,0 +1,56 @@
+{
+ "id": "business-l4-en",
+ "subject": "business",
+ "unit": "4",
+ "lesson": "البيئة الداخلية والخارجية",
+ "lang": "en",
+ "unitBook": "Unit 4",
+ "title": "Practice Question Bank — البيئة الداخلية والخارجية",
+ "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+ "pages": "Unit 4 Practice Question Bank",
+ "exercises": "C. Multiple Choice",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of these is an internal factor?",
+   "options": [
+    "Inflation",
+    "New government regulation",
+    "Available cash and staff skills",
+    "A currency exchange rate change"
+   ],
+   "answer": 2,
+   "explain": "Cash and staff skills sit inside the business, so they are internal factors; the others are external."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A rise in the statutory minimum wage is best classified as which PESTEL factor?",
+   "options": [
+    "Political",
+    "Social",
+    "Legal",
+    "Technological"
+   ],
+   "answer": 2,
+   "explain": "A statutory minimum wage is a change in the law, so it is a legal factor."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which best describes a market opportunity?",
+   "options": [
+    "A condition that always harms every business",
+    "A condition a business can use to its advantage",
+    "Only a new law",
+    "Only a change in customer taste"
+   ],
+   "answer": 1,
+   "explain": "An opportunity is an external condition a business can turn to its advantage."
+  }
+ ]
+}

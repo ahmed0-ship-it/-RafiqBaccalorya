@@ -1,0 +1,56 @@
+{
+ "id": "business-l3-en",
+ "subject": "business",
+ "unit": "3",
+ "lesson": "أهداف منظمات الأعمال وأصحاب المصلحة",
+ "lang": "en",
+ "unitBook": "Unit 3",
+ "title": "Practice Question Bank — أهداف منظمات الأعمال وأصحاب المصلحة",
+ "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+ "pages": "Unit 3 Practice Question Bank",
+ "exercises": "C. Multiple Choice",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which objective is most associated with a business in its very first year?",
+   "options": [
+    "Market share",
+    "Survival",
+    "Maximum profit",
+    "Social responsibility only"
+   ],
+   "answer": 1,
+   "explain": "In its first year a business's priority is survival before growth or profit maximisation."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A supplier is best classified as which type of stakeholder?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Neither",
+    "Government"
+   ],
+   "answer": 0,
+   "explain": "Suppliers are primary stakeholders: the business depends on them directly for day-to-day operations."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "CSR stands for:",
+   "options": [
+    "Company Sales Report",
+    "Corporate Social Responsibility",
+    "Customer Service Record",
+    "Central Supply Route"
+   ],
+   "answer": 1,
+   "explain": "CSR is Corporate Social Responsibility — the business's responsibility towards society and stakeholders."
+  }
+ ]
+}

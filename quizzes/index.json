@@ -2490,7 +2490,10 @@
   "unitBook": "الوحدة الأولى — الدرس الأول",
   "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
   "file": "quizzes/business-u1-l1.json",
-  "count": 34
+  "count": 34,
+  "sections": [
+   "ar"
+  ]
  },
  {
   "id": "business-u2-l1",
@@ -2501,7 +2504,10 @@
   "unitBook": "الوحدة الثانية — الدرس الأول",
   "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
   "file": "quizzes/business-u2-l1.json",
-  "count": 30
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
  },
  {
   "id": "business-u3-l1",
@@ -2512,7 +2518,10 @@
   "unitBook": "الوحدة الثالثة — الدرس الأول",
   "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
   "file": "quizzes/business-u3-l1.json",
-  "count": 33
+  "count": 33,
+  "sections": [
+   "ar"
+  ]
  },
  {
   "id": "business-u4-l1",
@@ -2523,7 +2532,10 @@
   "unitBook": "الوحدة الرابعة — الدرس الأول",
   "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
   "file": "quizzes/business-u4-l1.json",
-  "count": 30
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
  },
  {
   "id": "business-u5-l1",
@@ -2534,7 +2546,10 @@
   "unitBook": "الوحدة الخامسة — الدرس الأول",
   "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
   "file": "quizzes/business-u5-l1.json",
-  "count": 30
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
  },
  {
   "id": "psychology-u1-l1",
@@ -2834,5 +2849,75 @@
   "sections": [
    "lang"
   ]
+ },
+ {
+  "id": "business-l1-en",
+  "subject": "business",
+  "unit": "1",
+  "lesson": "مدخل إلى الأعمال وغايتها",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l1-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l2-en",
+  "subject": "business",
+  "unit": "2",
+  "lesson": "أنواع منظمات الأعمال",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l2-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l3-en",
+  "subject": "business",
+  "unit": "3",
+  "lesson": "أهداف منظمات الأعمال وأصحاب المصلحة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 3",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l3-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l4-en",
+  "subject": "business",
+  "unit": "4",
+  "lesson": "البيئة الداخلية والخارجية",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l4-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l5-en",
+  "subject": "business",
+  "unit": "5",
+  "lesson": "الإدارة والقيادة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 5",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l5-en.json",
+  "count": 3
  }
 ]
