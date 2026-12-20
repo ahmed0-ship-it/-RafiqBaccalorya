@@ -302,6 +302,7 @@
   var modelLabel = panel.querySelector('#rai-mlabel');
   var modelReal = panel.querySelector('#rai-mreal');
   var micBtn = panel.querySelector('#rai-mic');
+  var footEl = panel.querySelector('.rai-foot');
   var ttsBtn = panel.querySelector('#rai-tts');
   var MODEL_KEY = 'rafiq.ai.model';
   var curModel = 'fast';
@@ -889,6 +890,49 @@
     panel.classList.remove('on');
     stopSpeak();
     if (listening && rec) { try { rec.stop(); } catch (e) {} }
+  }
+
+  /* ===== الكيبورد على الموبايل: خانة الكتابة تلزق فوقه =====
+     بنقيس فرق الارتفاع بين النافذة و visualViewport (اللي بيصغر لما الكيبورد يفتح)،
+     وبنحرّك الخانة بنفس الفرق — نفس السلوك في المتصفح وفي WebView بتاع الأندرويد. */
+  var kbBase = 0;
+  function kbHeight() {
+    var vv = window.visualViewport;
+    if (vv) {
+      var byViewport = Math.round(window.innerHeight - (vv.height + vv.offsetTop));
+      if (byViewport > 40) return byViewport;
+    }
+    /* بديل لو مفيش visualViewport (نسخ WebView قديمة) */
+    if (kbBase > 0) {
+      var byWindow = Math.round(kbBase - window.innerHeight);
+      if (byWindow > 60) return byWindow;
+    }
+    return 0;
+  }
+  function applyKeyboard() {
+    if (!footEl || !pageHost) return;
+    var kb = kbHeight();
+    if (kb > 40) {
+      footEl.style.bottom = (kb + 6) + 'px';
+      if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
+      try { window.scrollTo(0, document.documentElement.scrollHeight); } catch (e) {}
+    } else {
+      footEl.style.bottom = '';
+    }
+  }
+  if (pageHost) {
+    input.addEventListener('focus', function () {
+      kbBase = window.innerHeight;
+      setTimeout(applyKeyboard, 120);
+      setTimeout(applyKeyboard, 380);
+    });
+    input.addEventListener('blur', function () { setTimeout(applyKeyboard, 60); });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', applyKeyboard);
+      window.visualViewport.addEventListener('scroll', applyKeyboard);
+    }
+    window.addEventListener('resize', applyKeyboard);
+    window.addEventListener('orientationchange', function () { setTimeout(applyKeyboard, 200); });
   }
 
   if (!pageHost) {
