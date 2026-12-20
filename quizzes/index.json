@@ -1171,7 +1171,7 @@
   "unitBook": "الدرس 2-1 — Simple Harmonic Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-1.json",
-  "count": 37,
+  "count": 38,
   "lessonEn": "Simple Harmonic Motion"
  },
  {
@@ -1207,7 +1207,7 @@
   "unitBook": "الدرس 2-4 — Sine Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-4.json",
-  "count": 21,
+  "count": 31,
   "lessonEn": "Sine Waves"
  },
  {
@@ -1219,7 +1219,7 @@
   "unitBook": "الدرس 2-5 — Wave Interference and Standing Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-5.json",
-  "count": 8,
+  "count": 27,
   "lessonEn": "Wave Interference and Standing Waves"
  },
  {
