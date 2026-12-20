@@ -9795,12 +9795,35 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     return g;
   }
 
-  var P = { list: [], i: 0, back: false, title: "", host: null, backHref: null };
+  var P = { list: [], i: 0, back: false, title: "", host: null, backHref: null, key: "" };
+
+  /* تقدم الكروت: مخزن واحد لكل طالب ولكل درس — نفس الحفظ من أي مكان */
+  var PROG_KEY = "rafiq.cards.v1";
+  function who() {
+    try { if (window.RAFIQ && window.RAFIQ.myName) return String(window.RAFIQ.myName() || "").trim() || "guest"; } catch (e) {}
+    return "guest";
+  }
+  function progAll() {
+    try { return JSON.parse(localStorage.getItem(PROG_KEY) || "{}") || {}; } catch (e) { return {}; }
+  }
+  function progGet(subject, lesson) {
+    var u = progAll()[who()] || {};
+    return u[subject + "|" + lesson] || [];
+  }
+  function progMark(subject, lesson, cardId) {
+    var all = progAll();
+    var u = all[who()] || (all[who()] = {});
+    var k = subject + "|" + lesson;
+    var list = u[k] || (u[k] = []);
+    if (list.indexOf(cardId) === -1) list.push(cardId);
+    try { localStorage.setItem(PROG_KEY, JSON.stringify(all)); } catch (e) {}
+  }
 
   function panelHTML() {
     var c = P.list[P.i];
     if (!c) return '<div class="plan-empty">مفيش كروت في الدرس ده.</div>';
-    return '<div class="quiz-head"><span class="quiz-count">' + esc(P.title) + '</span>' +
+    var doneN = (P.subject && P.lesson) ? progGet(P.subject, P.lesson).length : 0;
+    return '<div class="quiz-head"><span class="quiz-count">' + esc(P.title) + ' · اتحل ' + doneN + ' من ' + P.list.length + '</span>' +
       '<button type="button" class="btn btn-ghost" id="rbc-close">قفل</button></div>' +
       '<div class="flash' + (P.back ? " back" : "") + '" id="rbc-flash">' +
         '<span class="flash-tag">' + esc(P.title) + '</span>' +
@@ -9818,7 +9841,11 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     if (!P.host) return;
     P.host.innerHTML = panelHTML();
     var f = document.getElementById("rbc-flash");
-    if (f) f.addEventListener("click", function () { P.back = !P.back; paintPanel(); });
+    if (f) f.addEventListener("click", function () {
+      P.back = !P.back;
+      if (P.back && P.subject && P.lesson) progMark(P.subject, P.lesson, P.list[P.i].id);
+      paintPanel();
+    });
     var c = document.getElementById("rbc-close");
     if (c) c.addEventListener("click", function () { P.host.innerHTML = ""; P.host = null; if (P.onClose) P.onClose(); });
     var pv = document.getElementById("rbc-prev");
@@ -9832,6 +9859,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     var list = (g[subject] && g[subject][lesson]) || [];
     if (!list.length) return false;
     P.list = list; P.i = 0; P.back = false;
+    P.subject = subject; P.lesson = lesson;
     P.title = (SUBN[subject] || subject) + " · " + lesson;
     P.host = host; P.onClose = onClose || null;
     paintPanel();
@@ -9851,7 +9879,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
       Object.keys(g[s]).forEach(function (les) {
         h += '<button type="button" class="sum-card" data-rbc-open="' + esc(s + "\u0001" + les) + '">' +
           '<span class="sum-name" dir="auto">' + esc(les) + '</span>' +
-          '<span class="sum-count">' + g[s][les].length + ' كارت · ' + esc(SUBN[s] || s) + '</span>' +
+          '<span class="sum-count">اتحل ' + progGet(s, les).length + ' من ' + g[s][les].length + ' كارت · ' + esc(SUBN[s] || s) + '</span>' +
           '</button>';
       });
     });
