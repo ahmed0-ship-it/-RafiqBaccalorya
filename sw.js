@@ -1,6 +1,6 @@
 /* ===== رفيق البكالوريا — Service Worker =====
    بيحفظ هيكل الموقع عشان يفتح من غير نت، وبيجيب أي نسخة جديدة أول ما النت يرجع. */
-const VERSION = "rafiq-shell-v9";
+const VERSION = "rafiq-shell-v13";
 const SHELL = [
   "./",
   "./index.html",

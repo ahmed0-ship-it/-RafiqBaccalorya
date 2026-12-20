@@ -771,6 +771,20 @@
     open: openPanel,
     close: closePanel,
     ask: function (t) { openPanel(); send(t); },
+    /* تذكير جوه المساعد: بيضيف رسالة تذكير جاهزة (من غير أي نداء للموديل) */
+    remind: function (text, opts) {
+      var m = { role: 'assistant', text: String(text || 'تذكير') };
+      state.msgs.push(m);
+      save();
+      if (opts && opts.silent) {
+        if (state.open) bubble(m);
+      } else {
+        openPanel();
+        bubble(m);
+        speak(m.text);
+      }
+      return true;
+    },
     api: AI_API,
     voice: { supported: !!SR, tts: function (on) { ttsOn = !!on; paintTts(); if (!ttsOn) stopSpeak(); } }
   };
