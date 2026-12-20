@@ -1195,7 +1195,7 @@
   "unitBook": "الدرس 2-3 — The Simple Pendulum",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-3.json",
-  "count": 18,
+  "count": 27,
   "lessonEn": "The Simple Pendulum"
  },
  {
@@ -1207,7 +1207,7 @@
   "unitBook": "الدرس 2-4 — Sine Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-4.json",
-  "count": 7,
+  "count": 21,
   "lessonEn": "Sine Waves"
  },
  {
@@ -1219,7 +1219,7 @@
   "unitBook": "الدرس 2-5 — Wave Interference and Standing Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-5.json",
-  "count": 7,
+  "count": 8,
   "lessonEn": "Wave Interference and Standing Waves"
  },
  {
