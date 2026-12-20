@@ -1021,9 +1021,29 @@
     window.addEventListener('resize', function () { kickPin(1500); });
     window.addEventListener('orientationchange', function () { closedH = 0; window.__raiBaseH = 0; kickPin(2500); });
     window.addEventListener('pageshow', function () { kickPin(1500); });
-    /* أي سكرول للصفحة نفسها (مش لمنطقة الرسائل) بيترجّع صفر فورًا */
+    /* شبكة أمان: بنجيب الخانة في مجال النظر بنفسنا — شغالة حتى لو مفيش أي API
+       بيقول إن الكيبورد فتح (WebView بيعمل pan بدل ما يصغّر الصفحة) */
+    function anchorInput() {
+      if (!pageHost) return;
+      var vb = visibleBottom();
+      var r = input.getBoundingClientRect();
+      if (r.bottom > vb - 2 || r.top < 4) {
+        try { input.scrollIntoView({ block: 'end', inline: 'nearest' }); }
+        catch (e) { try { input.scrollIntoView(false); } catch (e2) {} }
+      }
+      kickPin(1200);
+    }
+    var anchorT = 0;
+    function anchorSoon() { clearTimeout(anchorT); anchorT = setTimeout(anchorInput, 60); }
+    input.addEventListener('focus', function () {
+      setTimeout(anchorInput, 120); setTimeout(anchorInput, 400); setTimeout(anchorInput, 800); setTimeout(anchorInput, 1400);
+    });
+    input.addEventListener('input', anchorSoon);
+    /* أي سكرول للصفحة نفسها (مش لمنطقة الرسائل) بيترجّع صفر فورًا —
+       إلا وقت الكتابة، ساعتها بنسيب المتصفح يزحّط الخانة في مجال النظر */
     function keepPinned() {
       if (!document.body.classList.contains('rai-page-open')) return;
+      if (document.activeElement === input) { anchorSoon(); return; }
       if (window.scrollY || document.documentElement.scrollTop || document.body.scrollTop) {
         window.scrollTo(0, 0);
         document.documentElement.scrollTop = 0;
@@ -1036,6 +1056,27 @@
     [0, 120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(function () { kickPin(600); }, t); });
     window.addEventListener('load', function () { kickPin(1200); });
     window.addEventListener('hashchange', function () { syncHeaderPin(); kickPin(1500); });
+    /* ===== تشخيص مؤقت: ?debug=1 في اللينك ===== */
+    if (/[?&]debug=1/.test(location.search)) {
+      var dbg = document.createElement('div');
+      dbg.id = 'rai-debug';
+      dbg.style.cssText = 'position:fixed;top:6px;left:6px;z-index:99999;pointer-events:none;' +
+        'background:rgba(0,0,0,.82);color:#ffd764;font:11px/1.5 monospace;padding:5px 7px;' +
+        'border:1px solid rgba(212,175,55,.6);border-radius:8px;direction:ltr;text-align:left;white-space:pre';
+      document.body.appendChild(dbg);
+      var dbgT = setInterval(function () {
+        if (!document.body.contains(dbg)) { document.body.appendChild(dbg); }
+        var vv = window.visualViewport;
+        var r = input.getBoundingClientRect();
+        dbg.textContent =
+          'innerH ' + window.innerHeight +
+          '\nvv.h   ' + (vv ? Math.round(vv.height) : '-') +
+          '\nvv.top ' + (vv ? Math.round(vv.offsetTop) : '-') +
+          '\ninputB ' + Math.round(r.bottom) +
+          '\nvb     ' + visibleBottom() +
+          '\nshift  ' + pinShift;
+      }, 200);
+    }
     /* الفحص الدوري — بيشتغل طول ما الصفحة مفتوحة */
     pinTimer = setInterval(function () {
       if (pageHost && !pageHost.hidden && !pageHost.hasAttribute('hidden')) applyKeyboard();
