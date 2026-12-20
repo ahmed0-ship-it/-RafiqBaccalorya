@@ -184,6 +184,8 @@
     /* شاشة قصيرة (لاندسكيب والكيبورد مفتوح): نخفي الشرائح واختيار الموديل عشان الخانة تلحق تلزق */
     'body.rai-tight #rafiq-ai.rai-page .rai-chips{display:none!important}' +
     'body.rai-tight #rafiq-ai.rai-page .rai-modelbar{display:none!important}' +
+    /* مساحة أقل من كده (لاندسكيب + كيبورد): نخفي هيدر الصفحة كمان عشان الخانة تلحق */
+    'body.rai-tight2 #rafiq-ai.rai-page .rai-head{display:none!important}' +
     '#rafiq-ai.rai-page .rai-body{overflow-y:auto;flex:1 1 auto;min-height:0;padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-chips{padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-modelbar{padding-inline:4px}' +
@@ -971,6 +973,7 @@
     var target = vb - inset;
     var avail = Math.max(60, Math.round(target - top));
     document.body.classList.toggle('rai-tight', kbOpen && avail < 420);
+    document.body.classList.toggle('rai-tight2', kbOpen && avail < 260);
     if (Math.abs(avail - lastAvail) > 0.5 || Math.abs(vb - lastVb) > 0.5) {
       var wasClosed = lastVb < 0 || lastVb >= vb;
       lastAvail = avail;
