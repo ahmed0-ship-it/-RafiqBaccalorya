@@ -5783,7 +5783,11 @@ window.__CONTENT__ = {
   function todayPlanText() {
     var p = PLAN.data, t = todayISO(), lines = [];
     var fx = fixedFor(t);
-    fx.forEach(function (x) { lines.push("• " + x.title + " — " + x.time); });
+    fx.forEach(function (x) {
+      var nm = x.title || subjectName(x.subject) || "موعد";
+      var kd = x.kind === "exam" ? "تقييم" : (x.kind === "homework" ? "واجب" : "");
+      lines.push("• " + nm + (kd ? " (" + kd + ")" : "") + (x.time ? " — " + x.time : ""));
+    });
     if (p && (p.days || []).length) {
       var day = null;
       p.days.forEach(function (d) { if (d.date === t) day = d; });
