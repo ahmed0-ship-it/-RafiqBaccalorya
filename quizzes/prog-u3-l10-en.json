@@ -1,0 +1,294 @@
+{
+ "id": "prog-u3-l10-en",
+ "subject": "programming",
+ "unit": "3",
+ "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+ "lessonEn": "Front-End Technology Basics",
+ "lang": "en",
+ "unitBook": "Unit 3 — Lesson 3-3",
+ "title": "Choose the Correct Answer — Front-End Technology Basics",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "HTML is responsible for:",
+   "options": [
+    "Visual appearance.",
+    "The basic structure of the page.",
+    "Interactive behavior.",
+    "Performance improvement."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The basic structure of the page."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is NOT an HTML semantic element?",
+   "options": [
+    "<header>",
+    "<e-mail>",
+    "<main>",
+    "<footer>"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: <e-mail>"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "CSS is used for:",
+   "options": [
+    "Building the structure.",
+    "Adding interaction.",
+    "Styling the appearance.",
+    "Managing databases. 58 Part One"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Styling the appearance."
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "JavaScript adds:",
+   "options": [
+    "Headings and paragraphs.",
+    "Colors and fonts.",
+    "Interactive behavior.",
+    "Semantic elements. Second Period Week: …… Date: .../.../........"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Interactive behavior."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The semantic HTML element <header> is used for:",
+   "options": [
+    "Main content.",
+    "Page header.",
+    "Navigation.",
+    "Page footer."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Page header."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Responsive design means:",
+   "options": [
+    "Adjusting the layout according to different screen sizes.",
+    "Using JavaScript only.",
+    "Improving databases.",
+    "Hiding unimportant content."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Adjusting the layout according to different screen sizes."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "React is used for:",
+   "options": [
+    "Building user interfaces with reusable components.",
+    "Managing databases.",
+    "Encrypting communication.",
+    "Performance improvement only."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Building user interfaces with reusable components."
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The Next.js framework is built on:",
+   "options": [
+    "Vue",
+    "HTML",
+    "React",
+    "CSS SECOND YEAR pg. 5959 Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: React"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "It is used to define the appearance and styling of a web page:",
+   "options": [
+    "HTML",
+    "JavaScript",
+    "CSS",
+    "JSON"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: CSS"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which HTML element is used to define the main content section?",
+   "options": [
+    "<header>",
+    "<main>",
+    "<footer>",
+    "<nav>"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: <main>"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Responsive design means:",
+   "options": [
+    "Making the page work only on computers.",
+    "Automatically adjusting the layout according to different screen sizes.",
+    "Using JavaScript to add interactivity.",
+    "Improving server speed."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Automatically adjusting the layout according to different screen sizes."
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a JavaScript library used for building user interfaces?",
+   "options": [
+    "React",
+    "CSS",
+    "HTML",
+    "SQL"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: React"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technology is used to build the basic structure of a page?",
+   "options": [
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "SQL"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: HTML"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The HTML element <nav> is used for:",
+   "options": [
+    "Displaying the main content.",
+    "Navigation between parts of the website.",
+    "Displaying the main heading.",
+    "Displaying the footer."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Navigation between parts of the website."
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The main advantage of responsive design is:",
+   "options": [
+    "Improving server speed.",
+    "Adapting to different screen sizes.",
+    "Adding interactivity using JavaScript.",
+    "Improving search engines."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Adapting to different screen sizes."
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A framework built on React that provides routing and page rendering is:",
+   "options": [
+    "Next.js",
+    "Vue",
+    "HTML",
+    "CSS"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Next.js"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technology is used to add interactive behavior to a page?",
+   "options": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "SQL"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: JavaScript"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The HTML element <footer> is used for:",
+   "options": [
+    "Displaying the main content.",
+    "Displaying the footer at the bottom of the page.",
+    "Displaying the main heading.",
+    "Navigation between parts of the website."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Displaying the footer at the bottom of the page."
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The term mobile-first in responsive design means:",
+   "options": [
+    "Designing the page first for computers.",
+    "Designing the page first for small screens such as smartphones.",
+    "Using JavaScript to add interactivity.",
+    "Improving server speed."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Designing the page first for small screens such as smartphones."
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a JavaScript framework that enables building applications progressively?",
+   "options": [
+    "React",
+    "Vue",
+    "Next.js",
+    "HTML 62 Part One pg. 62 Unit 4: Web and Media Design"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Next.js"
+  }
+ ]
+}

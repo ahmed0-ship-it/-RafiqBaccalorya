@@ -1,0 +1,266 @@
+{
+ "id": "prog-u2-l6-en",
+ "subject": "programming",
+ "unit": "2",
+ "lesson": "تصميم أمان الشبكات",
+ "lessonEn": "Network Security Design",
+ "lang": "en",
+ "unitBook": "Unit 2 — Lesson 2-2",
+ "title": "Choose the Correct Answer — Network Security Design",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is the most accurate definition of “defense in depth” in network security?",
+   "options": [
+    "Relying entirely on a strong firewall at the network boundary.",
+    "Using multiple layers of security controls so that other layers reduce the risk if one layer fails.",
+    "Automatically trusting all devices within the organization’s geographical area.",
+    "Encrypting all traffic exclusively when using public Wi-Fi networks."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Using multiple layers of security controls so that other layers reduce the risk if one layer fails."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term used for a system or program that monitors network traffic and allows or blocks it according to specific security rules?",
+   "options": [
+    "Virtual Private Network (VPN)",
+    "Demilitarized Zone (DMZ)",
+    "Firewall",
+    "Zero Trust Approach 36 Part One pg."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Firewall"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term that refers to a private connection or logical private network created over a public network such as the Internet and using encryption to protect data?",
+   "options": [
+    "Firewall",
+    "Virtual Private Network (VPN)",
+    "Demilitarized Zone (DMZ)",
+    "Zero Trust Approach"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Virtual Private Network (VPN)"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the most appropriate and common use of a Virtual Private Network (VPN) in modern work environments?",
+   "options": [
+    "Securely connecting to the organization’s network from home or while traveling and working remotely.",
+    "Protecting endpoint devices from viruses and automatically removing them without additional software.",
+    "Monitoring local network traffic and blocking spam email.",
+    "Providing platforms that allow users to publish and share content at very high speeds. Second Period Week: ...... Date: .../.../........"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Securely connecting to the organization’s network from home or while traveling and working remotely."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by the term “Demilitarized Zone (DMZ)” in a network security architecture?",
+   "options": [
+    "A fully open public network that allows attackers to access sensitive databases.",
+    "A zone where servers exposed to the external network are placed separately from the organization’s internal network.",
+    "Malicious software that monitors network traffic and automatically modifies firewall rules.",
+    "An encrypted virtual private link that connects different branches over the public Internet."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A zone where servers exposed to the external network are placed separately from the organization’s internal network."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the fundamental assumption of the “Zero Trust Approach” when securing an organization’s resources?",
+   "options": [
+    "Automatically considering every device or user inside the organization’s network to be completely trusted.",
+    "Not automatically trusting a user or device simply because it is inside the network or owned by the organization, and verifying identity and context.",
+    "Relying entirely on the external security perimeter without inspecting internal applications.",
+    "Encrypting email messages only without considering data access permissions."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Not automatically trusting a user or device simply because it is inside the network or owned by the organization, and verifying identity and context."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What concept describes the traditional boundary that assumes everything inside an organization’s network is completely secure and everything outside it is unsafe, a boundary that has been blurred by cloud services and remote work?",
+   "options": [
+    "Demilitarized Zone (DMZ)",
+    "Security Perimeter",
+    "Edge Computing",
+    "Quantum Superposition"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Security Perimeter"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following “defense in depth” layers is directly associated with installing antivirus software and updating the operating system?",
+   "options": [
+    "Network Entry Point",
+    "Communication Path",
+    "Server Placement",
+    "Peripheral devices 38 Part One pg. 38 Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Peripheral devices 38 Part One pg. 38 Third Period Weekly assessments Week: ...... Date: .../.../........"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following devices or systems monitors network traffic and allows or blocks it according to specific security rules?",
+   "options": [
+    "Firewall",
+    "Demilitarized Zone (DMZ)",
+    "Virtual Private Network (VPN)",
+    "Edge Computing"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Firewall"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the zone in which public-facing servers are isolated from the internal network to reduce the impact of attacks called?",
+   "options": [
+    "Security Perimeter",
+    "Demilitarized Zone (DMZ)",
+    "Communication Path",
+    "Peripheral devices"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Demilitarized Zone (DMZ)"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term for a security approach that does not automatically trust a user or device simply because it is inside the network?",
+   "options": [
+    "Defense in Depth",
+    "Firewall",
+    "Zero Trust Approach",
+    "Virtual Private Network (VPN) SECOND YEAR"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Zero Trust Approach"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the main use of a Virtual Private Network (VPN) for connecting offices or employees?",
+   "options": [
+    "Encrypting communication and protecting data over untrusted networks or when working remotely.",
+    "Automatically removing viruses from the hard drive.",
+    "Speeding up public Internet connections without the need for passwords.",
+    "Providing a graphical interface for managing large databases."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Encrypting communication and protecting data over untrusted networks or when working remotely."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The technology that creates a private, encrypted virtual tunnel over the Internet for secure communication from a remote location is:",
+   "options": [
+    "Firewall",
+    "Virtual Private Network (VPN)",
+    "Demilitarized Zone (DMZ)",
+    "Zero Trust Approach"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Virtual Private Network (VPN)"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The “defense in depth” layer that focuses on installing antivirus software and keeping the operating system up to date is:",
+   "options": [
+    "Network Entry Point",
+    "Server Placement",
+    "Communication Path",
+    "Peripheral devices"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Peripheral devices"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The zone where servers exposed to the external network are placed separately from the internal network is called:",
+   "options": [
+    "Firewall",
+    "Demilitarized Zone (DMZ)",
+    "Virtual Private Network (VPN)",
+    "Peripheral devices"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Demilitarized Zone (DMZ)"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A security approach that does not automatically trust a user or device simply because it is inside the network or owned by the organization is:",
+   "options": [
+    "Defense in Depth",
+    "Security Perimeter",
+    "Zero Trust Approach",
+    "Firewall"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Zero Trust Approach"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the first layer (Network Entry Point) in a defense in depth strategy?",
+   "options": [
+    "Encrypting communication using a Virtual Private Network (VPN).",
+    "Preventing unauthorized connections using a firewall.",
+    "Separating public-facing servers using a Demilitarized Zone (DMZ).",
+    "Installing antivirus software on Peripheral devices. SECOND YEAR"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Preventing unauthorized connections using a firewall."
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A private connection or logical private network over a public network such as the Internet, using encryption and tunneling technologies to protect data, is:",
+   "options": [
+    "Virtual Private Network (VPN)",
+    "Demilitarized Zone (DMZ)",
+    "Firewall",
+    "Zero Trust Approach 42 Part One pg. 42 Unit Two: Cybersecurity"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Virtual Private Network (VPN)"
+  }
+ ]
+}

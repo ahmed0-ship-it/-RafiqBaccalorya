@@ -1,0 +1,294 @@
+{
+ "id": "prog-u4-l12-en",
+ "subject": "programming",
+ "unit": "4",
+ "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+ "lessonEn": "Information Design and UX for Websites",
+ "lang": "en",
+ "unitBook": "Unit 4 — Lesson 4-2",
+ "title": "Choose the Correct Answer — Information Design and UX for Websites",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which option best defines a persona?",
+   "options": [
+    "A final visual design containing colors and decorative details.",
+    "A representation of a user type or persona, based as much as possible on research or data regarding their goals, needs, behavior, and context.",
+    "A tool for measuring server performance and response time.",
+    "A design approach that prioritizes only the convenience of the website creator and developers."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A representation of a user type or persona, based as much as possible on research or data regarding their goals, needs, behavior, and context."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does a wireframe represent when planning a website?",
+   "options": [
+    "A final visual design containing all colors and decorative fonts.",
+    "A backend algorithm for organizing databases.",
+    "A rough blueprint of the layout of a web page to determine the placement and priority of information without considering visual design.",
+    "A tool for measuring page-loading speed on smartphones. 68 Part One pg."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A rough blueprint of the layout of a web page to determine the placement and priority of information without considering visual design."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which term refers to how easily users can navigate the website and achieve their goals?",
+   "options": [
+    "Accessibility",
+    "Usability",
+    "Visual contrast",
+    "Proximity"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Usability"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which statement best describes accessibility in web design?",
+   "options": [
+    "Designing content and interfaces so that people with disabilities can use and interact with the website.",
+    "Determining the placement and priority of elements with minimal visual detail.",
+    "Grouping related information close together.",
+    "Using the same font and color for headings on every page. Second Period Week: …… Date: .../.../........"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Designing content and interfaces so that people with disabilities can use and interact with the website."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which action is an appropriate application of the Repetition principle in web-page design (CRAP)?",
+   "options": [
+    "Making headings large and changing their color randomly on every page.",
+    "Standardizing the font and color of headings across all pages to match the design of bullet point icons.",
+    "Distracting user’s attention by scattering elements across the screen.",
+    "Hiding primary navigation buttons inside complex submenus."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Standardizing the font and color of headings across all pages to match the design of bullet point icons."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which statement best describes the primary rule of \"Alignment\" when designing an Arabic-language interface?",
+   "options": [
+    "Align the left edges of text and elements precisely.",
+    "Elements should be positioned randomly without a common baseline.",
+    "Elements should follow the language direction and design grid, with main Arabic text consistently right-to-left.",
+    "Complex geometric decoration should be used to fill empty space."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Elements should follow the language direction and design grid, with main Arabic text consistently right-to-left."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which CRAP design principle involves grouping product photos, names, and prices close together while leaving meaningful space between them?",
+   "options": [
+    "Contrast",
+    "Repetition",
+    "Alignment",
+    "Proximity"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Proximity"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Choose the one that is NOT an appropriate piece of information to include in setting up a persona for the target user:",
+   "options": [
+    "The user's purpose for using the website.",
+    "The performance of the website's server.",
+    "The user's age and occupation.",
+    "The challenges the user faces. 70 Part One pg. 70 Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The performance of the website's server."
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does good web design start with?",
+   "options": [
+    "Understanding the users, their needs, and their usage context, rather than relying on the designer's personal taste.",
+    "the selection of colors and luxurious visual elements, first.",
+    "writing backend code and managing databases.",
+    "increasing hosting server speed."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Understanding the users, their needs, and their usage context, rather than relying on the designer's personal taste."
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the correct description of a wireframe?",
+   "options": [
+    "A preliminary layout featuring minimal visual detail to determine the placement and prioritization of elements prior to the final design.",
+    "Final design incorporating graphics and high-resolution images.",
+    "A software file for processing electronic payments.",
+    "Mobile internet browsing speed test tool."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A preliminary layout featuring minimal visual detail to determine the placement and prioritization of elements prior to the final design."
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the purpose of applying the principle of contrast in web page design?",
+   "options": [
+    "Make headings clear and highlight important elements immediately.",
+    "Standardizing the font and color of headings across all pages.",
+    "Grouping related elements close together.",
+    "Aligning text along a common baseline SECOND YEAR"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Make headings clear and highlight important elements immediately."
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which statement best defines user-centered design (UCD)?",
+   "options": [
+    "A design approach based on users, their needs, and their context of use.",
+    "An approach that prioritizes the convenience of website creators and developers.",
+    "An approach that relies entirely on the individual designer’s preferences.",
+    "An approach that skips evaluating and reviewing the website with actual users."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A design approach based on users, their needs, and their context of use."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the main benefit of using a persona in a web project?",
+   "options": [
+    "It helps the team discuss the needs of a user type rather than relying on personal assumptions.",
+    "It increases website traffic through search engines.",
+    "It reduces image and media file sizes.",
+    "It increases page-loading speed on smart devices."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: It reduces image and media file sizes."
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the four principles of design involves aligning elements along a common baseline to give the screen a sense of order?",
+   "options": [
+    "Contrast",
+    "Repetition",
+    "Alignment",
+    "Proximity"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Contrast"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does the Repetition principle do in web page design?",
+   "options": [
+    "Repeats selected properties such as color, size, and font to create consistency and support navigation.",
+    "Groups related elements together.",
+    "Highlights important elements through clear visual differences. 72 Part One",
+    "Defines element placement before visual design"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Groups related elements together."
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Why are usability and accessibility studied?",
+   "options": [
+    "To measure technical server performance.",
+    "To improve ease and effectiveness of task completion and enable people with disabilities to use the website effectively.",
+    "To reduce domain and hosting costs.",
+    "to design backend program code."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: To measure technical server performance."
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which principle is responsible for grouping related information, such as product photos and prices, close together?",
+   "options": [
+    "Proximity",
+    "Contrast",
+    "Repetition",
+    "Alignment"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Proximity"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does user-centered design (UCD) mean?",
+   "options": [
+    "A design approach in which users, their needs, and context guide design decisions.",
+    "An advanced database-programming method.",
+    "An approach based entirely on developer intuition.",
+    "A network-error evaluation tool."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A design approach in which users, their needs, and context guide design decisions."
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Why is visual styling delayed until after wireframing?",
+   "options": [
+    "To keep discussion focused on information structure rather than personal visual preferences and help stakeholders agree on it.",
+    "To increase browser graphics speed.",
+    "To reduce server storage.",
+    "To avoid modern programming languages."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: To keep discussion focused on information structure rather than personal visual preferences and help stakeholders agree on it."
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which is correct for Arabic-language alignment?",
+   "options": [
+    "Use a consistent right-to-left direction for main text.",
+    "Always use left-to-right direction.",
+    "Place words randomly.",
+    "Hide text in complex menus. 74 Part One pg. 74 Unit 4: Web and Media Design"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Use a consistent right-to-left direction for main text."
+  }
+ ]
+}

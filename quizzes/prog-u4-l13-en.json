@@ -1,0 +1,294 @@
+{
+ "id": "prog-u4-l13-en",
+ "subject": "programming",
+ "unit": "4",
+ "lesson": "أساليب تقييم المواقع الإلكترونية",
+ "lessonEn": "Website Evaluation Methods",
+ "lang": "en",
+ "unitBook": "Unit 4 — Lesson 4-3",
+ "title": "Choose the Correct Answer — Website Evaluation Methods",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which method is a qualitative evaluation tool used to understand the reasons behind users’ behavior and experience?",
+   "options": [
+    "Usability testing",
+    "Web analytics",
+    "A/B testing",
+    "Conversion rate (CVR)"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Usability testing"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which evaluation approach measures behavior and outcomes using numerical data and clearly defined metrics?",
+   "options": [
+    "Qualitative evaluation",
+    "Heuristic evaluation",
+    "Quantitative evaluation",
+    "Interview"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Quantitative evaluation"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "In web analytics, what does PV metric represent?",
+   "options": [
+    "The proportion of visits that achieved a target action.",
+    "The number of times a page has been viewed.",
+    "The proportion of visits that ended after viewing only the first page.",
+    "Bounce rate."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The number of times a page has been viewed."
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which indicator measures the proportion of visits that achieved a target action such as purchase and registration?",
+   "options": [
+    "Page views (PV)",
+    "Conversion rate Second Period",
+    "Bounce rate",
+    "Heuristic evaluation Week: …… Date: .../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Conversion rate Second Period"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by the term “Heuristic Evaluation”?",
+   "options": [
+    "Measuring behavior using numerical data.",
+    "A method in which experts check UI (User Interface) by rules of thumb.",
+    "Testing two options to verify which leads to better results.",
+    "The total number of page views."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A method in which experts check UI (User Interface) by rules of thumb."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a basic heuristic for user interface design?",
+   "options": [
+    "Bounce Rate",
+    "Error prevention",
+    "Page Views (PV)",
+    "Conversion Rate (CVR)"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Error prevention"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following metrics represents the percentage of sessions or users who left the site after viewing the first page only?",
+   "options": [
+    "Page views (PV)",
+    "Conversion rate",
+    "Bounce rate",
+    "Heuristic evaluation"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Bounce rate"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "When web analytics show a high PV with a low CVR, this indicates that:",
+   "options": [
+    "All visitors have successfully completed their purchases.",
+    "Many users reach the page but do not complete the intended action.",
+    "The website has received no visits.",
+    "The design is completely successful and requires no qualitative evaluation. Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Many users reach the page but do not complete the intended action."
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which method focuses on detailed understanding of the user experience and the reasons for behavior?",
+   "options": [
+    "Qualitative evaluation",
+    "Quantitative evaluation",
+    "Web analytics",
+    "A/B testing SECOND YEAR"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Qualitative evaluation"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does PV measure in web analytics?",
+   "options": [
+    "The percentage of users who leave the website.",
+    "The total number of page views.",
+    "The percentage of completed conversions only.",
+    "The exact number of unique visitors."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The total number of page views."
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What term is used for an expert to check a user interface by thumb rules?",
+   "options": [
+    "Heuristic evaluation",
+    "Usability testing",
+    "Bounce rate",
+    "Quantitative evaluation"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Heuristic evaluation"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following correctly describes usability testing?",
+   "options": [
+    "Measuring users’ behavior using numerical data.",
+    "Observing users performing actual tasks to identify areas that are difficult to use.",
+    "Comparing two options to determine which performs better.",
+    "Analyzing web data automatically."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Observing users performing actual tasks to identify areas that are difficult to use."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technique begins by observing users carrying out real tasks and may include interviews?",
+   "options": [
+    "A/B testing",
+    "Usability testing",
+    "Heuristic evaluation",
+    "Web analytics"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Usability testing"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technique compares two options to verify which leads to better results?",
+   "options": [
+    "Web analytics",
+    "Heuristic evaluation",
+    "A/B testing",
+    "Usability testing"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A/B testing"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does PV measure?",
+   "options": [
+    "Total number of views",
+    "Conversion rate",
+    "Bounce rate",
+    "Guidelines for Experts"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Total number of views"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which indicator expresses the proportion of visits that ended after viewing only the first page?",
+   "options": [
+    "Conversion rate (CVR)",
+    "Page views (PV)",
+    "Bounce rate",
+    "Heuristic evaluation"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Bounce rate"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following tools is used to gather direct feedback from users to understand their needs and frustrations?",
+   "options": [
+    "Interviews",
+    "Web analytics",
+    "A/B testing",
+    "Bounce rate"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Interviews"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which approach measures users’ behavior and outcomes using numerical data and clearly defined metrics?",
+   "options": [
+    "Qualitative evaluation",
+    "Quantitative evaluation",
+    "Heuristic evaluation",
+    "Usability testing"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Quantitative evaluation"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What platforms or tools collect, measure, and analyze website usage data to understand accessibility and user engagement?",
+   "options": [
+    "Web analytics",
+    "Usability testing",
+    "Interviews",
+    "Heuristic evaluation"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Web analytics"
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following heuristics aims to reduce the likelihood of users making errors?",
+   "options": [
+    "Consistency",
+    "Visibility of system status",
+    "Error prevention",
+    "Conversion rate 80 Part One pg. 80 Unit 4: Web and Media Design"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Error prevention"
+  }
+ ]
+}

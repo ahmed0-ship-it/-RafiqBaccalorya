@@ -1,0 +1,294 @@
+{
+ "id": "prog-u1-l3-en",
+ "subject": "programming",
+ "unit": "1",
+ "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+ "lessonEn": "AI in Daily Life and Industry",
+ "lang": "en",
+ "unitBook": "Unit 1 — Lesson 1-3",
+ "title": "Choose the Correct Answer — AI in Daily Life and Industry",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is an example of a system that predicts preferences based on past behavioral data and provides recommendations?",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Recommendation System"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which service automatically translates text into different languages as part of everyday Artificial Intelligence services?",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Machine Translation"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which term refers to an Artificial Intelligence system that recognizes speech, understands commands, and carries them out, such as (Siri) and Google Assistant?",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Voice Assistant"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following industrial sectors is associated with the task of Optimization of delivery routes?",
+   "options": [
+    "Healthcare",
+    "Agriculture",
+    "Manufacturing",
+    "Logistics"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Logistics"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which industry uses Artificial Intelligence to detect diseases from X-ray and CT scan images?",
+   "options": [
+    "Healthcare",
+    "Agriculture",
+    "Manufacturing",
+    "Logistics"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Healthcare"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the main task of Artificial Intelligence in the agricultural sector?",
+   "options": [
+    "Optimization of delivery routes",
+    "Predicting harvest time and detecting pests and diseases",
+    "Product quality inspection and predictive maintenance",
+    "Analyzing medical images and discovering drugs 18 Part One pg."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Predicting harvest time and detecting pests and diseases"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term used to describe the generation of incorrect or unsupported information by Artificial Intelligence that appears convincing?",
+   "options": [
+    "Black- Box Problem",
+    "Hallucination",
+    "Discrimination or Bias",
+    "Insufficient Training Data"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Hallucination"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by the “Black- Box Problem” in the context of Artificial Intelligence applications?",
+   "options": [
+    "Generating incorrect information that appears convincing to the user",
+    "Lack of clarity about how an AI reached its judgment",
+    "Using copyrighted works as training data",
+    "Insufficient training data or training data that does not accurately represent reality Third Period Weekly Assessment Week: ………. Date: ………."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Lack of clarity about how an AI reached its judgment"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following services is used to unlock a smartphone as well as detect and recognize faces in photos?",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Facial Recognition"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What technology is used to inspect product quality and predict machine failures before they occur?",
+   "options": [
+    "Artificial Intelligence for Image-Based Diagnosis",
+    "AI for image-based diagnosis; AI in manufacturing and predictive maintenance.",
+    "Recommendation System and Voice Assistant",
+    "Machine Translation and Social Networks"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: AI for image-based diagnosis; AI in manufacturing and predictive maintenance."
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Among the precautions for using artificial intelligence: What does \"hallucination\" mean?",
+   "options": [
+    "Not knowing how the system arrived at its decision",
+    "Generating incorrect or unsupported information that appears convincing.",
+    "Presence of bias in the data",
+    "Violation of copyright in data"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Generating incorrect or unsupported information that appears convincing."
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is the correct description of what artificial intelligence excels at?",
+   "options": [
+    "Identifying and classifying patterns in complex data and probabilistic inference.",
+    "Making absolute ethical judgments without human involvement.",
+    "Ensuring outputs are completely free from any future bias.",
+    "Preserving and protecting personal data with complete confidentiality."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Identifying and classifying patterns in complex data and probabilistic inference."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A daily service used to understand speech and execute voice commands, such as (Siri) and Google Assistant?",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Voice Assistant"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "An industrial sector using artificial intelligence to optimize delivery routes",
+   "options": [
+    "Healthcare",
+    "Manufacturing",
+    "Agriculture",
+    "Logistics"
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Logistics"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term used to describe the lack of clarity regarding how artificial intelligence arrives at a judgment or decision?",
+   "options": [
+    "Healthcare",
+    "Black- Box Problem",
+    "Discrimination or Bias",
+    "Probabilistic inference"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Black- Box Problem"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Among the tasks that artificial intelligence excels at?",
+   "options": [
+    "Making complex ethical decisions.",
+    "Image, audio, and text recognition and content generation.",
+    "Ensuring absolute result accuracy without training data.",
+    "Automatically protecting personal data."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Image, audio, and text recognition and content generation."
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A system that predicts preferences based on past behavior data and displays recommendations on platforms such as YouTube and Amazon is called.",
+   "options": [
+    "Recommendation System",
+    "Voice Assistant",
+    "Machine Translation",
+    "Facial Recognition"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Recommendation System"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following industries uses artificial intelligence to predict harvest times and detect pests and diseases?",
+   "options": [
+    "Healthcare",
+    "Agriculture",
+    "Manufacturing",
+    "Logistics"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Agriculture"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Issues with an ethical dimension that may lead to discrimination or bias fall within the scope of.",
+   "options": [
+    "What Artificial Intelligence Excels At.",
+    "Caution is required when using artificial intelligence.",
+    "Core Skills for Deep Learning",
+    "The Role of dialy Recommendation Systems"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Caution is required when using artificial intelligence."
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Bias in artificial intelligence systems is defined as",
+   "options": [
+    "A pattern that could lead to unfair results.",
+    "Hallucination",
+    "Quantum superposition.",
+    "Probabilistic inference. 22 Part One pg. 22 Unit One: Information Technology and Society"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A pattern that could lead to unfair results."
+  }
+ ]
+}

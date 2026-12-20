@@ -1,0 +1,294 @@
+{
+ "id": "prog-u2-l7-en",
+ "subject": "programming",
+ "unit": "2",
+ "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+ "lessonEn": "Incident Response and Risk Management",
+ "lang": "en",
+ "unitBook": "Unit 2 — Lesson 2-3",
+ "title": "Choose the Correct Answer — Incident Response and Risk Management",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a typical example of a security incident that affects service availability?",
+   "options": [
+    "Leakage of personal or confidential information to external parties.",
+    "Unauthorized modification of data within a system.",
+    "Service disruption caused by attacks on a server.",
+    "Establishing response procedures and structures in advance."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Service disruption caused by attacks on a server."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the first stage of the incident response model that aims to establish response procedures and structures in advance in preparation for incidents?",
+   "options": [
+    "Detection.",
+    "Preparation.",
+    "Containment.",
+    "Recovery."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Preparation."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What term refers to the process of isolating the affected part or appropriately limiting its impact to prevent the problem from spreading?",
+   "options": [
+    "Preparation.",
+    "Containment.",
+    "Detection.",
+    "Recovery. SECOND YEAR"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Containment."
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "How is the level of risk calculated in the simplified matrix?",
+   "options": [
+    "Impact + Likelihood.",
+    "Impact − Likelihood. Second Period",
+    "Impact × Likelihood.",
+    "Impact ÷ Likelihood. Week: …… Date: .../.../........"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Impact × Likelihood."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which stage involves restoring systems and services to a safe and normal operating state and may include restoring them from a clean backup?",
+   "options": [
+    "Preparation.",
+    "Recovery",
+    "Containment.",
+    "Lessons Learned and Improvement."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Recovery"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which stage concludes the six stages of incident response and involves analyzing what happened and documenting lessons to improve controls?",
+   "options": [
+    "Detection.",
+    "Recovery.",
+    "Eradication.",
+    "Lessons Learned and Improvement."
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Lessons Learned and Improvement."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "According to the Risk Assessment Matrix, which category is considered the highest priority and should be addressed first?",
+   "options": [
+    "Low impact and low likelihood.",
+    "Medium impact and medium likelihood.",
+    "High impact and high likelihood.",
+    "Low impact and high likelihood. 44 Part One"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: High impact and high likelihood."
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by the term “Impact” in the context of risk assessment?",
+   "options": [
+    "The likelihood of the event occurring.",
+    "The amount of harm if the risk occurs.",
+    "The speed of response to the security incident.",
+    "The number of times the incident has occurred. Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The amount of harm if the risk occurs."
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "An event that affects the confidentiality, integrity, or availability of information, or violates a security policy, is called:",
+   "options": [
+    "A security incident.",
+    "Threat containment.",
+    "A risk assessment.",
+    "A lesson learned."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A security incident."
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The stage used to limit the spread of damage and isolate the affected part is called:",
+   "options": [
+    "Preparation.",
+    "Recovery.",
+    "Containment.",
+    "Eradication."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Containment."
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The risks that represent the highest priority in the Risk Assessment Matrix are those with:",
+   "options": [
+    "Low impact and rapid containment.",
+    "Low impact and low likelihood.",
+    "High impact and high likelihood.",
+    "Medium impact and zero likelihood."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: High impact and high likelihood."
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does the “Eradication” stage mean in the incident response model?",
+   "options": [
+    "Establishing response procedures in advance.",
+    "Removing the threat and its causes, such as deleting malware.",
+    "Restoring systems from a backup.",
+    "Documenting lessons learned. SECOND YEAR pg. 4545"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Removing the threat and its causes, such as deleting malware."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Unauthorized modification of data within a system is a typical example of:",
+   "options": [
+    "Service disruption.",
+    "Information leakage.",
+    "Data tampering.",
+    "Advance preparation."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Data tampering."
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The stage concerned with restoring systems and services to a safe and normal operating state, including restoration from a backup, is:",
+   "options": [
+    "Recovery.",
+    "Containment.",
+    "Detection.",
+    "Preparation."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Recovery."
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The risk level in the simplified model is calculated as follows:",
+   "options": [
+    "Impact ÷ Likelihood.",
+    "Impact + Likelihood.",
+    "Impact × Likelihood.",
+    "Impact − Likelihood."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Impact × Likelihood."
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by “Likelihood” in risk assessment?",
+   "options": [
+    "The amount of expected harm if the event occurs.",
+    "The likelihood of the event or risk occurring.",
+    "The number of devices affected by the attack.",
+    "The speed of carrying out the response stages. 46 Part One pg."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The likelihood of the event or risk occurring."
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The leakage of personal or confidential information to external parties is a security incident involving:",
+   "options": [
+    "Information leakage.",
+    "Service disruption.",
+    "Data tampering.",
+    "Secure recovery."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Information leakage."
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Analyzing what happened, documenting lessons learned, and improving controls to reduce the likelihood of recurrence are carried out during the:",
+   "options": [
+    "Preparation stage.",
+    "Containment stage.",
+    "Eradication stage.",
+    "Lessons Learned and Improvement stage."
+   ],
+   "answer": 3,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Lessons Learned and Improvement stage."
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Risks with high impact and low likelihood in a Risk Assessment Matrix are usually classified as:",
+   "options": [
+    "Very high risk.",
+    "Medium risk.",
+    "Very low risk.",
+    "No risk."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Medium risk."
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The stage that involves detecting and confirming the occurrence of a security incident after advance preparation is the:",
+   "options": [
+    "Recovery.",
+    "Detection.",
+    "Lessons Learned.",
+    "Eradication. SECOND YEAR pg. 4747 Unit 3: Web Applications"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Detection."
+  }
+ ]
+}

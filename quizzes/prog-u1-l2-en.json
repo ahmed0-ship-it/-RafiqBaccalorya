@@ -1,0 +1,294 @@
+{
+ "id": "prog-u1-l2-en",
+ "subject": "programming",
+ "unit": "1",
+ "lesson": "كيف يعمل الذكاء الاصطناعي",
+ "lessonEn": "How Artificial Intelligence Works",
+ "lang": "en",
+ "unitBook": "Unit 1 — Lesson 1-2",
+ "title": "Choose the Correct Answer — How Artificial Intelligence Works",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the broad field that includes computer systems capable of performing tasks such as learning, prediction, and speech and image recognition?",
+   "options": [
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Generative AI"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Artificial Intelligence"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is Machine Learning in the context of the hierarchy of AI technologies?",
+   "options": [
+    "A branch of Artificial Intelligence in which models learn patterns from data.",
+    "A style that relies exclusively on unconnected neural networks.",
+    "A system for generating images and videos exclusively without training data.",
+    "A set of strictly programmed and fixed rules. 10 Part One pg."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A branch of Artificial Intelligence in which models learn patterns from data."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which term describes a Machine Learning style that relies on multi-layer neural networks to learn complex representations and patterns?",
+   "options": [
+    "Machine Learning",
+    "Generative AI",
+    "Deep Learning",
+    "Spam Filter"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Deep Learning"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the primary function of Generative AI systems?",
+   "options": [
+    "Programming explicit rules for old computers.",
+    "Creating new content such as text, images, audio, and software.",
+    "Classifying spam emails only without generating content.",
+    "Operating integrated circuits according to Moore’s Law. SECOND YEAR pg. 1111 Second Period Week: ………. Date: ………."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Creating new content such as text, images, audio, and software."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following technologies do most modern Generative AI systems rely on to create new content?",
+   "options": [
+    "Explicitly programmed rules",
+    "Deep Learning models and neural networks",
+    "Edge Computing and Moore’s Law",
+    "Fixed classical bits"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Deep Learning models and neural networks"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does the term “hallucination” mean when Generative AI produces text?",
+   "options": [
+    "Producing text that appears reasonable and logical but is factually incorrect.",
+    "Completely stopping the response due to an Internet connection failure.",
+    "Generating images that are 100% accurate and perfectly match reality.",
+    "Classifying spam emails with extremely high accuracy."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Producing text that appears reasonable and logical but is factually incorrect."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is NOT an appropriate example of a Generative AI application?",
+   "options": [
+    "ChatGPT for generating text",
+    "AI tools for generating images",
+    "A spam filter",
+    "Tools for generating audio and sound clips"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A spam filter"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What are the basic components of an Artificial Neural Network (ANN) that enable it to learn complex patterns from data?",
+   "options": [
+    "Connected layers containing neurons whose weights change during training",
+    "A set of vacuum tubes and simple electrical circuits",
+    "Fixed programming rules written using purely linear algorithms",
+    "Manual switches for controlling the flow of electric current in the processor Third Period Weekly Assessment Week: ………. Date: ………."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Connected layers containing neurons whose weights change during training"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a branch of Artificial Intelligence in which models learn patterns from data to make predictions or classifications without explicitly programming every rule?",
+   "options": [
+    "Deep Learning",
+    "Machine Learning",
+    "Generative Artificial Intelligence",
+    "Cloud Computing SECOND YEAR"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Machine Learning"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A Machine learning style that relies on multi-layer neural networks to learn complex representations and patterns, such as image analysis and speech recognition, is:",
+   "options": [
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Generative Artificial Intelligence",
+    "Traditional Programming"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Deep Learning"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A computer system inspired, in a simplified way, by the idea of interconnected neurons, whose weights change during training, is:",
+   "options": [
+    "Qubit",
+    "Artificial Neural Network",
+    "Classical Bit",
+    "Moore’s Law"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Artificial Neural Network"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "When Generative AI produces text that appears reasonable but is factually incorrect, this phenomenon is called:",
+   "options": [
+    "Hallucination",
+    "Quantum Superposition",
+    "Edge Computing",
+    "Linear Processing"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Hallucination"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a direct example of a Machine Learning application?",
+   "options": [
+    "Spam filters and product recommendations",
+    "Generating complex artistic images and videos",
+    "Processing data on edge devices in vehicles",
+    "Operating integrated circuits according to Moore’s Law 14 Part One"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Spam filters and product recommendations"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the accurate description of Generative Artificial Intelligence (GenAI)?",
+   "options": [
+    "A system limited to classifying spam emails and removing viruses.",
+    "Artificial Intelligence that uses Deep Learning to generate new data such as text and images.",
+    "A computing technology that uses quantum mechanics and parallel processing.",
+    "A simple neural network with only one input layer and one output layer."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Artificial Intelligence that uses Deep Learning to generate new data such as text and images."
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What are the layers between the input layer and the output layer in an Artificial Neural Network called?",
+   "options": [
+    "Hidden layers.",
+    "Edge layers.",
+    "Cloud layers.",
+    "Linear layers."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Hidden layers."
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What should learners do to avoid the risks of hallucination when using Generative AI to prepare their school reports?",
+   "options": [
+    "Rely completely on the outputs without any human review.",
+    "Verify the outputs and their sources and compare them with reliable facts.",
+    "Completely and permanently avoid using phones and computers.",
+    "Copy the generated texts exactly and submit them directly to the teacher."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Verify the outputs and their sources and compare them with reliable facts."
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Most current Artificial Intelligence systems are designed to perform:",
+   "options": [
+    "A specific task or a limited set of tasks (Narrow AI)",
+    "Fully simulate human consciousness in all fields without limitations",
+    "Manually program old household electrical devices",
+    "Manage global military communication networks only"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A specific task or a limited set of tasks (Narrow AI)"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following technologies is most suitable for complex image analysis and advanced speech recognition?",
+   "options": [
+    "Deep Learning based on multi-layer neural networks",
+    "Manually programmed rules using fixed linear methods",
+    "Traditional Cloud Computing without Artificial Intelligence",
+    "E-commerce and Cashless Payment"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Deep Learning based on multi-layer neural networks"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the main benefit of the speed provided by Generative AI to students when preparing reports?",
+   "options": [
+    "Helping complete tasks quickly while requiring attention to the risk of inaccurate information",
+    "Automatically guaranteeing that all information is 100% accurate",
+    "Completely eliminating the need for books and official school sources",
+    "Completely preventing hallucination"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Helping complete tasks quickly while requiring attention to the risk of inaccurate information"
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the appropriate procedure to follow when using Generative AI tools for assignments and projects?",
+   "options": [
+    "Always verify the accuracy of the information and review the original sources and references",
+    "Consider everything produced by AI tools to be absolute scientific facts that cannot be questioned",
+    "Avoid writing any school research and rely entirely on Artificial Intelligence",
+    "Submit AI-generated outputs without reading or reviewing them 16 Part One pg. 16 Unit One: Information Technology and Society"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Always verify the accuracy of the information and review the original sources and references"
+  }
+ ]
+}

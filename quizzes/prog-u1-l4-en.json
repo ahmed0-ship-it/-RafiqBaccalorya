@@ -1,0 +1,280 @@
+{
+ "id": "prog-u1-l4-en",
+ "subject": "programming",
+ "unit": "1",
+ "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+ "lessonEn": "Ethical Issues of Artificial Intelligence",
+ "lang": "en",
+ "unitBook": "Unit 1 — Lesson 1-4",
+ "title": "Choose the Correct Answer — Ethical Issues of Artificial Intelligence",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options is an inappropriate or incorrect reason for the emergence of algorithmic bias?",
+   "options": [
+    "Biased training data",
+    "Reflection of prior discriminatory biases in the data",
+    "The computer's processing speed is slow.",
+    "Insufficient data on certain characteristics"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The computer's processing speed is slow."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What does the term \"algorithmic bias\" represent in artificial intelligence systems?",
+   "options": [
+    "Biases in AI outputs can lead to unfair or harmful results.",
+    "A technology that enables humans to understand why artificial intelligence has reached a specific decision.",
+    "Proper handling and protection of personal data",
+    "Identifying the entities responsible for the system, its decisions, and its effects."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Biases in AI outputs can lead to unfair or harmful results."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options represents the precise concept of \"training data\"?",
+   "options": [
+    "The examples from which an AI system learns its patterns prior to use.",
+    "A technique that enables humans to understand the reason behind a specific judgment made by the AI.",
+    "Identifying the parties responsible for the system, its decisions, and its impacts",
+    "Avoiding unfair discrimination against any individual or group"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The examples from which an AI system learns its patterns prior to use."
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is one of the privacy issues associated with artificial intelligence?",
+   "options": [
+    "Improving AI computing speed",
+    "Creating AI for creative work",
+    "Identifying and tracking individuals using facial recognition technology.",
+    "Increasing microprocessor efficiency"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Identifying and tracking individuals using facial recognition technology."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the term that describes the technology enabling humans to understand the factors and reasons that led an artificial intelligence to make a specific decision?",
+   "options": [
+    "Cloud Computing.",
+    "Explainable artificial intelligence (XAI).",
+    "edge computing",
+    "algorithmic bias 24 Part One"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Explainable artificial intelligence (XAI)."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the fundamental difference between responsibility and accountability, as explained in the lesson?",
+   "options": [
+    "Responsibility entails demonstrating the decision-making process, whereas accountability entails prompt handling.",
+    "Responsibility relates to defining the roles and duties of the parties, whereas accountability entails identifying the entities that can be held answerable based on their roles.",
+    "Accountability is the technique of understanding the logic of artificial intelligence, whereas responsibility is the collection of data.",
+    "There is no difference between them; they are synonymous terms."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Responsibility relates to defining the roles and duties of the parties, whereas accountability entails identifying the entities that can be held answerable based on their roles."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Among the fundamental principles of AI ethics, which principle requires avoiding unfair discrimination against any specific individual or group?",
+   "options": [
+    "Transparency",
+    "Accountability",
+    "Fairness",
+    "Privacy Protection"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Fairness"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the principle that refers to providing clear and appropriate information about the system, its use, the decision-making process, and its limitations?",
+   "options": [
+    "Fairness",
+    "Transparency",
+    "Privacy Protection",
+    "Accountability SECOND YEAR pg. 2525 Third Period Weekly Assessment Week: ………. Date: ………."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Transparency"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A pattern in the outputs of Artificial Intelligence that leads to unfair or harmful results and arises from data or system design is called:",
+   "options": [
+    "Explainable Artificial Intelligence (XAI)",
+    "Algorithmic Bias",
+    "Absolute Transparency",
+    "Privacy Protection"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Algorithmic Bias"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A technique that allows humans to understand the reason behind an AI system’s decision, provides meaningful judgment, and helps avoid the Black Box problem is:",
+   "options": [
+    "Explainable Artificial Intelligence (XAI)",
+    "edge computing",
+    "Training Data",
+    "Algorithmic Bias"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Explainable Artificial Intelligence (XAI)"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The principle concerned with handling personal information appropriately and protecting it is:",
+   "options": [
+    "Fairness",
+    "Transparency",
+    "Privacy Protection",
+    "Accountability 26 Part One"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Privacy Protection"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Identifying the parties responsible for the system, its decisions, its impacts, and ensuring that they can be held accountable according to their roles represents the principle of:",
+   "options": [
+    "Transparency",
+    "Fairness",
+    "Accountability",
+    "Privacy Protection"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Accountability"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The examples from which an Artificial Intelligence system learns its patterns before being used, and which directly affect the quality of its outputs, are called:",
+   "options": [
+    "Training Data",
+    "Peripheral Devices",
+    "Operating Algorithms",
+    "Random Memory"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Training Data"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Providing clear and appropriate information about the system, its use, the decision-making process, and its limitations is an accurate definition of the principle of:",
+   "options": [
+    "Fairness",
+    "Accountability",
+    "Transparency",
+    "Privacy Protection"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Transparency"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Avoiding unfair discrimination against any individual or specific group in Artificial Intelligence judgments and outputs represents the principle of:",
+   "options": [
+    "Fairness",
+    "Privacy Protection",
+    "Transparency",
+    "Accountability SECOND YEAR"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Fairness"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The method or technique that helps humans understand the factors that contributed to the system reaching a specific output or decision is:",
+   "options": [
+    "Algorithmic Bias",
+    "Explainable Artificial Intelligence (XAI)",
+    "Mass Data Collection",
+    "Network Auditing"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Explainable Artificial Intelligence (XAI)"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Identifying the roles and duties of the parties involved in developing, operating, and using the system (developer, operator, and user) refers to the concept of:",
+   "options": [
+    "Accountability",
+    "Algorithmic Bias",
+    "Training Data",
+    "Transparency"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Accountability"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A system or technology that collects large amounts of online behavioral data and allows individuals to be tracked in public places may create concerns related to:",
+   "options": [
+    "Algorithm Efficiency",
+    "Privacy Protection",
+    "Memory Efficiency",
+    "Moore’s Law 28 Part One"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Privacy Protection"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options is a clear example of bias in artificial intelligence systems?",
+   "options": [
+    "A hiring system that unfairly favors a particular group, or a facial recognition system with lower accuracy for certain groups.",
+    "A program for organizing personal folders and files on the local computer.",
+    "An application for calculating simple mathematical operations and geometric operations.",
+    "A tool for editing landscape photos and enhancing their lighting. SECOND YEAR pg. 2929 Unit Two: Cyber security"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A hiring system that unfairly favors a particular group, or a facial recognition system with lower accuracy for certain groups."
+  }
+ ]
+}

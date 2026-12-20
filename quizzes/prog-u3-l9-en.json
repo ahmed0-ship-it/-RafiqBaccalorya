@@ -1,0 +1,266 @@
+{
+ "id": "prog-u3-l9-en",
+ "subject": "programming",
+ "unit": "3",
+ "lesson": "طرق الاتصال في تطبيقات الويب",
+ "lessonEn": "Communication Methods in Web Applications",
+ "lang": "en",
+ "unitBook": "Unit 3 — Lesson 3-2",
+ "title": "Choose the Correct Answer — Communication Methods in Web Applications",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The client in web applications is:",
+   "options": [
+    "The server that processes requests.",
+    "The program or device that sends requests.",
+    "The database.",
+    "The communication protocol."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The program or device that sends requests."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "When sending login information, it is preferable to use:",
+   "options": [
+    "GET",
+    "POST",
+    "200",
+    "404"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: POST"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Status code 200 means:",
+   "options": [
+    "Internal server error.",
+    "Successful request.",
+    "Resource not found.",
+    "Unauthorized request. SECOND YEAR"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Successful request."
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Status code 404 indicates:",
+   "options": [
+    "Successful request.",
+    "Resource not found. Second Period",
+    "Internal server error.",
+    "Secure connection. Week: …… Date: .../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Resource not found. Second Period"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The main difference between HTTP and HTTPS is:",
+   "options": [
+    "HTTPS uses TLS encryption.",
+    "HTTPS does not support POST.",
+    "HTTP is always faster.",
+    "HTTP uses JSON."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: HTTPS uses TLS encryption."
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "JSON format is used for:",
+   "options": [
+    "Designing the user interface.",
+    "Encrypting communication.",
+    "Exchanging structured data.",
+    "Determining status codes."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Exchanging structured data."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The API is:",
+   "options": [
+    "database.",
+    "Security protocol.",
+    "A set of rules for inter-program communication.",
+    "Data format."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A set of rules for inter-program communication."
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "When displaying data from the server, it is typically used:",
+   "options": [
+    "POST.",
+    "500.",
+    "GET.",
+    "HTTPS. pg. 54 Third Period Weekly assessments Week: ...... Date: .../.../........"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: GET."
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following represents the role of the Client in a web application?",
+   "options": [
+    "Processing requests on the server.",
+    "Storing data in the database.",
+    "Sending requests to obtain data.",
+    "Determining the target audience for posts."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Sending requests to obtain data."
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is usually used to request a resource or data from the server?",
+   "options": [
+    "POST",
+    "API",
+    "GET",
+    "JSON"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: GET"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is a common format for exchanging data between applications?",
+   "options": [
+    "HTML",
+    "JSON",
+    "CSS",
+    "SQL"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: JSON"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Status code 404 means:",
+   "options": [
+    "Successful request.",
+    "Internal server error.",
+    "The requested resource does not exist.",
+    "The request was not sent."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The requested resource does not exist."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is usually used to send form data to the server?",
+   "options": [
+    "GET",
+    "API",
+    "POST",
+    "JSON"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: POST"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which interface allows applications to communicate and exchange data?",
+   "options": [
+    "HTML",
+    "CSS",
+    "API",
+    "SQL"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: API"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Choose an example of a data format used for exchanging information between applications.",
+   "options": [
+    "XML",
+    "PHP",
+    "JSON",
+    "Java"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: JSON"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "One of these techniques typically involves requesting a web page or search results.",
+   "options": [
+    "POST",
+    "GET",
+    "API",
+    "JSON 56 Part One"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: GET"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which text format is used to represent structured data using objects and arrays?",
+   "options": [
+    "HTML",
+    "CSS",
+    "JSON",
+    "SQL"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: JSON"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is used to secure communication between the client and server and prevent eavesdropping?",
+   "options": [
+    "HTTP",
+    "API",
+    "HTTPS",
+    "JSON"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: HTTPS"
+  }
+ ]
+}

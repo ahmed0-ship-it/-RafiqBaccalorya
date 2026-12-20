@@ -1,0 +1,294 @@
+{
+ "id": "prog-u1-l1-en",
+ "subject": "programming",
+ "unit": "1",
+ "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+ "lessonEn": "Development of Information Technology and Social Transformation",
+ "lang": "en",
+ "unitBook": "Unit 1 — Lesson 1-1",
+ "title": "Choose the Correct Answer — Development of Information Technology and Social Transformation",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options represents the main technology or event associated with the 1970s and 1980s?",
+   "options": [
+    "The emergence of smartphones",
+    "The widespread use of personal computers (PCs)",
+    "The spread of cloud computing",
+    "The availability of the Internet for commercial use and the emergence of the World Wide Web"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The widespread use of personal computers (PCs)"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is the empirical observation that describes a historical trend in which the number of transistors in integrated circuits approximately doubles every two years?",
+   "options": [
+    "Cloud computing",
+    "Moore’s Law",
+    "Edge computing",
+    "Quantum superposition"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Moore’s Law"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What term refers to a working style in which a person performs their tasks from home or another remote location using the Internet?",
+   "options": [
+    "Online Learning",
+    "E-commerce",
+    "Remote Work",
+    "Cashless Payment"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Remote Work"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by “Social Networking Service” (SNS)?",
+   "options": [
+    "Platforms that allow users to communicate, post and share information.",
+    "Buying and selling goods and services through the Internet.",
+    "Paying for goods or services using non-cash methods.",
+    "A learning style in which lessons are delivered online."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Platforms that allow users to communicate, post and share information."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technology processes data directly on the device instead of sending it to the cloud, in order to reduce delays in decision-making?",
+   "options": [
+    "Cloud Computing",
+    "Quantum Computing",
+    "Edge Computing",
+    "Social Networking Services"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Edge Computing"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following accurately describes Augmented Reality (AR)?",
+   "options": [
+    "A technology that places the user in a completely computer-generated virtual environment.",
+    "A technology that adds digital elements or information to a real-world scene.",
+    "A computing style that uses the principles of quantum mechanics to process information.",
+    "A system for making payments using electronic money and QR codes. 4 Part One pg."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A technology that adds digital elements or information to a real-world scene."
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What distinguishes a (qubit) from a classical bit in quantum computing?",
+   "options": [
+    "It holds one definite state, either 0 or 1, at any given time.",
+    "It uses the principle of quantum superposition to exist as a combination of 0 and 1 at the same time.",
+    "It relies only on traditional integrated circuits and a stable electric current.",
+    "Its use is limited exclusively to simple calculations."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: It uses the principle of quantum superposition to exist as a combination of 0 and 1 at the same time."
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by “Cashless Payment”?",
+   "options": [
+    "Buying and selling goods and services in physical stores using paper money.",
+    "Paying for goods or services using non-cash methods, such as cards, mobile applications, or QR codes.",
+    "Working from home using the Internet and email.",
+    "Providing lessons and study materials to users online. SECOND YEAR pg. 5 5 Third Period Weekly Assessment Week: ………. Date: ………."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Paying for goods or services using non-cash methods, such as cards, mobile applications, or QR codes."
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "During which period did the Internet become available for commercial use and the World Wide Web emerge, leading to wider global access to information?",
+   "options": [
+    "The 1940s and 1960s",
+    "The 1990s",
+    "The 1970s and 1980s",
+    "From the second decade of the 21st century onward"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The 1990s"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technology uses artificial intelligence to assist in driving a vehicle by using cameras and sensors to perceive its surroundings and make decisions?",
+   "options": [
+    "Cloud Computing",
+    "Autonomous Driving",
+    "Virtual Reality",
+    "Quantum Computing 6 Part One"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Autonomous Driving"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which term refers to information technology resources provided as a service over the Internet to support big data analysis and artificial intelligence?",
+   "options": [
+    "Cloud Computing",
+    "Edge Computing",
+    "Classical Bit",
+    "Quantum Superposition"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Cloud Computing"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following correctly describes Virtual Reality (VR)?",
+   "options": [
+    "A technology that adds digital information to images of the real world.",
+    "A technology that places the user in a computer-generated virtual environment.",
+    "A technology that processes data directly on the device without using the cloud.",
+    "A system for making payments using electronic money and QR codes."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: A technology that places the user in a computer-generated virtual environment."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The period that witnessed the emergence of smartphones and the rapid spread of mobile Internet was:",
+   "options": [
+    "The 1960s and 1970s",
+    "The 2000s",
+    "The 1990s",
+    "The 1940s SECOND YEAR pg. 7"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The 2000s"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A technology that adds digital elements or information to a real-world scene is known as:",
+   "options": [
+    "Virtual Reality (VR)",
+    "Autonomous Driving",
+    "Augmented Reality (AR)",
+    "Quantum Computing"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Augmented Reality (AR)"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following observations accurately describes what Moore’s Law states?",
+   "options": [
+    "The number of transistors in an integrated circuit approximately doubles every two years.",
+    "The number of transistors remains constant and never changes over time.",
+    "Power consumption in traditional computers doubles every year.",
+    "Computing and data-processing capabilities decrease over the years."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: The number of transistors in an integrated circuit approximately doubles every two years."
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A learning and training style in which lessons and study materials are delivered entirely or partially over the Internet is called:",
+   "options": [
+    "E-commerce",
+    "Remote Work",
+    "Online Learning",
+    "Cashless Payment"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Online Learning"
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Electronic computers began to emerge and were mainly used for military purposes and scientific calculations, such as the ENIAC, which used vacuum tubes, during the:",
+   "options": [
+    "1940s",
+    "1970s",
+    "1990s",
+    "2000s"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: 1940s"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A computing style that uses the principles of quantum mechanics to process information and may provide an advantage for certain types of problems is:",
+   "options": [
+    "Edge Computing",
+    "Quantum Computing",
+    "Cashless Payment",
+    "Social Networking Services"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Quantum Computing"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Platforms that allow users to communicate, post, and share content quickly and are highly effective at spreading information are:",
+   "options": [
+    "Social Networking Services (SNS)",
+    "E-commerce",
+    "Remote Work",
+    "Cloud Computing"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Social Networking Services (SNS)"
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A working style in which a person performs their tasks and duties from home or another remote location using communication technologies and the Internet is called:",
+   "options": [
+    "Online Learning",
+    "Remote Work",
+    "Autonomous Driving",
+    "Edge Computing SECOND YEAR pg. 9 9 Unit One: Information Technology and Society"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Remote Work"
+  }
+ ]
+}

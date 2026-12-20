@@ -1,0 +1,294 @@
+{
+ "id": "prog-u2-l5-en",
+ "subject": "programming",
+ "unit": "2",
+ "lesson": "تقنيات التشفير والمصادقة",
+ "lessonEn": "Encryption and Authentication Technologies",
+ "lang": "en",
+ "unitBook": "Unit 2 — Lesson 2-1",
+ "title": "Choose the Correct Answer — Encryption and Authentication Technologies",
+ "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+ "exercises": "Objective Questions (Multiple Choice)",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following technologies is primarily used to encrypt session data quickly and efficiently after the handshake and security agreement have been completed?",
+   "options": [
+    "Public-key cryptography",
+    "Symmetric cryptography",
+    "Digital signature",
+    "Digital certificate"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Symmetric cryptography"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What are the steps for establishing a secure connection and verifying the identity of the server and domain name through HTTPS called?",
+   "options": [
+    "TLS handshake",
+    "Digital signature",
+    "Two-factor authentication",
+    "Symmetric cryptography"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: TLS handshake"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options represents two factors from two completely different categories (knowledge and possession) used in two-factor authentication for banking services?",
+   "options": [
+    "Password + a second text password",
+    "Password + One-Time Password (OTP)",
+    "Fingerprint + facial recognition",
+    "Paper ID card + username only"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Password + One-Time Password (OTP)"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What is meant by the term Multi-Factor Authentication (MFA)?",
+   "options": [
+    "Using one very strong and highly complex password.",
+    "Using two or more factors from different categories, such as knowledge, possession, and biometrics.",
+    "Relying exclusively on a fingerprint for login.",
+    "Using an email address together with a traditional password. Second Period Week: ...... Date:….../.../........"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Using two or more factors from different categories, such as knowledge, possession, and biometrics."
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which technology helps the browser verify the identity of the server and the certificate’s association with the domain name it is connecting to?",
+   "options": [
+    "Symmetric cryptography",
+    "Digital signature",
+    "Digital certificate",
+    "Two-factor authentication"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Digital certificate"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following technologies detects tampering and impersonation and provides evidence supporting non-repudiation?",
+   "options": [
+    "Symmetric cryptography",
+    "Digital signature",
+    "TLS handshake",
+    "Two-factor authentication SECOND YEAR pg. 3131"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Digital signature"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following technologies prevents third parties from reading the content of communication while data is being transmitted over the network?",
+   "options": [
+    "Encryption (using symmetric-key and public-key encryption)",
+    "Digital signature",
+    "Two-factor authentication (2FA)",
+    "Digital certificate"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Encryption (using symmetric-key and public-key encryption)"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is an incorrect example of two-factor authentication because it relies on the same category of factor (knowledge)?",
+   "options": [
+    "Password + a one-time password (OTP) sent to the phone",
+    "Password + fingerprint",
+    "Password + a second secret password",
+    "Password + code from an authentication app Third Period Weekly Assessment Week: ………. Date: ………."
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Password + a second secret password"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The HTTP protocol transmitted over a secure TLS connection, providing data confidentiality and integrity during transit, is known as:",
+   "options": [
+    "HTTPS",
+    "SMTP",
+    "FTP",
+    "DNS"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: HTTPS"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Using two independent factors from different categories to verify identity is known as:",
+   "options": [
+    "Symmetric cryptography",
+    "Digital signature",
+    "Two-factor authentication",
+    "Digital certificate"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Two-factor authentication"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A technology that detects tampering and impersonation, and provides evidence supporting non-repudiation, is:",
+   "options": [
+    "Digital signature",
+    "TLS handshake",
+    "public-key cryptography",
+    "cloud computing"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Digital signature"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options accurately represents the categories of multi-factor authentication (MFA) factors?",
+   "options": [
+    "Knowledge, possession, and biometric traits.",
+    "Speed, efficiency, and cost.",
+    "Public key, private key, and password.",
+    "Wireless connectivity, local area network, and the cloud."
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Knowledge, possession, and biometric traits."
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A pair of linked keys consisting of a public key and a private key used in encryption to secure communication is:",
+   "options": [
+    "A. Public-key encryption",
+    "Quantum Qubit",
+    "Symmetric cryptography",
+    "Classical Bit"
+   ],
+   "answer": 2,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Symmetric cryptography"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A service or system that helps the browser verify the server's identity and the match between the domain name and the digital certificate:",
+   "options": [
+    "Digital signature",
+    "Symmetric cryptography",
+    "Digital certificate",
+    "Two-factor authentication"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: Symmetric cryptography"
+  },
+  {
+   "n": 15,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following options is a valid example of the \"possession\" factor in twofactor authentication?",
+   "options": [
+    "knowing secret question",
+    "one-time password (OTP) sent to the phone or smart card",
+    "user fingerprint",
+    "facial recognition"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: one-time password (OTP) sent to the phone or smart card"
+  },
+  {
+   "n": 16,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Security technology configurations in online stores ensure the protection of registration and payment processes through:",
+   "options": [
+    "Relying on a single technology for rapid implementation.",
+    "combining encryption, certificates, signatures, and two-factor authentication to mitigate multiple risks.",
+    "completely eliminating the use of passkeys",
+    "relying solely on symmetric encryption without any authentication."
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: combining encryption, certificates, signatures, and two-factor authentication to mitigate multiple risks."
+  },
+  {
+   "n": 17,
+   "type": "mcq",
+   "lang": "en",
+   "q": "The steps for establishing a secure connection and agreeing on shared secrets from which session keys are derived are called:",
+   "options": [
+    "TLS handshake",
+    "Symmetric cryptography",
+    "Digital signature",
+    "Digital certificate"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: TLS handshake"
+  },
+  {
+   "n": 18,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Using two or more factors from different categories to verify identity (such as knowledge, possession, and biometric traits) is called:",
+   "options": [
+    "multi-factor authentication (MFA)",
+    "A. Public-key encryption",
+    "TLS handshake",
+    "Symmetric cryptography"
+   ],
+   "answer": 0,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: multi-factor authentication (MFA)"
+  },
+  {
+   "n": 19,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which of the following is an example of the “Biometric traits” factor in the authentication?",
+   "options": [
+    "text password",
+    "fingerprint or facial recognition",
+    "ATM card",
+    "SMS verification code"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: fingerprint or facial recognition"
+  },
+  {
+   "n": 20,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Secure online communication and services depend primarily on:",
+   "options": [
+    "A single, unique, and definitive technology.",
+    "combining cryptography, authentication, certificates, and digital signatures.",
+    "sing only simple passwords.",
+    "eliminating the use of public and private keys. SECOND YEAR pg. 3535 Unit Two: Cybersecurity"
+   ],
+   "answer": 1,
+   "explain": "الإجابة الصحيحة كما وردت في كتاب التقييمات: combining cryptography, authentication, certificates, and digital signatures."
+  }
+ ]
+}
