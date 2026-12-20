@@ -1,11 +1,13 @@
 /* ===== رفيق البكالوريا — Service Worker =====
    بيحفظ هيكل الموقع عشان يفتح من غير نت، وبيجيب أي نسخة جديدة أول ما النت يرجع. */
-const VERSION = "rafiq-shell-v19";
+const VERSION = "rafiq-shell-v20";
 const SHELL = [
   "./",
   "./index.html",
   "./app.html",
-  "./reminders.js",
+  "./reminders-sb.js",
+  "./supabase-adapter.js",
+  "./supabase-config.js",
   "./styles.css",
   "./manifest.webmanifest",
   "./icons/icon-192.png",

@@ -6426,12 +6426,15 @@ window.__CONTENT__ = {
 })();
 </script>
 <!-- إعدادات Appwrite: تقدر تحط القيم في الملف ده بدل ما تكون جوه الصفحة -->
-<script src="appwrite-config.js?v=4"></script>
+<script src="supabase-config.js?v=1"></script>
+<script>/* شيم: الكود بيسأل على RAFIQ_APPWRITE_CONFIG */
+window.RAFIQ_APPWRITE_CONFIG = (function(){var c=window.RAFIQ_SUPABASE_CONFIG||{};return {endpoint:c.url,projectId:"supabase",databaseId:"public",tables:c.tables||{}};})();
+</script>
 <script type="module">
 /* ===== رفيق البكالوريا — الحسابات والفرق (Appwrite) ===== */
 window.__RAFIQ_MODULE_LOADED = true;
 import { Client, Account, TablesDB, Teams, ID, Query, Permission, Role }
-  from "./appwrite-sdk.js?v=4";
+  from "./supabase-adapter.js?v=1";
 
 /* إعدادات مشروع Appwrite بتاع المستخدم.
    القيم الافتراضية هنا، وتقدر تحطها في appwrite-config.js لو حبيت تفصلها عن الكود. */
@@ -9389,8 +9392,11 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
+<script>/* المساعد على Supabase Edge Function (Gemini أساسي + Groq بديل) */
+  window.RAFIQ_AI_API = 'https://ypjibycpnsskbmgdjfka.supabase.co/functions/v1/rafiq-ai';
+</script>
 <script src="ai.js?v=52" defer></script>
-<script type="module" src="reminders.js?v=1"></script>
+<script type="module" src="reminders-sb.js?v=1"></script>
 
 <script>
 /* زرار التحديث: بيلغي الـ service worker ويمسح الكاش ويفتح الصفحة من جديد — عشان يجيب آخر نسخة */
