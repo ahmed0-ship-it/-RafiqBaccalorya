@@ -1180,6 +1180,8 @@
     open: openPanel,
     close: closePanel,
     setChatReset: setChatReset,
+    /* للاختبار: بنحط حالة "المرجع" زي ما الصفحة بتبدأ من غير قياس */
+    _kbSet: function (baseline, latched) { closedH = baseline || 0; kbLatch = !!latched; lastAvail = -1; lastVb = -1; return true; },
     _kbProbe: function () {
       var vv = window.visualViewport;
       return {
