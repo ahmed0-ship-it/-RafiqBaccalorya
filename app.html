@@ -6752,13 +6752,11 @@ function awApi() {
     /* الدخول بجوجل: Appwrite بيعمل redirect للصفحة نفسها وبعدها الجلسة بتبقى موجودة */
     signInGoogle() {
       const here = location.origin + location.pathname;
-      const base = String(CFG.endpoint || "").replace(/\/+$/, "");
-      const url = base + "/account/sessions/oauth2/google?project=" + encodeURIComponent(CFG.projectId) +
-        "&success=" + encodeURIComponent(here) + "&failure=" + encodeURIComponent(here);
-      let opened = null;
-      try { opened = window.open(url, "_blank"); } catch (e) { opened = null; }
-      if (!opened) { try { location.href = url; } catch (e) {} }
-      setTimeout(function () { showOAuthFallback(url); }, 1600);
+      /* الدخول بجوجل بقى على Supabase (authorize → رجوع بالجلسة في الـhash) */
+      const url = String(CFG.endpoint || "").replace(/\/+$/, "") + "/auth/v1/authorize?provider=google&redirect_to=" +
+        encodeURIComponent(here);
+      try { location.href = url; } catch (e) {}
+      setTimeout(function () { showOAuthFallback(url); }, 2500);
       return new Promise(function () {});
     },
     /* رجوع من جوجل: Appwrite بيرجّع userId و secret في الرابط */
@@ -9395,7 +9393,7 @@ if ("serviceWorker" in navigator) {
 <script>/* المساعد على Supabase Edge Function (Gemini أساسي + Groq بديل) */
   window.RAFIQ_AI_API = 'https://ypjibycpnsskbmgdjfka.supabase.co/functions/v1/rafiq-ai';
 </script>
-<script src="ai.js?v=52" defer></script>
+<script src="ai.js?v=53" defer></script>
 <script type="module" src="reminders-sb.js?v=1"></script>
 
 <script>

@@ -55,6 +55,26 @@ function writeSession(s) {
   } catch (e) {}
 }
 
+/* Supabase بيرجّع جلسة جوجل في #hash — بنحوّلها لجلسة محفوظة وننضّف الرابط */
+function pickHashSession() {
+  try {
+    var h = String(location.hash || "").replace(/^#/, "");
+    if (!h || h.indexOf("access_token=") < 0) return;
+    var p = new URLSearchParams(h);
+    var access = p.get("access_token") || "";
+    var refresh = p.get("refresh_token") || "";
+    if (!access) return;
+    writeSession({
+      access_token: access,
+      refresh_token: refresh,
+      expires_at: Date.now() + (parseInt(p.get("expires_in") || "3600", 10) * 1000),
+      user: null
+    });
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  } catch (e) {}
+}
+pickHashSession();
+
 function errOf(status, body, fallback) {
   const msg = (body && (body.message || body.error_description || body.error || body.msg)) || fallback || "error";
   const e = { code: status, message: msg, type: (body && (body.error_code || body.code)) || "" };
@@ -126,6 +146,17 @@ class Account {
       user: j.user
     });
     return { $id: (j.user && j.user.id) || "", userId: (j.user && j.user.id) || "" };
+  }
+
+  /* الدخول بجوجل: بنروح لصفحة Supabase authorize وهي ترجّع لنا الجلسة في الـhash */
+  createOAuth2Session(opts) {
+    var o = opts || {};
+    var provider = String(o.provider || "google").toLowerCase();
+    var back = o.success || (location.origin + location.pathname);
+    var url = BASE + "/auth/v1/authorize?provider=" + encodeURIComponent(provider) +
+      "&redirect_to=" + encodeURIComponent(back);
+    try { location.href = url; } catch (e) {}
+    return new Promise(function () {});
   }
 
   /* جوجل: Supabase بيرجّع التوكن في الرابط (implicit) — الكود هنا بيحوّله لجلسة */
