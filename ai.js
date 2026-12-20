@@ -1069,11 +1069,13 @@
         if (!document.body.contains(dbg)) { document.body.appendChild(dbg); }
         var vv = window.visualViewport;
         var r = input.getBoundingClientRect();
+        var fr = panel.querySelector('.rai-foot');
         dbg.textContent =
           'innerH ' + window.innerHeight +
           '\nvv.h   ' + (vv ? Math.round(vv.height) : '-') +
           '\nvv.top ' + (vv ? Math.round(vv.offsetTop) : '-') +
           '\ninputB ' + Math.round(r.bottom) +
+          '\nfootB  ' + (fr ? Math.round(fr.getBoundingClientRect().bottom) : '-') +
           '\nvb     ' + visibleBottom() +
           '\nshift  ' + pinShift;
       }, 200);
