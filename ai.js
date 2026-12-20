@@ -173,6 +173,7 @@
     '#view-assistant .page-head{display:none}' +
     'body.rai-page-open .topbar{position:fixed;top:0;inset-inline:0;z-index:60;background:var(--topbar-bg)}' +
     'body.rai-page-open{overflow:hidden}' +
+    'html.rai-page-open{overflow:hidden}' +
     'body.rai-page-open footer{display:none!important}' +
 
 
@@ -919,6 +920,7 @@
   function syncHeaderPin() {
     var on = !!(pageHost && !pageHost.hidden && !pageHost.hasAttribute('hidden'));
     document.body.classList.toggle('rai-page-open', on);
+    document.documentElement.classList.toggle('rai-page-open', on);
     var h = document.querySelector('header.topbar') || document.querySelector('.topbar');
     document.body.style.paddingTop = on && h ? Math.round(h.getBoundingClientRect().height) + 'px' : '';
   }
