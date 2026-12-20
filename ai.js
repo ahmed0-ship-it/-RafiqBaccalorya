@@ -64,15 +64,13 @@
   }
 
   var css = '' +
-    'body{padding-bottom:calc(132px + env(safe-area-inset-bottom))}' +
-    '@media (min-width:860px){body{padding-bottom:72px}}' +
-    '#rafiq-ai-btn{position:fixed;inset-inline-end:14px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:70;' +
-    'display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;' +
-    'background:linear-gradient(180deg,var(--gold-light),var(--gold));color:#171307;font-weight:800;font-size:13.5px;' +
-    'box-shadow:0 14px 30px -14px rgba(0,0,0,.7);cursor:pointer}' +
-    '#rafiq-ai-btn .dot-ai{width:8px;height:8px;border-radius:50%;background:#171307;opacity:.55}' +
-    '#rafiq-ai{position:fixed;inset-inline-end:10px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:71;' +
-    'width:min(420px,calc(100vw - 20px));height:min(72vh,600px);display:none;flex-direction:column;' +
+    '#rafiq-ai-btn{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:0 0 40px;' +
+    'border-radius:12px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--gold-light);cursor:pointer;padding:0}' +
+    '#rafiq-ai-btn:hover{border-color:var(--gold);color:var(--gold)}' +
+    '#rafiq-ai-btn svg{width:20px;height:20px;display:block}' +
+    '#rafiq-ai-btn .dot-ai{display:none}' +
+    '#rafiq-ai{position:fixed;inset-inline-end:10px;top:68px;z-index:71;' +
+    'width:min(420px,calc(100vw - 20px));height:min(72vh,600px);max-height:calc(100vh - 80px);display:none;flex-direction:column;' +
     'background:var(--bg-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;' +
     'box-shadow:0 26px 60px -24px rgba(0,0,0,.85);direction:rtl;text-align:right}' +
     '#rafiq-ai.on{display:flex}' +
@@ -175,11 +173,23 @@
   var ICON_SPK_OFF = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9H4z"/>' +
     '<path d="M16 9l5 6M21 9l-5 6"/></svg>';
 
+  var ICON_AI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<path d="M12 3.2c.42 3.1 1.9 5.3 5 6.5-3.1 1.2-4.58 3.4-5 6.5-.42-3.1-1.9-5.3-5-6.5 3.1-1.2 4.58-3.4 5-6.5z"/>' +
+    '<path d="M17.6 15.4c.2 1.5.95 2.55 2.45 3.1-1.5.55-2.25 1.6-2.45 3.1-.2-1.5-.95-2.55-2.45-3.1 1.5-.55 2.25-1.6 2.45-3.1z"/>' +
+    '<path d="M5.2 15.6c.16 1.2.76 2.04 1.96 2.48-1.2.44-1.8 1.28-1.96 2.48-.16-1.2-.76-2.04-1.96-2.48 1.2-.44 1.8-1.28 1.96-2.48z"/></svg>';
+
   var btn = document.createElement('button');
   btn.id = 'rafiq-ai-btn';
   btn.type = 'button';
-  btn.innerHTML = '<span class="dot-ai"></span> مساعد رفيق';
-  document.body.appendChild(btn);
+  btn.className = 'icon-btn rafiq-ai-hbtn';
+  btn.setAttribute('aria-label', 'مساعد رفيق');
+  btn.setAttribute('title', 'مساعد رفيق');
+  btn.innerHTML = ICON_AI;
+  var bellWrap = document.querySelector('.notif-wrap');
+  var topbar = document.querySelector('header.topbar') || document.querySelector('.topbar');
+  if (bellWrap && bellWrap.parentNode) bellWrap.parentNode.insertBefore(btn, bellWrap);
+  else if (topbar) topbar.appendChild(btn);
+  else btn.hidden = true;   /* صفحة من غير هيدر: مفيش زرار عائم */
 
   var panel = document.createElement('section');
   panel.id = 'rafiq-ai';
