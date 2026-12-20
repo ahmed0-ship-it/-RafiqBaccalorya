@@ -172,7 +172,8 @@
   "essays": [
     {
       "q": "Explain the difference between biased and hedged (neutral) language, and rewrite this sentence in neutral, hedged language: “Social media destroys teenagers' confidence.”",
-      "a": "Biased language states an opinion as if it were established fact: it uses absolute words like all, everyone, always, completely and destroys, and it leaves no room for counter-evidence. Hedged or neutral language reports what the evidence supports and marks how strong that support is, using expressions such as some research suggests, may, could, certain types of, and tends to. A neutral rewrite of “Social media destroys teenagers' confidence” is: “Research indicates that excessive social media use may negatively affect some teenagers' self-esteem.” The claim is still critical, but it is limited to excessive use, to some teenagers, and to a possible effect, which is what the evidence can actually support."
+      "a": "Biased language states an opinion as if it were established fact: it uses absolute words like all, everyone, always, completely and destroys, and it leaves no room for counter-evidence. Hedged or neutral language reports what the evidence supports and marks how strong that support is, using expressions such as some research suggests, may, could, certain types of, and tends to. A neutral rewrite of “Social media destroys teenagers' confidence” is: “Research indicates that excessive social media use may negatively affect some teenagers' self-esteem.” The claim is still critical, but it is limited to excessive use, to some teenagers, and to a possible effect, which is what the evidence can actually support.",
+      "src": "Writing task (pp. 3–17)"
     },
     {
       "q": "Find the words or phrases from the text that could meaningfully replace: 1. rhetorical question  2. bias  3. curated  4. the highlight-reel effect  5. intensifier",
