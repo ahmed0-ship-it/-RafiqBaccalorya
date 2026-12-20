@@ -879,6 +879,7 @@
     }).then(function () {
       state.busy = false;
       sendBtn.disabled = false;
+      kickPin(2000);
     });
   }
 
@@ -901,28 +902,36 @@
   }
 
   /* ===== الكيبورد على الموبايل: خانة الكتابة تلزق فوقه =====
-     بنقيس فرق الارتفاع بين النافذة و visualViewport (اللي بيصغر لما الكيبورد يفتح)،
-     وبنحرّك الخانة بنفس الفرق — نفس السلوك في المتصفح وفي WebView بتاع الأندرويد. */
-  var kbBase = 0;
-  /* الارتفاع المرجعي = الشاشة من غير كيبورد. بنحتفظ بيه عشان نحسب ارتفاع الكيبورد
-     صح في الحالتين: WebView بيفضل فيه innerHeight زي ما هو، أو WebView بيصغّر innerHeight. */
-  function baseH() {
-    return Math.max(window.innerHeight || 0, window.__raiBaseH || 0, kbBase || 0);
-  }
-  function kbHeight() {
-    var base = baseH();
+     الطريقة: بنحسب آخر "شاشة ظاهرة" (آخر الكيبورد لما يكون مفتوح) من أكتر من مصدر،
+     وبناخد الأصغر (يعني لو أي مصدر قال إن الشاشة اتقلّصت، بنمشي وراه)،
+     وبعدين بنحسب ارتفاع العمود كل ما الرقم يتغيّر — في لوب مستمر، مش مرة واحدة.
+     كده الحالة بتشتغل مع WebView اللي بيصغّر النافذة ومع اللي بيسيبها زي ما هي. */
+  var pinRaf = 0, pinUntil = 0, pinTimer = 0, lastAvail = -1, lastVb = -1, closedH = 0;
+
+  /* آخر نقطة ظاهرة من الشاشة بإحداثيات الصفحة:
+     أقل قيمة من النافذة، ومن ارتفاع المستند، ومن (visualViewport.height + offsetTop). */
+  function visibleBottom() {
+    var h = window.innerHeight || 0;
+    var dh = document.documentElement ? document.documentElement.clientHeight : 0;
+    var cands = [];
+    if (h > 0) cands.push(h);
+    if (dh > 0) cands.push(dh);
     var vv = window.visualViewport;
-    if (vv) {
-      var byViewport = Math.round(base - (vv.height + vv.offsetTop));
-      if (byViewport > 40) return byViewport;
-    }
-    var byWindow = Math.round(base - window.innerHeight);
-    if (byWindow > 60) return byWindow;
-    return 0;
+    if (vv && vv.height > 0) cands.push(Math.round(vv.height + (vv.offsetTop || 0)));
+    var best = 0;
+    for (var i = 0; i < cands.length; i++) { if (best === 0 || cands[i] < best) best = cands[i]; }
+    return best || h || 0;
   }
-  /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة،
-     ولما الكيبورد يفتح بنقصّ الارتفاع بمقداره — فالخانة تفضل ملزوقة فوقه بالظبط.
-     (شغال في المتصفح وفي WebView بتاع الأندرويد، ومن غير fixed لأن أي transform في الأب بيكسره) */
+  /* هل الكيبورد مفتوح؟ بنقارن بأكبر ارتفاع شاشة شفناه والكيبورد مقفول.
+     الرقم ده بيستخدم بس لفرق 6px، مش لتحديد مكان الخانة. */
+  function kbIsOpen(vb) {
+    var base = Math.max(closedH || 0, window.__raiBaseH || 0, window.innerHeight || 0);
+    var open = base - vb > 100;
+    if (!open) { closedH = Math.max(window.innerHeight || 0, vb); window.__raiBaseH = closedH; }
+    return open;
+  }
+  /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة.
+     (من غير fixed لأن أي transform في الأب بيكسره) */
   function syncHeaderPin() {
     var on = !!(pageHost && !pageHost.hidden && !pageHost.hasAttribute('hidden'));
     document.body.classList.toggle('rai-page-open', on);
@@ -930,12 +939,11 @@
     var h = document.querySelector('header.topbar') || document.querySelector('.topbar');
     document.body.style.paddingTop = on && h ? Math.round(h.getBoundingClientRect().height) + 'px' : '';
   }
-  /* شريط التابات السفلي ما يتحركش مع الكيبورد: لو المتصفح صغّر نافذة التخطيط،
-     بننزّله بنفس المقدار فيفضل في نفس مكانه على الشاشة (مش بيطلع فوق الكيبورد). */
+  /* شريط التابات السفلي ما يتحركش مع الكيبورد (لو ظاهر في صفحة تانية) */
   function pinTabBar() {
     var tb = document.querySelector('.tabbar');
     if (!tb) return;
-    var shrink = Math.max(0, Math.round((window.__raiBaseH || window.innerHeight) - window.innerHeight));
+    var shrink = Math.max(0, Math.round((closedH || window.innerHeight) - (window.innerHeight || 0)));
     tb.style.transform = shrink > 60 ? 'translateY(' + shrink + 'px)' : '';
   }
   function tabBarHeight() {
@@ -948,35 +956,51 @@
     if (!pageHost) return;
     syncHeaderPin();
     pinTabBar();
-    var kb = kbHeight();
+    var vb = visibleBottom();
+    var kbOpen = kbIsOpen(vb);
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
-    /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
-    if (kb < 40) { window.__raiBaseH = window.innerHeight; }
-    var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
+    /* الكيبورد مقفول: الخانة تلزق في آخر الشاشة — مفتوح: 6px فوق الكيبورد */
+    var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
-    if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kb > 40 ? 6 : 0;
-    /* الأساس هو الشاشة من غير كيبورد، عشان الخانة تلزق فوق الكيبورد بالظبط
-       سواء الـ WebView صغّر innerHeight أو سابها زي ما هي */
-    var avail = Math.max(240, baseH() - kb - top - inset);
-    panel.style.height = avail + 'px';
-    panel.style.maxHeight = avail + 'px';
-    if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
-  }
-  if (pageHost) {
-    input.addEventListener('focus', function () {
-      kbBase = window.innerHeight;
-      if (!window.__raiBaseH || kbHeight() < 40) window.__raiBaseH = window.innerHeight;
-      setTimeout(applyKeyboard, 120);
-      setTimeout(applyKeyboard, 380);
-    });
-    input.addEventListener('blur', function () { setTimeout(applyKeyboard, 60); });
-    if (window.visualViewport) {
-      window.visualViewport.addEventListener('resize', applyKeyboard);
-      window.visualViewport.addEventListener('scroll', applyKeyboard);
+    if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kbOpen ? 6 : 0;
+    var avail = Math.max(200, Math.round(vb - top - inset));
+    if (Math.abs(avail - lastAvail) > 0.5 || Math.abs(vb - lastVb) > 0.5) {
+      var wasClosed = lastVb < 0 || lastVb >= vb;
+      lastAvail = avail;
+      lastVb = vb;
+      panel.style.height = avail + 'px';
+      panel.style.maxHeight = avail + 'px';
+      /* أول ما الكيبورد يفتح، ننزّل الرسائل لآخرها */
+      if (kbOpen && wasClosed && state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
     }
-    window.addEventListener('resize', applyKeyboard);
-    /* أي سكرول للصفحة نفسها (مش لمنطقة الرسائل) بيترجّع صفر فورًا،
-       فالخانة تفضل ملزوقة في آخر الشاشة حتى لو حاجة حاولت تحرّك الصفحة */
+  }
+  /* لوب مستمر: rAF في وقت الحركة، وفحص كل 400ms على طول الوقت —
+     عشان يلتقط أي فتح/غلق/دوران حتى لو الـ WebView مبعتش أي event. */
+  function pinTick() {
+    pinRaf = 0;
+    applyKeyboard();
+    if (Date.now() < pinUntil) pinRaf = requestAnimationFrame(pinTick);
+  }
+  function kickPin(ms) {
+    if (!pageHost) return;
+    pinUntil = Math.max(pinUntil, Date.now() + (ms || 1200));
+    if (!pinRaf) pinRaf = requestAnimationFrame(pinTick);
+  }
+
+  if (pageHost) {
+    /* كل الإشارات المعروفة، وأي واحدة فيهم بتفتح نافذة متابعة سريعة */
+    input.addEventListener('focus', function () { kickPin(2500); });
+    input.addEventListener('blur', function () { kickPin(1500); });
+    input.addEventListener('click', function () { kickPin(1200); });
+    input.addEventListener('input', function () { kickPin(800); });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', function () { kickPin(1500); });
+      window.visualViewport.addEventListener('scroll', function () { kickPin(1500); });
+    }
+    window.addEventListener('resize', function () { kickPin(1500); });
+    window.addEventListener('orientationchange', function () { closedH = 0; window.__raiBaseH = 0; kickPin(2500); });
+    window.addEventListener('pageshow', function () { kickPin(1500); });
+    /* أي سكرول للصفحة نفسها (مش لمنطقة الرسائل) بيترجّع صفر فورًا */
     function keepPinned() {
       if (!document.body.classList.contains('rai-page-open')) return;
       if (window.scrollY || document.documentElement.scrollTop || document.body.scrollTop) {
@@ -987,15 +1011,14 @@
       }
     }
     window.addEventListener('scroll', keepPinned, { passive: true });
-    document.addEventListener('focusin', function () { setTimeout(keepPinned, 60); setTimeout(keepPinned, 320); });
-    window.addEventListener('orientationchange', function () { setTimeout(applyKeyboard, 200); });
-    /* الصفحة ممكن تترسم بعد شوية (الراوتر/الخطوط)، فبنعيد الحساب كام مرة */
-    [120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(applyKeyboard, t); });
-    window.addEventListener('load', function () { setTimeout(applyKeyboard, 300); });
-    window.addEventListener('hashchange', function () {
-      syncHeaderPin();
-      setTimeout(applyKeyboard, 350);
-    });
+    document.addEventListener('focusin', function () { kickPin(1500); keepPinned(); });
+    [0, 120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(function () { kickPin(600); }, t); });
+    window.addEventListener('load', function () { kickPin(1200); });
+    window.addEventListener('hashchange', function () { syncHeaderPin(); kickPin(1500); });
+    /* الفحص الدوري — بيشتغل طول ما الصفحة مفتوحة */
+    pinTimer = setInterval(function () {
+      if (pageHost && !pageHost.hidden && !pageHost.hasAttribute('hidden')) applyKeyboard();
+    }, 400);
   }
 
   if (!pageHost) {
