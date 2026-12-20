@@ -7158,8 +7158,7 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
 function authFormHTML() {
   if (S.authMode === "signup") return signupFormHTML();
   return '<div class="gsi">' +
-      '<button type="button" class="btn-gsi" id="gsi-btn" disabled aria-disabled="true" style="opacity:.5;cursor:not-allowed">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
-      '<p class="gsi-note">الدخول بحساب جوجل متوقف مؤقتًا — سجّل دخولك بالإيميل وكلمة السر تحت.</p>' +
+      '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
       '<div class="or-line">أو</div>' +
       '<form class="form-grid single" id="gate-form" autocomplete="on">' +
         '<label class="field"><span>اسم المستخدم (الإيميل)</span><input id="au-email" type="email" dir="ltr" autocomplete="username" placeholder="you@example.com"></label>' +
