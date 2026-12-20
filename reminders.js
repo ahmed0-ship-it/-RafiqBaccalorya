@@ -102,6 +102,23 @@ async function sync() {
   return rows.length;
 }
 
+/* حذف تذكير: بنمسح الصف (وده بيلغي الرسالة المجدولة عن طريق الدالة).
+   لو الصف مش موجود أصلًا بنكمّل عادي؛ ولو الحذف مرفوض بنعلّمه ملغي كبديل. */
+async function remove(rid) {
+  if (!ready() || !rid) return false;
+  await userId();
+  try {
+    await db.deleteRow({ databaseId: CFG.databaseId, tableId: TABLE, rowId: rid });
+    return true;
+  } catch (e) {
+    if (e && e.code === 404) return false;
+    try {
+      await db.updateRow({ databaseId: CFG.databaseId, tableId: TABLE, rowId: rid, data: { status: "cancelled" } });
+      return true;
+    } catch (e2) { return false; }
+  }
+}
+
 async function cancel(rid) {
   if (!ready() || !rid) return false;
   const uid = await userId();
@@ -114,7 +131,7 @@ async function cancel(rid) {
   return true;
 }
 
-window.RAFIQ_REM = { add: add, list: list, sync: sync, cancel: cancel };
+window.RAFIQ_REM = { add: add, list: list, sync: sync, cancel: cancel, remove: remove };
 
 /* مزامنة أول ما الصفحة تفتح، وكل مرة ترجع للتاب (مش أكتر من مرة في الدقيقة) */
 let lastSync = 0;

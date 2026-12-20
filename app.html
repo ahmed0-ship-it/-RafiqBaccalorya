@@ -427,6 +427,10 @@ html[data-theme="light"] .aurora{
 .notif-head b{font-size:14px;color:var(--accent)}
 .notif-mini{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:9px;padding:5px 9px;
   font:inherit;font-size:11.5px;cursor:pointer;min-height:30px}
+.notif-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.notif-del{flex:0 0 auto;align-self:center;border:0;background:transparent;color:var(--muted);font:inherit;
+  font-size:17px;line-height:1;width:30px;height:30px;border-radius:9px;cursor:pointer;padding:0}
+.notif-del:hover{background:var(--surface-2);color:var(--red,#e2585b)}
 .notif-item{display:flex;gap:9px;align-items:flex-start;padding:9px 8px;border-radius:11px;cursor:pointer}
 .notif-item:hover{background:var(--surface-2)}
 .notif-item.unread{background:var(--g14)}
@@ -1332,7 +1336,7 @@ button.tch-badge{cursor:pointer}
       <span class="notif-dot" id="notif-dot" hidden>0</span>
     </button>
     <div class="notif-panel" id="notif-panel" hidden>
-      <div class="notif-head"><b>الإشعارات</b><button type="button" class="notif-mini" id="notif-readall">تعلّم الكل كمقروء</button></div>
+      <div class="notif-head"><b>الإشعارات</b><span class="notif-acts"><button type="button" class="notif-mini" id="notif-readall">تعلّم الكل كمقروء</button><button type="button" class="notif-mini" id="notif-clear">حذف الكل</button></span></div>
       <div class="notif-list" id="notif-list"></div>
     </div>
   </div>
@@ -5845,12 +5849,34 @@ window.__CONTENT__ = {
           (x.sub ? '<span class="notif-sub" dir="auto">' + esc(x.sub) + '</span>' : "") +
           '<span class="notif-meta">' + (x.time ? "⏰ " + esc(x.time) : "") + (x.date ? " · " + esc(notifDate(x.date)) : "") + '</span></span>' +
         (x.read ? "" : '<span class="notif-new">جديد</span>') +
+        '<button type="button" class="notif-del" data-notif-del="' + esc(x.id) + '" aria-label="حذف الإشعار" title="حذف">×</button>' +
         '</div>';
     }).join("");
   }
   function notifMarkRead(id) {
     for (var i = 0; i < NOTIF.length; i++) if (NOTIF[i].id === id) NOTIF[i].read = true;
     notifSave(); notifRender();
+  }
+  /* حذف إشعار واحد: من البانل فورًا، ومن السيرفر لو متسجل هناك */
+  function notifRemove(id) {
+    var gone = null;
+    for (var i = NOTIF.length - 1; i >= 0; i--) if (NOTIF[i].id === id) gone = NOTIF.splice(i, 1)[0];
+    notifSave(); notifRender();
+    if (gone && gone.rid && window.RAFIQ_REM && typeof window.RAFIQ_REM.remove === "function") {
+      window.RAFIQ_REM.remove(gone.rid).catch(function () {});
+    }
+    return gone;
+  }
+  /* حذف كل الإشعارات — بيروح للسيرفر كمان عشان يلغي أي رسالة مجدولة */
+  function notifClearAll() {
+    if (!NOTIF.length) return;
+    var rids = [];
+    for (var i = 0; i < NOTIF.length; i++) if (NOTIF[i].rid) rids.push(NOTIF[i].rid);
+    NOTIF.length = 0;
+    notifSave(); notifRender();
+    if (window.RAFIQ_REM && typeof window.RAFIQ_REM.remove === "function") {
+      rids.forEach(function (rid) { window.RAFIQ_REM.remove(rid).catch(function () {}); });
+    }
   }
   function notifMarkAll() {
     for (var i = 0; i < NOTIF.length; i++) NOTIF[i].read = true;
@@ -5889,6 +5915,13 @@ window.__CONTENT__ = {
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
     panel.addEventListener("click", function (e) {
+      var del = e.target.closest("[data-notif-del]");
+      if (del) { e.stopPropagation(); notifRemove(del.getAttribute("data-notif-del")); return; }
+      if (e.target.closest("#notif-clear")) {
+        if (NOTIF.length && !window.confirm("تحذف كل الإشعارات؟")) return;
+        notifClearAll();
+        return;
+      }
       if (e.target.closest("#notif-readall")) { notifMarkAll(); return; }
       var it = e.target.closest("[data-notif]");
       if (!it) return;
