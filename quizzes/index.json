@@ -1963,7 +1963,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-1.json",
-  "count": 14
+  "count": 161
  },
  {
   "id": "german-2",
@@ -1974,7 +1974,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-2.json",
-  "count": 14
+  "count": 95
  },
  {
   "id": "german-3",
@@ -1985,7 +1985,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-3.json",
-  "count": 17
+  "count": 149
  },
  {
   "id": "german-4",
@@ -1996,7 +1996,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-4.json",
-  "count": 14
+  "count": 163
  },
  {
   "id": "german-5",
@@ -2007,7 +2007,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-5.json",
-  "count": 14
+  "count": 185
  },
  {
   "id": "german-6",
@@ -2018,7 +2018,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-6.json",
-  "count": 12
+  "count": 100
  },
  {
   "id": "german-7",
@@ -2029,7 +2029,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-7.json",
-  "count": 14
+  "count": 15
  },
  {
   "id": "german-8",
@@ -2040,7 +2040,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-8.json",
-  "count": 13
+  "count": 14
  },
  {
   "id": "german-9",
@@ -2051,7 +2051,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-9.json",
-  "count": 12
+  "count": 13
  },
  {
   "id": "german-10",
@@ -2062,7 +2062,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-10.json",
-  "count": 10
+  "count": 11
  },
  {
   "id": "german-11",
@@ -2073,7 +2073,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-11.json",
-  "count": 11
+  "count": 12
  },
  {
   "id": "german-12",
@@ -2084,7 +2084,7 @@
   "unitBook": "",
   "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
   "file": "quizzes/german-12.json",
-  "count": 12
+  "count": 13
  },
  {
   "id": "french-2",
@@ -2172,7 +2172,7 @@
   "unitBook": "Unità 1 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)",
   "file": "quizzes/italian-1.json",
-  "count": 31
+  "count": 108
  },
  {
   "id": "italian-2",
@@ -2183,7 +2183,7 @@
   "unitBook": "Unità 2 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
   "file": "quizzes/italian-2.json",
-  "count": 34
+  "count": 36
  },
  {
   "id": "italian-3",
@@ -2194,7 +2194,7 @@
   "unitBook": "Unità 3 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
   "file": "quizzes/italian-3.json",
-  "count": 32
+  "count": 34
  },
  {
   "id": "programming-1",
