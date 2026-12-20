@@ -962,7 +962,8 @@
     lastW = window.innerWidth;
     var vb = visibleBottom();
     var kbOpen = kbIsOpen(vb);
-    var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
+    /* أعلى العمود من غير تأثير التصحيح بتاعنا (pinShift) */
+    var top = Math.round(panel.getBoundingClientRect().top - pinShift + (window.scrollY || 0));
     /* الكيبورد مقفول: الخانة تلزق في آخر الشاشة — مفتوح: 6px فوق الكيبورد */
     var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
@@ -981,8 +982,7 @@
     }
     /* تصحيح أخير: لو العمود مش قادر يصغر أكتر من محتواه (شاشة قصيرة/لاندسكيب)،
        بنرفعه لفوق بمقدار الفرق — فالخانة تفضل ملزوقة في آخر الجزء الظاهر برضه */
-    var r = panel.getBoundingClientRect();
-    var naturalBottom = r.bottom - pinShift;
+    var naturalBottom = top + panel.offsetHeight;   /* offsetHeight مش بيتأثر بالـtransform */
     var shift = Math.round(target - naturalBottom);
     if (Math.abs(shift) > 1) {
       pinShift = shift;
