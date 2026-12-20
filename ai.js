@@ -915,7 +915,9 @@
     if (!pageHost) return;
     var kb = kbHeight();
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
-    var avail = Math.max(240, window.innerHeight - kb - top - 10);
+    /* الكيبورد مقفول: نسيب مساحة شريط التابات (موبايل) — مفتوح: مساحة صغيرة فوق الكيبورد */
+    var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? 80 : 14);
+    var avail = Math.max(240, window.innerHeight - kb - top - inset);
     panel.style.height = avail + 'px';
     panel.style.maxHeight = avail + 'px';
     if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
