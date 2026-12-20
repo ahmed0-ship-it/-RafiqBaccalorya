@@ -175,12 +175,10 @@
     'body.rai-page-open{overflow:hidden;overscroll-behavior:none}' +
     'html.rai-page-open{overflow:hidden;overflow:clip;overscroll-behavior:none}' +
     'body.rai-page-open footer{display:none!important}' +
-    /* شريط التابات السفلي بيختفي في صفحة المساعد: مفيش أي حاجة تحت خانة الكتابة */
-    'body.rai-page-open .tabbar{display:none!important}' +
     '#rafiq-ai.rai-page .rai-foot{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}' +
 
 
-    '#rafiq-ai.rai-page{overflow:hidden;min-height:0;height:calc(100dvh - var(--rai-top,68px));max-height:calc(100dvh - var(--rai-top,68px))}' +
+    '#rafiq-ai.rai-page{overflow:hidden;min-height:0;height:calc(100dvh - var(--rai-top,68px) - var(--rai-tab,0px));max-height:calc(100dvh - var(--rai-top,68px) - var(--rai-tab,0px))}' +
     /* شاشة قصيرة (لاندسكيب والكيبورد مفتوح): نخفي الشرائح واختيار الموديل عشان الخانة تلحق تلزق */
     'body.rai-tight #rafiq-ai.rai-page .rai-chips{display:none!important}' +
     'body.rai-tight #rafiq-ai.rai-page .rai-modelbar{display:none!important}' +
@@ -970,7 +968,10 @@
     var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
     if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kbOpen ? 6 : 0;
-    try { document.documentElement.style.setProperty('--rai-top', top + 'px'); } catch (e) {}
+    try {
+      document.documentElement.style.setProperty('--rai-top', top + 'px');
+      document.documentElement.style.setProperty('--rai-tab', (kbOpen ? 0 : tabBarHeight()) + 'px');
+    } catch (e) {}
     var target = vb - inset;
     var avail = Math.max(60, Math.round(target - top));
     document.body.classList.toggle('rai-tight', kbOpen && avail < 420);
