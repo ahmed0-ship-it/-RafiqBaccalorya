@@ -73,13 +73,13 @@
     'box-shadow:0 26px 60px -24px rgba(0,0,0,.85);direction:rtl;text-align:right}' +
     '#rafiq-ai.on{display:flex}' +
     '.rai-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line-soft);' +
-    'background:linear-gradient(180deg,rgba(201,162,39,.14),transparent)}' +
+    'background:linear-gradient(180deg,var(--g14),transparent)}' +
     '.rai-head b{font-size:15px;color:var(--gold-light)}' +
     '.rai-head span{font-size:11.5px;color:var(--muted);display:block;margin-top:2px}' +
     '.rai-x{margin-inline-start:auto;border:0;background:transparent;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}' +
     '.rai-body{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;font-size:14px}' +
     '.rai-msg{max-width:92%;padding:9px 12px;border-radius:14px;line-height:1.7;word-break:break-word}' +
-    '.rai-msg.u{align-self:flex-start;background:rgba(201,162,39,.16);border:1px solid var(--line);color:var(--text)}' +
+    '.rai-msg.u{align-self:flex-start;background:var(--g16);border:1px solid var(--line);color:var(--text)}' +
     '.rai-msg.a{align-self:flex-end;background:var(--card);border:1px solid var(--line-soft);color:var(--text)}' +
     '.rai-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}' +
     '.rai-chip{border:1px solid var(--line);background:transparent;color:var(--gold-light);border-radius:999px;' +

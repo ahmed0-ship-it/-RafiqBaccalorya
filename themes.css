@@ -1,0 +1,137 @@
+/* ===== ثيمات رفيق =====
+   الثيم الأساسي (ذهبي داكن) وفاتح الذهبي في styles.css/app.html.
+   الملف ده بيضيف: «سماوي» (bass) و«ARX» (hub).
+   كل المتغيرات بس — مفيش أي لمس للتركيب أو الترتيب. */
+
+/* ===== ثيم «سماوي» — مستوحى من بسّ ثالك: أزرق صريح + نعناعي على أرضية فاتحة ===== */
+html[data-theme="bass"]{
+  color-scheme: light;
+  --bg:#eef3fb;
+  --bg-2:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f3f8ff;
+  --line:rgba(8,97,197,.22);
+  --line-soft:rgba(14,51,93,.09);
+  --text:#111827;
+  --muted:#4b5b71;
+  --muted-2:#7b8798;
+  --gold:#0861c5;
+  --gold-light:#0a84ff;
+  --gold-deep:#0e335d;
+  --accent:#0e335d;
+  --on-gold:#ffffff;
+  --topbar-bg:rgba(255,255,255,.9);
+  --tabbar-bg:rgba(255,255,255,.95);
+  --hover:rgba(8,97,197,.07);
+  --bar-bg:rgba(8,97,197,.12);
+  --key-bg:rgba(8,97,197,.08);
+  --key-fg:#4b5b71;
+  --green:#12b886;
+  --red:#e03131;
+  --green-bg:rgba(18,184,134,.12);
+  --red-bg:rgba(224,49,49,.1);
+  --radius:20px;
+  --shadow:0 18px 42px -26px rgba(14,51,93,.45);
+  --g05:rgba(8,97,197,.05);
+  --g06:rgba(8,97,197,.06);
+  --g07:rgba(8,97,197,.07);
+  --g08:rgba(8,97,197,.08);
+  --g09:rgba(8,97,197,.09);
+  --g10:rgba(8,97,197,.10);
+  --g12:rgba(8,97,197,.12);
+  --g13:rgba(8,97,197,.13);
+  --g14:rgba(8,97,197,.14);
+  --g15:rgba(8,97,197,.15);
+  --g16:rgba(8,97,197,.16);
+  --g20:rgba(8,97,197,.20);
+  --g22:rgba(8,97,197,.22);
+  --g26:rgba(8,97,197,.26);
+  --g28:rgba(8,97,197,.28);
+  --g34:rgba(8,97,197,.34);
+  --g38:rgba(8,97,197,.38);
+  --g42:rgba(8,97,197,.42);
+  --g45:rgba(8,97,197,.45);
+  --g50:rgba(8,97,197,.50);
+  --g55:rgba(8,97,197,.55);
+  --g80:rgba(8,97,197,.80);
+  --g90:rgba(8,97,197,.90);
+  --g95:rgba(8,97,197,.95);
+}
+html[data-theme="bass"] .btn-gold{background:linear-gradient(180deg,#5cf9b3,#12b886);color:#0e335d;border-color:rgba(14,51,93,.12);box-shadow:0 10px 24px -14px rgba(18,184,134,.8)}
+html[data-theme="bass"] .aurora{opacity:.35;filter:saturate(1.4) hue-rotate(160deg)}
+html[data-theme="bass"] .brand-logo{filter:none}
+
+/* ===== ثيم «ARX» — داكن تقني: أسود مزرق + سماوي كهربي + حواف أضيق ===== */
+html[data-theme="hub"]{
+  color-scheme: dark;
+  --bg:#060a12;
+  --bg-2:#0a1018;
+  --surface:#0e1622;
+  --surface-2:#121c2a;
+  --line:rgba(34,211,238,.22);
+  --line-soft:rgba(226,255,255,.07);
+  --text:#e6f7ff;
+  --muted:#8fa6b8;
+  --muted-2:#6b8296;
+  --gold:#22d3ee;
+  --gold-light:#67e8f9;
+  --gold-deep:#0e7490;
+  --accent:#67e8f9;
+  --on-gold:#04141a;
+  --topbar-bg:rgba(6,10,18,.86);
+  --tabbar-bg:rgba(8,12,20,.95);
+  --hover:rgba(34,211,238,.08);
+  --bar-bg:rgba(34,211,238,.14);
+  --key-bg:rgba(34,211,238,.1);
+  --key-fg:#8fa6b8;
+  --green:#22c55e;
+  --red:#f87171;
+  --green-bg:rgba(34,197,94,.12);
+  --red-bg:rgba(248,113,113,.12);
+  --radius:12px;
+  --shadow:0 18px 44px -26px rgba(0,0,0,.95);
+  --g05:rgba(34,211,238,.05);
+  --g06:rgba(34,211,238,.06);
+  --g07:rgba(34,211,238,.07);
+  --g08:rgba(34,211,238,.08);
+  --g09:rgba(34,211,238,.09);
+  --g10:rgba(34,211,238,.10);
+  --g12:rgba(34,211,238,.12);
+  --g13:rgba(34,211,238,.13);
+  --g14:rgba(34,211,238,.14);
+  --g15:rgba(34,211,238,.15);
+  --g16:rgba(34,211,238,.16);
+  --g20:rgba(34,211,238,.20);
+  --g22:rgba(34,211,238,.22);
+  --g26:rgba(34,211,238,.26);
+  --g28:rgba(34,211,238,.28);
+  --g34:rgba(34,211,238,.34);
+  --g38:rgba(34,211,238,.38);
+  --g42:rgba(34,211,238,.42);
+  --g45:rgba(34,211,238,.45);
+  --g50:rgba(34,211,238,.50);
+  --g55:rgba(34,211,238,.55);
+  --g80:rgba(34,211,238,.80);
+  --g90:rgba(34,211,238,.90);
+  --g95:rgba(34,211,238,.95);
+}
+html[data-theme="hub"] body{background-image:linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px);background-size:34px 34px}
+html[data-theme="hub"] .aurora{opacity:.3;filter:saturate(1.6) hue-rotate(120deg)}
+
+/* ===== منتقي الثيمات في الهيدر ===== */
+.theme-menu{
+  position:fixed; z-index:140; display:none; flex-direction:column; gap:2px;
+  min-width:172px; padding:7px; border-radius:14px;
+  background:var(--surface); border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.theme-menu.open{display:flex}
+.theme-item{
+  display:flex; align-items:center; gap:9px; width:100%;
+  padding:9px 10px; border:0; border-radius:10px;
+  background:transparent; color:var(--text);
+  font:inherit; font-size:13px; text-align:start; cursor:pointer;
+}
+.theme-item:hover{background:var(--hover)}
+.theme-item.active{background:var(--gold-soft); color:var(--gold-text); font-weight:600}
+.theme-dot{width:14px; height:14px; border-radius:50%; border:1px solid var(--line-soft); flex:0 0 auto}

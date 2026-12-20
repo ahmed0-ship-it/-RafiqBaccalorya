@@ -11,7 +11,7 @@
   --surface-2:#1b1b1f;
   --card-a:#1a1a1e;
   --card-b:#111114;
-  --line:rgba(201,162,39,.22);
+  --line:var(--g22);
   --line-soft:rgba(245,241,230,.07);
   --text:#f5f1e6;
   --muted:#a9a39a;
@@ -20,8 +20,8 @@
   --gold-light:#f0d98c;
   --gold-deep:#8a6d14;
   --gold-text:#f0d98c;
-  --gold-soft:rgba(201,162,39,.13);
-  --gold-faint:rgba(201,162,39,.06);
+  --gold-soft:var(--g13);
+  --gold-faint:var(--g06);
   --on-gold:#171204;
   --hover:rgba(255,255,255,.045);
   --topbar-bg:rgba(8,8,10,.82);
@@ -29,6 +29,30 @@
   --radius-sm:18px;
   --shadow:0 24px 60px -34px rgba(0,0,0,.95);
   --max:1080px;
+  --g05:rgba(201,162,39,.05);
+  --g06:rgba(201,162,39,.06);
+  --g07:rgba(201,162,39,.07);
+  --g08:rgba(201,162,39,.08);
+  --g09:rgba(201,162,39,.09);
+  --g10:rgba(201,162,39,.10);
+  --g12:rgba(201,162,39,.12);
+  --g13:rgba(201,162,39,.13);
+  --g14:rgba(201,162,39,.14);
+  --g15:rgba(201,162,39,.15);
+  --g16:rgba(201,162,39,.16);
+  --g20:rgba(201,162,39,.20);
+  --g22:rgba(201,162,39,.22);
+  --g26:rgba(201,162,39,.26);
+  --g28:rgba(201,162,39,.28);
+  --g34:rgba(201,162,39,.34);
+  --g38:rgba(201,162,39,.38);
+  --g42:rgba(201,162,39,.42);
+  --g45:rgba(201,162,39,.45);
+  --g50:rgba(201,162,39,.50);
+  --g55:rgba(201,162,39,.55);
+  --g80:rgba(201,162,39,.80);
+  --g90:rgba(201,162,39,.90);
+  --g95:rgba(201,162,39,.95);
   --font:"Tajawal","Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
   --emoji:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Twemoji Mozilla",sans-serif;
   color-scheme:dark;
@@ -80,14 +104,14 @@ li{list-style:none}
 .rb-aurora{
   position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:
-    radial-gradient(820px 460px at 84% -10%, rgba(201,162,39,.15), transparent 64%),
-    radial-gradient(700px 460px at 6% 2%, rgba(201,162,39,.07), transparent 62%),
+    radial-gradient(820px 460px at 84% -10%, var(--g15), transparent 64%),
+    radial-gradient(700px 460px at 6% 2%, var(--g07), transparent 62%),
     linear-gradient(180deg,var(--bg) 0%,var(--bg) 58%,var(--bg-2) 100%);
 }
 html[data-theme="light"] .rb-aurora{
   background:
-    radial-gradient(820px 460px at 84% -10%, rgba(201,162,39,.20), transparent 64%),
-    radial-gradient(700px 460px at 6% 2%, rgba(201,162,39,.10), transparent 62%),
+    radial-gradient(820px 460px at 84% -10%, var(--g20), transparent 64%),
+    radial-gradient(700px 460px at 6% 2%, var(--g10), transparent 62%),
     linear-gradient(180deg,#faf6ec 0%,#f7f3e8 60%,#f2ecdc 100%);
 }
 
@@ -105,7 +129,7 @@ html[data-theme="light"] .rb-aurora{
 .rb-brand{display:flex;align-items:center;gap:10px;min-width:0}
 .rb-logo-slot{
   width:38px;height:38px;flex:none;border-radius:12px;
-  border:1px dashed rgba(201,162,39,.5);background:var(--gold-faint);
+  border:1px dashed var(--g50);background:var(--gold-faint);
 }
 .rb-brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
 .rb-brand-text strong{font-size:15px;font-weight:800;white-space:nowrap}
@@ -144,11 +168,11 @@ html[data-theme="light"] .rb-ico-sun{display:none}
 .rb-btn-gold{
   background:linear-gradient(180deg,var(--gold-light) 0%,var(--gold) 78%);
   color:var(--on-gold);
-  box-shadow:0 12px 28px -16px rgba(201,162,39,.95),inset 0 1px 0 rgba(255,255,255,.5);
+  box-shadow:0 12px 28px -16px var(--g95),inset 0 1px 0 rgba(255,255,255,.5);
 }
 .rb-btn-gold:hover{filter:brightness(1.05);transform:translateY(-1px)}
 .rb-btn-ghost{border-color:var(--line);color:var(--text);background:transparent}
-.rb-btn-ghost:hover{background:var(--gold-faint);border-color:rgba(201,162,39,.45)}
+.rb-btn-ghost:hover{background:var(--gold-faint);border-color:var(--g45)}
 .rb-btn-compact{padding:9px 18px;font-size:13.5px}
 .rb-btn-lg{padding:17px 40px;font-size:17px}
 
@@ -166,7 +190,7 @@ html.js .rb-reveal.is-in{opacity:1;transform:none}
   position:relative;margin-top:18px;overflow:hidden;
   border:1px solid var(--line);border-radius:30px;
   background:
-    radial-gradient(600px 320px at 78% -18%, rgba(201,162,39,.20), transparent 70%),
+    radial-gradient(600px 320px at 78% -18%, var(--g20), transparent 70%),
     linear-gradient(165deg,var(--card-a),var(--card-b));
   box-shadow:var(--shadow);
   padding:30px 20px 26px;
@@ -221,7 +245,7 @@ html[data-theme="light"] .rb-grad{
 }
 .rb-eyebrow::after{
   content:"";flex:1;height:1px;
-  background:linear-gradient(270deg,rgba(201,162,39,.55),rgba(201,162,39,.06));
+  background:linear-gradient(270deg,var(--g55),var(--g06));
 }
 .rb-section h2{font-size:clamp(23px,3vw,34px)}
 .rb-section-lead{color:var(--muted);font-size:14.5px;margin-top:12px;max-width:62ch}
@@ -260,7 +284,7 @@ html[data-theme="light"] .rb-grad{
   position:relative;overflow:hidden;
   border:1px solid var(--line-soft);border-radius:var(--radius);
   background:
-    radial-gradient(320px 180px at 88% -30%, rgba(201,162,39,.10), transparent 72%),
+    radial-gradient(320px 180px at 88% -30%, var(--g10), transparent 72%),
     linear-gradient(168deg,var(--card-a),var(--card-b));
   box-shadow:0 1px 0 rgba(255,255,255,.03) inset;
   padding:18px 18px 20px;
@@ -275,9 +299,9 @@ html[data-theme="light"] .rb-grad{
 .rb-tile{
   position:relative;flex:none;width:54px;height:54px;border-radius:17px;
   display:grid;place-items:center;
-  background:linear-gradient(155deg,rgba(201,162,39,.26),rgba(201,162,39,.05) 70%);
-  border:1px solid rgba(201,162,39,.34);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 10px 22px -16px rgba(201,162,39,.8);
+  background:linear-gradient(155deg,var(--g26),var(--g05) 70%);
+  border:1px solid var(--g34);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 10px 22px -16px var(--g80);
 }
 .rb-tile .rb-emoji{font-size:24px}
 html[data-theme="light"] .rb-tile{
@@ -296,7 +320,7 @@ html[data-theme="light"] .rb-tile{
 .rb-part h3{font-size:17px}
 .rb-tag{
   display:inline-block;font-size:11px;font-weight:700;
-  color:var(--gold-text);border:1px solid rgba(201,162,39,.42);
+  color:var(--gold-text);border:1px solid var(--g42);
   background:var(--gold-faint);border-radius:999px;padding:2px 11px;line-height:1.7;
 }
 .rb-part p{font-size:13.5px;color:var(--muted);line-height:1.75}
@@ -307,7 +331,7 @@ html[data-theme="light"] .rb-tile{
 .rb-steps li{
   border:1px solid var(--line-soft);border-radius:var(--radius);
   background:
-    radial-gradient(300px 170px at 88% -30%, rgba(201,162,39,.09), transparent 72%),
+    radial-gradient(300px 170px at 88% -30%, var(--g09), transparent 72%),
     linear-gradient(168deg,var(--card-a),var(--card-b));
   padding:20px 18px 22px;
 }
@@ -321,7 +345,7 @@ html[data-theme="light"] .rb-tile{
   position:relative;overflow:hidden;text-align:center;
   border:1px solid var(--line);border-radius:30px;
   background:
-    radial-gradient(560px 300px at 50% -22%, rgba(201,162,39,.26), transparent 72%),
+    radial-gradient(560px 300px at 50% -22%, var(--g26), transparent 72%),
     linear-gradient(168deg,var(--card-a),var(--card-b));
   box-shadow:var(--shadow);
   padding:38px 20px 34px;
