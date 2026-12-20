@@ -909,15 +909,30 @@
     }
     return 0;
   }
+  function resetKeyboard() {
+    if (!footEl) return;
+    footEl.style.position = '';
+    footEl.style.bottom = '';
+    footEl.style.left = '';
+    footEl.style.right = '';
+    footEl.style.width = '';
+    footEl.style.zIndex = '';
+  }
   function applyKeyboard() {
     if (!footEl || !pageHost) return;
     var kb = kbHeight();
     if (kb > 40) {
+      /* الكيبورد مفتوح: الخانة تبقى ثابتة فوقه بالظبط، بنفس عرض عمود الشات */
+      var pr = panel.getBoundingClientRect();
+      footEl.style.position = 'fixed';
       footEl.style.bottom = (kb + 6) + 'px';
+      footEl.style.left = pr.left + 'px';
+      footEl.style.right = 'auto';
+      footEl.style.width = pr.width + 'px';
+      footEl.style.zIndex = '60';
       if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
-      try { window.scrollTo(0, document.documentElement.scrollHeight); } catch (e) {}
     } else {
-      footEl.style.bottom = '';
+      resetKeyboard();
     }
   }
   if (pageHost) {
