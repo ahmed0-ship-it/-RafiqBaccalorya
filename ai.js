@@ -172,8 +172,8 @@
     '#rafiq-ai.rai-page .rai-head{position:static;border-bottom:1px solid var(--line-soft);padding-inline:4px}' +
     '#view-assistant .page-head{display:none}' +
     'body.rai-page-open .topbar{position:fixed;top:0;inset-inline:0;z-index:60;background:var(--topbar-bg)}' +
-    'body.rai-page-open{overflow:hidden}' +
-    'html.rai-page-open{overflow:hidden}' +
+    'body.rai-page-open{overflow:hidden;overscroll-behavior:none}' +
+    'html.rai-page-open{overflow:hidden;overflow:clip;overscroll-behavior:none;height:100%}' +
     'body.rai-page-open footer{display:none!important}' +
     /* شريط التابات السفلي بيختفي في صفحة المساعد: مفيش أي حاجة تحت خانة الكتابة */
     'body.rai-page-open .tabbar{display:none!important}' +
