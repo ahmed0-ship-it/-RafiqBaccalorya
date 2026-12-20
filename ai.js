@@ -904,17 +904,20 @@
      بنقيس فرق الارتفاع بين النافذة و visualViewport (اللي بيصغر لما الكيبورد يفتح)،
      وبنحرّك الخانة بنفس الفرق — نفس السلوك في المتصفح وفي WebView بتاع الأندرويد. */
   var kbBase = 0;
+  /* الارتفاع المرجعي = الشاشة من غير كيبورد. بنحتفظ بيه عشان نحسب ارتفاع الكيبورد
+     صح في الحالتين: WebView بيفضل فيه innerHeight زي ما هو، أو WebView بيصغّر innerHeight. */
+  function baseH() {
+    return Math.max(window.innerHeight || 0, window.__raiBaseH || 0, kbBase || 0);
+  }
   function kbHeight() {
+    var base = baseH();
     var vv = window.visualViewport;
     if (vv) {
-      var byViewport = Math.round(window.innerHeight - (vv.height + vv.offsetTop));
+      var byViewport = Math.round(base - (vv.height + vv.offsetTop));
       if (byViewport > 40) return byViewport;
     }
-    /* بديل لو مفيش visualViewport (نسخ WebView قديمة) */
-    if (kbBase > 0) {
-      var byWindow = Math.round(kbBase - window.innerHeight);
-      if (byWindow > 60) return byWindow;
-    }
+    var byWindow = Math.round(base - window.innerHeight);
+    if (byWindow > 60) return byWindow;
     return 0;
   }
   /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة،
@@ -948,9 +951,13 @@
     var kb = kbHeight();
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
     /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
+    if (kb < 40) { window.__raiBaseH = window.innerHeight; }
     var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
-    if (!document.querySelector('.tabbar') || getComputedStyle(document.querySelector('.tabbar')).display === 'none') inset = kb > 40 ? 6 : 0;
-    var avail = Math.max(240, window.innerHeight - kb - top - inset);
+    var tbEl = document.querySelector('.tabbar');
+    if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kb > 40 ? 6 : 0;
+    /* الأساس هو الشاشة من غير كيبورد، عشان الخانة تلزق فوق الكيبورد بالظبط
+       سواء الـ WebView صغّر innerHeight أو سابها زي ما هي */
+    var avail = Math.max(240, baseH() - kb - top - inset);
     panel.style.height = avail + 'px';
     panel.style.maxHeight = avail + 'px';
     if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
