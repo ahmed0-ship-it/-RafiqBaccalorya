@@ -931,7 +931,7 @@
      الكيبورد مقفول. الحل: مرجع محفوظ على الجهاز + latching (مايفكّش غير لما الشاشة
      ترجع لحجمها الأصلي فعلًا). */
   var KB_BASE_KEY = 'rafiq.kb.base.v1';
-  var kbLatch = false;
+  var kbLatch = false, kbClosedSince = 0;
   function loadKbBase() {
     try {
       var o = JSON.parse(localStorage.getItem(KB_BASE_KEY) || 'null');
@@ -949,8 +949,13 @@
     /* الشاشة بقت أكبر من المرجع (شريط عنوان اتخفى) → المرجع يتحدّث */
     if (vb > base) { base = vb; closedH = base; window.__raiBaseH = base; saveKbBase(base); }
     var diff = base - vb;
-    if (diff > 90) kbLatch = true;
-    else if (diff < 40) kbLatch = false;
+    if (diff > 90) { kbLatch = true; kbClosedSince = 0; }
+    else if (diff < 40) {
+      kbLatch = false;
+      /* بنحفظ المرجع بعد ما الشاشة تفضل مقفولة ٦٠٠ms (مش أثناء حركة الكيبورد) */
+      if (!kbClosedSince) kbClosedSince = Date.now();
+      else if (Date.now() - kbClosedSince > 600) { closedH = vb; window.__raiBaseH = vb; saveKbBase(vb); }
+    }
     return kbLatch;
   }
   /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة.
