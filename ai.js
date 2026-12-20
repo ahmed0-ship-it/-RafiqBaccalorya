@@ -941,7 +941,9 @@
     }
     window.addEventListener('resize', applyKeyboard);
     window.addEventListener('orientationchange', function () { setTimeout(applyKeyboard, 200); });
-    setTimeout(applyKeyboard, 300);
+    /* الصفحة ممكن تترسم بعد شوية (الراوتر/الخطوط)، فبنعيد الحساب كام مرة */
+    [120, 400, 900, 1600, 2600].forEach(function (t) { setTimeout(applyKeyboard, t); });
+    window.addEventListener('load', function () { setTimeout(applyKeyboard, 300); });
     window.addEventListener('hashchange', function () { setTimeout(applyKeyboard, 350); });
   }
 
