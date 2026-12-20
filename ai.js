@@ -175,6 +175,9 @@
     'body.rai-page-open{overflow:hidden}' +
     'html.rai-page-open{overflow:hidden}' +
     'body.rai-page-open footer{display:none!important}' +
+    /* شريط التابات السفلي بيختفي في صفحة المساعد: مفيش أي حاجة تحت خانة الكتابة */
+    'body.rai-page-open .tabbar{display:none!important}' +
+    '#rafiq-ai.rai-page .rai-foot{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}' +
 
 
     '#rafiq-ai.rai-page{overflow:hidden}' +
@@ -946,6 +949,7 @@
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
     /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
     var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
+    if (!document.querySelector('.tabbar') || getComputedStyle(document.querySelector('.tabbar')).display === 'none') inset = kb > 40 ? 6 : 0;
     var avail = Math.max(240, window.innerHeight - kb - top - inset);
     panel.style.height = avail + 'px';
     panel.style.maxHeight = avail + 'px';
