@@ -170,6 +170,7 @@
     '<select id="rai-model" class="rai-model">' +
       '<option value="fast">سريع — Gemini 3.5 Flash Lite</option>' +
       '<option value="smart">أدق — Gemini 3 Flash</option>' +
+      '<option value="newest">أحدث — Gemini 3.8 Flash (تجريبي)</option>' +
       '<option value="groq">Groq — gpt-oss-120b</option>' +
     '</select></div>' +
     '<div class="rai-foot"><button class="rai-ic" id="rai-mic" type="button" aria-label="اتكلم بالصوت" title="اتكلم بالصوت">' + ICON_MIC + '</button>' +
@@ -199,7 +200,7 @@
   var MODEL_KEY = 'rafiq.ai.model';
   try {
     var savedModel = localStorage.getItem(MODEL_KEY);
-    if (savedModel === 'fast' || savedModel === 'smart' || savedModel === 'groq') modelSel.value = savedModel;
+    if (savedModel === 'fast' || savedModel === 'smart' || savedModel === 'newest' || savedModel === 'groq') modelSel.value = savedModel;
   } catch (e) {}
   modelSel.addEventListener('change', function () {
     try { localStorage.setItem(MODEL_KEY, modelSel.value); } catch (e) {}
