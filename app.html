@@ -6509,13 +6509,15 @@ function awApi() {
   const DB = CFG.databaseId;
   const T = CFG.tables || {};
   const T_USERS = T.users || "users", T_PUB = T.publicProfiles || "public_profiles",
-        T_TEAMS = T.teams || "teams", T_CONTENT = T.content || "content", T_EMAILS = T.emails || "emails";
+        T_TEAMS = T.teams || "teams", T_CONTENT = T.content || "content", T_EMAILS = T.emails || "emails",
+        T_TM = T.teamMembers || "team_members";
 
   /* الأعمدة الحقيقية في الجداول — أي حقل تاني بيتخزن JSON في عمود extra */
   const COLS = {
     users: ["name", "email", "emailKey", "points", "minutes", "sessions", "weekKey", "weekBase", "teamCode", "createdAt", "plan", "teachers", "myTeachers", "myTeachersAt", "exams", "prefs"],
     public_profiles: ["name", "points", "track", "updatedAt"],
     teams: ["name", "code", "ownerUid", "createdAt", "weekKey", "members"],
+    team_members: ["teamCode", "name", "week", "total", "doneWeek", "joinedAt"],
     content: ["type", "title", "subject", "unit", "lesson", "name", "description", "url", "file", "folder", "tracks", "lectures", "times", "spec", "section", "updatedAt", "createdBy"]
   };
   /* الأعمدة اللي بتتخزن نص JSON (المابات واللستات) */
@@ -6530,6 +6532,7 @@ function awApi() {
     users: ["name", "email", "emailKey", "weekKey", "teamCode"],
     public_profiles: ["name", "track"],
     teams: ["name", "code", "ownerUid", "weekKey"],
+    team_members: ["teamCode", "name"],
     content: ["type", "title", "subject", "unit", "lesson", "name", "url", "file", "folder", "spec", "section"]
   };
   const list = (a) => a || [];
@@ -6840,25 +6843,22 @@ function awApi() {
       if (Object.keys(s.extra).length) payload.extra = JSON.stringify(s.extra);
       return db.createRow({
         databaseId: DB, tableId: T_TEAMS, rowId: code, data: payload,
-        permissions: [Permission.read(Role.users()), Permission.update(Role.users()),
+        permissions: [Permission.read(Role.users()), Permission.update(Role.user((data && data.ownerUid) || "none")),
                       Permission.delete(Role.user((data && data.ownerUid) || "none"))]
       });
     },
+    listMembers(code) {
+      return db.listRows({ databaseId: DB, tableId: T_TM, queries: [Query.equal("teamCode", code), Query.limit(25)] })
+        .then(function (res) { return (res.rows || []).map(function (r) { return Object.assign({ uid: r.$id }, decode(T_TM, r)); }); })
+        .catch(function () { return []; });
+    },
+    /* العضو بيكتب صفّه هو بس (rowId = uid) — مفيش أي كتابة على صف الفريق */
     setMember(code, uid, member) {
-      return readRow(T_TEAMS, code).then(function (row) {
-        const t = decode(T_TEAMS, row) || {};
-        const members = Object.assign({}, t.members || {});
-        members[uid] = member;
-        return writeRow(T_TEAMS, code, { members: members });
-      });
+      return writeRow(T_TM, uid, Object.assign({}, member, { teamCode: code }),
+        [Permission.read(Role.users()), Permission.update(Role.user(uid)), Permission.delete(Role.user(uid))]);
     },
     removeMember(code, uid) {
-      return readRow(T_TEAMS, code).then(function (row) {
-        const t = decode(T_TEAMS, row) || {};
-        const members = Object.assign({}, t.members || {});
-        delete members[uid];
-        return writeRow(T_TEAMS, code, { members: members });
-      });
+      return db.deleteRow({ databaseId: DB, tableId: T_TM, rowId: uid }).catch(function () {});
     },
     patchTeam(code, patch) { return patchRow(T_TEAMS, code, patch); },
     deleteTeam(code) { return db.deleteRow({ databaseId: DB, tableId: T_TEAMS, rowId: code }); }
@@ -6929,6 +6929,7 @@ function mockApi() {
     getTeam(code) { return Promise.resolve(M.teams[code] || null); },
     createTeam(code, data) { M.teams[code] = data; return Promise.resolve(); },
     setMember(code, uid, member) { if (M.teams[code]) M.teams[code].members[uid] = member; return Promise.resolve(); },
+    listMembers(code) { const t = M.teams[code]; return Promise.resolve(Object.keys((t && t.members) || {}).map(function (k) { return Object.assign({ uid: k }, t.members[k]); })); },
     removeMember(code, uid) { if (M.teams[code]) delete M.teams[code].members[uid]; return Promise.resolve(); },
     patchTeam(code, patch) { if (M.teams[code]) Object.assign(M.teams[code], patch); return Promise.resolve(); },
     deleteTeam(code) { delete M.teams[code]; return Promise.resolve(); }
@@ -7055,8 +7056,9 @@ function handleUser(u) {
 
 function loadTeam(code) {
   return api.getTeam(code).then((t) => {
-    if (!t) { S.team = null; S.teamCode = null; return; }
+    if (!t) { S.team = null; S.teamCode = null; S.teamMembers = []; return; }
     S.team = t; S.teamCode = code;
+    return api.listMembers(code).then((list) => { S.teamMembers = list || []; });
   }).catch(() => {});
 }
 
@@ -7067,7 +7069,9 @@ function createTeam(name) {
     members: { [S.user.uid]: memberEntry() }
   };
   return api.createTeam(code, team)
-    .then(() => { S.team = team; S.teamCode = code; return api.setUser(S.user.uid, { teamCode: code }); })
+    .then(() => api.setMember(code, S.user.uid, team.members[S.user.uid]))
+    .then(() => loadTeam(code))
+    .then(() => api.setUser(S.user.uid, { teamCode: code }))
     .then(() => { S.ok = "الفريق اتعمل — ابعت الكود لأصحابك."; renderAll(); });
 }
 
@@ -7076,27 +7080,26 @@ function joinTeam(raw) {
   if (code.length !== CODE_LEN) return Promise.reject({ message: "الكود ٦ حروف بالظبط." });
   return api.getTeam(code).then((t) => {
     if (!t) throw { message: "مفيش فريق بالكود ده — اتأكد منه." };
-    const members = t.members || {};
-    if (members[S.user.uid]) {
-      S.team = t; S.teamCode = code;
-      return api.setUser(S.user.uid, { teamCode: code });
-    }
-    if (Object.keys(members).length >= MAX_MEMBERS) throw { message: "الفريق كامل (٥ أعضاء) — مينفعش تنضم." };
-    return api.setMember(code, S.user.uid, memberEntry())
-      .then(() => api.getTeam(code))
-      .then((t2) => { S.team = t2; S.teamCode = code; return api.setUser(S.user.uid, { teamCode: code }); });
+    return api.listMembers(code).then((list) => {
+      const members = list || [];
+      const mine = members.some(function (m) { return m.uid === S.user.uid; });
+      if (!mine && members.length >= MAX_MEMBERS) throw { message: "الفريق كامل (٥ أعضاء) — مينفعش تنضم." };
+      return api.setMember(code, S.user.uid, memberEntry())
+        .then(() => loadTeam(code))
+        .then(() => api.setUser(S.user.uid, { teamCode: code }));
+    });
   }).then(() => { S.ok = "انضميت للفريق ✓"; renderAll(); });
 }
 
 function leaveTeam() {
   const t = S.team, code = S.teamCode;
   if (!t || !code) return Promise.resolve();
-  const others = Object.keys(t.members || {}).filter((k) => k !== S.user.uid);
+  const others = (S.teamMembers || []).filter(function (m) { return m.uid !== S.user.uid; });
   if (t.ownerUid === S.user.uid && others.length) {
     return Promise.reject({ message: "انت صاحب الفريق — مش ينفع تسيبه وفيه أعضاء تانيين." });
   }
   const p = others.length ? api.removeMember(code, S.user.uid) : api.deleteTeam(code);
-  return p.then(() => { S.team = null; S.teamCode = null; return api.setUser(S.user.uid, { teamCode: null }); })
+  return p.then(() => { S.team = null; S.teamCode = null; S.teamMembers = []; return api.setUser(S.user.uid, { teamCode: null }); })
     .then(() => { S.ok = "خرجت من الفريق."; renderAll(); });
 }
 
@@ -7325,10 +7328,9 @@ function renderTeam() {
     return;
   }
 
-  const members = S.team.members || {};
-  const teamDone = Object.keys(members).reduce(function (a, k) { return a + (members[k].doneWeek || 0); }, 0);
-  const rows = Object.keys(members).map((uid) => Object.assign({ uid: uid }, members[uid]))
+  const rows = (S.teamMembers || []).slice()
     .sort((a, b) => (b.week || 0) - (a.week || 0) || (b.total || 0) - (a.total || 0));
+  const teamDone = rows.reduce(function (a, m) { return a + (m.doneWeek || 0); }, 0);
   const n = rows.length;
   const need = Math.max(0, MIN_MEMBERS - n);
   const full = n >= MAX_MEMBERS;
