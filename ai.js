@@ -953,10 +953,12 @@
   window.RAFIQ_AI = {
     open: openPanel,
     close: closePanel,
+    setChatReset: setChatReset,
+    clearChat: function () { state.msgs = []; try { localStorage.removeItem(STORE); } catch (e) {} paint(); },
     ask: function (t) { openPanel(); send(t); },
     /* تذكير جوه المساعد: بيضيف رسالة تذكير جاهزة (من غير أي نداء للموديل) */
     remind: function (text, opts) {
-      var m = { role: 'assistant', text: String(text || 'تذكير') };
+      var m = { role: 'assistant', text: String(text || 'تذكير'), at: Date.now() };
       state.msgs.push(m);
       save();
       if (opts && opts.silent) {
