@@ -5806,13 +5806,15 @@ window.__CONTENT__ = {
     for (var i = 0; i < NOTIF.length; i++) {
       if (NOTIF[i].title === title && NOTIF[i].date === date) {
         if (o.time && !NOTIF[i].time) NOTIF[i].time = o.time;
+        if (o.rid && !NOTIF[i].rid) NOTIF[i].rid = String(o.rid);
         notifSave(); notifRender(); return;
       }
     }
     NOTIF.push({
       id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
       title: title.slice(0, 120), sub: String(o.sub || "").slice(0, 160),
-      time: String(o.time || ""), date: date, route: String(o.route || "#study"), read: false
+      time: String(o.time || ""), date: date, route: String(o.route || "#study"), read: false,
+      rid: String(o.rid || "")
     });
     notifSave(); notifRender();
   }
@@ -5863,6 +5865,13 @@ window.__CONTENT__ = {
     if (changed) { notifSave(); notifRender(); }
   }
 
+  /* جسر التذكيرات على السيرفر — reminders.js بيستخدم الدوال دي */
+  window.__RAFIQ_NOTIF = {
+    merge: function (o) { notifAdd(o); },
+    render: function () { notifRender(); },
+    items: function () { return NOTIF; }
+  };
+
   (function initNotif() {
     var btn = document.getElementById("notif-btn");
     var panel = document.getElementById("notif-panel");
@@ -5897,18 +5906,47 @@ window.__CONTENT__ = {
     var head = (lines[0] || "تذكير").replace(/^[⏰📌]\s*/, "").trim();
     var body = lines.slice(1).filter(function (l) { return l.trim() && /^[•\-]/.test(l.trim()); });
     var r = route || "#study";
+    var items = [];
     if (body.length) {
       body.slice(0, 8).forEach(function (l) {
-        notifAdd({ title: l, sub: head, time: REM.time || "", route: r });
+        items.push({ title: l, sub: head, time: REM.time || "", route: r });
       });
     } else {
-      notifAdd({ title: head, sub: lines.slice(1).join(" · "), time: REM.time || "", route: r });
+      items.push({ title: head, sub: lines.slice(1).join(" · "), time: REM.time || "", route: r });
     }
+    remPushToServer(items, r, head, function () {
+      items.forEach(function (it) { notifAdd(it); });
+    });
     if (window.RAFIQ_AI && typeof window.RAFIQ_AI.remind === "function") {
       window.RAFIQ_AI.remind(text, silent ? { silent: true } : null);
       return;
     }
     if (!silent) toast("المساعد لسه بيتحمّل — التذكير اتحفظ في الجرس");
+  }
+  /* وقت التذكير النهاردة (أو بكرة لو الوقت فات) بصيغة ISO */
+  function remDueISO() {
+    var t = String(REM.time || "16:00").split(":");
+    var d = new Date();
+    d.setHours(parseInt(t[0], 10) || 0, parseInt(t[1], 10) || 0, 0, 0);
+    if (d.getTime() <= Date.now()) d.setDate(d.getDate() + 1);
+    return d.toISOString();
+  }
+  /* بيكتب التذكيرات في جدول reminders على Appwrite — الفشل مش بيمنع الحفظ المحلي */
+  /* تذكير واحد على السيرفر لكل ضغطة (مش إشعار لكل درس) — لو فشل بنرجع للحفظ المحلي */
+  function remPushToServer(items, route, head, onFail) {
+    var api = window.RAFIQ_REM;
+    if (!api || typeof api.add !== "function") { onFail(); return; }
+    var body = items.map(function (it) { return String(it.title || "").replace(/^[•\-\s]+/, "").trim(); })
+      .filter(Boolean).join(" · ").slice(0, 240);
+    api.add({
+      title: head || "تذكير",
+      body: body,
+      lessonId: route || "#study",
+      dueAt: remDueISO(),
+      source: route === "#plan" ? "plan" : "study"
+    }).then(function (row) {
+      if (!row || !row.$id) onFail();
+    }).catch(function () { /* مش مسجل دخول أو مفيش نت */ onFail(); });
   }
   function shareTelegram() {
     window.open("https://t.me/share/url?url=" + encodeURIComponent(location.origin + location.pathname) +
@@ -9245,6 +9283,7 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 <script src="ai.js?v=14" defer></script>
+<script type="module" src="reminders.js?v=1"></script>
 
 </body>
 </html>
