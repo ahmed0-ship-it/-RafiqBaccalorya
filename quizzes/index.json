@@ -1207,7 +1207,7 @@
   "unitBook": "الدرس 2-4 — Sine Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-4.json",
-  "count": 31,
+  "count": 35,
   "lessonEn": "Sine Waves"
  },
  {
@@ -1219,7 +1219,7 @@
   "unitBook": "الدرس 2-5 — Wave Interference and Standing Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-5.json",
-  "count": 27,
+  "count": 31,
   "lessonEn": "Wave Interference and Standing Waves"
  },
  {
@@ -1231,7 +1231,7 @@
   "unitBook": "الدرس 2-6 — Refraction of Waves",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-6.json",
-  "count": 8,
+  "count": 20,
   "lessonEn": "Refraction of Waves"
  },
  {
@@ -1243,7 +1243,7 @@
   "unitBook": "الدرس 2-7 — Interference of Sound",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-7.json",
-  "count": 7,
+  "count": 9,
   "lessonEn": "Interference of Sound"
  },
  {
