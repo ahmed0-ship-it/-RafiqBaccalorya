@@ -2,7 +2,7 @@
    «ذكّرني في المساعد» بقى بيتسجل في جدول reminders كمان، مش في المتصفح بس،
    ودالة rafiq-reminders بتعمل رسالة push مجدولة على الموبايل في نفس الوقت.
    الجرس بيقرأ التذكيرات من الجدول (والمحلي بيفضل شغال لو المستخدم مش مسجل أو مفيش نت). */
-import { Client, Account, TablesDB, ID, Query, Permission, Role } from "./supabase-adapter.js?v=1";
+import { Client, Account, TablesDB, ID, Query, Permission, Role } from "./supabase-adapter.js?v=2";
 
 const SB = window.RAFIQ_SUPABASE_CONFIG || {};
 const CFG = { endpoint: SB.url, projectId: "supabase", databaseId: "public", tables: SB.tables || {} };
