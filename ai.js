@@ -180,7 +180,10 @@
     '#rafiq-ai.rai-page .rai-foot{padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}' +
 
 
-    '#rafiq-ai.rai-page{overflow:hidden}' +
+    '#rafiq-ai.rai-page{overflow:hidden;min-height:0}' +
+    /* شاشة قصيرة (لاندسكيب والكيبورد مفتوح): نخفي الشرائح واختيار الموديل عشان الخانة تلحق تلزق */
+    'body.rai-tight #rafiq-ai.rai-page .rai-chips{display:none!important}' +
+    'body.rai-tight #rafiq-ai.rai-page .rai-modelbar{display:none!important}' +
     '#rafiq-ai.rai-page .rai-body{overflow-y:auto;flex:1 1 auto;min-height:0;padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-chips{padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-modelbar{padding-inline:4px}' +
@@ -964,7 +967,8 @@
     var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
     if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kbOpen ? 6 : 0;
-    var avail = Math.max(120, Math.round(vb - top - inset));
+    var avail = Math.max(60, Math.round(vb - top - inset));
+    document.body.classList.toggle('rai-tight', kbOpen && avail < 420);
     if (Math.abs(avail - lastAvail) > 0.5 || Math.abs(vb - lastVb) > 0.5) {
       var wasClosed = lastVb < 0 || lastVb >= vb;
       lastAvail = avail;
