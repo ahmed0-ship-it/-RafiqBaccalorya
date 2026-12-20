@@ -231,12 +231,709 @@
       "explain": "Falsch — er ist von 18.00 bis 20.00 Uhr, also abends.",
       "ar": "غلط — بالليل.",
       "src": "Übung 4, S. 15"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Omar“: Der Text ist über …………",
+      "options": [
+        "Personen",
+        "Hobbys",
+        "Schulfächer",
+        "Tiere"
+      ],
+      "answer": 0,
+      "explain": "Der Text beschreibt Omar und seinen Freund Karim (Aussehen, Kleidung, Aktivitäten).",
+      "ar": "النص بيوصف أشخاص.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Omar“: Welche Augenfarbe hat Omar?",
+      "options": [
+        "Grün",
+        "Blau",
+        "Braun",
+        "Schwarz"
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Omar hat große schwarze Augen.“",
+      "ar": "عيون عمر سوداء.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Omar“: Was machen Omar und Karim nach dem Unterricht?",
+      "options": [
+        "Sie gehen ins Kino.",
+        "Sie gehen auf den Sportplatz.",
+        "Sie lernen Deutsch.",
+        "Sie schlafen zu Hause."
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Nach dem Unterricht gehen sie oft auf den Sportplatz.“",
+      "ar": "بعد الحصة بيروحوا الملعب.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Nora ist sehr freundlich. ………… Augen sind blau.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihre"
+      ],
+      "answer": 3,
+      "explain": "Nora = sie → Ihre Augen (Plural).",
+      "ar": "نورا بنت → Ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Max hat einen Hund. ………… Hund ist sehr klein.",
+      "options": [
+        "Ihr",
+        "Seine",
+        "Sein",
+        "Ihre"
+      ],
+      "answer": 2,
+      "explain": "Max = er, „Hund“ Maskulinum Nominativ → Sein Hund.",
+      "ar": "ماكس ولد → Sein Hund.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Schwester ist sportlich. ………… Haare sind kurz.",
+      "options": [
+        "ihre",
+        "seine",
+        "meine",
+        "deine"
+      ],
+      "answer": 0,
+      "explain": "„Meine Schwester“ = sie → ihre Haare.",
+      "ar": "أختي → ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Paul hat neue Schuhe. ………… Schuhe sind schwarz.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihre",
+        "Ihr"
+      ],
+      "answer": 1,
+      "explain": "Paul = er, „Schuhe“ Plural → Seine Schuhe.",
+      "ar": "جمع → Seine.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Jemand fragt dich: „Wie sieht dein Cousin aus?“ Was sagst du?",
+      "options": [
+        "Er ist groß und sportlich.",
+        "Seine Schule ist groß.",
+        "Am Wochenende trifft er seine Freunde.",
+        "Er hat einen Hund und eine Katze."
+      ],
+      "answer": 0,
+      "explain": "Auf „Wie sieht … aus?“ antwortet man mit dem Aussehen.",
+      "ar": "السؤال عن الشكل → وصف الشكل.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Julia ist groß. ………… Haare sind lang.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihre"
+      ],
+      "answer": 3,
+      "explain": "Julia = sie, Plural → Ihre Haare.",
+      "ar": "جوليا بنت → Ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ben hat einen Bruder. ………… Bruder ist zwölf Jahre alt.",
+      "options": [
+        "Ihre",
+        "Sein",
+        "Seine",
+        "Ihr"
+      ],
+      "answer": 1,
+      "explain": "Ben = er, „Bruder“ Maskulinum Nominativ → Sein Bruder.",
+      "ar": "Bruder مذكر → Sein.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Mutter ist nett. ………… Augen sind grün.",
+      "options": [
+        "Ihre",
+        "Seine",
+        "Meine",
+        "Deine"
+      ],
+      "answer": 0,
+      "explain": "„Meine Mutter“ = sie → Ihre Augen.",
+      "ar": "أمي → Ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ali hat ein Fahrrad. ………… Fahrrad ist neu.",
+      "options": [
+        "Seine",
+        "Ihr",
+        "Sein",
+        "Ihre"
+      ],
+      "answer": 2,
+      "explain": "Ali = er, „Fahrrad“ Neutrum → Sein Fahrrad.",
+      "ar": "Fahrrad محايد → Sein.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Jemand fragt dich: „Wie sieht deine Schwester aus?“ Was sagst du?",
+      "options": [
+        "Sie hat einen Bruder und eine Schwester.",
+        "Ihre Schule ist in der Stadt.",
+        "Sie liest gern Bücher und tanzt gut.",
+        "Ihre Haare sind lang und schwarz."
+      ],
+      "answer": 3,
+      "explain": "Die Antwort beschreibt das Aussehen: Ihre Haare sind lang und schwarz.",
+      "ar": "وصف الشكل.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sofia ist sehr hübsch. ………… Augen sind grün.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihre"
+      ],
+      "answer": 3,
+      "explain": "Sofia = sie, Plural → Ihre Augen.",
+      "ar": "صوفيا بنت → Ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "David hat eine Katze. ………… Katze ist weiß.",
+      "options": [
+        "Seine",
+        "Ihr",
+        "Ihre",
+        "Sein"
+      ],
+      "answer": 0,
+      "explain": "David = er, „Katze“ Femininum → Seine Katze.",
+      "ar": "Katze مؤنث مع هو → Seine.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Schwester ist klein. ………… Haare sind lang.",
+      "options": [
+        "ihre",
+        "seine",
+        "meine",
+        "deine"
+      ],
+      "answer": 0,
+      "explain": "„Meine Schwester“ = sie → ihre Haare.",
+      "ar": "أختي → ihre.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Karim hat einen Hund. ………… Hund ist schwarz.",
+      "options": [
+        "Ihre",
+        "Sein",
+        "Seine",
+        "Ihr"
+      ],
+      "answer": 1,
+      "explain": "Karim = er, „Hund“ Maskulinum → Sein Hund.",
+      "ar": "Hund مذكر → Sein.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Jemand fragt dich: „Wie sieht dein Bruder aus?“ Was sagst du?",
+      "options": [
+        "Seine Eltern arbeiten in Berlin.",
+        "Er spielt Tennis und fährt gern Rad.",
+        "Seine Augen sind groß und grün.",
+        "Er geht oft mit Freunden ins Kino."
+      ],
+      "answer": 2,
+      "explain": "Auf die Frage nach dem Aussehen antwortet man mit einer Beschreibung: Seine Augen sind groß und grün.",
+      "ar": "وصف الشكل: عيونه كبيرة وخضراء.",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ihr könnt gut Klavier …………",
+      "options": [
+        "spielt",
+        "spiele",
+        "spielst",
+        "spielen"
+      ],
+      "answer": 3,
+      "explain": "Nach dem Modalverb steht der Infinitiv am Satzende: spielen.",
+      "ar": "بعد الفعل المساعد بنستخدم المصدر في الآخر.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Schwester ………… gut Basketball spielen.",
+      "options": [
+        "kann",
+        "könnt",
+        "können",
+        "kannst"
+      ],
+      "answer": 0,
+      "explain": "„Meine Schwester“ = sie → kann.",
+      "ar": "هي → kann.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Schülerzeitung“: Der Text spricht über …………",
+      "options": [
+        "Fähigkeiten",
+        "Befinden",
+        "Geschwister",
+        "Wünsche"
+      ],
+      "answer": 0,
+      "explain": "Es geht darum, was die Mädchen gut können (Tennis spielen usw.).",
+      "ar": "النص عن القدرات (können).",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Schülerzeitung“: Wer kann gut Tennis spielen?",
+      "options": [
+        "Anja und Eva",
+        "Petra und Eva",
+        "Anja und Petra",
+        "Leo und Anja"
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Anja und Petra sind sportlich und können sehr gut Tennis spielen.“",
+      "ar": "أنيا وبيترا بيلعبوا تنس كويس.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du fragst deinen Freund nach seinen Fähigkeiten. Was sagst du?",
+      "options": [
+        "Was möchtest du machen?",
+        "Wann machst du denn das?",
+        "Was kannst du gut machen?",
+        "Was machst du in der Schule?"
+      ],
+      "answer": 2,
+      "explain": "Nach Fähigkeiten fragt man mit „Was kannst du gut machen?“",
+      "ar": "السؤال عن القدرات: Was kannst du?",
+      "src": "Modul 5 — 5. Woche, 2. Phase (S. 26)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du möchtest an einem Skateboardkurs teilnehmen. Was sagst du?",
+      "options": [
+        "Wann beginnt der Kurs?",
+        "Welches Hobby hast du?",
+        "Wer fährt Skateboard?",
+        "Wer möchte teilnehmen?"
+      ],
+      "answer": 0,
+      "explain": "Wenn man teilnehmen will, fragt man nach dem Termin: Wann beginnt der Kurs?",
+      "ar": "السؤال عن موعد الكورس.",
+      "src": "Modul 5 — 5. Woche, 2. Phase (S. 26)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Udo“: Der Text spricht über …………",
+      "options": [
+        "Freunde und Hobbys",
+        "Geschwister und Musik",
+        "Schüler und Fächer",
+        "Tage und Wochen"
+      ],
+      "answer": 0,
+      "explain": "Udo erzählt von seinen Hobbys und von seinen Freunden Leo und Frank.",
+      "ar": "النص عن الأصدقاء والهوايات.",
+      "src": "Modul 5 — 5. Woche, 2. Phase – Hausleistung (S. 27)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Udo“: Wie kann Leo Gitarre spielen?",
+      "options": [
+        "Gar nicht gut.",
+        "Sehr gut.",
+        "Ein bisschen.",
+        "Nicht gut."
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Er kann schon sehr gut Gitarre spielen.“",
+      "ar": "بيعزف جيتار كويس جدًا.",
+      "src": "Modul 5 — 5. Woche, 2. Phase – Hausleistung (S. 27)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Udo“: Wie oft singt Frank?",
+      "options": [
+        "Einmal in der Woche.",
+        "Zweimal in der Woche.",
+        "Jeden Tag.",
+        "Dreimal in der Woche."
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Er singt dreimal in der Woche.“",
+      "ar": "بيغني ٣ مرات في الأسبوع.",
+      "src": "Modul 5 — 5. Woche, 2. Phase – Hausleistung (S. 27)"
     }
   ],
   "essays": [
     {
       "q": "Beschreib eine Mitschülerin oder einen Mitschüler auf Deutsch (5–6 Sätze): groß/klein, Haare, Augen, sympathisch, und was er/sie gut kann.",
       "a": "Beispiel: Mein Freund Karim ist ziemlich groß und sportlich. Seine Haare sind schwarz und kurz, seine Augen sind braun. Er ist sehr sympathisch und hilft immer in der Klasse. Er kann sehr gut Fußball spielen und trainiert jeden Dienstag. Ich kann nicht so gut Fußball spielen, aber wir spielen oft zusammen im Park."
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Mein Onkel ist groß.",
+      "a": "Wie groß ist dein Onkel? / Ist dein Onkel groß?",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Pauls Augen sind schwarz.",
+      "a": "Welche Farbe haben Pauls Augen?",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Anna sieht sympathisch aus.",
+      "a": "Wie sieht Anna aus?",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Tinas Haare finde ich braun.",
+      "a": "Welche Haarfarbe hat Tina? / Wie findest du Tinas Haare?",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Emmas Haare sein blond und kurz.",
+      "a": "Emmas Haare sind blond und kurz.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Mohab spielen gern Fußball.",
+      "a": "Mohab spielt gern Fußball.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Maria – sportlich)",
+      "a": "Beispiel: Maria ist sehr sportlich.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Dino – aussehen)",
+      "a": "Beispiel: Dino sieht sympathisch aus.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Augen – blau)",
+      "a": "Beispiel: Seine Augen sind blau.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (sein – Haare)",
+      "a": "Beispiel: Ihre Haare sind lang und schwarz.",
+      "src": "Modul 5 — 4. Woche, 1. Phase (S. 20)"
+    },
+    {
+      "q": "Text „Omar“: Wie sieht Karim aus? Nenne nur 2 Informationen!",
+      "a": "Karim ist etwas klein und hat braune Haare und grüne Augen.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Text „Omar“: Was trägt Omar gern?",
+      "a": "Er trägt gern T-Shirts, Jeans und Sportschuhe.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Lisa tragen eine blaue Jeans.",
+      "a": "Lisa trägt eine blaue Jeans.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Omar sein sehr sportlich.",
+      "a": "Omar ist sehr sportlich.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Lena haben lange Haare.",
+      "a": "Lena hat lange Haare.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Paul machen Sport.",
+      "a": "Paul macht Sport.",
+      "src": "Modul 5 — 4. Woche: Texterfassung und 2. Phase (S. 21)"
+    },
+    {
+      "q": "Schriftlicher Ausdruck: Antworte auf die E-Mail in vollständigen Sätzen. „Liebe Anna, ich weiß, du hast eine Freundin aus Indien. Wie sieht sie aus? Wie alt ist sie? Welche Haarfarbe hat sie? Liebe Grüße, Lisa“",
+      "a": "Beispiel: Liebe Lisa, meine Freundin aus Indien heißt Priya. Sie ist klein und sehr freundlich, sie hat ein rundes Gesicht. Sie ist sechzehn Jahre alt. Ihre Haare sind lang und schwarz, und ihre Augen sind braun. Viele Grüße",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "Schreib das Gegenteil: Anna ist sportlich. Aber Monika ist …………",
+      "a": "Anna ist sportlich. Aber Monika ist unsportlich.",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "Schreib das Gegenteil: Mein Fahrrad ist alt. Aber dein Fahrrad ist …………",
+      "a": "Mein Fahrrad ist alt. Aber dein Fahrrad ist neu.",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "Schreib das Gegenteil: Dein Lehrer sieht unsympathisch aus. – Nein, er ist doch …………",
+      "a": "Nein, er ist doch sympathisch.",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "Schreibe 35–45 Wörter über das Thema „Meine Freundin“ (Aussehen – Haare – Augen).",
+      "a": "Beispiel: Meine Freundin heißt Nour. Sie ist sechzehn Jahre alt und sehr sympathisch. Sie ist nicht sehr groß, aber sehr sportlich. Ihre Haare sind lang und schwarz, und ihre Augen sind braun. Sie trägt gern Jeans und Sportschuhe. Wir sind jeden Tag zusammen in der Schule.",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "4. Evaluation (A) I A: Bilde einen Fragesatz. Antwort: Mia sieht sehr hübsch aus.",
+      "a": "Wie sieht Mia aus?",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "4. Evaluation (A) I A: Bilde einen Fragesatz. Antwort: Tims Haare sind blond.",
+      "a": "Welche Haarfarbe hat Tim? / Wie sind Tims Haare?",
+      "src": "Modul 5 — 4. Woche, 2. Phase – Hausleistung und 4. Evaluation (A) (S. 22)"
+    },
+    {
+      "q": "4. Evaluation (B) I A: Bilde einen Fragesatz. Antwort: Lina ist sehr hübsch.",
+      "a": "Wie sieht Lina aus? / Ist Lina hübsch?",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "q": "4. Evaluation (B) I A: Bilde einen Fragesatz. Antwort: Toms Augen sind braun.",
+      "a": "Welche Farbe haben Toms Augen?",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (A) und (B) (S. 23)"
+    },
+    {
+      "q": "4. Evaluation (C) I A: Bilde einen Fragesatz. Antwort: Emma sieht sehr schön aus.",
+      "a": "Wie sieht Emma aus?",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "q": "4. Evaluation (C) I A: Bilde einen Fragesatz. Antwort: Peters Haare sind schwarz.",
+      "a": "Welche Haarfarbe hat Peter? / Wie sind Peters Haare?",
+      "src": "Modul 5 — 4. Woche, 4. Evaluation (B) und (C) (S. 24)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Tim können tanzen sehr gut.",
+      "a": "Tim kann sehr gut tanzen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Du können machen Karate super.",
+      "a": "Du kannst super Karate machen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (können – Schach)",
+      "a": "Beispiel: Ich kann gut Schach spielen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (gut – schwimmen)",
+      "a": "Beispiel: Mein Bruder kann gut schwimmen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (20. September – Live-Musik)",
+      "a": "Beispiel: Am 20. September gibt es Live-Musik.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Text „Schülerzeitung“: Wer ist Leo?",
+      "a": "Leo ist Evas Bruder.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Text „Schülerzeitung“: Was kann Eva machen?",
+      "a": "Eva kann ganz schnell viele Würstchen essen und Saft trinken.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (schnell – schwimmen)",
+      "a": "Beispiel: Ich kann schnell schwimmen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (nicht gut – tanzen)",
+      "a": "Beispiel: Ich kann nicht gut tanzen.",
+      "src": "Modul 5 — 5. Woche, 1. Phase (S. 25)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Malen sein interessant für Denis.",
+      "a": "Malen ist interessant für Denis.",
+      "src": "Modul 5 — 5. Woche, 2. Phase (S. 26)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ich können Klavier gut spielen.",
+      "a": "Ich kann gut Klavier spielen.",
+      "src": "Modul 5 — 5. Woche, 2. Phase (S. 26)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen: „Hallo Lili! Ich weiß, dein Bruder ist sportlich. Was kann er machen? Wie oft macht er Sport? Wo spielt er denn? Liebe Grüße, Lisa“",
+      "a": "Beispiel: Hallo Lisa, mein Bruder kann sehr gut Fußball und Basketball spielen. Er macht dreimal in der Woche Sport. Er spielt im Klub in unserer Straße und manchmal im Park. Viele Grüße, Lili",
+      "src": "Modul 5 — 5. Woche, 2. Phase (S. 26)"
+    },
+    {
+      "q": "Text „Udo“: Wann spielen Udo und Leo zusammen Musik?",
+      "a": "Am Wochenende.",
+      "src": "Modul 5 — 5. Woche, 2. Phase – Hausleistung (S. 27)"
+    },
+    {
+      "q": "Text „Udo“: Was macht Udo zweimal in der Woche?",
+      "a": "Er reitet zweimal in der Woche (am Montag und am Donnerstag).",
+      "src": "Modul 5 — 5. Woche, 2. Phase – Hausleistung (S. 27)"
+    },
+    {
+      "q": "5. Evaluation (A) I: Bilde einen Fragesatz. Aussage: Am 20. September haben wir einen Wettbewerb.",
+      "a": "Wann habt ihr einen Wettbewerb? / Was habt ihr am 20. September?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (A) I: Bilde einen Fragesatz. Aussage: Ich mache zweimal in der Woche Karate.",
+      "a": "Wie oft machst du Karate?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (A) I: Bilde einen Fragesatz. Aussage: Jugendliche unter 18 können nicht in die Disco gehen.",
+      "a": "Wohin können Jugendliche unter 18 nicht gehen?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (A) II: Schreibe 35–45 Wörter über „Mein Bruder und seine Fähigkeiten“ (Winter – Sport – Sporthalle).",
+      "a": "Beispiel: Mein Bruder heißt Ali und ist sechzehn Jahre alt. Er ist sehr sportlich und kann gut Fußball spielen. Im Winter spielt er jeden Tag Basketball in der Sporthalle, weil es draußen kalt ist. Er kann auch sehr schnell schwimmen.",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (B) I: Bilde einen Fragesatz. Aussage: Am Samstag findet ein Musikwettbewerb statt.",
+      "a": "Wann findet ein Musikwettbewerb statt?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (B) I: Bilde einen Fragesatz. Aussage: Hoda kann sehr gut tanzen.",
+      "a": "Was kann Hoda gut? / Wie kann Hoda tanzen?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (B) I: Bilde einen Fragesatz. Aussage: Ich reite jeden Tag gern im Klub.",
+      "a": "Wo reitest du jeden Tag gern? / Wie oft reitest du gern im Klub?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (A) und (B) (S. 28)"
+    },
+    {
+      "q": "5. Evaluation (B) II: Schreibe 35–45 Wörter über „Meine Schwester und ihre Fähigkeiten“ (Frühling – Musik – Konzert).",
+      "a": "Beispiel: Meine Schwester heißt Sara und ist vierzehn Jahre alt. Sie kann sehr gut singen und Gitarre spielen. Im Frühling gibt sie mit ihrer Musikgruppe ein Konzert in der Schule. Sie übt jeden Tag eine Stunde. Ich bin sehr stolz auf sie.",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (B) und (C) (S. 29)"
+    },
+    {
+      "q": "5. Evaluation (C) I: Bilde einen Fragesatz. Aussage: Ich kann sehr gut Judo machen.",
+      "a": "Was kannst du gut machen? / Wie gut kannst du Judo machen?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (B) und (C) (S. 29)"
+    },
+    {
+      "q": "5. Evaluation (C) I: Bilde einen Fragesatz. Aussage: Der Tanzkurs ist von 18 bis 20 Uhr.",
+      "a": "Wann ist der Tanzkurs? / Von wann bis wann ist der Tanzkurs?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (B) und (C) (S. 29)"
+    },
+    {
+      "q": "5. Evaluation (C) I: Bilde einen Fragesatz. Aussage: Ich kann nicht Skateboard fahren.",
+      "a": "Kannst du Skateboard fahren?",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (B) und (C) (S. 29)"
+    },
+    {
+      "q": "5. Evaluation (C) II: Schreibe 35–40 Wörter über „Meine Cousine und ihre Fähigkeiten“ (Sommer – Reiten – Klub).",
+      "a": "Beispiel: Meine Cousine heißt Lina und ist fünfzehn Jahre alt. Sie kann sehr gut reiten, sie reitet seit drei Jahren. Im Sommer geht sie jeden Tag in den Klub und trainiert dort mit ihrem Pferd. Sie kann auch gut schwimmen.",
+      "src": "Modul 5 — 5. Woche, 5. Evaluation (B) und (C) (S. 29)"
     }
   ]
 }

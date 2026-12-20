@@ -231,12 +231,1643 @@
       "explain": "In der Wegbeschreibung geht Julia zuerst zur Post (Paket), dann zur Apotheke und dann auf den Markt.",
       "ar": "أول حاجة: البوسطة بالباكيت.",
       "src": "Übung 3b, S. 29"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Woche, 1. Phase I: Ein Mann auf der Straße fragt dich nach dem Weg zur Apotheke. Was sagst du?",
+      "options": [
+        "Geradeaus, dann die zweite Straße links.",
+        "Ich möchte eine Medizin holen.",
+        "Ich gehe heute nicht in die Apotheke.",
+        "Hier ist das Rezept vom Arzt."
+      ],
+      "answer": 0,
+      "explain": "Eine Wegbeschreibung: „Geradeaus, dann die zweite Straße links.“",
+      "ar": "وصف الطريق: على طول وبعدين تاني شارع شمال.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Woche, 1. Phase I: Du bist neu in der Stadt und möchtest auf die Post gehen. Was sagst du?",
+      "options": [
+        "Hast du ein Paket?",
+        "Was kostet das denn?",
+        "Gibt es hier eine Post?",
+        "Wer ist auf der Post?"
+      ],
+      "answer": 2,
+      "explain": "Nach einem Ort fragen: „Gibt es hier eine Post?“",
+      "ar": "السؤال عن وجود مكتب بريد.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Woche, 1. Phase I: Ein Tourist fragt dich: „Wo ist die Bank?“ Du zeigst auf dem Stadtplan und antwortest: …………",
+      "options": [
+        "Ich gehe nicht in die Bank.",
+        "Ich gehe allein in die Bank.",
+        "Hier ist die Bank.",
+        "Ich möchte Geld holen."
+      ],
+      "answer": 2,
+      "explain": "Auf dem Stadtplan zeigt man: „Hier ist die Bank.“",
+      "ar": "على الخريطة: هنا البنك.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Woche, 2. Phase I: Du bist in der Apotheke. Die Apothekerin fragt: „Was möchten Sie?“ Was sagst du?",
+      "options": [
+        "Ich habe ein Paket.",
+        "Ich möchte eine Medizin.",
+        "Ich brauche zwei Kilo Äpfel.",
+        "Ich brauche das Rezept."
+      ],
+      "answer": 1,
+      "explain": "In der Apotheke: „Ich möchte eine Medizin.“",
+      "ar": "في الصيدلية: عايز دوا.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Woche, 2. Phase I: Du bist auf dem Markt. Du kaufst Obst und fragst den Verkäufer nach dem Preis. Was sagst du?",
+      "options": [
+        "Was möchten Sie denn?",
+        "Wie viel Kartoffel haben Sie?",
+        "Was kosten die 2 T-Shirts da?",
+        "Was kosten 2 Kilo Bananen?"
+      ],
+      "answer": 3,
+      "explain": "Nach dem Preis von Obst fragen: „Was kosten 2 Kilo Bananen?“",
+      "ar": "السؤال عن سعر الموز.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (A) III: Du möchtest den Weg zur Schule beschreiben. Was sagst du?",
+      "options": [
+        "Meine Schule ist modern.",
+        "Da ist eine Bushaltestelle.",
+        "Ich gehe noch zur Schule.",
+        "Gehen Sie weiter nach rechts."
+      ],
+      "answer": 3,
+      "explain": "Eine Wegbeschreibung: „Gehen Sie weiter nach rechts.“",
+      "ar": "وصف الطريق: كمل يمين.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (A) III: Dein Freund fragt: „Was kostet das Paket?“ Das heißt: Er fragt dich nach …………",
+      "options": [
+        "dem Weg",
+        "dem Rezept",
+        "dem Preis",
+        "der Post"
+      ],
+      "answer": 2,
+      "explain": "„Was kostet …?“ fragt nach dem Preis.",
+      "ar": "السؤال عن السعر.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (B) II: Deine Freundin kennt nicht den Weg zum Kino. Was sagst du?",
+      "options": [
+        "Geh heute nicht ins Kino!",
+        "Geh geradeaus, dann nach links!",
+        "Ich gehe heute mit dir ins Kino.",
+        "Das Kino liegt in der Seestraße."
+      ],
+      "answer": 1,
+      "explain": "Eine Wegbeschreibung: „Geh geradeaus, dann nach links!“",
+      "ar": "وصف الطريق.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (B) II: Du kaufst Schuhe und möchtest nach dem Preis fragen. Was sagst du?",
+      "options": [
+        "Was kosten die Schuhe?",
+        "Ich finde die Schuhe hübsch.",
+        "Wie sind meine Schuhe?",
+        "Ich brauche schwarze Schuhe."
+      ],
+      "answer": 0,
+      "explain": "Nach dem Preis: „Was kosten die Schuhe?“",
+      "ar": "السؤال عن السعر.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (C) II: „In die Apotheke? Geh geradeaus, dann rechts!“ Wann sagst du das?",
+      "options": [
+        "Du kennst den Weg in die Apotheke nicht.",
+        "Du gehst jetzt nicht in die Apotheke.",
+        "Du beschreibst den Weg in die Apotheke.",
+        "Du möchtest jetzt in die Apotheke gehen."
+      ],
+      "answer": 2,
+      "explain": "Der Satz ist eine Wegbeschreibung.",
+      "ar": "الجملة وصف طريق.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "12. Evaluation (C) II: Du bist auf dem Markt und fragst nach dem Preis von Kartoffeln. Was sagst du?",
+      "options": [
+        "Wie komme ich auf den Markt?",
+        "Wie viel kosten die Kartoffeln?",
+        "Wann fährt der Bus?",
+        "Wo finde ich die Kartoffeln?"
+      ],
+      "answer": 1,
+      "explain": "Nach dem Preis: „Wie viel kosten die Kartoffeln?“",
+      "ar": "السؤال عن السعر.",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Im Januar brauche ich Winterkleidung. Im Geschäft gibt es viele …………",
+      "options": [
+        "Hefte",
+        "Mäntel",
+        "Ohrringe",
+        "Ringe"
+      ],
+      "answer": 1,
+      "explain": "Winterkleidung = Mäntel.",
+      "ar": "لبس الشتا: بالطو.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich habe zwei ………… . Sie heißen Pedro und Dino.",
+      "options": [
+        "Brüder",
+        "Schwester",
+        "Freund",
+        "Freundin"
+      ],
+      "answer": 0,
+      "explain": "„zwei“ + Plural: zwei Brüder.",
+      "ar": "اثنين → جمع: Brüder.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sieh mal, die Jacke da. – ………… Jacke? – Die in Blau.",
+      "options": [
+        "Welchen",
+        "Welcher",
+        "Welches",
+        "Welche"
+      ],
+      "answer": 3,
+      "explain": "„Jacke“ ist Femininum: Welche Jacke?",
+      "ar": "Jacke مؤنث → Welche.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Monika, du liest gern. Auf dem Tisch liegen zwei Bücher für …………",
+      "options": [
+        "dich",
+        "ich",
+        "mich",
+        "du"
+      ],
+      "answer": 0,
+      "explain": "Nach „für“ steht der Akkusativ: für dich.",
+      "ar": "بعد für: dich.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich mag Bäume. In Deutschland gibt es viele …………",
+      "options": [
+        "Haustier",
+        "Haustiere",
+        "Wald",
+        "Wälder"
+      ],
+      "answer": 3,
+      "explain": "Plural von „Wald“ ist „Wälder“.",
+      "ar": "جمع Wald = Wälder.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welcher Ring ist teuer? – ………… da.",
+      "options": [
+        "Dieser",
+        "Diese",
+        "Diesen",
+        "Dieses"
+      ],
+      "answer": 0,
+      "explain": "„Ring“ ist Maskulinum Nominativ: Dieser da.",
+      "ar": "Ring مذكر → Dieser.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte Obst kaufen. Meine Schwester kauft zwei Kilo …………",
+      "options": [
+        "Banane",
+        "Äpfel",
+        "Medizin",
+        "Orange"
+      ],
+      "answer": 1,
+      "explain": "Nach „zwei Kilo“ steht der Plural: zwei Kilo Äpfel.",
+      "ar": "بعد كيلو: جمع → Äpfel.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sieh mal, das Kleid da. – ………… Kleid? – Das in Rot.",
+      "options": [
+        "Welcher",
+        "Welche",
+        "Welchen",
+        "Welches"
+      ],
+      "answer": 3,
+      "explain": "„Kleid“ ist Neutrum: Welches Kleid?",
+      "ar": "Kleid محايد → Welches.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Stadt ist schön. Bei uns gibt es viele …………",
+      "options": [
+        "Bank",
+        "Geschäft",
+        "Gärten",
+        "Krankenhaus"
+      ],
+      "answer": 2,
+      "explain": "„viele“ + Plural: viele Gärten.",
+      "ar": "بعد viele: جمع → Gärten.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Uhr ist modern? – ………… da.",
+      "options": [
+        "Diese",
+        "Dieses",
+        "Dieser",
+        "Diesen"
+      ],
+      "answer": 0,
+      "explain": "„Uhr“ ist Femininum: Diese da.",
+      "ar": "Uhr مؤنث → Diese.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Heute habe ich Geburtstag. Meine Mutter kauft ein Kleid für …………",
+      "options": [
+        "dich",
+        "mich",
+        "sie",
+        "ihn"
+      ],
+      "answer": 1,
+      "explain": "Der Sprecher ist das Ich: für mich.",
+      "ar": "للمتكلّم: für mich.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Du hörst gern Musik. Auf dem Tisch liegen zwei ………… für dich.",
+      "options": [
+        "CD",
+        "CDs",
+        "Comics",
+        "Uhren"
+      ],
+      "answer": 1,
+      "explain": "Plural von „CD“ ist „CDs“; Musik hört man auf CDs.",
+      "ar": "جمع CD = CDs.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Monika ist im Kaufhaus „Mega“ und findet Jeansjacken für ihre Schwester nicht. Was sagt sie dem Verkäufer?",
+      "options": [
+        "Wo gibt es Damenmode?",
+        "Wie viel kostet die Jeansjacke?",
+        "Welche Farbe hat die Jeansjacke?",
+        "Wo gibt es Herrenmode?"
+      ],
+      "answer": 0,
+      "explain": "Sie sucht Damenkleidung: „Wo gibt es Damenmode?“",
+      "ar": "بتدوّر على ملابس نسائية → السؤال عن مكانها.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Du sagst: „Ich möchte gern Sportschuhe kaufen.“ Das heißt: Du bist …………",
+      "options": [
+        "auf dem Sportplatz",
+        "im Park",
+        "im Sportgeschäft",
+        "auf der Post"
+      ],
+      "answer": 2,
+      "explain": "Sportschuhe kauft man im Sportgeschäft.",
+      "ar": "شراء أحذية رياضية → في محل الرياضة.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Du sagst: „Dieses da, mit Hund und Katze.“ Wann sagst du das? – Dein Freund fragt dich: …………",
+      "options": [
+        "Wie findest du mein neues T-Shirt?",
+        "Was kostet dieses T-Shirt?",
+        "Welches T-Shirt möchtest du nehmen?",
+        "Wo findest du dieses T-Shirt?"
+      ],
+      "answer": 2,
+      "explain": "„Welches T-Shirt …?“ fragt nach der Wahl, und die Antwort nennt das gewählte Stück.",
+      "ar": "السؤال عن الاختيار → Welches T-Shirt?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Paul und du gehen in die Stadt. Paul braucht neue Schuhe. Was sagst du Paul?",
+      "options": [
+        "Welche Farbe magst du?",
+        "Was kosten deine Schuhe?",
+        "Wo sind deine Schuhe?",
+        "Wie findest du deine Schuhe?"
+      ],
+      "answer": 0,
+      "explain": "Beim Schuhkauf fragt man nach der Farbe: „Welche Farbe magst du?“",
+      "ar": "عند شراء حذاء: بتسأل عن اللون.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "de",
+      "q": "13. Evaluation (A): Das Haus hat einen schönen Garten. Dort gibt es drei …………",
+      "options": [
+        "Apfelbaum",
+        "Apfelbäume",
+        "Apfel",
+        "Gärten"
+      ],
+      "answer": 1,
+      "explain": "„drei“ + Plural: drei Apfelbäume.",
+      "ar": "بعد drei: جمع → Apfelbäume.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "de",
+      "q": "………… Städte in Deutschland sind bekannt für Mode? – Ich weiß nicht.",
+      "options": [
+        "Welcher",
+        "Welches",
+        "Welche",
+        "Welchen"
+      ],
+      "answer": 2,
+      "explain": "„Städte“ ist Plural: Welche Städte?",
+      "ar": "Städte جمع → Welche.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich kaufe ein T-Shirt für …………",
+      "options": [
+        "du",
+        "dich",
+        "er",
+        "ihr"
+      ],
+      "answer": 1,
+      "explain": "Nach „für“ steht der Akkusativ: für dich.",
+      "ar": "بعد für: dich.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "de",
+      "q": "13. Evaluation (B): ………… Ring kaufst du?",
+      "options": [
+        "Welcher",
+        "Welchen",
+        "Welches",
+        "Welche"
+      ],
+      "answer": 1,
+      "explain": "„kaufen“ + Akkusativ: Welchen Ring kaufst du?",
+      "ar": "مفعول به → Welchen Ring.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Hast du ………… dabei? – Ja, sie sind hier.",
+      "options": [
+        "meine Jacken",
+        "meine Jacke",
+        "mein Mantel",
+        "mein Geld"
+      ],
+      "answer": 0,
+      "explain": "„sie sind“ zeigt Plural: meine Jacken.",
+      "ar": "الضمير sie sind جمع → meine Jacken.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Mein Vater kauft einen Computer für …………",
+      "options": [
+        "du",
+        "wir",
+        "mich",
+        "er"
+      ],
+      "answer": 2,
+      "explain": "Der Sprecher ist gemeint: für mich.",
+      "ar": "للمتكلّم: für mich.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "de",
+      "q": "13. Evaluation (C): ………… Ball ist teuer? – Dieser da.",
+      "options": [
+        "Welcher",
+        "Welches",
+        "Welche",
+        "Welchen"
+      ],
+      "answer": 0,
+      "explain": "„Ball“ ist Maskulinum Nominativ: Welcher Ball?",
+      "ar": "Ball مذكر فاعل → Welcher.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich kaufe neue Kleider für …………",
+      "options": [
+        "ich",
+        "er",
+        "du",
+        "dich"
+      ],
+      "answer": 3,
+      "explain": "Nach „für“ steht der Akkusativ: für dich.",
+      "ar": "بعد für: dich.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Auf dem Tisch sind fünf …………",
+      "options": [
+        "Buch",
+        "Blöcke",
+        "Häuser",
+        "Block"
+      ],
+      "answer": 1,
+      "explain": "Plural von „Block“ ist „Blöcke“: fünf Blöcke.",
+      "ar": "جمع Block = Blöcke.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welche Jacke ist schick? – ………… da.",
+      "options": [
+        "Diese",
+        "Diesen",
+        "Dieses",
+        "Dieser"
+      ],
+      "answer": 0,
+      "explain": "„Jacke“ ist Femininum: Diese da.",
+      "ar": "Jacke مؤنث → Diese.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Hast du ………… Mantel? – Nein, nur eine Jacke.",
+      "options": [
+        "eine",
+        "keinen",
+        "keine",
+        "ein"
+      ],
+      "answer": 1,
+      "explain": "„Mantel“ ist Maskulinum Akkusativ: keinen Mantel.",
+      "ar": "نفي المذكر في النصب: keinen Mantel.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Bald habe ich Geburtstag. Meine Mutter sucht ein Kleid für …………",
+      "options": [
+        "du",
+        "dich",
+        "mich",
+        "ich"
+      ],
+      "answer": 2,
+      "explain": "Der Sprecher ist gemeint: für mich.",
+      "ar": "للمتكلّم: für mich.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Welchen Pullover möchten Sie? – ………… da.",
+      "options": [
+        "Diesen",
+        "Dieser",
+        "Dieses",
+        "Diese"
+      ],
+      "answer": 0,
+      "explain": "„Pullover“ ist Maskulinum Akkusativ: Diesen da.",
+      "ar": "مفعول به مذكر → Diesen.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich brauche keine …………",
+      "options": [
+        "T-Shirt",
+        "Schuhe",
+        "Mantel",
+        "Geschenk"
+      ],
+      "answer": 1,
+      "explain": "„keine“ steht im Plural: keine Schuhe.",
+      "ar": "keine للجمع → Schuhe.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Mona sucht ………… Bluse. Sie hat viele.",
+      "options": [
+        "kein",
+        "keine",
+        "keinen",
+        "ein"
+      ],
+      "answer": 1,
+      "explain": "„Bluse“ ist Femininum Akkusativ: keine Bluse.",
+      "ar": "نفي المؤنث: keine Bluse.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Du hast zwei Blusen für eine Party. Du möchtest die Meinung deiner Mutter hören. Was sagst du?",
+      "options": [
+        "Wo sind die Blusen hier?",
+        "Welche Farbe hat die Bluse?",
+        "Wie findest du die erste Bluse?",
+        "Gibt es hier rote Blusen?"
+      ],
+      "answer": 2,
+      "explain": "Nach der Meinung fragen: „Wie findest du …?“",
+      "ar": "طلب رأي: Wie findest du …?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Julia braucht ………… Pulli. Sie möchte eine Jacke.",
+      "options": [
+        "kein",
+        "keine",
+        "keinen",
+        "ein"
+      ],
+      "answer": 2,
+      "explain": "„Pulli“ ist Maskulinum Akkusativ: keinen Pulli.",
+      "ar": "نفي المذكر في النصب: keinen Pulli.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Tina, sind diese Ohrringe für …………? – Nein, für Klara.",
+      "options": [
+        "dich",
+        "du",
+        "ich",
+        "mich"
+      ],
+      "answer": 0,
+      "explain": "Nach „für“ steht der Akkusativ: für dich.",
+      "ar": "بعد für: dich.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie findest du ………… Jacke? – Sehr teuer.",
+      "options": [
+        "dieses",
+        "dieser",
+        "diese",
+        "diesen"
+      ],
+      "answer": 2,
+      "explain": "„Jacke“ ist Femininum Akkusativ: diese Jacke.",
+      "ar": "Jacke مؤنث → diese.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte ………… Uhr. Uhren mag ich nicht gern.",
+      "options": [
+        "kein",
+        "keine",
+        "einen",
+        "keinen"
+      ],
+      "answer": 1,
+      "explain": "„Uhr“ ist Femininum: keine Uhr.",
+      "ar": "نفي المؤنث: keine Uhr.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Texterfassung „Im Kaufhaus“: Der Dialog ist über …………",
+      "options": [
+        "Farben",
+        "Einkaufen",
+        "Hobbys",
+        "Tiere"
+      ],
+      "answer": 1,
+      "explain": "Jakob und Julia kaufen ein Geschenk: Einkaufen.",
+      "ar": "الحوار عن التسوّق.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo sind Jakob und Julia? – …………",
+      "options": [
+        "Im Kino.",
+        "Im Supermarkt.",
+        "In der Stadt.",
+        "Im Kaufhaus."
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Sie gehen zusammen ins Kaufhaus.“",
+      "ar": "في النص: ذهبا إلى الـ Kaufhaus.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was suchen die Personen? – …………",
+      "options": [
+        "Eine Bluse.",
+        "Eine Jacke.",
+        "Ein T-Shirt.",
+        "Ein Kleid."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Sie suchen ein T-Shirt.“",
+      "ar": "في النص: بيدوّروا على تيشيرت.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie findet Julia das zweite blaue T-Shirt? – …………",
+      "options": [
+        "Hübsch.",
+        "Teuer.",
+        "Modern.",
+        "Billig"
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Das T-Shirt ist blau und modern.“",
+      "ar": "في النص: التيشيرت أزرق وحديث.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) I: Du bist im Kaufhaus und möchtest Kleidung kaufen. Was sagst du dem Verkäufer?",
+      "options": [
+        "Wer findet mein T-Shirt?",
+        "Was suchst du?",
+        "Wo gibt es hier Blusen?",
+        "Wie findest du die Fußbälle?"
+      ],
+      "answer": 2,
+      "explain": "Im Geschäft fragt man, wo die Ware ist: „Wo gibt es hier Blusen?“",
+      "ar": "السؤال عن مكان الحاجة في المحل.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) I: Du sagst: „Blau mag ich gern.“ Du sprichst über …………",
+      "options": [
+        "den Preis",
+        "die Lieblingsfarbe",
+        "den Sport",
+        "die Kleidung"
+      ],
+      "answer": 1,
+      "explain": "„Blau“ ist eine Farbe, also die Lieblingsfarbe.",
+      "ar": "الأزرق لون → اللون المفضّل.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) II: Wir suchen ………… Schuhe. Wir suchen Jacken.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "nicht"
+      ],
+      "answer": 2,
+      "explain": "„Schuhe“ ist Plural: keine Schuhe.",
+      "ar": "جمع → keine.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) II: Ich kaufe ………… Mantel. Ich finde ihn sehr schön.",
+      "options": [
+        "diese",
+        "diesen",
+        "dieser",
+        "dieses"
+      ],
+      "answer": 1,
+      "explain": "„Mantel“ ist Maskulinum Akkusativ: diesen Mantel.",
+      "ar": "مفعول به مذكر → diesen.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) II: Du hast morgen Geburtstag. Ich kaufe ein Kleid für …………",
+      "options": [
+        "ich",
+        "mich",
+        "du",
+        "dich"
+      ],
+      "answer": 3,
+      "explain": "Angesprochen wird „du“: für dich.",
+      "ar": "المخاطَب: für dich.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (A) II: Adel möchte kein …………",
+      "options": [
+        "Geschenk",
+        "Jeans",
+        "Uhr",
+        "Bluse"
+      ],
+      "answer": 0,
+      "explain": "„kein“ steht beim Neutrum: kein Geschenk.",
+      "ar": "kein للمحايد → Geschenk.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) I: Du möchtest Kleidung im Kaufhaus einkaufen. Was sagst du?",
+      "options": [
+        "Ich suche Mäntel.",
+        "Ich weiß nicht.",
+        "Ich brauche nichts.",
+        "Ich habe Hunde."
+      ],
+      "answer": 0,
+      "explain": "Beim Einkaufen sagt man, was man sucht: „Ich suche Mäntel.“",
+      "ar": "بتقول بتدوّر على إيه.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) I: Jemand fragt dich nach der Lieblingsfarbe. Wie antwortest du?",
+      "options": [
+        "Das Kleid finde ich modern.",
+        "Ich mag diesen Pullover nicht.",
+        "Ich möchte eine Uhr kaufen.",
+        "Rot mögen mein Bruder und ich gern."
+      ],
+      "answer": 3,
+      "explain": "Die Antwort nennt eine Farbe: Rot.",
+      "ar": "الإجابة لازم تذكر لون.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) II: Hoda hat ………… Ohrringe.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "nicht"
+      ],
+      "answer": 2,
+      "explain": "„Ohrringe“ ist Plural: keine Ohrringe.",
+      "ar": "جمع → keine.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) II: Ich möchte ………… Jacke kaufen.",
+      "options": [
+        "diese",
+        "diesen",
+        "dieser",
+        "dieses"
+      ],
+      "answer": 0,
+      "explain": "„Jacke“ ist Femininum Akkusativ: diese Jacke.",
+      "ar": "Jacke مؤنث → diese.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) II: Eva hat kein …………",
+      "options": [
+        "Uhr",
+        "Schuh",
+        "Katze",
+        "Kleid"
+      ],
+      "answer": 3,
+      "explain": "„kein“ steht beim Neutrum: kein Kleid.",
+      "ar": "kein للمحايد → Kleid.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (B) II: Ich habe bald Geburtstag. Mein Vater kauft ein Tablet für …………",
+      "options": [
+        "ich",
+        "mich",
+        "du",
+        "dich"
+      ],
+      "answer": 1,
+      "explain": "Der Sprecher ist gemeint: für mich.",
+      "ar": "للمتكلّم: für mich.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (C) I: Jemand sagt: „Wie findest du diese Jacke?“ Was sagst du?",
+      "options": [
+        "Sie ist modern.",
+        "Ich möchte keine Jacken.",
+        "Ich nehme ein Kleid.",
+        "Es gibt hier Jacken."
+      ],
+      "answer": 0,
+      "explain": "Auf „Wie findest du …?“ antwortet man mit einer Meinung: „Sie ist modern.“",
+      "ar": "على سؤال الرأي: بوصف الحاجة.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (C) II: Ich brauche ………… Pullover. Er ist schick und modern.",
+      "options": [
+        "diese",
+        "diesen",
+        "dieser",
+        "dieses"
+      ],
+      "answer": 1,
+      "explain": "„Pullover“ ist Maskulinum Akkusativ: diesen Pullover.",
+      "ar": "مفعول به مذكر → diesen.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (C) II: Sind wir im Erdgeschoss? – Nein, das ist ………… Erdgeschoss.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "nicht"
+      ],
+      "answer": 0,
+      "explain": "„Erdgeschoss“ ist Neutrum Nominativ: kein Erdgeschoss.",
+      "ar": "محايد مرفوع → kein.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (C) II: Du machst eine Feier im Garten. Ich kaufe eine Torte für …………",
+      "options": [
+        "ich",
+        "mich",
+        "du",
+        "dich"
+      ],
+      "answer": 3,
+      "explain": "Angesprochen wird „du“: für dich.",
+      "ar": "المخاطَب: für dich.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "de",
+      "q": "14. Evaluation (C) II: Ali möchte keine …………",
+      "options": [
+        "Kleid",
+        "Geschenk",
+        "Mäntel",
+        "Ring"
+      ],
+      "answer": 2,
+      "explain": "„keine“ steht im Plural: keine Mäntel.",
+      "ar": "keine للجمع → Mäntel.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Texterfassung „Nelly und Lisa“: Der Text ist über Nellys …………",
+      "options": [
+        "Einkauf für ihre Schwester",
+        "Fahrt mit dem Bus",
+        "Treffen mit ihrer Schwester",
+        "Besuch bei ihrer Freundin"
+      ],
+      "answer": 0,
+      "explain": "Nelly kauft eine Bluse als Geschenk für ihre Schwester Julia.",
+      "ar": "النص عن شراء هدية لأختها.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Warum kann Nelly Lisa nicht anrufen?",
+      "options": [
+        "Lisa hat kein Handy.",
+        "Nelly hat ihr Handy zu Hause.",
+        "Der Bus kommt um 15 Uhr.",
+        "Lisa ist schon in der Stadt."
+      ],
+      "answer": 1,
+      "explain": "Im Text: „ihr Handy ist zu Hause“.",
+      "ar": "في النص: موبايلها في البيت.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Nelly …………",
+      "options": [
+        "geht mit Lisa ins Kaufhaus.",
+        "geht allein ins Kaufhaus",
+        "kauft nicht im Kaufhaus ein.",
+        "trifft ihre Freundin im Kaufhaus."
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Nelly geht allein hinein.“",
+      "ar": "في النص: دخلت لوحدها.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
     }
   ],
   "essays": [
     {
       "q": "Schreib einen kurzen Dialog im Kaufhaus auf Deutsch (Übung 4, S. 30): Du möchtest ein Kilo Äpfel kaufen und fragst nach dem Preis.",
       "a": "Beispiel: Guten Tag. — Guten Tag, was möchtest du denn? — Bitte ein Kilo Äpfel. — Die da oder die? — Was kosten denn die Äpfel da? — Eins 80 das Kilo. — Und die anderen? — Zwei 20. — Gut, ich nehme die da. Was macht das? — Eins 80, bitte. — Danke schön!"
+    },
+    {
+      "q": "12. Woche, 1. Phase II: Bilde einen Fragesatz. Antwort: Bei uns in der Stadt gibt es einen Park und ein Kino.",
+      "a": "Was gibt es bei euch in der Stadt?",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "12. Woche, 1. Phase II: Bilde einen Fragesatz. Antwort: Julia geht auf den Markt.",
+      "a": "Wohin geht Julia?",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Ergänze den Dialog (Setze die Sätze ein: Dort gibt es den Bahnhof. / Sie gehen zuerst geradeaus. / Was brauchen Sie? / Wo ist hier ein Bahnhof? / Ich kann Ihnen den Weg beschreiben. / Können Sie mir helfen?): A: Entschuldigung, ich bin neu in der Stadt. …(1)… – B: Ja, natürlich. …(2)…? – A: Ich finde den Bahnhof nicht. …(3)… – B: Der Bahnhof ist nicht weit. …(4)… – A: Super! – B: …(5)… – A: Und dann? – B: Sie gehen nach rechts. Dort …(6)… . – A: Danke für Ihre Hilfe!",
+      "a": "(1) Können Sie mir helfen? (2) Was brauchen Sie? (3) Wo ist hier ein Bahnhof? (4) Ich kann Ihnen den Weg beschreiben. (5) Sie gehen zuerst geradeaus. (6) Dort gibt es den Bahnhof.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (die Stadt – fahren)",
+      "a": "Beispiel: Wir fahren in die Stadt.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (Julia – die Apotheke)",
+      "a": "Beispiel: Julia geht in die Apotheke.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (bei uns – Krankenhaus)",
+      "a": "Beispiel: Bei uns gibt es ein Krankenhaus.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (ein Paket – haben)",
+      "a": "Beispiel: Ich habe ein Paket.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Liebe Maria, ich möchte morgen das neue Schwimmbad besuchen, kenne aber den Weg nicht. Wo ist die Haltestelle von Bus 45? Welcher Weg von der Hauptstraße ist richtig? Wie lange dauert der Weg? Liebe Grüße, Heike“",
+      "a": "Beispiel: Liebe Heike, die Haltestelle von Bus 45 ist in der Hauptstraße, neben der Apotheke. Von der Hauptstraße gehst du geradeaus und dann die zweite Straße rechts. Der Weg dauert nur zehn Minuten. Viel Spaß im Schwimmbad! Liebe Grüße, Maria",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Spielplatz – gehen)",
+      "a": "Beispiel: Die Kinder gehen auf den Spielplatz.",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (einen Markt – geben)",
+      "a": "Beispiel: Bei uns gibt es einen Markt.",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Kind – Medizin)",
+      "a": "Beispiel: Das Kind braucht eine Medizin.",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (T-Shirt – 50 Euro)",
+      "a": "Beispiel: Das T-Shirt kostet 50 Euro.",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Liebe Karin, ich muss morgen zur Post gehen und ein Paket aufgeben. Wo ist die Post? Welchen Bus nehme ich? Wie viel kostet ein Paket? Liebe Grüße, Elma“",
+      "a": "Beispiel: Liebe Elma, die Post ist im Zentrum, neben der Bank. Du nimmst den Bus Nummer 12 und steigst an der dritten Haltestelle aus. Ein kleines Paket kostet etwa 20 Euro. Liebe Grüße, Karin",
+      "src": "Modul 6 — 12. Woche, 2. Phase – Hausleistung (S. 65)"
+    },
+    {
+      "q": "12. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Das Kaufhaus ist in der Stadt.",
+      "a": "Wo ist das Kaufhaus?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Ich möchte für meine Mutter eine Medizin.",
+      "a": "Was möchtest du für deine Mutter kaufen?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Die Fische da kosten nur zwanzig Euro zehn.",
+      "a": "Was kosten die Fische da?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Ich gehe heute in die Stadt.",
+      "a": "Wohin gehst du heute?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Der Supermarkt ist nicht hier.",
+      "a": "Wo ist der Supermarkt?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Meine Mutter kauft zwei Kilo Äpfel.",
+      "a": "Was kauft deine Mutter?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Ich möchte ein Paket aufgeben.",
+      "a": "Was möchtest du machen?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Es gibt hier einen Spielplatz.",
+      "a": "Gibt es hier einen Spielplatz?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "12. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Hanna und Bella gehen ins Krankenhaus.",
+      "a": "Wohin gehen Hanna und Bella?",
+      "src": "Modul 6 — 12. Woche, 12. Evaluation (A) und (B) (S. 66)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (1. Stock – Damenmode)",
+      "a": "Beispiel: Im ersten Stock gibt es Damenmode.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (Sportgeschäft – Fußbälle)",
+      "a": "Beispiel: Im Sportgeschäft gibt es Fußbälle.",
+      "src": "Modul 6 — 13. Woche, 1. Phase (S. 68)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Mein Sohn möchte ein T-Shirt mit Hund und Katze.",
+      "a": "Was möchte dein Sohn?",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Die Blusen sind im ersten Stock.",
+      "a": "Wo sind die Blusen?",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "q": "Schreibe 25–30 Wörter über das Thema „Im Kaufhaus“ (Inhaltspunkte: 1. Stock – Einkäufe).",
+      "a": "Beispiel: Ich gehe heute ins Kaufhaus. Im ersten Stock kaufe ich eine Bluse und ein Kleid. Die Einkäufe sind nicht teuer. Danach trinke ich einen Kaffee.",
+      "src": "Modul 6 — 13. Woche, Hausleistung und 2. Phase (S. 69)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Viki, ich gehe heute ins Kaufhaus Mega. Ich kaufe ein Geschenk für Lili und brauche deine Hilfe. In welchem Stock finde ich Schmuck? Wie sind die Ohrringe dort? Was mag Lili noch? Liebe Grüße, Samanta“",
+      "a": "Beispiel: Hallo Samanta, Schmuck findest du im ersten Stock. Die Ohrringe dort sind schön und nicht teuer. Lili mag auch Ringe und Uhren. Viel Spaß beim Einkaufen!",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (A) I A: Bilde einen Fragesatz. Antwort: Dieser Pullover da ist billig.",
+      "a": "Welcher Pullover ist billig?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (A) I A: Bilde einen Fragesatz. Antwort: Dieser Mantel ist für mich.",
+      "a": "Für wen ist dieser Mantel?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (A) I A: Bilde einen Fragesatz. Antwort: Im 3. Stock gibt es Kindermode.",
+      "a": "Wo gibt es Kindermode?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (A) II: Du bist in einem Kleidungsgeschäft und möchtest ein T-Shirt als Geschenk kaufen. Schreibe 25–30 Wörter (Inhaltspunkte: Person – Farbe – Preis).",
+      "a": "Beispiel: Ich möchte ein T-Shirt für meinen Bruder kaufen. Er mag die Farbe Blau. Das T-Shirt kostet 15 Euro. Es ist nicht teuer, und ich nehme es.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (B) I A: Bilde einen Fragesatz. Antwort: Diese Ohrringe hier sind sehr teuer.",
+      "a": "Welche Ohrringe sind sehr teuer?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (B) I A: Bilde einen Fragesatz. Antwort: Diese Jacke ist für Klara.",
+      "a": "Für wen ist diese Jacke?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (B) I A: Bilde einen Fragesatz. Antwort: Blusen gibt es im Erdgeschoss.",
+      "a": "Wo gibt es Blusen?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (B) II: Du möchtest für deinen Bruder / deine Schwester ein Kleidungsstück als Geburtstagsgeschenk kaufen. Schreibe 25–30 Wörter (Inhaltspunkte: Mega – Einkäufe – Stock).",
+      "a": "Beispiel: Ich gehe ins Kaufhaus Mega. Dort mache ich viele Einkäufe. Für meine Schwester kaufe ich eine Bluse. Sie ist im ersten Stock. Die Bluse kostet 20 Euro.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (C) I A: Bilde einen Fragesatz. Antwort: Dieses Kleid ist für Oma.",
+      "a": "Für wen ist dieses Kleid?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (C) I A: Bilde einen Fragesatz. Antwort: Sportbekleidung ist im 2. Stock.",
+      "a": "Wo ist die Sportbekleidung?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (C) I A: Bilde einen Fragesatz. Antwort: Diese Uhr geht ganz genau.",
+      "a": "Welche Uhr geht ganz genau?",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "13. Evaluation (C) II: Schreibe 25–30 Wörter über das Thema „Einkaufen“ (Inhaltspunkte: Stadt – Kleidung – kosten).",
+      "a": "Beispiel: Ich gehe in die Stadt und kaufe Kleidung. Die Jacke kostet 40 Euro, die Schuhe kosten 25 Euro. Das ist nicht billig, aber die Kleidung ist schön.",
+      "src": "Modul 6 — 13. Woche, 2. Phase – Hausleistung und 13. Evaluation (A) (S. 70)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Hoda findet meine Bluse.",
+      "a": "Wer findet meine Bluse?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Peter mag den Mantel.",
+      "a": "Was mag Peter? / Welchen Mantel mag Peter?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Es gibt die Schuhe im zweiten Stock.",
+      "a": "Wo gibt es die Schuhe?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Das Kleid ist modern.",
+      "a": "Welches Kleid ist modern?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Klassenleistung (S. 73)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich suche meine Katze.",
+      "a": "Was suchst du?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Blau mag ich gern.",
+      "a": "Welche Farbe magst du gern?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Jonas möchte eine Jacke.",
+      "a": "Was möchte Jonas?",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (T-Shirt – suchen)",
+      "a": "Beispiel: Ich suche ein T-Shirt.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (das Kleid – modern)",
+      "a": "Beispiel: Das Kleid ist modern.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (eine Bluse – für mich)",
+      "a": "Beispiel: Ich kaufe eine Bluse für mich.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (Lieblingsfarbe – sein)",
+      "a": "Beispiel: Meine Lieblingsfarbe ist Blau.",
+      "src": "Modul 6 — 14. Woche, 1. Phase – Hausleistung (S. 74)"
+    },
+    {
+      "q": "Ergänze den Dialog: Verkäufer: Was möchten Sie? – Paul: …… / Verkäufer: Aha! Jacken sind hier. Welche Farbe mögen Sie? – Paul: …… / Verkäufer: Wie finden Sie diese blaue Jacke? – Paul: Super. ……? / Verkäufer: 300 Euro. – Paul: OK. Ich nehme sie.",
+      "a": "Paul: Ich möchte eine Jacke. / Paul: Ich mag Blau. / Paul: Was kostet sie?",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "q": "Warum kaufen Jakob und Julia ein Geschenk für Klara?",
+      "a": "Weil Klara Geburtstag hat.",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "q": "Welche Farbe mag Klara?",
+      "a": "Klara mag Blau (ihre Lieblingsfarbe ist Blau).",
+      "src": "Modul 6 — 14. Woche, 2. Phase – Klassenleistung (S. 75)"
+    },
+    {
+      "q": "14. Evaluation (A) III: Schreibe einen Aufsatz über „Im Kaufhaus Mega“ (Inhaltspunkte: Kleid – teuer).",
+      "a": "Beispiel: Ich gehe ins Kaufhaus Mega. Dort sehe ich ein schönes Kleid. Das Kleid ist aber sehr teuer, es kostet 100 Euro. Ich kaufe es nicht, ich nehme eine Bluse.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (A) (S. 77)"
+    },
+    {
+      "q": "14. Evaluation (B) III: Schreibe einen Aufsatz über „Geburtstagsgeschenk“ (Inhaltspunkte: Bluse – Rot).",
+      "a": "Beispiel: Meine Schwester hat morgen Geburtstag. Ich kaufe eine Bluse für sie. Sie mag die Farbe Rot gern. Die Bluse ist rot und nicht teuer. Sie kostet 25 Euro.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "q": "14. Evaluation (C) I: Du möchtest moderne T-Shirts. Was sagst du dem Verkäufer? (Die gedruckten Optionen passen nicht: a- Ich suche ein altes T-Shirt. b- Ich suche ein T-Shirt mit Hund. c- Ich möchte einen Hund. d- T-Shirts mag ich nicht.)",
+      "a": "Richtig wäre: „Ich suche moderne T-Shirts. Wo gibt es moderne T-Shirts?“ (Im Buch ist b die einzige Bitte an den Verkäufer, aber „modern“ steht in keiner Option.)",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "q": "14. Evaluation (C) III: Schreibe einen Aufsatz über „Einkaufen“ (Inhaltspunkte: im 2. Stock – Preise).",
+      "a": "Beispiel: Ich gehe ins Kaufhaus. Im zweiten Stock gibt es Kleidung. Die Preise sind nicht hoch: eine Bluse kostet 15 Euro, ein Mantel 40 Euro. Ich kaufe eine Bluse.",
+      "src": "Modul 6 — 14. Woche, 14. Evaluation (B) (S. 78)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Das T-Shirt ist für Klara.",
+      "a": "Für wen ist das T-Shirt?",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Jonas wartet an der Bushaltestelle.",
+      "a": "Wo wartet Jonas?",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Das Kaufhaus heißt Extra.",
+      "a": "Wie heißt das Kaufhaus?",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich trage gern Jeans.",
+      "a": "Was trägst du gern?",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Jonas – rufen – nicht an)",
+      "a": "Jonas ruft nicht an.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Jakob – möchten – nichts kaufen)",
+      "a": "Jakob möchte nichts kaufen.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (Handy – zu Hause)",
+      "a": "Beispiel: Mein Handy ist zu Hause.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (Bus – Nummer)",
+      "a": "Beispiel: Der Bus hat Nummer 45.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (Bluse – kaufen)",
+      "a": "Beispiel: Ich kaufe eine Bluse.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Bilde einen Aussagesatz: (Kaufhaus – gehen)",
+      "a": "Beispiel: Ich gehe ins Kaufhaus.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Wann hat Nellys Schwester Geburtstag?",
+      "a": "Morgen (sie hat morgen Geburtstag).",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Was kauft Nelly für ihre Schwester?",
+      "a": "Eine schöne Bluse für 20 Euro.",
+      "src": "Modul 6 — 15. Woche, 1. Phase und Texterfassung (S. 80–81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Adel – können – allein ins Kaufhaus gehen)",
+      "a": "Adel kann allein ins Kaufhaus gehen.",
+      "src": "Modul 6 — 15. Woche, 2. Phase – Klassenleistung (S. 81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Walaa – warten – auf Dina und Hala)",
+      "a": "Walaa wartet auf Dina und Hala.",
+      "src": "Modul 6 — 15. Woche, 2. Phase – Klassenleistung (S. 81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Der Bus – haben – Nummer 45)",
+      "a": "Der Bus hat Nummer 45.",
+      "src": "Modul 6 — 15. Woche, 2. Phase – Klassenleistung (S. 81)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Ich – rufen – meine Freunde an)",
+      "a": "Ich rufe meine Freunde an.",
+      "src": "Modul 6 — 15. Woche, 2. Phase – Klassenleistung (S. 81)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Lisa! Ich gehe heute einkaufen. Ich möchte ein Geschenk für Klara kaufen. Welches Kaufhaus ist gut? Wo ist es? Was kann ich für sie kaufen? Tino“",
+      "a": "Beispiel: Hallo Tino, das Kaufhaus Mega ist gut. Es ist in der Stadt, neben der Post. Für Klara kannst du eine Bluse oder ein T-Shirt kaufen. Sie mag Blau.",
+      "src": "Modul 6 — 15. Woche, Schriftlicher Ausdruck und 2. Phase – Hausleistung (S. 82)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Lena! Wir gehen heute um 16 Uhr zusammen einkaufen. Wir kaufen ein Geschenk für Magda. Welchen Bus nehmen wir? Wo warte ich auf dich? Mit wem können wir dorthin gehen? Emma“",
+      "a": "Beispiel: Hallo Emma, wir nehmen den Bus 45. Du wartest an der Bushaltestelle in der Hauptstraße auf mich. Wir können mit Klara dorthin gehen.",
+      "src": "Modul 6 — 15. Woche, Schriftlicher Ausdruck und 2. Phase – Hausleistung (S. 82)"
+    },
+    {
+      "q": "Ergänze den Dialog: A: ……? – B: Ich bin jetzt im Kaufhaus Extra. / A: ……? – B: Ich möchte eine Uhr kaufen. / A: Für wen? – B: …… . Sie hat Geburtstag.",
+      "a": "A: Wo bist du jetzt? / A: Was möchtest du kaufen? / B: Für meine Schwester.",
+      "src": "Modul 6 — 15. Woche, Schriftlicher Ausdruck und 2. Phase – Hausleistung (S. 82)"
+    },
+    {
+      "q": "Schreibe einen Aufsatz über „Einkaufen“ (Inhaltspunkte: allein – ein T-Shirt).",
+      "a": "Beispiel: Heute gehe ich allein einkaufen. Ich möchte ein T-Shirt kaufen. Im Kaufhaus finde ich ein blaues T-Shirt. Es kostet 12 Euro. Ich kaufe es und gehe nach Hause.",
+      "src": "Modul 6 — 15. Woche, Schriftlicher Ausdruck und 2. Phase – Hausleistung (S. 82)"
+    },
+    {
+      "q": "15. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Ich rufe meinen Freund an.",
+      "a": "Wen rufst du an?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Jonas geht in den Zoo.",
+      "a": "Wohin geht Jonas?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Der Bus 68 fährt in die Stadt.",
+      "a": "Welcher Bus fährt in die Stadt?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Ich finde das nicht schwer.",
+      "a": "Wie findest du das?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) II: Bilde einen Aussagesatz: (ein Kleid – tragen)",
+      "a": "Beispiel: Sie trägt ein Kleid.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) II: Bilde einen Aussagesatz: (Kaufhaus – heißen)",
+      "a": "Beispiel: Das Kaufhaus heißt Mega.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (A) II: Bilde einen Aussagesatz: (allein – Musikschule)",
+      "a": "Beispiel: Ich gehe allein in die Musikschule.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Hier ist die Bushaltestelle 45.",
+      "a": "Wo ist die Bushaltestelle 45?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Jonas wartet auf Jakob.",
+      "a": "Auf wen wartet Jonas?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Ich finde den Mantel cool.",
+      "a": "Wie findest du den Mantel?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Ich möchte einen Pulli kaufen.",
+      "a": "Was möchtest du kaufen?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) II: Bilde einen Aussagesatz: (Bus – Nummer)",
+      "a": "Beispiel: Der Bus hat Nummer 45.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) II: Bilde einen Aussagesatz: (Schwimmbad – gehen)",
+      "a": "Beispiel: Wir gehen ins Schwimmbad.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (B) II: Bilde einen Aussagesatz: (Geschenk – für dich)",
+      "a": "Beispiel: Das Geschenk ist für dich.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Mein Handy ist zu Hause.",
+      "a": "Wo ist dein Handy?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Theo nimmt den Bus 45.",
+      "a": "Welchen Bus nimmt Theo?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Ich gehe mit Julia ins Schwimmbad.",
+      "a": "Mit wem gehst du ins Schwimmbad?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Das T-Shirt ist super.",
+      "a": "Wie ist das T-Shirt?",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) II: Bilde einen Aussagesatz: (Ali – anrufen)",
+      "a": "Beispiel: Ali ruft seine Mutter an.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) II: Bilde einen Aussagesatz: (doof – finden)",
+      "a": "Beispiel: Ich finde das doof.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
+    },
+    {
+      "q": "15. Evaluation (C) II: Bilde einen Aussagesatz: (gern – tragen)",
+      "a": "Beispiel: Ich trage gern Jeans.",
+      "src": "Modul 6 — 15. Woche, 15. Evaluationen (A), (B), (C) (S. 83–84)"
     }
   ]
 }

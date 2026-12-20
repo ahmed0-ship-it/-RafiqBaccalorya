@@ -231,12 +231,1588 @@
       "explain": "Richtig — Julia schreibt: „Jonas geht in meine Klasse.“",
       "ar": "صح.",
       "src": "Übung 10, S. 28"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du sagst deinem Freund: „Gratuliere! Ich freue mich sehr.“ Wann sagst du das? – Dein Freund …………",
+      "options": [
+        "ist krank.",
+        "feiert Ostern.",
+        "hat eine Sechs in Mathe.",
+        "gewinnt einen Wettbewerb."
+      ],
+      "answer": 3,
+      "explain": "Man gratuliert bei einem Erfolg: Er gewinnt einen Wettbewerb.",
+      "ar": "بنبارك عند الفوز.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Freundin Emma hat heute Geburtstag. Was sagst du Emma?",
+      "options": [
+        "Gute Besserung!",
+        "Alles Gute!",
+        "Gute Reise!",
+        "Frohe Weihnachten!"
+      ],
+      "answer": 1,
+      "explain": "Zum Geburtstag sagt man „Alles Gute!“ oder „Herzlichen Glückwunsch!“",
+      "ar": "في عيد الميلاد: Alles Gute!",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Oma fährt an den See. Was sagst du?",
+      "options": [
+        "Gute Besserung!",
+        "Alles Gute!",
+        "Gute Nacht!",
+        "Viel Spaß!"
+      ],
+      "answer": 3,
+      "explain": "Wenn jemand eine Reise oder einen Ausflug macht: „Viel Spaß!“",
+      "ar": "لرحلة: Viel Spaß!",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund ist krank. Was sagst du?",
+      "options": [
+        "Herzlichen Glückwunsch!",
+        "Gute Besserung!",
+        "Guten Appetit!",
+        "Frohe Ostern"
+      ],
+      "answer": 1,
+      "explain": "Einem Kranken wünscht man „Gute Besserung!“",
+      "ar": "للمريض: Gute Besserung!",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Der Schachsieger“: Worum geht es? – Um …………",
+      "options": [
+        "eine Schule",
+        "Schüler und Schülerinnen",
+        "ein Turnier",
+        "Freunde und Freundinnen"
+      ],
+      "answer": 2,
+      "explain": "Der Text berichtet über ein Schachturnier in der Sporthalle.",
+      "ar": "النص عن مسابقة شطرنج.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Der Schachsieger“: Wann findet das Schachturnier statt? – Im …………",
+      "options": [
+        "Sommer",
+        "Frühling",
+        "Herbst",
+        "Winter"
+      ],
+      "answer": 2,
+      "explain": "Der 23. September liegt im Herbst.",
+      "ar": "٢٣ سبتمبر = الخريف.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund gewinnt das Schachturnier. Du möchtest ihm gratulieren. Was sagst du?",
+      "options": [
+        "Frohe Ostern!",
+        "Herzlichen Glückwunsch!",
+        "Gute Besserung!",
+        "Gute Nacht!"
+      ],
+      "answer": 1,
+      "explain": "Zum Sieg gratuliert man mit „Herzlichen Glückwunsch!“",
+      "ar": "للفوز: Herzlichen Glückwunsch!",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "„Herzlichen Glückwunsch!“ Wann sagst du das? – Dein Bruder …………",
+      "options": [
+        "hat Kopfschmerzen.",
+        "hat Geburtstag.",
+        "hat morgen eine Prüfung.",
+        "feiert Weihnachten."
+      ],
+      "answer": 1,
+      "explain": "„Herzlichen Glückwunsch!“ sagt man zum Geburtstag (oder zum Erfolg).",
+      "ar": "بنقولها في عيد الميلاد.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Schachturnier“ (8. Evaluation A): Was ist die Hauptidee des Textes?",
+      "options": [
+        "Karim trainiert jeden Tag mit seinem Bruder.",
+        "Karim nimmt an einem Schachturnier teil und gewinnt.",
+        "Ali und Omar gehen mit Karim nach Hause.",
+        "Die Schülerinnen und Schüler lernen zusammen in der Schule."
+      ],
+      "answer": 1,
+      "explain": "Der Text erzählt, wie Karim am Turnier teilnimmt und gewinnt.",
+      "ar": "الفكرة الرئيسية: كريم شارك وکسب.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Schachturnier“ (8. Evaluation A): Wie alt ist Karim?",
+      "options": [
+        "Vierzig",
+        "Fünfundzwanzig",
+        "Vierzehn",
+        "Vier"
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Karim ist 14 Jahre alt.“",
+      "ar": "كريم عنده ١٤ سنة.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geburtstag“ (8. Evaluation B): Der Text ist über …………",
+      "options": [
+        "einen Mathe-Test.",
+        "Geschenke für David.",
+        "Emmas Geburtstag.",
+        "Musik spielen."
+      ],
+      "answer": 2,
+      "explain": "Der Text beschreibt Emmas Geburtstagsparty.",
+      "ar": "النص عن عيد ميلاد إيما.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geburtstag“ (8. Evaluation B): Wo feiern Emma und ihre Freunde?",
+      "options": [
+        "Im Garten.",
+        "In der Schule.",
+        "Im Schwimmbad.",
+        "Zu Hause."
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Sie macht am Nachmittag eine kleine Party zu Hause.“",
+      "ar": "الحفلة في البيت.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Das Tennisturnier“ (8. Evaluation C): Was ist die Hauptidee des Textes?",
+      "options": [
+        "Sara trainiert nicht mit ihrer Schwester Tennis.",
+        "Dina und Rania besuchen am Montag die Sporthalle.",
+        "Sara gewinnt ein Tennisturnier und ihre Freundinnen gratulieren ihr.",
+        "Schülerinnen und Schüler trainieren gemeinsam Tennis."
+      ],
+      "answer": 2,
+      "explain": "Sara gewinnt das Turnier, Dina und Rania gratulieren ihr.",
+      "ar": "سارة كسبت والصحاب باركوها.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Das Tennisturnier“ (8. Evaluation C): Wie alt ist Sara?",
+      "options": [
+        "Dreißig",
+        "Zwanzig",
+        "Dreizehn",
+        "Drei"
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Sie ist 13 Jahre alt.“",
+      "ar": "سارة عندها ١٣ سنة.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte ………… Ring kaufen.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "einem"
+      ],
+      "answer": 1,
+      "explain": "„Ring“ ist Maskulinum im Akkusativ: einen Ring.",
+      "ar": "مذكر مفعول → einen.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Anna braucht ………… Katze.",
+      "options": [
+        "keinen",
+        "kein",
+        "keine",
+        "keinem"
+      ],
+      "answer": 2,
+      "explain": "„Katze“ ist Femininum: keine Katze.",
+      "ar": "Katze مؤنث → keine.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wir bekommen ………… Geschenk zum Geburtstag.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "explain": "„Geschenk“ ist Neutrum: ein Geschenk.",
+      "ar": "Geschenk محايد → ein.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Adam wünscht sich ………… Fahrrad zum Geburtstag.",
+      "options": [
+        "keine",
+        "nicht",
+        "keinen",
+        "kein"
+      ],
+      "answer": 3,
+      "explain": "„Fahrrad“ ist Neutrum: kein Fahrrad.",
+      "ar": "Fahrrad محايد → kein.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Peter hat bald Geburtstag. Seine Freunde möchten Peter ein Geschenk kaufen. Was sagen sie?",
+      "options": [
+        "Wir kaufen keine Geschenke.",
+        "Wir kaufen Comics als Geschenk.",
+        "Wir geben Peter 5 Euro Taschengeld.",
+        "Wir haben schon viele Tiere."
+      ],
+      "answer": 1,
+      "explain": "Ein passendes Geschenk: „Wir kaufen Comics als Geschenk.“",
+      "ar": "هدية مناسبة: كوميكس.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Vater hat am Montag Geburtstag. Deine Freundin fragt: „Was wünscht sich dein Vater?“ Was sagst du?",
+      "options": [
+        "Er hat am Montag Geburtstag.",
+        "Ich wünsche mir ein Fahrrad.",
+        "Er möchte gern eine Uhr.",
+        "Ich bekomme ein T-Shirt."
+      ],
+      "answer": 2,
+      "explain": "Die Antwort muss den Wunsch des Vaters nennen: „Er möchte gern eine Uhr.“",
+      "ar": "أبوك عايز إيه: ساعة.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund fragt: „Was wünschst du dir?“ Wie heißt die Antwort?",
+      "options": [
+        "Einen Computer.",
+        "Keine Uhr.",
+        "Meine Schwester.",
+        "Meine Cousine."
+      ],
+      "answer": 0,
+      "explain": "Auf „Was wünschst du dir?“ antwortet man mit einem Gegenstand: „Einen Computer.“",
+      "ar": "بتمنى حاجة: كمبيوتر.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Mutter fragt dich: „Was möchtest du zum Geburtstag?“ Was sagst du?",
+      "options": [
+        "Ich habe eine Tasche.",
+        "Ich habe am 7. Mai Geburtstag.",
+        "Ich sehe ihn im Park.",
+        "Ich brauche Jeans."
+      ],
+      "answer": 3,
+      "explain": "Ein Wunsch: „Ich brauche Jeans.“",
+      "ar": "طلب: محتاج جينز.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Hast du ………… Tablet? – Ja.",
+      "options": [
+        "einen",
+        "eine",
+        "ein",
+        "einer"
+      ],
+      "answer": 2,
+      "explain": "„Tablet“ ist Neutrum im Akkusativ: ein Tablet.",
+      "ar": "Tablet محايد → ein.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Am Donnerstag möchte ich ………… Ohrringe kaufen.",
+      "options": [
+        "eine",
+        "0 (ohne Artikel)",
+        "ein",
+        "einen"
+      ],
+      "answer": 1,
+      "explain": "„Ohrringe“ steht im Plural ohne Artikel: Ohrringe kaufen.",
+      "ar": "جمع من غير أداة.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte ………… Comics.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "keinen"
+      ],
+      "answer": 2,
+      "explain": "„Comics“ ist Plural: keine Comics.",
+      "ar": "جمع → keine.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist das Buch? – Ich brauche ………… heute.",
+      "options": [
+        "ihn",
+        "es",
+        "sie",
+        "er"
+      ],
+      "answer": 1,
+      "explain": "„das Buch“ ist Neutrum → es.",
+      "ar": "Buch محايد → es.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wo ist die Uhr? – ………… ist nicht dabei.",
+      "options": [
+        "Sie",
+        "Er",
+        "Ihn",
+        "Es"
+      ],
+      "answer": 0,
+      "explain": "„die Uhr“ ist Femininum → Sie.",
+      "ar": "Uhr مؤنث → Sie.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Findest du ………… Ring schön? – Ja.",
+      "options": [
+        "meinen",
+        "mein",
+        "meine",
+        "meinem"
+      ],
+      "answer": 0,
+      "explain": "„Ring“ ist Maskulinum im Akkusativ: meinen Ring.",
+      "ar": "مذكر مفعول → meinen.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie findest du meine T-Shirts? – Ich finde ………… hübsch.",
+      "options": [
+        "er",
+        "sie",
+        "es",
+        "ihn"
+      ],
+      "answer": 1,
+      "explain": "„T-Shirts“ ist Plural → sie.",
+      "ar": "جمع → sie.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du möchtest für deine Schwester ein Geschenk kaufen. Sie liebt Tiere. Was kaufst du?",
+      "options": [
+        "Einen Hund",
+        "Ein Buch",
+        "Einen Ball",
+        "Eine Uhr"
+      ],
+      "answer": 0,
+      "explain": "Sie liebt Tiere → ein Hund passt.",
+      "ar": "بتحب الحيوانات → كلب.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Freundin wünscht sich ein Buch. Das heißt: …………",
+      "options": [
+        "Sie schwimmt gern.",
+        "Sie liest gern.",
+        "Sie findet Lesen langweilig.",
+        "Sie spielt gern Schach."
+      ],
+      "answer": 1,
+      "explain": "Wer sich ein Buch wünscht, liest gern.",
+      "ar": "اللي عايز كتاب بيحب القراءة.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Mutter wünscht sich Schmuck. Was kannst du für sie kaufen?",
+      "options": [
+        "Einen Ring",
+        "Ein Tablet",
+        "Ein Fahrrad",
+        "Einen Computer"
+      ],
+      "answer": 0,
+      "explain": "Schmuck = Ring.",
+      "ar": "الشموخ/الزينة: خاتم.",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Lenas Geburtstag“: Der Text ist über …………",
+      "options": [
+        "Geschenke",
+        "Tiere",
+        "Geburtstagspartys",
+        "Freunde"
+      ],
+      "answer": 0,
+      "explain": "Es geht um Geschenke für Lena, Mia, Paul und Anna.",
+      "ar": "النص عن الهدايا.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Lenas Geburtstag“: Was wünscht sich Lena zum Geburtstag?",
+      "options": [
+        "Einen Ring.",
+        "Ein Buch.",
+        "Ein Tablet.",
+        "Ein Haustier."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Sie wünscht sich ein Tablet.“",
+      "ar": "لينا عايزة تابلت.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Lenas Geburtstag“: Wie viele Bücher hat Paul jetzt?",
+      "options": [
+        "Drei Bücher.",
+        "Sechs Bücher.",
+        "Ein Buch.",
+        "Vier Bücher."
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Er hat schon 4 Bücher.“",
+      "ar": "بول عنده ٤ كتب.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Lenas Geburtstag“: Warum möchte Lena einen Ring basteln?",
+      "options": [
+        "Ein gebastelter Ring ist nicht teuer.",
+        "Ein schöner Ring als Geschenk ist billig.",
+        "Anna möchte einen gebastelten Ring.",
+        "Lenas Bruder Paul mag Ringe."
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Sie bastelt einen schönen Ring. Das kostet nicht viel.“",
+      "ar": "الخاتم المصنوع بإيدها مش غالي.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist meine Uhr. Ich finde ………… im Garten.",
+      "options": [
+        "ihn",
+        "es",
+        "sie",
+        "ihr"
+      ],
+      "answer": 2,
+      "explain": "„die Uhr“ ist Femininum → sie.",
+      "ar": "Uhr مؤنث → sie.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich brauche die CDs nicht mehr. – Ok, ich möchte ………… CDs kaufen.",
+      "options": [
+        "deine",
+        "deinen",
+        "dein",
+        "deinem"
+      ],
+      "answer": 0,
+      "explain": "„CDs“ ist Plural → deine CDs.",
+      "ar": "جمع → deine.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Tom möchte ………… Geschenk kaufen.",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "answer": 1,
+      "explain": "„Geschenk“ ist Neutrum im Akkusativ: ein Geschenk.",
+      "ar": "Geschenk محايد → ein.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul kauft Geschenke“ (10. Evaluation B): Der Text ist über …………",
+      "options": [
+        "Shoppen in der Stadt.",
+        "Sport und Hobbys.",
+        "eine Party in der Stadt.",
+        "Essen im Restaurant."
+      ],
+      "answer": 0,
+      "explain": "Paul geht mit seiner Mutter in die Stadt und kauft Schuhe und ein Geschenk.",
+      "ar": "النص عن التسوق في المدينة.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul kauft Geschenke“: Wo kauft Paul die Schuhe?",
+      "options": [
+        "Im Supermarkt.",
+        "In der Musikschule.",
+        "Im Einkaufszentrum.",
+        "Auf der Schule."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „… in einem Schuhgeschäft im Einkaufszentrum.“",
+      "ar": "في المول.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul kauft Geschenke“: Warum kauft Paul neue Schuhe?",
+      "options": [
+        "Er hat schon bald Geburtstag.",
+        "Er kauft die Schuhe für den Vater.",
+        "Die alten Schuhe sind klein.",
+        "Die Mutter hat keine Schuhe."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Seine alten Schuhe sind klein.“",
+      "ar": "جزمة قديمة صغيرة.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul kauft Geschenke“: Was kauft Paul für Max?",
+      "options": [
+        "Ein Buch.",
+        "Ein Snowboard",
+        "Ein Paar Schuhe.",
+        "Ein Computerspiel."
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Paul sieht ein tolles Snowboard … und kauft es.“",
+      "ar": "اشترى سنوبورد لماكس.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist mein Hund. Ich sehe ………… im Park.",
+      "options": [
+        "es",
+        "sie",
+        "ihn",
+        "ihr"
+      ],
+      "answer": 2,
+      "explain": "„der Hund“ ist Maskulinum im Akkusativ → ihn.",
+      "ar": "Hund مذكر مفعول → ihn.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte ………… Jeans kaufen.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "0 (ohne Artikel)"
+      ],
+      "answer": 3,
+      "explain": "„Jeans“ steht im Plural ohne Artikel: Jeans kaufen.",
+      "ar": "جمع من غير أداة.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Anna möchte ………… Buch haben.",
+      "options": [
+        "meinen",
+        "mein",
+        "meine",
+        "meinem"
+      ],
+      "answer": 1,
+      "explain": "„Buch“ ist Neutrum im Akkusativ: mein Buch.",
+      "ar": "Buch محايد → mein.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geschenke“ (10. Evaluation C): Der Text ist über …………",
+      "options": [
+        "Einkaufen mit Freunden",
+        "Geburtstagsgeschenke",
+        "Freizeit am Wochenende",
+        "Hobbys und Interessen"
+      ],
+      "answer": 1,
+      "explain": "Laura und Hans kaufen Geschenke für Emma.",
+      "ar": "النص عن هدايا عيد الميلاد.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geschenke“: Was möchte Laura für Emma kaufen?",
+      "options": [
+        "Ein Buch.",
+        "Eine CD.",
+        "Einen Computer",
+        "Einen Kuchen"
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Laura findet eine schöne CD und kauft sie.“",
+      "ar": "لورا اشترت CD.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geschenke“: Hans schenkt Emma …………",
+      "options": [
+        "eine Uhr",
+        "ein Buch",
+        "eine CD",
+        "einen Computer"
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Er braucht seinen Computer nicht mehr. Emma kann seinen alten Computer nehmen.“",
+      "ar": "هانز هديها كمبيوتره القديم.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Emmas Geschenke“: Was machen die Freunde am Sonntag?",
+      "options": [
+        "Sie spielen mit dem Computer.",
+        "Sie kaufen Emma Geschenke.",
+        "Sie essen, trinken und hören Musik.",
+        "Sie gehen zusammen ins Kaufhaus."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Alle essen und trinken zusammen. Dann hören sie Musik.“",
+      "ar": "أكلوا وشربوا وسمعوا موسيقى.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist mein Tablet. Ich brauche ………… heute.",
+      "options": [
+        "ihn",
+        "sie",
+        "es",
+        "er"
+      ],
+      "answer": 2,
+      "explain": "„das Tablet“ ist Neutrum → es.",
+      "ar": "Tablet محايد → es.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich möchte ………… Ball nehmen.",
+      "options": [
+        "dein",
+        "deine",
+        "deinen",
+        "deinem"
+      ],
+      "answer": 2,
+      "explain": "„Ball“ ist Maskulinum im Akkusativ: deinen Ball.",
+      "ar": "مذكر مفعول → deinen.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich sehe ………… Pferd im Garten.",
+      "options": [
+        "eine",
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "answer": 1,
+      "explain": "„Pferd“ ist Neutrum im Akkusativ: ein Pferd.",
+      "ar": "Pferd محايد → ein.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Julia ist heute bei Klara. Das ist ………… Freundin.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihre"
+      ],
+      "answer": 3,
+      "explain": "Klara = sie, „Freundin“ Femininum → Ihre Freundin.",
+      "ar": "Klara بنت → Ihre.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Jonas hat ein Fahrrad. ………… Fahrrad ist sehr modern.",
+      "options": [
+        "Ihr",
+        "Ihre",
+        "Sein",
+        "Seine"
+      ],
+      "answer": 2,
+      "explain": "Jonas = er, „Fahrrad“ Neutrum → Sein Fahrrad.",
+      "ar": "Fahrrad محايد → Sein.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Philipp geht spazieren und hat ………… Hund dabei.",
+      "options": [
+        "sein",
+        "seinen",
+        "seine",
+        "seinem"
+      ],
+      "answer": 1,
+      "explain": "„Hund“ ist Maskulinum im Akkusativ → seinen Hund.",
+      "ar": "مذكر مفعول → seinen.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Doris hat am Sonntag Geburtstag. Sie bekommt ………… Kleid von der Mutter.",
+      "options": [
+        "ihr",
+        "ihren",
+        "ihre",
+        "ihrer"
+      ],
+      "answer": 0,
+      "explain": "„Kleid“ ist Neutrum im Akkusativ → ihr Kleid.",
+      "ar": "Kleid محايد → ihr.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist mein Freund Jonas. ………… Mutter ist sehr nett.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihre"
+      ],
+      "answer": 1,
+      "explain": "Jonas = er, „Mutter“ Femininum → Seine Mutter.",
+      "ar": "Mutter مؤنث → Seine.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sara ist meine neue Freundin. ………… Vater ist sehr nett.",
+      "options": [
+        "Sein",
+        "Seine",
+        "Ihr",
+        "Ihren"
+      ],
+      "answer": 2,
+      "explain": "Sara = sie, „Vater“ Maskulinum → Ihr Vater.",
+      "ar": "Sara بنت → Ihr.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Tim hat eine kleine Katze. Ich mag ………… Katze sehr.",
+      "options": [
+        "seinen",
+        "seine",
+        "ihre",
+        "ihren"
+      ],
+      "answer": 1,
+      "explain": "Tim = er, „Katze“ Femininum im Akkusativ → seine Katze.",
+      "ar": "Katze مؤنث → seine.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sofie besucht heute ………… Bruder. Er ist krank.",
+      "options": [
+        "sein",
+        "seine",
+        "ihr",
+        "ihren"
+      ],
+      "answer": 3,
+      "explain": "Sofie = sie, „Bruder“ Maskulinum im Akkusativ → ihren Bruder.",
+      "ar": "مذكر مفعول → ihren.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Tim findet ………… Smartphone sehr toll.",
+      "options": [
+        "seine",
+        "sein",
+        "ihr",
+        "ihre"
+      ],
+      "answer": 1,
+      "explain": "Tim = er, „Smartphone“ Neutrum → sein Smartphone.",
+      "ar": "Smartphone محايد → sein.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Lina, ich mag ………… Hund sehr. Er ist süß.",
+      "options": [
+        "dein",
+        "deine",
+        "deinen",
+        "deiner"
+      ],
+      "answer": 2,
+      "explain": "„Hund“ ist Maskulinum im Akkusativ → deinen Hund.",
+      "ar": "مذكر مفعول → deinen.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist Paul. Ich mag ………… Katze sehr.",
+      "options": [
+        "sein",
+        "seine",
+        "seinen",
+        "seiner"
+      ],
+      "answer": 1,
+      "explain": "Paul = er, „Katze“ Femininum im Akkusativ → seine Katze.",
+      "ar": "Katze مؤنث → seine.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Schwester hat neue Ohrringe. Ich finde ………… Ohrringe sehr schön.",
+      "options": [
+        "seine",
+        "sein",
+        "ihre",
+        "ihren"
+      ],
+      "answer": 2,
+      "explain": "„Meine Schwester“ = sie, Plural → ihre Ohrringe.",
+      "ar": "جمع → ihre.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (A) I: Du möchtest ein Geschenk für deinen Bruder kaufen. Du fragst deinen Freund nach seinem Vorschlag. Was sagt er?",
+      "options": [
+        "Du kannst Comics kaufen.",
+        "Du hast schon ein Pferd.",
+        "Du kannst Bücher sammeln.",
+        "Du möchtest eine Uhr kaufen."
+      ],
+      "answer": 0,
+      "explain": "Ein Vorschlag für ein Geschenk: „Du kannst Comics kaufen.“",
+      "ar": "اقتراح هدية: كوميكس.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (A) I: „Ich kann für meinen Bruder einen Hund oder eine Katze kaufen.“ Wann sagst du das?",
+      "options": [
+        "Du brauchst kein Haustier.",
+        "Du äußerst einen Vorschlag.",
+        "Du kaufst kein Geschenk.",
+        "Du hast bald Geburtstag."
+      ],
+      "answer": 1,
+      "explain": "Der Satz ist ein Vorschlag.",
+      "ar": "الجملة اقتراح.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (A) I: Dein Freund fragt dich: „Was möchtest du zum Geburtstag?“ Er fragt dich nach …………",
+      "options": [
+        "deinem Wunsch.",
+        "dem Treffpunkt.",
+        "deinem Geburtstagsdatum",
+        "dem Geschenkpreis."
+      ],
+      "answer": 0,
+      "explain": "Die Frage betrifft den Wunsch.",
+      "ar": "السؤال عن الأمنية.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (A) I: Du möchtest einen Wunsch äußern. Was sagst du?",
+      "options": [
+        "Ich kaufe ein Buch für dich.",
+        "Ich möchte gern ein Fahrrad.",
+        "Ich bastle super Ringe.",
+        "Ich habe eine kleine Katze."
+      ],
+      "answer": 1,
+      "explain": "Einen Wunsch äußern: „Ich möchte gern ein Fahrrad.“",
+      "ar": "أمنية: عايز عجلة.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (B) I: Dein Freund und du gehen zusammen ein Geschenk für Anna kaufen. Du fragst deinen Freund:",
+      "options": [
+        "Wer möchte Anna besuchen?",
+        "Wo machst du die Schulparty?",
+        "Wann hat Anna Freizeit?",
+        "Wo können wir ein Geschenk kaufen?"
+      ],
+      "answer": 3,
+      "explain": "Passend zum Einkauf: „Wo können wir ein Geschenk kaufen?“",
+      "ar": "منين نشتري الهدية؟",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (B) I: Deine Schwester möchte ihren Geburtstag mit Freunden feiern, aber nicht zu Hause. Du hast eine Idee. Was sagst du?",
+      "options": [
+        "Du kannst deinen Geburtstag im Park feiern.",
+        "Du kannst ein Geschenk bekommen.",
+        "Deine Freunde kaufen ein Geschenk.",
+        "Du machst die Party am Freitag."
+      ],
+      "answer": 0,
+      "explain": "Ein Vorschlag für einen Ort: „Du kannst deinen Geburtstag im Park feiern.“",
+      "ar": "اقتراح مكان: الجنينة.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 86,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (B) I: Martina möchte einen schönen Hund zum Geburtstag haben. Was sagt sie?",
+      "options": [
+        "Meine Freundin hat auch einen Hund.",
+        "Mein Bruder bekommt einen Hund zum Geburtstag.",
+        "Mein Geburtstag ist am Samstag.",
+        "Ich wünsche mir einen Hund zum Geburtstag."
+      ],
+      "answer": 3,
+      "explain": "Einen Wunsch äußern: „Ich wünsche mir einen Hund zum Geburtstag.“",
+      "ar": "أمنية: عايزة كلب.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 87,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (C) I: Philip sagt: „Mutti, Tomi hat bald Geburtstag. Was kaufe ich Tomi?“ Was sagt die Mutter?",
+      "options": [
+        "Du kannst eine Jacke kaufen.",
+        "Tomis Lieblingsfarbe ist Blau.",
+        "Ich wünsche mir ein T-Shirt.",
+        "Meine Mutter hat schon viele Blusen."
+      ],
+      "answer": 0,
+      "explain": "Ein Vorschlag für ein Geschenk: „Du kannst eine Jacke kaufen.“",
+      "ar": "اقتراح: جاكيت.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 88,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (C) I: Deine Freundin Lisa hat bald Geburtstag, aber du hast nicht genug Geld. Was sagt dir deine Schwester?",
+      "options": [
+        "Du kannst mir ein Smartphone schenken.",
+        "Du kannst für Lisa einen schönen Ring basteln.",
+        "Ich habe auch bald Geburtstag.",
+        "Ich kann mir ein Buch kaufen."
+      ],
+      "answer": 1,
+      "explain": "Bei wenig Geld: selbst basteln – „Du kannst für Lisa einen schönen Ring basteln.“",
+      "ar": "لما الفلوس قليلة: اعمل هدية بإيدك.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 89,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (C) I: Du möchtest mit deinen Freunden zu Linas Geburtstagsparty gehen. Du fragst nach dem Treffpunkt. Wie heißt die Antwort?",
+      "options": [
+        "An der Bushaltestelle.",
+        "Ins Kaufhaus Extra.",
+        "Einen Hund und eine Katze.",
+        "Doris, Heike und ich."
+      ],
+      "answer": 0,
+      "explain": "Ein Treffpunkt: „An der Bushaltestelle.“",
+      "ar": "مكان اللقاء: عند محطة الأتوبيس.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "n": 90,
+      "type": "mcq",
+      "lang": "de",
+      "q": "11. Evaluation (C) I: Dein Freund möchte eine Geburtstagsparty machen. Er fragt: „Wo kann ich die Party machen?“ Du hast eine Idee. Was sagst du?",
+      "options": [
+        "Du kannst die Party im Park machen.",
+        "Du kannst mit deinen Freunden kommen.",
+        "Die Party kostet nicht viel Geld.",
+        "Du bekommst ein schönes Geschenk."
+      ],
+      "answer": 0,
+      "explain": "Ein Ort als Vorschlag: „Du kannst die Party im Park machen.“",
+      "ar": "اقتراح مكان: الجنينة.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
     }
   ],
   "essays": [
     {
       "q": "Schreib die E-Mail von Jonas an seine Tante Lisa (Übung 10b, S. 28): Du bist bei Jakob, möchtest Klara ein Geschenk machen und fragst um Rat. Achte auf die Possessivartikel (mein/meine/meinen).",
       "a": "Beispiel: Liebe Tante Lisa, heute bin ich bei Jakob. Das ist mein Freund. Ich besuche meinen Freund oft am Dienstag. Wir möchten Klara ein Geburtstagsgeschenk machen. Klara geht in meine Klasse und ist ein wenig schwierig: immer nur das Beste! Mein Taschengeld ist nicht so toll. Wir möchten ihr vielleicht ein T-Shirt schenken. Was meinst du? Liebe Grüße, Jonas."
+    },
+    {
+      "q": "Ergänze (können – möchten) in der richtigen Form: Ich ………… heute nicht zum Schachturnier gehen. Ich habe keine Zeit.",
+      "a": "Ich kann heute nicht zum Schachturnier gehen. Ich habe keine Zeit.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Steffen ………… sehr gut Schach spielen.",
+      "a": "Steffen kann sehr gut Schach spielen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Wir ………… gern zum Geburtstag von Peter kommen.",
+      "a": "Wir möchten gern zum Geburtstag von Peter kommen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Tanja und Lena ………… heute zusammen ins Schwimmbad gehen.",
+      "a": "Tanja und Lena möchten heute zusammen ins Schwimmbad gehen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze (können – möchten): Paul ………… heute nicht mitkommen. Er muss lernen.",
+      "a": "Paul kann heute nicht mitkommen. Er muss lernen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Meine Schwester ………… sehr gut Tennis spielen.",
+      "a": "Meine Schwester kann sehr gut Tennis spielen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Wir ………… morgen zusammen ins Kino gehen.",
+      "a": "Wir möchten morgen zusammen ins Kino gehen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Ergänze: Anna und Lara ………… Peter zum Geburtstag besuchen.",
+      "a": "Anna und Lara möchten Peter zum Geburtstag besuchen.",
+      "src": "Modul 5 — 8. Woche, 1. Phase (S. 40)"
+    },
+    {
+      "q": "Text „Ein Geburtstag“: Wann hat Mia Geburtstag?",
+      "a": "Am Samstag.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Ein Geburtstag“: Wo macht sie die Party?",
+      "a": "Zu Hause (eine kleine Party zu Hause).",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Ein Geburtstag“: Warum kann Paul nicht kommen?",
+      "a": "Denn er muss für einen Test lernen.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Ein Geburtstag“: Was bringt Anna mit?",
+      "a": "Sie bringt Mia ein Geschenk mit.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Der Schachsieger“: Wo findet das Schachturnier statt?",
+      "a": "In der Sporthalle.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Der Schachsieger“: Wie viele Schülerinnen und Schüler nehmen teil?",
+      "a": "Mehr als 30.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Der Schachsieger“: Wer gewinnt das Turnier?",
+      "a": "Steffen gewinnt das Turnier.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Ergänze (können – möchten): Ich ………… heute leider nicht zum Reiten gehen.",
+      "a": "Ich kann heute leider nicht zum Reiten gehen.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Ergänze: Omar ………… sehr gut Basketball spielen.",
+      "a": "Omar kann sehr gut Basketball spielen.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Ergänze: Wir ………… gern bei der Party dabei sein.",
+      "a": "Wir möchten gern bei der Party dabei sein.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Ergänze: Sara und Dina ………… am Samstag zusammen kommen.",
+      "a": "Sara und Dina möchten am Samstag zusammen kommen.",
+      "src": "Modul 5 — 8. Woche: Text „Ein Geburtstag“ und 2. Phase (S. 41)"
+    },
+    {
+      "q": "Text „Ein Tennisturnier“: Wann findet das Tennisturnier statt?",
+      "a": "Am Sonntag.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "Text „Ein Tennisturnier“: Wer spielt sehr gut Tennis?",
+      "a": "Dina spielt sehr gut Tennis.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "Text „Ein Tennisturnier“: Wer gewinnt das Turnier?",
+      "a": "Dina gewinnt das Turnier.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "Text „Ein Tennisturnier“: Was macht Sara nach dem Turnier?",
+      "a": "Sie gratuliert Dina, danach gehen die beiden zusammen nach Hause.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "8. Evaluation (A) I: Konjugiere das Verb und schreibe den Satz richtig: Tom können spielen sehr gut Schach.",
+      "a": "Tom kann sehr gut Schach spielen.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "8. Evaluation (A) I: Denis möchten gehen gern zur Party.",
+      "a": "Denis möchte gern zur Party gehen.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "8. Evaluation (A) I: Lisa und du möchten spielen am Samstag Tennis.",
+      "a": "Lisa und du möchtet am Samstag Tennis spielen.",
+      "src": "Modul 5 — 8. Woche, Hausleistung und 8. Evaluation (A) (S. 42)"
+    },
+    {
+      "q": "Text „Schachturnier“ (8. Evaluation A): Wo findet das Schachturnier statt?",
+      "a": "In der Schule.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "Text „Schachturnier“ (8. Evaluation A): Wie viele Schülerinnen und Schüler nehmen teil?",
+      "a": "25 Schülerinnen und Schüler.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "8. Evaluation (B) I: Konjugiere das Verb und schreibe den Satz richtig: Lena möchten gehen heute nicht zum Schwimmbad.",
+      "a": "Lena möchte heute nicht zum Schwimmbad gehen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "8. Evaluation (B) I: Peter können spielen sehr gut Tennis.",
+      "a": "Peter kann sehr gut Tennis spielen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "8. Evaluation (B) I: Philip und du möchten mitkommen gern.",
+      "a": "Philip und du möchtet gern mitkommen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "8. Evaluation (B) I: Sara und Dina möchten lernen am Sonntag zusammen.",
+      "a": "Sara und Dina möchten am Sonntag zusammen lernen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "Text „Emmas Geburtstag“ (8. Evaluation B): Wann findet die Party statt?",
+      "a": "Am Freitag am Nachmittag.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "Text „Emmas Geburtstag“ (8. Evaluation B): Warum kann David nicht zur Party kommen?",
+      "a": "Denn er muss für einen Mathe-Test lernen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (A) und (B) (S. 43)"
+    },
+    {
+      "q": "8. Evaluation (C) I: Konjugiere das Verb und schreibe den Satz richtig: Paul möchten gehen heute nicht zum Tennisturnier.",
+      "a": "Paul möchte heute nicht zum Tennisturnier gehen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "q": "8. Evaluation (C) I: Nina können spielen sehr gut Tennis.",
+      "a": "Nina kann sehr gut Tennis spielen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "q": "8. Evaluation (C) I: Ich möchte kommen gern zur Geburtstagsparty.",
+      "a": "Ich möchte gern zur Geburtstagsparty kommen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "q": "8. Evaluation (C) I: Magda und du möchten spielen am Wochenende zusammen Schach.",
+      "a": "Magda und du möchtet am Wochenende zusammen Schach spielen.",
+      "src": "Modul 5 — 8. Woche, 8. Evaluation (B) und (C) (S. 44)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Am 29. August habe ich Geburtstag.",
+      "a": "Wann hast du Geburtstag?",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Ich wünsche mir einen Hund.",
+      "a": "Was wünschst du dir?",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Aynor hat am Samstag Geburtstag.",
+      "a": "Wann hat Aynor Geburtstag?",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Ich schenke Klara ein T-Shirt.",
+      "a": "Was schenkst du Klara?",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen: „Hallo Maria, dein Bruder möchte dir zum Geburtstag ein Haustier schenken. Du darfst ein Tier auswählen. Welches Tier möchtest du haben? Warum möchtest du dieses Tier haben? Wo möchtest du das Tier kaufen? Liebe Grüße, Anna“",
+      "a": "Beispiel: Liebe Anna, ich möchte gern eine Katze haben, weil sie ruhig und freundlich ist und ich mit ihr spielen kann. Ich möchte das Tier im Tierheim kaufen, denn dort brauchen die Tiere ein neues Zuhause. Viele Grüße, Maria",
+      "src": "Modul 6 — 10. Woche, 1. Phase (S. 50)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (mein Freund / besuchen)",
+      "a": "Beispiel: Ich besuche meinen Freund am Wochenende.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Satz: (30 Euro / bekommen)",
+      "a": "Beispiel: Ich bekomme 30 Euro Taschengeld.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Comics – sammeln)",
+      "a": "Beispiel: Mein Bruder sammelt Comics.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (ein Smartphone – wünschen)",
+      "a": "Beispiel: Ich wünsche mir ein Smartphone.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (mein Kind – brauchen)",
+      "a": "Beispiel: Mein Kind braucht einen neuen Rucksack.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (ein Tablet – kaufen)",
+      "a": "Beispiel: Ich kaufe ein Tablet.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (kein Geschenk – haben)",
+      "a": "Beispiel: Ich habe kein Geschenk.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (am Samstag – Geburtstag)",
+      "a": "Beispiel: Ich habe am Samstag Geburtstag.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (eine Katze – haben)",
+      "a": "Beispiel: Ich möchte eine Katze haben.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (ein Ring – kaufen)",
+      "a": "Beispiel: Sie kauft einen Ring.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (das Fahrrad – teuer)",
+      "a": "Beispiel: Das Fahrrad ist sehr teuer.",
+      "src": "Modul 6 — 10. Woche, 10. Evaluation (A) (S. 53)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen: „Hallo Merna, ich weiß, du möchtest heute Lili ein Geschenk zum Geburtstag kaufen. Ich kann mitkommen. Welches Geschenk möchtest du kaufen? Wo kannst du das Geschenk kaufen? Wie viel Geld hast du dabei? Viele Grüße, Holly“",
+      "a": "Beispiel: Hallo Holly, ich möchte Lili eine schöne CD kaufen, weil sie Musik sehr gern mag. Ich kann das Geschenk im Kaufhaus in der Stadt kaufen. Ich habe 100 Euro dabei. Wann treffen wir uns? Viele Grüße, Merna",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (seine Uhr – finden)",
+      "a": "Beispiel: Er findet seine Uhr nicht.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (ihre Klasse – gehen)",
+      "a": "Beispiel: Sie geht in ihre Klasse.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (mein Computer / nicht brauchen)",
+      "a": "Beispiel: Ich brauche meinen Computer nicht.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den passenden Possessivartikel ein: Amir fährt gern Rad. Aber ………… Rad ist nicht so modern.",
+      "a": "Aber sein Rad ist nicht so modern.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Ich bin heute bei Monika. Sie ist ………… Freundin.",
+      "a": "Sie ist meine Freundin.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Hans möchte am Freitag ………… Freund besuchen.",
+      "a": "Hans möchte am Freitag seinen Freund besuchen.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Ich habe ein Problem. ………… Taschengeld ist nicht so toll.",
+      "a": "Mein Taschengeld ist nicht so toll.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Frau Koch hat einen Papagei. ………… Name ist LoLo.",
+      "a": "Sein Name ist LoLo.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Du kannst gern ………… Buch haben. Ich brauche es nicht mehr.",
+      "a": "Du kannst gern mein Buch haben.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Ist das Alis Tablet? – Ja, er hat jeden Tag ………… Tablet dabei.",
+      "a": "Ja, er hat jeden Tag sein Tablet dabei.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Ich brauche ein Geschenk für mein Kind. ………… Geburtstag ist morgen.",
+      "a": "Sein Geburtstag ist morgen.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Paulas Geschwister sind sehr lieb. Sie mag ………… Geschwister sehr.",
+      "a": "Sie mag ihre Geschwister sehr.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Setze den Possessivartikel ein: Das ist Omars Katze. Ich finde ………… Katze süß.",
+      "a": "Ich finde seine Katze süß.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen: „Hi Hanna, unsere Oma hat am Samstag Geburtstag. Sie mag Schmuck, aber wir haben nicht so viel Geld. Was können wir machen? Und wohin gehen wir? Wann treffen wir uns? Schreib mir bald! Liebe Grüße, Sophie“",
+      "a": "Beispiel: Liebe Sophie, wir können Oma selbst einen schönen Schmuck basteln, zum Beispiel eine Kette oder ein Armband. Das kostet nicht viel. Wir gehen in den Bastelladen in der Stadt. Wir treffen uns am Freitag um vier Uhr. Bis bald, Hanna",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "11. Evaluation (A) II: Aufsatz (25–30 Wörter) zum Thema „Im Kaufhaus“ (Name des Kaufhauses – T-Shirt – hübsch).",
+      "a": "Beispiel: Am Samstag gehe ich ins Kaufhaus „City Store“. Dort kaufe ich ein T-Shirt für meinen Bruder. Das T-Shirt ist blau und sehr hübsch. Es kostet nur 50 Euro. Ich bin sehr zufrieden.",
+      "src": "Modul 6 — 11. Woche, 1. Phase (S. 57)"
+    },
+    {
+      "q": "11. Evaluation (B) II: Aufsatz (25–30 Wörter) zum Thema „Im Kaufhaus“ (Ort des Kaufhauses – Jacke – modern).",
+      "a": "Beispiel: Das Kaufhaus ist im Zentrum der Stadt, neben der Post. Ich kaufe dort eine Jacke für den Winter. Die Jacke ist schwarz und sehr modern. Sie kostet 200 Euro, aber sie ist sehr gut.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
+    },
+    {
+      "q": "11. Evaluation (C) II: Aufsatz (25–30 Wörter) zum Thema „Im Kaufhaus“ (Weg zum Kaufhaus – Mantel – billig).",
+      "a": "Beispiel: Das Kaufhaus ist nicht weit von meiner Schule. Ich gehe geradeaus und dann die erste Straße rechts. Dort kaufe ich einen Mantel. Der Mantel ist billig und warm.",
+      "src": "Modul 6 — 11. Woche, 11. Evaluation (B) und (C) (S. 61)"
     }
   ]
 }

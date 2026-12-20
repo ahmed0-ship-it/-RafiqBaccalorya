@@ -230,6 +230,902 @@
       "explain": "Richtig — sie spielt gern Klavier.",
       "ar": "صح.",
       "src": "Lied, S. 11"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wähle die richtige Antwort: Florian ………… heute zwei Stunden Deutsch.",
+      "options": [
+        "ist",
+        "hat",
+        "kommt",
+        "isst"
+      ],
+      "answer": 1,
+      "explain": "„Stunden haben“ = Unterricht haben: Florian hat heute zwei Stunden Deutsch.",
+      "ar": "عند الحصة بنستخدم hat.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das sind Mia und Jonas. ………… sind Geschwister.",
+      "options": [
+        "Wir",
+        "Er",
+        "Sie",
+        "Ihr"
+      ],
+      "answer": 2,
+      "explain": "Mia und Jonas = sie (Plural): Sie sind Geschwister.",
+      "ar": "جمع → Sie.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sind das ………… Eltern? – Ja.",
+      "options": [
+        "mein",
+        "meinen",
+        "dein",
+        "deine"
+      ],
+      "answer": 3,
+      "explain": "„Eltern“ ist Plural: deine Eltern.",
+      "ar": "Eltern جمع → deine.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist ………… Füller. Das ist ein Kuli.",
+      "options": [
+        "keine",
+        "keinen",
+        "kein",
+        "nicht"
+      ],
+      "answer": 2,
+      "explain": "„Füller“ ist Maskulinum im Nominativ → kein Füller (Akkusativ wäre keinen).",
+      "ar": "Füller مذكر → kein.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "………… ist deine Telefonnummer? – 01245……….",
+      "options": [
+        "Wohin",
+        "Wann",
+        "Woher",
+        "Wie"
+      ],
+      "answer": 3,
+      "explain": "Nach einer Nummer fragt man mit „Wie“: Wie ist deine Telefonnummer?",
+      "ar": "السؤال عن رقم: Wie.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… ist Ihr Familienname? – Wild.",
+      "options": [
+        "Wer",
+        "Was",
+        "Woher",
+        "Wo"
+      ],
+      "answer": 1,
+      "explain": "Nach einer Sache (Name) fragt man mit „Was“: Was ist Ihr Familienname?",
+      "ar": "الاسم = شيء → Was.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… spielt heute mit? – Tina.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wo",
+        "Wie"
+      ],
+      "answer": 0,
+      "explain": "Nach einer Person fragt man mit „Wer“.",
+      "ar": "السؤال عن شخص → Wer.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… sprichst du gut? – Deutsch.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wo",
+        "Wie"
+      ],
+      "answer": 1,
+      "explain": "„Deutsch“ ist eine Sache/Sprache → Was sprichst du gut?",
+      "ar": "لغة = شيء → Was.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… wohnt deine Familie? – In Berlin.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wo",
+        "Woher"
+      ],
+      "answer": 2,
+      "explain": "„In Berlin“ ist ein Ort → Wo wohnt deine Familie?",
+      "ar": "مكان → Wo.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… kommen deine Freunde? – Aus der Schweiz.",
+      "options": [
+        "Wo",
+        "Woher",
+        "Wohin",
+        "Wer"
+      ],
+      "answer": 1,
+      "explain": "„Aus der Schweiz“ = Herkunft → Woher kommen deine Freunde?",
+      "ar": "أصل/منين → Woher.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… bist du denn? – Tina.",
+      "options": [
+        "Wo",
+        "Was",
+        "Wie",
+        "Wer"
+      ],
+      "answer": 3,
+      "explain": "Nach einer Person fragt man mit „Wer“: Wer bist du denn?",
+      "ar": "السؤال عن شخص → Wer.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… bist du? – Dreizehn.",
+      "options": [
+        "Wie alt",
+        "Wo",
+        "Was",
+        "Wer"
+      ],
+      "answer": 0,
+      "explain": "Nach dem Alter fragt man mit „Wie alt“.",
+      "ar": "السؤال عن السن → Wie alt.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… möchtest du? – Tee.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wo",
+        "Wie alt"
+      ],
+      "answer": 1,
+      "explain": "„Tee“ ist eine Sache → Was möchtest du?",
+      "ar": "شيء → Was.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… findest du Fußball? – Super.",
+      "options": [
+        "Was",
+        "Wer",
+        "Wie",
+        "Wo"
+      ],
+      "answer": 2,
+      "explain": "Nach einer Meinung fragt man mit „Wie findest du …?“",
+      "ar": "السؤال عن الرأي → Wie.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ergänze: ………… wohnst du? – In Berlin.",
+      "options": [
+        "Woher",
+        "Wohin",
+        "Wo",
+        "Wer"
+      ],
+      "answer": 2,
+      "explain": "„In Berlin“ ist ein Ort → Wo wohnst du?",
+      "ar": "مكان → Wo.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Emma ………… aus den USA.",
+      "options": [
+        "ist",
+        "hat",
+        "kommt",
+        "isst"
+      ],
+      "answer": 2,
+      "explain": "„kommen aus“ = Herkunft: Emma kommt aus den USA.",
+      "ar": "منين → kommt aus.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Maja und ich essen gern Pizza. ………… gehen gern in die Pizzeria.",
+      "options": [
+        "Wir",
+        "Er",
+        "Sie",
+        "Ihr"
+      ],
+      "answer": 0,
+      "explain": "Maja und ich = wir.",
+      "ar": "أنا ومايا = wir.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Sind das ………… Geschwister? – Ja.",
+      "options": [
+        "meinen",
+        "mein",
+        "dein",
+        "deine"
+      ],
+      "answer": 3,
+      "explain": "„Geschwister“ ist Plural: deine Geschwister.",
+      "ar": "جمع → deine.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist ………… Heft. Das ist ein Block.",
+      "options": [
+        "keine",
+        "keinen",
+        "kein",
+        "nicht"
+      ],
+      "answer": 2,
+      "explain": "„Heft“ ist Neutrum: kein Heft.",
+      "ar": "Heft محايد → kein.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "………… ist deine Hausnummer? – 45.",
+      "options": [
+        "Wohin",
+        "Wann",
+        "Woher",
+        "Wie"
+      ],
+      "answer": 3,
+      "explain": "Nach einer Nummer fragt man mit „Wie“.",
+      "ar": "رقم → Wie.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Lisa sagt: „Mathe ist mein Lieblingsfach.“ Das heißt: …………",
+      "options": [
+        "Sie ist Mathelehrerin.",
+        "Sie lernt Mathe nicht gern.",
+        "Sie lernt Mathe gern.",
+        "Sie hat heute Mathe nicht."
+      ],
+      "answer": 2,
+      "explain": "„Lieblingsfach“ bedeutet, dass sie das Fach gern lernt.",
+      "ar": "مادة مفضلة → بتحبها.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du fragst nach den Sportstunden im Stundenplan. Was sagst du?",
+      "options": [
+        "Wo ist der Sportplatz?",
+        "Wie viele Sportstunden haben wir?",
+        "Wie findest du Sport?",
+        "Wer ist der Sportlehrer?"
+      ],
+      "answer": 1,
+      "explain": "Nach der Anzahl der Stunden fragt man mit „Wie viele …?“",
+      "ar": "عدد الحصص → Wie viele.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Otto hat nur ………… Schwester.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "0"
+      ],
+      "answer": 2,
+      "explain": "„Schwester“ ist Femininum im Akkusativ: eine Schwester.",
+      "ar": "Schwester مؤنث → eine.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Hier sind ………… Turnschuhe.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "0"
+      ],
+      "answer": 3,
+      "explain": "Plural ohne Artikel: Hier sind Turnschuhe.",
+      "ar": "جمع من غير أداة → 0.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Hast du ………… Rucksack dabei? – Ja.",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "answer": 1,
+      "explain": "„Rucksack“ ist Maskulinum, Akkusativ nach „haben“: den Rucksack.",
+      "ar": "مفعول مذكر → den.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Die Kinder ………… hier.",
+      "options": [
+        "warten",
+        "wartest",
+        "wartet",
+        "warte"
+      ],
+      "answer": 0,
+      "explain": "„Die Kinder“ = sie (Plural): warten.",
+      "ar": "جمع → warten.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein neuer Mitschüler fragt dich nach der Herkunft. Was sagt er?",
+      "options": [
+        "Wo wohnst du?",
+        "Woher kommst du?",
+        "Wohin gehst du?",
+        "Wie findest du das Buch?"
+      ],
+      "answer": 1,
+      "explain": "Herkunft = Woher kommst du?",
+      "ar": "السؤال عن الأصل → Woher.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du antwortest „Ich habe 6 Stunden Deutsch pro Woche“. Wie heißt die Frage?",
+      "options": [
+        "Was ist dein Lieblingsfach?",
+        "Wie viele Stunden Deutsch hast du?",
+        "Wie findest du Deutsch?",
+        "Wann beginnt die Deutschstunde?"
+      ],
+      "answer": 1,
+      "explain": "Die Antwort nennt eine Anzahl → Wie viele Stunden …?",
+      "ar": "الإجابة عدد → Wie viele.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Gib mir bitte ………… Kartoffelsalat!",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "answer": 1,
+      "explain": "„Kartoffelsalat“ ist Maskulinum, Akkusativ: den Kartoffelsalat.",
+      "ar": "مفعول مذكر → den.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Andro ………… die Hefte mit.",
+      "options": [
+        "nehmt",
+        "nimmst",
+        "nimmt",
+        "nehmen"
+      ],
+      "answer": 2,
+      "explain": "„Andro“ = er → nimmt.",
+      "ar": "هو → nimmt.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Dino ………… gern Bratwurst.",
+      "options": [
+        "essen",
+        "esst",
+        "isst",
+        "ist"
+      ],
+      "answer": 2,
+      "explain": "„Dino“ = er → isst (von essen).",
+      "ar": "هو → isst.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: ………… du mitspielen?",
+      "options": [
+        "Darfst",
+        "Dürfen",
+        "Darf",
+        "Dürft"
+      ],
+      "answer": 0,
+      "explain": "„du“ → darfst.",
+      "ar": "مع du → darfst.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Mutter antwortet: „Brötchen, Käse, Milch und Würstchen.“ Wie heißt die Frage?",
+      "options": [
+        "Wo kaufen wir das Essen?",
+        "Was gibt es zum Frühstück?",
+        "Wann frühstücken wir?",
+        "Wo ist der Supermarkt?"
+      ],
+      "answer": 1,
+      "explain": "Die Antwort nennt Lebensmittel → Was gibt es zum Frühstück?",
+      "ar": "الإجابة أكل → Was gibt es …?",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund Felix antwortet: „Am 31. Dezember.“ Wie heißt die Frage?",
+      "options": [
+        "Was machst du am Wochenende?",
+        "Wer kommt zum Geburtstag?",
+        "Wann ist Silvester?",
+        "Wie spät ist es?"
+      ],
+      "answer": 2,
+      "explain": "Ein Datum → Wann ist Silvester?",
+      "ar": "تاريخ → Wann.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Wie viele Schüler ………… in der Klasse?",
+      "options": [
+        "ist",
+        "seid",
+        "bist",
+        "sind"
+      ],
+      "answer": 3,
+      "explain": "„Wie viele Schüler“ = Plural → sind.",
+      "ar": "جمع → sind.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Das sind Tante Laura und Onkel Otto. ………… sind sehr nett.",
+      "options": [
+        "Ihr",
+        "Wir",
+        "Sie",
+        "Meine"
+      ],
+      "answer": 2,
+      "explain": "Zwei Personen = sie (Plural): Sie sind sehr nett.",
+      "ar": "جمع → Sie.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Sind das ………… Freundinnen? – Ja.",
+      "options": [
+        "mein",
+        "meinem",
+        "dein",
+        "deine"
+      ],
+      "answer": 3,
+      "explain": "„Freundinnen“ ist Plural: deine Freundinnen.",
+      "ar": "جمع → deine.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Grammatik: Ich habe ………… Bruder, nur eine Schwester.",
+      "options": [
+        "keine",
+        "keinen",
+        "kein",
+        "nicht"
+      ],
+      "answer": 1,
+      "explain": "„Bruder“ ist Maskulinum im Akkusativ → keinen Bruder.",
+      "ar": "مذكر مفعول → keinen.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "de",
+      "q": "In der Freizeit ………… ich gern Schach mit meinem Vater.",
+      "options": [
+        "fahre",
+        "gehe",
+        "spiele",
+        "mache"
+      ],
+      "answer": 2,
+      "explain": "Schach spielt man: Schach spielen.",
+      "ar": "الشطرنج بنلعبه: spiele.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Am Wochenende ………… Maja und ich gern Rad.",
+      "options": [
+        "spielen",
+        "fahren",
+        "gehen",
+        "hören"
+      ],
+      "answer": 1,
+      "explain": "Rad fahren: Am Wochenende fahren Maja und ich gern Rad.",
+      "ar": "العجلة بـ fahren.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Peter und Adam ………… gern im Internet.",
+      "options": [
+        "spielen",
+        "fahren",
+        "schwimmen",
+        "surfen"
+      ],
+      "answer": 3,
+      "explain": "im Internet surfen = im Internet sein/arbeiten.",
+      "ar": "الإنترنت بـ surfen.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich weiß, beim Lesen ………… du gern Musik.",
+      "options": [
+        "hörst",
+        "fährst",
+        "gehst",
+        "spielst"
+      ],
+      "answer": 0,
+      "explain": "Musik hören: beim Lesen hörst du gern Musik.",
+      "ar": "الموسيقى بـ hören.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Riva ………… gern spazieren. Das ist auch mein Hobby.",
+      "options": [
+        "spielt",
+        "geht",
+        "fährt",
+        "surft"
+      ],
+      "answer": 1,
+      "explain": "spazieren gehen = einen Spaziergang machen.",
+      "ar": "التمشية بـ geht spazieren.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Du und Renee ………… gern die Freunde.",
+      "options": [
+        "trefft",
+        "spielt",
+        "surft",
+        "fahrt"
+      ],
+      "answer": 0,
+      "explain": "„Du und Renee“ = ihr → trefft (Freunde treffen).",
+      "ar": "مقابلة الأصدقاء بـ treffen، ومع ihr → trefft.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Ihr seid im Klub. Dein Freund fragt: „Spielst du Fußball?“ Wie antwortest du?",
+      "options": [
+        "Ja, der Fußball ist im Garten.",
+        "Ja, der Fußball ist neu.",
+        "Nein, ich spiele gern Fußball.",
+        "Ja, sehr gern."
+      ],
+      "answer": 3,
+      "explain": "Auf die Frage „Spielst du …?“ antwortet man mit „Ja, sehr gern.“",
+      "ar": "الرد المناسب: Ja, sehr gern.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Ein Freund fragt: „Was machst du gern in der Freizeit?“ Was sagst du?",
+      "options": [
+        "Ich gehe gern zur Schule.",
+        "Lesen ist nicht mein Hobby.",
+        "Ich treffe gern meine Freunde.",
+        "Ich bleibe nicht gern zu Hause."
+      ],
+      "answer": 2,
+      "explain": "Die Antwort nennt eine Freizeitaktivität: Ich treffe gern meine Freunde.",
+      "ar": "نشاط في وقت الفراغ: مقابلة الأصدقاء.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du möchtest wissen, was dein neuer Mitschüler in der Freizeit gerne macht. Wie fragst du?",
+      "options": [
+        "Wann beginnt der Unterricht heute?",
+        "Wer hat heute viele Hausaufgaben für die Schule?",
+        "Was sind deine Hobbys und was machst du gerne?",
+        "Wie heißt du und woher kommst du?"
+      ],
+      "answer": 2,
+      "explain": "Nach Hobbys fragt man mit „Was sind deine Hobbys …?“",
+      "ar": "السؤال عن الهوايات.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Deine Freundin fragt dich nach deinen Lieblingshobbys. Was sagst du?",
+      "options": [
+        "Vierzehn Jahre alt.",
+        "Schwimmen und Reiten.",
+        "Am Samstag und am Sonntag.",
+        "Sara, Steffi, Doris und Thomas."
+      ],
+      "answer": 1,
+      "explain": "Auf die Frage nach Hobbys antwortet man mit Aktivitäten: Schwimmen und Reiten.",
+      "ar": "الإجابة لازم تكون هوايات.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du möchtest deinen Freund nach seiner Freizeit fragen. Wie heißt die Frage?",
+      "options": [
+        "Brauchst du noch Zeit?",
+        "Was machst du gern in deiner Freizeit?",
+        "Wie findest du den Mathelehrer?",
+        "Wann beginnt die Schule?"
+      ],
+      "answer": 1,
+      "explain": "Die passende Frage: Was machst du gern in deiner Freizeit?",
+      "ar": "السؤال عن وقت الفراغ.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Mein Bruder mag Sport. Er ………… gern Karate.",
+      "options": [
+        "geht",
+        "macht",
+        "fährt",
+        "spielt"
+      ],
+      "answer": 1,
+      "explain": "Karate machen: Er macht gern Karate.",
+      "ar": "الكاراتيه بـ machen.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist ………… Freund. Er heißt Denis.",
+      "options": [
+        "Dirks",
+        "Dirk",
+        "Denis",
+        "Dino"
+      ],
+      "answer": 0,
+      "explain": "Der Freund von Dirk = Dirks Freund (Genitiv mit -s).",
+      "ar": "صديق ديرك = Dirks Freund.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul“: Der Text spricht über …………",
+      "options": [
+        "die Wochentage und die Ferien",
+        "die Monate und die Wochen",
+        "das Schwimmbad und die Bälle",
+        "die Jahreszeiten und Hobbys"
+      ],
+      "answer": 3,
+      "explain": "Paul beschreibt, was er in jeder Jahreszeit gern macht.",
+      "ar": "النص عن الفصول والهوايات.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul“: Was macht Paul gern im Sommer? – Er …………",
+      "options": [
+        "spielt gern Handball.",
+        "hört gern Musik.",
+        "schwimmt gern.",
+        "bleibt gern zu Hause."
+      ],
+      "answer": 2,
+      "explain": "Im Text: „Im Sommer ist es warm. Ich schwimme gern …“",
+      "ar": "في الصيف بيعوم.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Text „Paul“: Wann bleibt Paul oft zu Hause? – Im …………",
+      "options": [
+        "Winter",
+        "Sommer",
+        "Frühling",
+        "Herbst"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Im Winter … Dann bleibe ich oft zu Hause und sehe gern fern.“",
+      "ar": "في الشتا بيقعد في البيت.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund fragt: „Machst du gern Sport?“ Wie antwortest du?",
+      "options": [
+        "Nein, ich lese lieber Bücher.",
+        "Ja, ich spiele gern Schach.",
+        "Natürlich tanze ich in der Disco.",
+        "Tut mir leid, ich mache keine Musik."
+      ],
+      "answer": 0,
+      "explain": "Eine passende Antwort auf die Frage nach Sport ist „Nein, ich lese lieber Bücher.“",
+      "ar": "رد مناسب: لا، بقرأ أحسن.",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Du fragst jemanden nach seinen Vorlieben. Wie heißt die Frage?",
+      "options": [
+        "Wann hast du Freizeit?",
+        "Was machst du gern?",
+        "Wer spielt Fußball gut?",
+        "Macht das Hobby Spaß?"
+      ],
+      "answer": 1,
+      "explain": "Nach Vorlieben fragt man mit „Was machst du gern?“",
+      "ar": "السؤال عن التفضيلات: Was machst du gern?",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
     }
   ],
   "essays": [
@@ -240,6 +1136,451 @@
     {
       "q": "Antworte auf Deutsch: Was für ein Hobby hast du? Was machst du lieber, Sport machen oder Musik hören? Warum?",
       "a": "Beispiel: Mein Hobby ist Fußball. Ich spiele dreimal die Woche mit meinen Freunden im Park. Ich mache lieber Sport als Musik zu hören, weil ich nach der Schule nicht still sitzen kann. Musik höre ich nur auf dem Weg zur Schule."
+    },
+    {
+      "q": "Schreib die Sätze an die richtige Stelle (1. Phase – Klassenleistung): Wer ist das? / Kommst du? / Tschüss, Oma. – Antworten: Das ist meine Cousine. / Ja, ich bin gleich da. / Gute Nacht, Lili.",
+      "a": "Wer ist das? – Das ist meine Cousine. | Kommst du? – Ja, ich bin gleich da. | Tschüss, Oma. – Gute Nacht, Lili.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Adam und du spielen Fußball gut.",
+      "a": "Adam und du spielt Fußball gut. (Adam und du = ihr → spielt.)",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Mark sein 16 Jahre alt und noch Schüler.",
+      "a": "Mark ist 16 Jahre alt und noch Schüler.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (ein bisschen / sprechen)",
+      "a": "Beispiel: Ich spreche ein bisschen Deutsch.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (heißen / Onkel)",
+      "a": "Beispiel: Mein Onkel heißt Ahmed.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Oma / in London)",
+      "a": "Beispiel: Meine Oma wohnt in London.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Apfelsaft / trinken)",
+      "a": "Beispiel: Ich trinke gern Apfelsaft.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (3 Zimmer / haben)",
+      "a": "Beispiel: Wir haben drei Zimmer.",
+      "src": "Modul 5 — 1. Woche, 1. Phase (S. 4)"
+    },
+    {
+      "q": "Schreib die Sätze an die richtige Stelle (2. Phase – Klassenleistung): Wer ist das? / Kommst du? / Tschüss, Oma. – Antworten: Das ist meine Cousine. / Ja, ich bin gleich da. / Gute Nacht, Lili.",
+      "a": "Wer ist das? – Das ist meine Cousine. | Kommst du? – Ja, ich bin gleich da. | Tschüss, Oma. – Gute Nacht, Lili.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Meine Schwester möchten nur Salat und Pommes.",
+      "a": "Meine Schwester möchte nur Salat und Pommes.",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Karla und ich sprechen sehr gut Deutsch.",
+      "a": "Karla und ich sprechen sehr gut Deutsch. (Karla und ich = wir → sprechen; der Satz ist schon richtig.)",
+      "src": "Modul 5 — 1. Woche, 2. Phase (S. 5)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (nicht gern / essen)",
+      "a": "Beispiel: Ich esse nicht gern Fastfood.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (sein / 14 Jahre alt)",
+      "a": "Beispiel: Mein Bruder ist 14 Jahre alt.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (wohnen / Straße)",
+      "a": "Beispiel: Wir wohnen in der Goethestraße.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (kommen / Italien)",
+      "a": "Beispiel: Sie kommen aus Italien.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (sein / Schüler)",
+      "a": "Beispiel: Ich bin Schüler.",
+      "src": "Modul 5 — 1. Woche, 2. Phase – Hausleistung (S. 6)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ihr dürfen nicht allein gehen.",
+      "a": "Ihr dürft nicht allein gehen.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Petra sein aus Paris.",
+      "a": "Petra ist aus Paris.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (A) (S. 7)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Du essen viel Schokolade.",
+      "a": "Du isst viel Schokolade.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Lena sprechen ein bisschen Spanisch.",
+      "a": "Lena spricht ein bisschen Spanisch.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (B) (S. 8)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Frau Sally geben mir den Kartoffelsalat.",
+      "a": "Frau Sally gibt mir den Kartoffelsalat.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Das Mädchen nehmen zwei Lineale.",
+      "a": "Das Mädchen nimmt zwei Lineale.",
+      "src": "Modul 5 — 1. Woche, 1. Evaluation (C) (S. 9)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (zum Shoppen / lieber)",
+      "a": "Beispiel: Ich gehe lieber zum Shoppen.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (im Winter / Snowboard)",
+      "a": "Beispiel: Im Winter fahre ich Snowboard.",
+      "src": "Modul 5 — 2. Woche, 1. Phase (S. 10)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Mein Lieblingshobby ist Reiten.",
+      "a": "Was ist dein Lieblingshobby?",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Ich spiele gern Tennis.",
+      "a": "Was spielst du gern? / Welchen Sport spielst du gern?",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Fragesatz. Antwort: Ich fahre doch gern Rad.",
+      "a": "Fährst du gern Rad?",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Mein Bruder reiten gern.",
+      "a": "Mein Bruder reitet gern.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Frau Hanna surfen auch gern im Internet.",
+      "a": "Frau Hanna surft auch gern im Internet.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ich fahren gern Rad.",
+      "a": "Ich fahre gern Rad.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Du schwimmen gern im Sommer.",
+      "a": "Du schwimmst gern im Sommer.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Freunde / treffen)",
+      "a": "Beispiel: Am Wochenende treffe ich meine Freunde.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Fernsehen / Hobby)",
+      "a": "Beispiel: Fernsehen ist mein Hobby.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Karate / gern)",
+      "a": "Beispiel: Ich mache gern Karate.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Computer / spielen)",
+      "a": "Beispiel: Mein Bruder spielt gern am Computer.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Snowboard / fahren)",
+      "a": "Beispiel: Im Winter fahre ich Snowboard.",
+      "src": "Modul 5 — 2. Woche, 2. Phase (S. 11)"
+    },
+    {
+      "q": "Schriftlicher Ausdruck: Antworte auf die E-Mail in vollständigen Sätzen. „Hi Nina, am Wochenende haben wir endlich Zeit für unsere Hobbys. Ich möchte wissen, wann wir uns mit den Freunden treffen? Was für ein Hobby hast du? Was machst du zu Hause? Liebe Grüße, Sophie“",
+      "a": "Beispiel: Liebe Sophie, wir treffen uns am Samstag um vier Uhr mit den Freunden im Park. Mein Hobby ist Schwimmen, ich gehe zweimal pro Woche ins Schwimmbad. Zu Hause höre ich Musik und lese Bücher. Bis Samstag! Viele Grüße",
+      "src": "Modul 5 — 2. Woche, 2. Phase – Hausleistung: Ausdruck und Dialog (S. 12)"
+    },
+    {
+      "q": "Ordne den Dialog (Schreib die Zahlen 1–8): F. Hallo, Tarek! Was machst du gerade? / R. Ich lese. Du weißt doch, ich lese so gern. / E. Ich weiß. Du gehst aber auch gern ins Kino, oder? / I. Ja, ich gehe sehr gern ins Kino. Warum? / E. Hm. Ich glaube, ich gehe heute lieber ins Kino. Was gibt es denn? / I. Einen Actionfilm mit Ahmad Ezz und eine Komödie mit Hisham Maged. / T. Aha. Ich mag Actionfilme nicht so gern. Ich mag lieber Komödien. / Z. Na ja, kommst du mit ins Kino? Also, lieber lesen oder lieber ins Kino gehen?",
+      "a": "Reihenfolge: 1 F – 2 R – 3 E – 4 I – 5 E – 6 I – 7 T – 8 Z. Die Buchstaben ergeben (neu geordnet) das Schlüsselwort FREIZEIT.",
+      "src": "Modul 5 — 2. Woche, 2. Phase – Hausleistung: Ausdruck und Dialog (S. 12)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (fahren / Skateboard)",
+      "a": "Beispiel: Ich fahre gern Skateboard.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (fernsehen / Lieblingshobby)",
+      "a": "Beispiel: Fernsehen ist mein Lieblingshobby.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (lieber / zu Hause)",
+      "a": "Beispiel: Am Sonntag bleibe ich lieber zu Hause.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (möchten / Rad fahren)",
+      "a": "Beispiel: Wir möchten am Wochenende Rad fahren.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (mit Riva / spazieren gehen)",
+      "a": "Beispiel: Ich gehe mit Riva spazieren.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Aufsatz (35–45 Wörter): Freizeit und Hobbys (Lieblingshobby – Freunde – Wochenende).",
+      "a": "Beispiel: In meiner Freizeit mache ich viel Sport. Mein Lieblingshobby ist Schwimmen, ich gehe jeden Freitag ins Schwimmbad. Am Wochenende treffe ich meine Freunde im Park oder wir fahren Rad. Zu Hause höre ich Musik und lese Bücher. Freizeit ist für mich die schönste Zeit.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (A) (S. 13)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Winter / Ski fahren)",
+      "a": "Beispiel: Im Winter fahre ich Ski.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (möchten / treffen)",
+      "a": "Beispiel: Ich möchte meine Freunde treffen.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Internet / surfen)",
+      "a": "Beispiel: Mein Bruder surft gern im Internet.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Lieblingshobby / Klavier)",
+      "a": "Beispiel: Mein Lieblingshobby ist Klavier spielen.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Kino / gehen)",
+      "a": "Beispiel: Am Samstag gehen wir ins Kino.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Aufsatz (35–40 Wörter): Deine Freizeit am Wochenende (Lieblingsaktivität – Freunde – Orte).",
+      "a": "Beispiel: Am Wochenende habe ich viel Freizeit. Meine Lieblingsaktivität ist Fußball, ich spiele mit meinen Freunden im Klub. Am Samstag gehen wir oft in den Park oder ins Kino. Am Sonntag besuche ich meine Großeltern. Das Wochenende ist immer toll.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (B) (S. 14)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (gern / Tennis)",
+      "a": "Beispiel: Ich spiele gern Tennis.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Lieblingshobby / machen)",
+      "a": "Beispiel: Sport machen ist mein Lieblingshobby.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (Familie / tanzen)",
+      "a": "Beispiel: Meine Familie tanzt gern.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (mit Freunden / schwimmen)",
+      "a": "Beispiel: Ich schwimme gern mit Freunden.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz aus den Wörtern: (shoppen / Spaß)",
+      "a": "Beispiel: Shoppen macht Spaß.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Aufsatz (35–45 Wörter): Dein Lieblingshobby (Hobby – Freizeit – Freitag).",
+      "a": "Beispiel: Mein Lieblingshobby ist Lesen. In meiner Freizeit lese ich jeden Tag ein paar Seiten, besonders Krimis. Am Freitag gehe ich mit meiner Mutter in die Bibliothek und wir leihen neue Bücher aus. Lesen ist ruhig und interessant.",
+      "src": "Modul 5 — 2. Woche, 2. Evaluation (C) (S. 15)"
+    },
+    {
+      "q": "Was passt zusammen? (Lösung eintragen) Karl schwimmt gern. / Sam fährt gern Skateboard. / Lisa fährt gern Snowboard. / Lili reitet gern. / Philip fährt gern Rad.",
+      "a": "Die im Buch angegebenen Zuordnungen: 5 – Karl schwimmt gern. / 2 – Sam fährt gern Skateboard. / 4 – Lisa fährt gern Snowboard. / 1 – Lili reitet gern. / 3 – Philip fährt gern Rad.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ich haben viele Hobbys.",
+      "a": "Ich habe viele Hobbys.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Fernsehen sein mein Hobby.",
+      "a": "Fernsehen ist mein Hobby.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Beate spielen gern Klavier.",
+      "a": "Beate spielt gern Klavier.",
+      "src": "Modul 5 — 3. Woche, 1. Phase (S. 16)"
+    },
+    {
+      "q": "Text „Paul“: Was für ein Hobby hat Paul im Frühling?",
+      "a": "Im Frühling fährt er gern Rad.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Text „Paul“: Was macht Paul im Winter zu Hause?",
+      "a": "Er bleibt oft zu Hause und sieht gern fern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze das passende Verb in der richtigen Konjugation (fernsehen – reiten – spazieren gehen – schwimmen – surfen – treffen – spielen – tanzen): Ich ………… gern im Schwimmbad.",
+      "a": "Ich schwimme gern im Schwimmbad.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Nader und du ………… gern unsere Freunde.",
+      "a": "Nader und du trefft gern unsere Freunde.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Anna geht immer auf Partys. Sie ………… gern.",
+      "a": "Sie tanzt gern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Tom ………… gern ………… (fernsehen).",
+      "a": "Tom sieht gern fern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Paul ………… gern im Internet.",
+      "a": "Paul surft gern im Internet.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Lisa mag Pferde. Sie ………… gern.",
+      "a": "Sie reitet gern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Maria ………… gern Klavier.",
+      "a": "Maria spielt gern Klavier.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Ergänze: Oma und ich ………… gern im Park ………… (spazieren gehen).",
+      "a": "Oma und ich gehen gern im Park spazieren.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Meikes Hobby – sein)",
+      "a": "Beispiel: Meikes Hobby ist Malen.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (malen – gern)",
+      "a": "Beispiel: Ich male gern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Sommer – schwimmen)",
+      "a": "Beispiel: Im Sommer schwimme ich gern.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Musik – nicht gern)",
+      "a": "Beispiel: Ich höre nicht gern Musik.",
+      "src": "Modul 5 — 3. Woche: Texterfassung und 2. Phase (S. 17)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Alle reiten gern.",
+      "a": "Alle reiten gern. (Der Satz ist schon richtig.)",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Du haben viele Hobbys!",
+      "a": "Du hast viele Hobbys!",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Nellys Freund fahren gern Rad.",
+      "a": "Nellys Freund fährt gern Rad.",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "3. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Ich höre lieber Musik.",
+      "a": "Was hörst du lieber? / Hörst du lieber Musik?",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "3. Evaluation (A) I: Bilde einen Fragesatz. Antwort: In der Freizeit surft Steffan im Internet.",
+      "a": "Was macht Steffan in der Freizeit?",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "3. Evaluation (A) I: Bilde einen Fragesatz. Antwort: Hodas Freund fährt im Winter Snowboard.",
+      "a": "Was fährt Hodas Freund im Winter? / Wann fährt Hodas Freund Snowboard?",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "3. Evaluation (A) II: Schreibe 35–40 Wörter über das Thema „Deine Lieblingsjahreszeit: Sommer – gern“.",
+      "a": "Beispiel: Meine Lieblingsjahreszeit ist der Sommer. Im Sommer ist es warm und die Sonne scheint jeden Tag. Ich schwimme gern im Meer und spiele mit meinen Freunden am Strand. Am Abend esse ich gern Eis. Der Sommer ist für mich die schönste Zeit des Jahres.",
+      "src": "Modul 5 — 3. Woche, 2. Phase – Hausleistung und 3. Evaluation (A) (S. 18)"
+    },
+    {
+      "q": "3. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Tony macht im Winter und im Sommer Karate.",
+      "a": "Wann macht Tony Karate? / Was macht Tony im Winter und im Sommer?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Ich male nicht gern.",
+      "a": "Malst du gern?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (B) I: Bilde einen Fragesatz. Antwort: Alis Mutter macht gern Sport zu Hause.",
+      "a": "Was macht Alis Mutter gern zu Hause?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (B) II: Schreibe 35–40 Wörter über das Thema „Dein Lieblingshobby: lesen – viel“.",
+      "a": "Beispiel: Mein Lieblingshobby ist Lesen. Ich lese viel, jeden Tag etwa eine Stunde. Ich lese gern Krimis und Reisebücher, weil sie spannend sind. Am Freitag gehe ich in die Bibliothek und leihe neue Bücher aus. Lesen macht mich ruhig und glücklich.",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Die Jungen tanzen lieber in der Disco.",
+      "a": "Wo tanzen die Jungen lieber?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Beates Vater schwimmt gern.",
+      "a": "Was macht Beates Vater gern? / Schwimmt Beates Vater gern?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (C) I: Bilde einen Fragesatz. Antwort: Ich mache nicht gern Sport.",
+      "a": "Machst du gern Sport?",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
+    },
+    {
+      "q": "3. Evaluation (C) II: Schreibe 35–40 Wörter über das Thema „Was machst du gern in der Freizeit? Freunde treffen – lieber“.",
+      "a": "Beispiel: In meiner Freizeit treffe ich lieber meine Freunde als zu Hause zu bleiben. Wir gehen zusammen ins Kino oder in den Park. Manchmal spielen wir Fußball. Ich höre auch gern Musik. Zeit mit Freunden ist für mich das Beste.",
+      "src": "Modul 5 — 3. Woche, 3. Evaluation (B) und (C) (S. 19)"
     }
   ]
 }

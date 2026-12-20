@@ -279,12 +279,1239 @@
       "explain": "Falsch — er hat eine Sechs in Mathe und darf deshalb nicht gehen.",
       "ar": "غلط — عنده درجة وحشة في الرياضيات.",
       "src": "Übung 8, S. 20"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Heute ist Wochenende. Wir gehen ………… Skatepark.",
+      "options": [
+        "in den",
+        "in die",
+        "in",
+        "ins"
+      ],
+      "answer": 0,
+      "explain": "„Skatepark“ ist Maskulinum: in den Skatepark (Wohin?).",
+      "ar": "مذكر → in den.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Die Jungen gehen heute auf den …………",
+      "options": [
+        "Schwimmbad",
+        "Schule",
+        "See",
+        "Spielplatz"
+      ],
+      "answer": 3,
+      "explain": "„auf den“ passt zu „Spielplatz“: auf den Spielplatz.",
+      "ar": "auf den → Spielplatz.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich gehe um 3 Uhr ………… Kino? Hast du Lust? – Ja, gern. Aber ich komme später.",
+      "options": [
+        "in den",
+        "im",
+        "ins",
+        "in der"
+      ],
+      "answer": 2,
+      "explain": "„Kino“ ist Neutrum: ins Kino gehen.",
+      "ar": "Kino محايد → ins.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich gehe ………… Disco. Kommst du mit? – Tut mir leid.",
+      "options": [
+        "an der",
+        "an die",
+        "in der",
+        "in die"
+      ],
+      "answer": 3,
+      "explain": "„Disco“ ist Femininum: in die Disco gehen (Wohin?).",
+      "ar": "مؤنث → in die.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog: Der Dialog ist über …………",
+      "options": [
+        "die Freundinnen",
+        "eine Verabredung",
+        "die Schule",
+        "die Hausaufgaben"
+      ],
+      "answer": 1,
+      "explain": "Tom und Lena verabreden sich für morgen um 10 Uhr.",
+      "ar": "الحوار عن موعد/اتفاق.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog: Warum kann Lena heute nicht mitkommen?",
+      "options": [
+        "Sie hat keine Zeit.",
+        "Sie hat keine Lust.",
+        "Ihr Skateboard ist kaputt.",
+        "Sie ist krank."
+      ],
+      "answer": 0,
+      "explain": "Lena sagt: „Leider habe ich heute keine Zeit. Ich habe viele Hausaufgaben.“",
+      "ar": "معندهاش وقت النهارده.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog: Wohin möchten Tom und Lena morgen gehen?",
+      "options": [
+        "In die Stadt.",
+        "An den See.",
+        "In den Park.",
+        "In die Disco."
+      ],
+      "answer": 2,
+      "explain": "Tom sagt: „Wir gehen in den Park.“",
+      "ar": "بكرة هيروحوا الجنينة.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Dein Freund sagt: „Kommst du mit?“ Du möchtest den Vorschlag annehmen. Was sagst du?",
+      "options": [
+        "Ja, gern. Das macht mir Spaß.",
+        "Nein, leider habe ich keine Zeit.",
+        "Tut mir leid. Ich kann nicht.",
+        "Schade! Ich habe keine Lust."
+      ],
+      "answer": 0,
+      "explain": "Zustimmen: „Ja, gern.“",
+      "ar": "الموافقة: Ja, gern.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Alltagssituation: Jemand fragt dich nach den Freizeitorten. Wie antwortest du? Du kannst in ………… gehen.",
+      "options": [
+        "die Schule",
+        "die Musikschule",
+        "die Klasse",
+        "den Kurs"
+      ],
+      "answer": 1,
+      "explain": "Die Musikschule ist ein Freizeitort.",
+      "ar": "المدرسة الموسيقية مكان ترفيه.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (A) I: Dein Freund sagt: „Kommst du mit?“ Du möchtest ablehnen. Was sagst du?",
+      "options": [
+        "Ja, gern. Das macht mir Spaß.",
+        "Leider habe ich keine Zeit.",
+        "Ich kann doch mitkommen.",
+        "Natürlich! Ich habe Lust."
+      ],
+      "answer": 1,
+      "explain": "Höflich ablehnen: „Leider habe ich keine Zeit.“",
+      "ar": "الرفض بأدب: للأسف معنديش وقت.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Tim geht morgen an den …………",
+      "options": [
+        "See",
+        "Park",
+        "Disco",
+        "Spielplatz"
+      ],
+      "answer": 0,
+      "explain": "„an den“ passt zu „See“: an den See gehen.",
+      "ar": "an den → See.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "In der Freizeit gehen die Freunde ………… Rockkonzert.",
+      "options": [
+        "in den",
+        "in die",
+        "in",
+        "ins"
+      ],
+      "answer": 3,
+      "explain": "„Konzert“ ist Neutrum: ins Konzert gehen.",
+      "ar": "Konzert محايد → ins.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (B) I: Du machst einen Vorschlag. Was sagst du?",
+      "options": [
+        "Kommst du ins Schwimmbad mit?",
+        "Hast du heute Zeit?",
+        "Ist dein Skateboard kaputt?",
+        "Hast du schon Haustiere?"
+      ],
+      "answer": 0,
+      "explain": "Ein Vorschlag: „Kommst du ins Schwimmbad mit?“",
+      "ar": "اقتراح: تيجي معانا؟",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (B) II A: Am Wochenende gehen die Jungen ………… Disco.",
+      "options": [
+        "in den",
+        "in die",
+        "in",
+        "ins"
+      ],
+      "answer": 1,
+      "explain": "„Disco“ ist Femininum: in die Disco.",
+      "ar": "Disco مؤنث → in die.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (B) II A: Tim geht morgen auf den …………",
+      "options": [
+        "Kino",
+        "Park",
+        "Schule",
+        "Spielplatz"
+      ],
+      "answer": 3,
+      "explain": "„auf den“ passt zu „Spielplatz“.",
+      "ar": "auf den → Spielplatz.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (C) I: Dein Freund sagt: „Kommst du mit?“ Du hast keine Lust. Was sagst du?",
+      "options": [
+        "Nein, leider habe ich keine Zeit.",
+        "Ja. Ich kann mitkommen.",
+        "Ich möchte nicht mitkommen.",
+        "Ja, gern. Das macht mir Spaß."
+      ],
+      "answer": 2,
+      "explain": "„Ich habe keine Lust“ → „Ich möchte nicht mitkommen.“",
+      "ar": "مش عايز أروح: Ich möchte nicht mitkommen.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (C) II A: Lena geht morgen in die …………",
+      "options": [
+        "Konzert",
+        "Park",
+        "Disco",
+        "See"
+      ],
+      "answer": 2,
+      "explain": "„in die“ passt nur zu „Disco“ (feminin).",
+      "ar": "in die → Disco.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "6. Evaluation (C) II A: Heute gehen die Freunde ………… Kino.",
+      "options": [
+        "in den",
+        "in die",
+        "in",
+        "ins"
+      ],
+      "answer": 3,
+      "explain": "„Kino“ ist Neutrum: ins Kino.",
+      "ar": "Kino محايد → ins.",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Heike nimmt ihre Katze …………",
+      "options": [
+        "fern",
+        "mit",
+        "hin",
+        "auf"
+      ],
+      "answer": 1,
+      "explain": "mitnehmen (trennbares Verb): Sie nimmt ihre Katze mit.",
+      "ar": "mitnehmen → nimmt … mit.",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Jan ist krank. Er darf nicht …………",
+      "options": [
+        "steht auf",
+        "aufsteht",
+        "aufstehen",
+        "stehen auf"
+      ],
+      "answer": 2,
+      "explain": "Nach dem Modalverb steht der Infinitiv: Er darf nicht aufstehen.",
+      "ar": "بعد الفعل المساعد: aufstehen (مصدر).",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Monika, ………… du jetzt spazieren? – Ja, gern.",
+      "options": [
+        "spielst",
+        "siehst",
+        "gehst",
+        "stehst"
+      ],
+      "answer": 2,
+      "explain": "spazieren gehen: Gehst du jetzt spazieren?",
+      "ar": "التمشية بـ gehen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich gehe morgen in die Disco. Kommst du …………? – Tut mir leid.",
+      "options": [
+        "auf",
+        "fern",
+        "hin",
+        "mit"
+      ],
+      "answer": 3,
+      "explain": "mitkommen: Kommst du mit?",
+      "ar": "mitkommen → mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Mein Bruder hat viel Zeit. Er möchte 2 Stunden …………",
+      "options": [
+        "fernsehen",
+        "fernsieht",
+        "sieht fern",
+        "sehen fern"
+      ],
+      "answer": 0,
+      "explain": "Nach dem Modalverb steht der Infinitiv am Satzende: fernsehen.",
+      "ar": "بعد الفعل المساعد: fernsehen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (A) III: Deine Freundin fragt dich nach dem Befinden. Was sagt sie?",
+      "options": [
+        "Wer hat Kopfschmerzen?",
+        "Wie geht es dir?",
+        "Was machst du denn?",
+        "Wohin gehst du?"
+      ],
+      "answer": 1,
+      "explain": "Nach dem Befinden fragt man mit „Wie geht es dir?“",
+      "ar": "السؤال عن الحال: Wie geht es dir?",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (A) III: Dein Freund sagt: „Mein Hals tut weh und ich kann heute nicht in die Schule gehen.“ Das heißt: …………",
+      "options": [
+        "Er hat heute keine Lust.",
+        "Er ist krank und muss zu Hause bleiben.",
+        "Er mag die Schule leider nicht.",
+        "Er muss heute in die Schule gehen."
+      ],
+      "answer": 1,
+      "explain": "Halsschmerzen und nicht in die Schule gehen = krank sein.",
+      "ar": "وجع في الزور → تعبان.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (B) I A: Dino, wann kannst du jetzt …………? – Am Sonntag.",
+      "options": [
+        "fernsehen",
+        "sehen fern",
+        "sieht fern",
+        "fernsieht"
+      ],
+      "answer": 0,
+      "explain": "Nach „kannst“ steht der Infinitiv: fernsehen.",
+      "ar": "بعد kannst: fernsehen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (B) I A: Wir haben am Wochenende ein Fußballturnier. Wer macht …………?",
+      "options": [
+        "mit",
+        "auf",
+        "hin",
+        "an"
+      ],
+      "answer": 0,
+      "explain": "mitmachen: Wer macht mit?",
+      "ar": "mitmachen → mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (B) I A: Paula ………… ihre Katze auf den Spielplatz mit.",
+      "options": [
+        "spielt",
+        "nimmt",
+        "kommt",
+        "macht"
+      ],
+      "answer": 1,
+      "explain": "mitnehmen: Paula nimmt ihre Katze mit.",
+      "ar": "mitnehmen → nimmt … mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (B) II: Deine Freundin fragt dich: „Wie geht es dir?“ Wie antwortest du?",
+      "options": [
+        "Ich habe keine Lust.",
+        "Ich gehe auch hin.",
+        "Ich gehe mit ins Kino.",
+        "Ich bin leider krank."
+      ],
+      "answer": 3,
+      "explain": "Auf „Wie geht es dir?“ antwortet man über den Zustand: Ich bin leider krank.",
+      "ar": "الرد عن الحال: أنا تعبان.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (B) II: Du sagst: „Ich habe Kopfschmerzen und ich kann nicht aufstehen.“ Deine Freundin fragt dich nach …………",
+      "options": [
+        "dem Befinden",
+        "der Freizeit",
+        "dem Hobby",
+        "dem Sport"
+      ],
+      "answer": 0,
+      "explain": "Kopfschmerzen und nicht aufstehen können = Befinden (Gesundheit).",
+      "ar": "السؤال عن الحال/الصحة.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (C) I A: Mia darf nicht ………… . Sie ist krank.",
+      "options": [
+        "spielt mit",
+        "mitspielen",
+        "mitspielt",
+        "spielen mit"
+      ],
+      "answer": 1,
+      "explain": "Nach „darf“ steht der Infinitiv: mitspielen.",
+      "ar": "بعد darf: mitspielen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (C) I A: Wir möchten am Wochenende in den Park. Gehst du auch …………? – Ja, gern.",
+      "options": [
+        "spazieren",
+        "auf",
+        "fern",
+        "an"
+      ],
+      "answer": 0,
+      "explain": "spazieren gehen: Gehst du auch spazieren?",
+      "ar": "spazieren gehen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (C) I A: Steffen ………… den Hund in den Garten mit.",
+      "options": [
+        "geht",
+        "macht",
+        "kommt",
+        "nimmt"
+      ],
+      "answer": 3,
+      "explain": "mitnehmen: Steffen nimmt den Hund mit.",
+      "ar": "mitnehmen → nimmt … mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (C) II: „Du kommst nicht mit auf den Spielplatz! Was ist denn los?“ Wie antwortest du?",
+      "options": [
+        "Ich möchte gern mitkommen.",
+        "Ich bin leider so krank.",
+        "Ich kann auch hingehen.",
+        "Ich spiele auch gern mit."
+      ],
+      "answer": 1,
+      "explain": "Auf „Was ist denn los?“ antwortet man mit dem Grund: Ich bin leider so krank.",
+      "ar": "السبب: أنا تعبان.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "de",
+      "q": "7. Evaluation (C) II: Der Arzt fragt dich nach dem Befinden. Was sagst du dem Arzt?",
+      "options": [
+        "Ich darf nicht aufstehen.",
+        "Ich bin nicht so krank.",
+        "Mein Kopf tut so weh.",
+        "Meine Augen sind blau."
+      ],
+      "answer": 2,
+      "explain": "Beim Arzt beschreibt man die Schmerzen: Mein Kopf tut so weh.",
+      "ar": "عند الدكتور: عندي صداع.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Heute ist Wochenende. Wir gehen ………… Spielplatz.",
+      "options": [
+        "in den",
+        "auf die",
+        "auf den",
+        "an die"
+      ],
+      "answer": 2,
+      "explain": "„Spielplatz“ ist Maskulinum: auf den Spielplatz.",
+      "ar": "auf den Spielplatz.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Meine Freundin sieht hübsch aus. ………… Haare sind blond.",
+      "options": [
+        "Ihr",
+        "Sein",
+        "Ihre",
+        "Seine"
+      ],
+      "answer": 2,
+      "explain": "„Meine Freundin“ = sie, Plural → Ihre Haare.",
+      "ar": "صاحبتي → Ihre.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Paula, ich gehe um 3 Uhr ins Schwimmbad. Möchtest du auch …………?",
+      "options": [
+        "hingehen",
+        "gehen hin",
+        "gehst hin",
+        "hingeht"
+      ],
+      "answer": 0,
+      "explain": "Nach „möchtest“ steht der Infinitiv: hingehen.",
+      "ar": "بعد möchtest: hingehen.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Die Jungen gehen heute ins …………",
+      "options": [
+        "Rockkonzert",
+        "Schule",
+        "See",
+        "Spielplatz"
+      ],
+      "answer": 0,
+      "explain": "„ins“ passt zu „Rockkonzert“ (Neutrum).",
+      "ar": "ins Rockkonzert.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Der Mann geht mit seinem Hund im Garten …………",
+      "options": [
+        "fern",
+        "mit",
+        "spazieren",
+        "auf"
+      ],
+      "answer": 2,
+      "explain": "spazieren gehen: Er geht im Garten spazieren.",
+      "ar": "spazieren gehen.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Im September geht Hans ………… Musikschule. Er macht gern Musik.",
+      "options": [
+        "an die",
+        "auf der",
+        "in der",
+        "in die"
+      ],
+      "answer": 3,
+      "explain": "„Musikschule“ ist Femininum, Wohin → in die Musikschule.",
+      "ar": "in die Musikschule.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Bist du krank? – Ja, mein Hals ………… so weh.",
+      "options": [
+        "macht",
+        "ist",
+        "tut",
+        "hat"
+      ],
+      "answer": 2,
+      "explain": "„wehtun“: Mein Hals tut weh.",
+      "ar": "بتوجع: tut weh.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Ich gehe in die Stadt. Kommst du …………? – Tut mir leid.",
+      "options": [
+        "an",
+        "fern",
+        "auf",
+        "mit"
+      ],
+      "answer": 3,
+      "explain": "mitkommen: Kommst du mit?",
+      "ar": "mitkommen → mit.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog Emma/Lisa: Der Text spricht über ………… von Lisa und Emma.",
+      "options": [
+        "die Schule",
+        "die Großeltern",
+        "Freizeit",
+        "den Alltag"
+      ],
+      "answer": 2,
+      "explain": "Die beiden sprechen über ihre Freizeitaktivitäten.",
+      "ar": "الحوار عن وقت الفراغ.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog Emma/Lisa: Wie oft macht Emma Judo jede Woche?",
+      "options": [
+        "Zweimal",
+        "Einmal",
+        "Dreimal",
+        "Niemals"
+      ],
+      "answer": 1,
+      "explain": "Emma sagt: „Sport mache ich immer am Samstag.“ Also einmal pro Woche.",
+      "ar": "مرة واحدة في الأسبوع.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Dialog Emma/Lisa: Was macht Emma am Sonntag?",
+      "options": [
+        "Sie macht Sport.",
+        "Sie geht allein in den Zoo.",
+        "Sie besucht Opa und Oma.",
+        "Sie hat leider keine Zeit."
+      ],
+      "answer": 2,
+      "explain": "Emma sagt: „… oder meine Großeltern Karl und Klara besuchen.“",
+      "ar": "بتزور جدها وجدتها.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (A) I: Du fragst deinen Freund nach seiner Freizeitaktivität. Was sagst du?",
+      "options": [
+        "Was machst du in der Freizeit?",
+        "Wann hast du frei?",
+        "Hast du am Freitag frei?",
+        "Wer macht Sport mit?"
+      ],
+      "answer": 0,
+      "explain": "Nach der Aktivität fragt man mit „Was machst du in der Freizeit?“",
+      "ar": "السؤال عن النشاط.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (A) I: Deine deutsche Freundin Mia feiert bald Weihnachten. Was sagst du Mia?",
+      "options": [
+        "Gute Reise!",
+        "Herzlichen Glückwunsch!",
+        "Gute Besserung!",
+        "Frohe Weihnachten!"
+      ],
+      "answer": 3,
+      "explain": "Zu Weihnachten wünscht man „Frohe Weihnachten!“",
+      "ar": "في الكريسماس: Frohe Weihnachten!",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (B) I: „Gute Besserung!“ Wann sagst du das? – Deine Schwester …………",
+      "options": [
+        "hat Geburtstag.",
+        "hat Kopfschmerzen.",
+        "bekommt ein Geschenk.",
+        "feiert Weihnachten."
+      ],
+      "answer": 1,
+      "explain": "„Gute Besserung!“ sagt man bei Krankheit (Kopfschmerzen).",
+      "ar": "للمريض: Gute Besserung!",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (B) I: Laila sagt: „Ich spiele gern Schach.“ Wie heißt die Frage?",
+      "options": [
+        "Was machst du nicht gern?",
+        "Was ist dein Hobby?",
+        "Machst du gern Sport?",
+        "Wo spielst du Schach?"
+      ],
+      "answer": 1,
+      "explain": "Die Antwort nennt ein Hobby → Was ist dein Hobby?",
+      "ar": "الإجابة هواية → Was ist dein Hobby?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (C) I: Dein Freund Tino hat bald Geburtstag. Was sagst du Tino?",
+      "options": [
+        "Gute Besserung!",
+        "Alles Gute!",
+        "Vielen Dank!",
+        "Frohe Ostern!"
+      ],
+      "answer": 1,
+      "explain": "Zum Geburtstag: „Alles Gute!“",
+      "ar": "في عيد الميلاد: Alles Gute!",
+      "src": "Modul 5 — 9. Woche, 9. Evaluation (B) und (C) (S. 49)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "de",
+      "q": "9. Evaluation (C) I: Paula fragt dich nach deinem Hobby. Was sagst du Paula?",
+      "options": [
+        "Ich habe heute keine Lust.",
+        "Ich darf nicht aufstehen.",
+        "Ich höre gern Musik.",
+        "Ich kann nicht mitkommen."
+      ],
+      "answer": 2,
+      "explain": "Ein Hobby nennen: „Ich höre gern Musik.“",
+      "ar": "هواية: بسمع موسيقى.",
+      "src": "Modul 5 — 9. Woche, 9. Evaluation (B) und (C) (S. 49)"
     }
   ],
   "essays": [
     {
       "q": "Schreib eine E-Mail an eine Freundin auf Deutsch: Du möchtest am Samstag etwas machen, aber du kannst nicht. Lade sie ein und sage höflich ab (5–6 Sätze).",
       "a": "Beispiel: Hallo Sara, wie geht’s dir? Am Samstag gehen wir ins Kino. Der Film beginnt um sechs Uhr. Möchtest du mitkommen? Leider kann ich nicht mitkommen, denn ich muss am Samstag für die Mathe-Prüfung lernen. Schade! Vielleicht können wir am Sonntag in den Park gehen. Liebe Grüße, Ahmed."
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (fahren – See)",
+      "a": "Beispiel: Wir fahren an den See.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Musikschule – gehen)",
+      "a": "Beispiel: Ich gehe in die Musikschule.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (können – mitkommen)",
+      "a": "Beispiel: Kannst du mitkommen?",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Dialog: Was macht Tom heute?",
+      "a": "Er geht um 3 Uhr ins Schwimmbad.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Dialog: Um wie viel Uhr treffen sich Tom und Lena?",
+      "a": "Um 10 Uhr.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Akram fahren mit dem Schiff herum.",
+      "a": "Akram fährt mit dem Schiff herum.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Da geben es super Pop-Musik.",
+      "a": "Da gibt es super Pop-Musik.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen (30–35 Wörter): „Hallo Maren! Ich weiß, du hast morgen Zeit und möchtest ausgehen. Wohin gehst du? Was machst du dort? Wer geht mit? Beate“",
+      "a": "Beispiel: Hallo Beate, morgen gehe ich ins Schwimmbad. Dort schwimme ich zwei Stunden und trinke danach einen Saft. Meine Schwester und meine Freundin Nour gehen mit. Hast du auch Lust? Viele Grüße, Maren",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Die Freunde gehen in den Skatepark.",
+      "a": "Wohin gehen die Freunde?",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Heute möchte die Familie spazieren gehen.",
+      "a": "Was möchte die Familie heute machen?",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich möchte nicht mitkommen.",
+      "a": "Möchtest du mitkommen? / Kommst du mit?",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "Schreibe 35–40 Wörter über das Thema „Was machst du heute?“ (Schwimmbad – mit den Freunden).",
+      "a": "Beispiel: Heute gehe ich um vier Uhr ins Schwimmbad. Ich schwimme gern und spiele im Wasser. Meine Freunde Ahmed und Omar kommen mit. Danach gehen wir zusammen in ein Café und trinken einen Saft. Es wird ein schöner Tag.",
+      "src": "Modul 5 — 6. Woche, 1. Phase (S. 30)"
+    },
+    {
+      "q": "6. Evaluation (A) B: Bilde einen Fragesatz. Antwort: Mein Skateboard ist kaputt.",
+      "a": "Was ist mit deinem Skateboard? / Ist dein Skateboard kaputt?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (A) B: Bilde einen Fragesatz. Antwort: Wir gehen in die Stadt.",
+      "a": "Wohin geht ihr?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (A) B: Bilde einen Fragesatz. Antwort: Ich möchte nicht ins Schwimmbad gehen.",
+      "a": "Wohin möchtest du nicht gehen? / Möchtest du ins Schwimmbad gehen?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (B) II B: Bilde einen Fragesatz. Antwort: Ich kann mitkommen.",
+      "a": "Kannst du mitkommen?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (B) II B: Bilde einen Fragesatz. Antwort: Wir fahren an den See.",
+      "a": "Wohin fahrt ihr?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (B) II B: Bilde einen Fragesatz. Antwort: In der Freizeit geht die Familie ins Konzert.",
+      "a": "Wohin geht die Familie in der Freizeit?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (C) II B: Bilde einen Fragesatz. Antwort: Hend schwimmt sehr schnell.",
+      "a": "Wie schwimmt Hend? / Schwimmt Hend schnell?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (C) II B: Bilde einen Fragesatz. Antwort: Ich spiele nicht mit.",
+      "a": "Spielst du mit?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "6. Evaluation (C) II B: Bilde einen Fragesatz. Antwort: Um 8 Uhr fahren die Jungen auf den Spielplatz.",
+      "a": "Wann fahren die Jungen auf den Spielplatz?",
+      "src": "Modul 5 — 6. Woche, 6. Evaluation (A) und (B) (S. 33)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Adam fernsehen am Freitag viel.",
+      "a": "Adam sieht am Freitag viel fern.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Heute ist das super Fußballspiel. Ich hingehen.",
+      "a": "Heute ist das super Fußballspiel. Ich gehe hin.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ich mitspielen auch gern.",
+      "a": "Ich spiele auch gern mit.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich kann leider nicht mitkommen.",
+      "a": "Kannst du mitkommen?",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Pia geht morgen auf den Spielplatz.",
+      "a": "Wohin geht Pia morgen?",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Ali – krank)",
+      "a": "Beispiel: Ali ist krank.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Laila – keine Lust)",
+      "a": "Beispiel: Laila hat keine Lust.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Dina – Kopfschmerzen)",
+      "a": "Beispiel: Dina hat Kopfschmerzen.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (in die Stadt — mitgehen)",
+      "a": "Beispiel: Ich gehe in die Stadt mit.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ich können in den Skatepark gehen.",
+      "a": "Ich kann in den Skatepark gehen.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Paula mitnehmen den Hund.",
+      "a": "Paula nimmt den Hund mit.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Ihr spazierengehen heute Abend.",
+      "a": "Ihr geht heute Abend spazieren.",
+      "src": "Modul 5 — 7. Woche, 1. Phase (S. 35)"
+    },
+    {
+      "q": "Ergänze den Dialog: Ahmed: Hallo Ali, heute gehe ich ins Rockkonzert. Kommst du mit? – Ali: Hallo Ahmed, …………? – Ahmed: Warum nicht? – Ali: ………… . – Ahmed: …………? – Ali: Ich bleibe zu Haus und sehe fern.",
+      "a": "Beispiel: Ali: Hallo Ahmed, kann ich nicht mitkommen? Ist das schlimm? – Ahmed: Warum nicht? – Ali: Ich bin krank und müde. – Ahmed: Was machst du dann heute Abend? – Ali: Ich bleibe zu Haus und sehe fern.",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "q": "7. Woche, 2. Phase I A (2): Ergänze das richtige Verb: „………… du heute Abend Karten mit?“ – Ja. (Die gedruckten Optionen spielen/siehst/gehst/stehst passen nicht; richtig ist das trennbare Verb mitnehmen.)",
+      "a": "Nimmst du heute Abend Karten mit? – Ja. (Das Verb ist „mitnehmen“; keine der gedruckten Optionen ist korrekt.)",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Paula geht heute spazieren.",
+      "a": "Was macht Paula heute? / Geht Paula heute spazieren?",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Mein Hals tut weh.",
+      "a": "Was ist los? / Tut dein Hals weh?",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "q": "Antworte auf die E-Mail in vollständigen Sätzen: „Hallo Tino, am Samstag ist das Tennisturnier. Du machst leider nicht mit. Schade! Aber warum kannst du nicht mitspielen? Was ist denn los? Weißt du, wer noch kommt? Liebe Grüße, Steffen“",
+      "a": "Beispiel: Hallo Steffen, ich kann leider nicht mitspielen, weil ich krank bin und mein Bein weh tut. Ich habe Fieber und muss zu Hause bleiben. Nour und Karim kommen sicher auch zum Turnier. Viel Erfolg! Viele Grüße, Tino",
+      "src": "Modul 5 — 7. Woche, Dialog und 2. Phase (S. 36)"
+    },
+    {
+      "q": "Schreib den Satz ohne Modalverb: Du musst aufpassen.",
+      "a": "Du passt auf.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Schreib den Satz ohne Modalverb: Mark darf nicht aufstehen.",
+      "a": "Mark steht nicht auf.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Schreib den Satz ohne Modalverb: Ich möchte gern mitspielen.",
+      "a": "Ich spiele gern mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Schreib den Satz ohne Modalverb: Ihr könnt nicht spazieren gehen.",
+      "a": "Ihr geht nicht spazieren.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (mein Kopf – weh)",
+      "a": "Beispiel: Mein Kopf tut weh.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (bleiben – zu Hause)",
+      "a": "Beispiel: Ich bleibe heute zu Hause.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Laila – fernsehen)",
+      "a": "Beispiel: Laila sieht gern fern.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Schreibe 35–40 Wörter über das Thema „Ich bin krank“ (Bauchschmerzen – ins Konzert).",
+      "a": "Beispiel: Ich bin heute krank und habe starke Bauchschmerzen. Ich kann nicht in die Schule gehen und muss im Bett bleiben. Leider kann ich heute Abend nicht ins Konzert gehen, obwohl ich die Karten schon habe. Das ist wirklich schade!",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (A) II: Bilde einen richtigen Aussagesatz: (können – mitmachen)",
+      "a": "Beispiel: Kannst du mitmachen?",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (A) II: Bilde einen richtigen Aussagesatz: (Skatepark – gehen)",
+      "a": "Beispiel: Wir gehen in den Skatepark.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (A) II: Bilde einen richtigen Aussagesatz: (nicht – mitspielen)",
+      "a": "Beispiel: Ich spiele nicht mit.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (B) I B: Bilde einen richtigen Aussagesatz: (dürfen – mitspielen)",
+      "a": "Beispiel: Darf ich mitspielen?",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (B) I B: Bilde einen richtigen Aussagesatz: (im Park – spazieren gehen)",
+      "a": "Beispiel: Wir gehen im Park spazieren.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (B) I B: Bilde einen richtigen Aussagesatz: (nicht – mitkommen)",
+      "a": "Beispiel: Ich kann nicht mitkommen.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (C) I B: Bilde einen richtigen Aussagesatz: (dürfen – mitkommen)",
+      "a": "Beispiel: Darf ich mitkommen?",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (C) I B: Bilde einen richtigen Aussagesatz: (zu Hause – bleiben)",
+      "a": "Beispiel: Ich bleibe zu Hause.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "7. Evaluation (C) I B: Bilde einen richtigen Aussagesatz: (nicht – fernsehen)",
+      "a": "Beispiel: Ich sehe heute nicht fern.",
+      "src": "Modul 5 — 7. Woche, 2. Phase – Hausleistung und 7. Evaluation (A) (S. 37)"
+    },
+    {
+      "q": "Text „Das Tennisturnier“ (8. Evaluation C): Wo findet das Tennisturnier statt?",
+      "a": "In der Sporthalle.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Text „Das Tennisturnier“ (8. Evaluation C): Wie viele Spielerinnen und Spieler nehmen am Turnier teil?",
+      "a": "20 Spielerinnen und Spieler.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Hals – wehtun)",
+      "a": "Beispiel: Mein Hals tut weh.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (lieber – Tennis)",
+      "a": "Beispiel: Ich spiele lieber Tennis.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (können – tanzen)",
+      "a": "Beispiel: Kannst du gut tanzen?",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Lust – haben)",
+      "a": "Beispiel: Ich habe keine Lust.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Bilde einen richtigen Aussagesatz: (Freund – groß)",
+      "a": "Beispiel: Mein Freund ist groß.",
+      "src": "Modul 5 — 9. Woche, 1. Phase (S. 45)"
+    },
+    {
+      "q": "Stell eine Frage nach dem Namen.",
+      "a": "Wie ist dein Name? / Wie heißt du?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Stell eine Frage nach dem Alter.",
+      "a": "Wie alt bist du?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Stell eine Frage nach dem Aussehen.",
+      "a": "Wie sieht er/sie aus? / Wie siehst du aus?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Stell eine Frage nach den Hobbys.",
+      "a": "Was sind deine Hobbys?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Stell eine Frage nach den Fähigkeiten.",
+      "a": "Was kannst du gut machen?",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Antworte auf die Frage nach dem Namen: Mein Name …………",
+      "a": "Beispiel: Mein Name ist Ahmed Mahmoud.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Antworte auf die Frage nach dem Alter.",
+      "a": "Beispiel: Ich bin achtzehn Jahre alt.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Antworte auf die Frage nach dem Aussehen.",
+      "a": "Beispiel: Ich bin groß und sportlich, meine Haare sind schwarz.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Antworte auf die Frage nach den Hobbys.",
+      "a": "Beispiel: Meine Hobbys sind Lesen und Schwimmen.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Antworte auf die Frage nach den Fähigkeiten.",
+      "a": "Beispiel: Ich kann sehr gut Fußball spielen.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Klara und du können spielen Klavier.",
+      "a": "Klara und du könnt sehr gut Klavier spielen.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: Der Gorilla können fahren gar nicht Rad.",
+      "a": "Der Gorilla kann gar nicht Rad fahren.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Dialog Emma/Lisa: Was sind Lisas Hobbys?",
+      "a": "Sie hört gern Popmusik und fährt Skateboard.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "Dialog Emma/Lisa: Wohin geht Lisa mit ihrer Familie?",
+      "a": "Am Sonntag geht sie mit ihrer Familie in den Zoo.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "9. Evaluation (A) II: Aufsatz (35–40 Wörter) zum Thema „Sport – Freizeitorte – Personen“.",
+      "a": "Beispiel: In meiner Freizeit mache ich gern Sport. Ich spiele Fußball mit meinen Freunden im Klub und schwimme am Wochenende im Schwimmbad. Meine Schwester geht mit mir ins Fitnessstudio. Zusammen gehen wir auch oft in den Park.",
+      "src": "Modul 5 — 9. Woche, Hausleistung und 2. Phase (S. 46)"
+    },
+    {
+      "q": "9. Evaluation (B) II: Aufsatz (35–40 Wörter) zum Thema „Freizeit – Aktivitäten – Orte“.",
+      "a": "Beispiel: In meiner Freizeit mache ich viele Aktivitäten. Am Freitag spiele ich Fußball im Klub, am Samstag gehe ich mit Freunden in den Park. Zu Hause lese ich Bücher und höre Musik. Im Sommer gehe ich oft ins Schwimmbad.",
+      "src": "Modul 5 — 9. Woche, 9. Evaluation (B) und (C) (S. 49)"
+    },
+    {
+      "q": "9. Evaluation (C) II: Aufsatz (35–40 Wörter) zum Thema „Freizeit – Tennis – Fernsehen“.",
+      "a": "Beispiel: In meiner Freizeit spiele ich gern Tennis. Ich trainiere zweimal pro Woche im Klub mit meinem Freund. Danach sehe ich zu Hause fern, besonders Sport und Filme. Tennis und Fernsehen sind meine liebsten Freizeitaktivitäten.",
+      "src": "Modul 5 — 9. Woche, 9. Evaluation (B) und (C) (S. 49)"
     }
   ]
 }

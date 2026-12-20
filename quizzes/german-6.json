@@ -199,12 +199,810 @@
       "explain": "Richtig — er geht allein ins Kaufhaus „Extra“ und kauft mit Hilfe einer Frau ein T-Shirt.",
       "ar": "صح.",
       "src": "Übung 5, S. 35"
+    },
+    {
+      "n": 13,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Texterfassung „Lina im Kaufhaus“: Lina ist …………",
+      "options": [
+        "im Supermarkt.",
+        "im Kaufhaus.",
+        "zu Hause.",
+        "im Café."
+      ],
+      "answer": 1,
+      "explain": "Der Verkäufer hilft Lina, sie kauft ein Kleid: im Kaufhaus.",
+      "ar": "البائعة بتساعدها → في المحل.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 14,
+      "type": "mcq",
+      "lang": "de",
+      "q": "In welcher Farbe ist das Kleid? – Es ist in …………",
+      "options": [
+        "Blau.",
+        "Grau.",
+        "Rot.",
+        "Braun."
+      ],
+      "answer": 0,
+      "explain": "Lina fragt: „Haben Sie ein blaues Kleid?“",
+      "ar": "في النص: بليوز أزرق.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 15,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie findet Lina das Kleid?",
+      "options": [
+        "Hübsch.",
+        "Teuer.",
+        "Billig.",
+        "Lang."
+      ],
+      "answer": 0,
+      "explain": "Im Dialog: „Schön.“ = hübsch.",
+      "ar": "في الحوار: جميل.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie alt sind …………? – Ich bin 40 Jahre alt.",
+      "options": [
+        "Sie",
+        "du",
+        "sie",
+        "wir"
+      ],
+      "answer": 0,
+      "explain": "Höfliche Anrede: Wie alt sind Sie?",
+      "ar": "صيغة الاحترام: Sie.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "de",
+      "q": "………… Sie mir helfen? – Ja, gern.",
+      "options": [
+        "Kannst",
+        "Kann",
+        "Könnt",
+        "Können"
+      ],
+      "answer": 3,
+      "explain": "„Sie“ + Pluralform: Können Sie …?",
+      "ar": "مع Sie: Können.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Nimm doch ………… Pullover! – Nein, ich brauche eine Bluse.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "kein"
+      ],
+      "answer": 2,
+      "explain": "„Pullover“ ist Maskulinum Akkusativ: einen Pullover.",
+      "ar": "مفعول به مذكر → einen.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Das ist doch mein Freund Jakob. Ich kenne ………… Mantel.",
+      "options": [
+        "seinen",
+        "ihren",
+        "sein",
+        "ihr"
+      ],
+      "answer": 0,
+      "explain": "Jakob ist männlich, „Mantel“ Akkusativ: seinen Mantel.",
+      "ar": "Jakob مذكر + نصب → seinen Mantel.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, 1. Hausleistung: Du fragst den Lehrer nach seinem Alter. Wie heißt die Frage?",
+      "options": [
+        "Wie alt bist du?",
+        "Wie alt sind Sie?",
+        "Wie alt ist er?",
+        "Wie alt sind sie?"
+      ],
+      "answer": 1,
+      "explain": "Den Lehrer spricht man mit „Sie“ an.",
+      "ar": "المدرّس بصيغة الاحترام: Sie.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, 1. Hausleistung: Du bist im Kaufhaus und brauchst Hilfe. Was sagst du?",
+      "options": [
+        "Wie findest du meine neue Bluse?",
+        "Wo ist das Kaufhaus Extra?",
+        "Entschuldigung. Wo gibt es denn T-Shirts?",
+        "Wie fahre ich ins Kaufhaus?"
+      ],
+      "answer": 2,
+      "explain": "Im Kaufhaus fragt man höflich nach der Ware: „Entschuldigung. Wo gibt es denn T-Shirts?“",
+      "ar": "طلب المساعدة جوه المحل.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (A): Nimm doch ………… Bluse! Diese Bluse ist schön.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "kein"
+      ],
+      "answer": 1,
+      "explain": "„Bluse“ ist Femininum Akkusativ: eine Bluse.",
+      "ar": "مؤنث في النصب → eine.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (A): Herr Timo, können ………… mir helfen? – Ja, bitte.",
+      "options": [
+        "du",
+        "sie",
+        "Sie",
+        "ich"
+      ],
+      "answer": 2,
+      "explain": "Höfliche Anrede: können Sie mir helfen?",
+      "ar": "صيغة الاحترام: Sie.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (A): Das ist doch Jonas. Ich kenne ………… Rucksack.",
+      "options": [
+        "sein",
+        "ihre",
+        "ihren",
+        "seinen"
+      ],
+      "answer": 3,
+      "explain": "Jonas ist männlich, „Rucksack“ Akkusativ: seinen Rucksack.",
+      "ar": "مذكر + نصب → seinen.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (A): ………… du verheiratet, Dina? – Nein.",
+      "options": [
+        "Bist",
+        "Ist",
+        "Sind",
+        "Seid"
+      ],
+      "answer": 0,
+      "explain": "„du“ → bist.",
+      "ar": "مع du: bist.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (B): Timo, kannst ………… mir helfen? – Ja, gern.",
+      "options": [
+        "Sie",
+        "sie",
+        "du",
+        "ich"
+      ],
+      "answer": 2,
+      "explain": "Der Name Timo + „kannst“ zeigen „du“.",
+      "ar": "الاسم Timo مع kannst → du.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (B): ………… Sie verheiratet, Frau Nada? – Nein.",
+      "options": [
+        "Bist",
+        "Seid",
+        "Ist",
+        "Sind"
+      ],
+      "answer": 3,
+      "explain": "Höfliche Anrede „Sie“ → Sind Sie …?",
+      "ar": "مع Sie: Sind.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (B): Bitte! Ich habe ………… Frage.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "kein"
+      ],
+      "answer": 1,
+      "explain": "„Frage“ ist Femininum Akkusativ: eine Frage.",
+      "ar": "مؤنث في النصب → eine.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (B): Das ist doch Julia. Ich kenne ………… Bluse.",
+      "options": [
+        "seine",
+        "ihre",
+        "ihren",
+        "sein"
+      ],
+      "answer": 1,
+      "explain": "Julia ist weiblich, „Bluse“ Akkusativ Femininum: ihre Bluse.",
+      "ar": "Julia مؤنث + Bluse مؤنث → ihre.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (C): Entschuldigen ………… bitte. Ich habe eine Frage.",
+      "options": [
+        "er",
+        "Sie",
+        "wir",
+        "0"
+      ],
+      "answer": 1,
+      "explain": "Höflich: Entschuldigen Sie bitte.",
+      "ar": "بصيغة الاحترام: Entschuldigen Sie.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (C): Das ist doch Lisa. Ich kenne ………… Kleid.",
+      "options": [
+        "sein",
+        "ihren",
+        "ihr",
+        "seine"
+      ],
+      "answer": 2,
+      "explain": "Lisa ist weiblich, „Kleid“ ist Neutrum Akkusativ: ihr Kleid.",
+      "ar": "Kleid محايد → ihr Kleid.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (C): ………… Sie mir helfen? – Ja, sicher.",
+      "options": [
+        "Kann",
+        "Kannst",
+        "Könnt",
+        "Können"
+      ],
+      "answer": 3,
+      "explain": "„Sie“ → Können Sie mir helfen?",
+      "ar": "مع Sie: Können.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "de",
+      "q": "16. Woche, Evaluation (C): Ich brauche eine Jacke für ………… Mädchen.",
+      "options": [
+        "ein",
+        "eine",
+        "einen",
+        "keinen"
+      ],
+      "answer": 0,
+      "explain": "„Mädchen“ ist Neutrum Akkusativ: ein Mädchen.",
+      "ar": "Mädchen محايد → ein.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Anzeige A: Warum braucht Lena ein Fahrrad? – Ihr Fahrrad ist …………",
+      "options": [
+        "neu",
+        "kaputt",
+        "teuer",
+        "klein"
+      ],
+      "answer": 1,
+      "explain": "Im Text: „Mein Fahrrad ist kaputt.“",
+      "ar": "في النص: العجلة بايظة.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Was braucht Pia?",
+      "options": [
+        "Ein Buch.",
+        "Eine Kamera.",
+        "Ein Fahrrad.",
+        "Ein Handy."
+      ],
+      "answer": 0,
+      "explain": "Pia sammelt Bücher und sucht das Buch „Die Schule“.",
+      "ar": "Pia بتدوّر على كتاب.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie alt ist Hakens Kamera? – ………… Jahre alt.",
+      "options": [
+        "Zwei",
+        "Dreißig",
+        "Zwanzig",
+        "Vier"
+      ],
+      "answer": 0,
+      "explain": "Im Text: „Die Kamera ist 2 Jahre alt.“",
+      "ar": "في النص: الكاميرا عندها سنتين.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Anzeigen: Was möchte Meike nicht mehr?",
+      "options": [
+        "Einen Hund.",
+        "Einen Ring.",
+        "Ein Buch.",
+        "Comino-Comics."
+      ],
+      "answer": 0,
+      "explain": "Meike hat fünf Hunde und möchte einen verkaufen.",
+      "ar": "Meike عايزة تبيع كلب.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wie viel kostet ein Paar Ohrringe? – ………… Euro.",
+      "options": [
+        "Achtzehn",
+        "Achtzig",
+        "Sechs",
+        "Acht"
+      ],
+      "answer": 3,
+      "explain": "Im Text: „Ein Paar kostet 8 Euro.“",
+      "ar": "في النص: ٨ يورو.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "de",
+      "q": "Wer liest gern Comics?",
+      "options": [
+        "Meike",
+        "Maja",
+        "Jürgen",
+        "Alle"
+      ],
+      "answer": 2,
+      "explain": "Jürgen möchte Comino-Comics tauschen, also liest er Comics.",
+      "ar": "Jürgen بيبدّل كوميكس → بيقراها.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (A) I: Jemand fragt dich nach dem Wohnort. Wie antwortest du?",
+      "options": [
+        "Ich wohne gern allein.",
+        "Bei uns gibt es viele Kinos.",
+        "In einem Dorf wohne ich.",
+        "Das ist nicht mein Dorf."
+      ],
+      "answer": 2,
+      "explain": "Die Antwort nennt den Wohnort: „In einem Dorf wohne ich.“",
+      "ar": "الإجابة بتذكر مكان السكن.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (A) I: Deine Freundin hat einen Papagei und möchte ihn nicht mehr. Was sagt sie?",
+      "options": [
+        "Wer möchte meinen Papagei kaufen?",
+        "Ich möchte einen Papagei kaufen.",
+        "Meinem Papagei geht es sehr gut.",
+        "Wie alt ist mein Papagei?"
+      ],
+      "answer": 0,
+      "explain": "Sie will ihn verkaufen: „Wer möchte meinen Papagei kaufen?“",
+      "ar": "عايزة تبيعه → بتسأل مين يشتريه.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (B) I: Jemand fragt dich nach deiner Stadt. Wie antwortest du?",
+      "options": [
+        "Bei uns gibt es viele Supermärkte.",
+        "Ich wohne nicht in Berlin.",
+        "Das ist doch eine Stadt.",
+        "Ich komme aus Deutschland."
+      ],
+      "answer": 0,
+      "explain": "Auf „Wie ist deine Stadt?“ antwortet man mit einer Beschreibung: „Bei uns gibt es viele Supermärkte.“",
+      "ar": "وصف المدينة.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (B) I: Du möchtest dein altes Tablet nicht mehr. Was sagst du?",
+      "options": [
+        "Ich suche mein Tablet.",
+        "Ich kaufe kein Tablet.",
+        "Was kostet dein Tablet?",
+        "Wer möchte mein Tablet kaufen?"
+      ],
+      "answer": 3,
+      "explain": "Verkaufen: „Wer möchte mein Tablet kaufen?“",
+      "ar": "عرض للبيع.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (C) I: Jemand fragt dich: „Wo wohnst du denn?“ Was sagst du?",
+      "options": [
+        "In einem Dorf. Das ist bei Berlin.",
+        "Bei uns gibt es viele Kaufhäuser.",
+        "Das ist eine Stadt in Deutschland.",
+        "Das ist ein Land in Afrika."
+      ],
+      "answer": 0,
+      "explain": "Die Frage gilt dem Wohnort: „In einem Dorf.“",
+      "ar": "السؤال عن مكان السكن.",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "de",
+      "q": "17. Evaluation (C) I: Du brauchst deinen alten Computer nicht mehr. Dein Bruder fragt: „Warum?“ Du sagst: „Er …………“",
+      "options": [
+        "hat eine schöne Farbe.",
+        "ist kaputt",
+        "hat neue Programme.",
+        "ist toll"
+      ],
+      "answer": 1,
+      "explain": "Ein Gerät, das man nicht mehr braucht, ist kaputt.",
+      "ar": "مش محتاجه لأنه بايظ.",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
     }
   ],
   "essays": [
     {
       "q": "Schreib eine kurze Wegbeschreibung auf Deutsch (4–5 Sätze): Von der Haltestelle zur Post, dann zur Apotheke und zum Markt. Benutze „geradeaus“, „nach rechts/links“, „Da ist …“.",
       "a": "Beispiel: Du gehst von der Haltestelle geradeaus. Nach etwa hundert Metern gehst du nach rechts, da ist die Post. Dann gehst du wieder geradeaus und nach links — da ist die Apotheke. Der Markt ist gleich danach auf der rechten Seite. Der Weg dauert ungefähr zehn Minuten."
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Lisa braucht eine Bluse.",
+      "a": "Was braucht Lisa?",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ja, das Kleid ist für dich.",
+      "a": "Ist das Kleid für mich?",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Es gibt Jacken im Erdgeschoss.",
+      "a": "Wo gibt es Jacken?",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich finde das T-Shirt hübsch.",
+      "a": "Wie findest du das T-Shirt?",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Ich – haben – eine Frage)",
+      "a": "Ich habe eine Frage.",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Wo – geben – es denn Mäntel?)",
+      "a": "Wo gibt es denn Mäntel?",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Jonas und du – kaufen – ein T-Shirt)",
+      "a": "Jonas und du kauft ein T-Shirt.",
+      "src": "Modul 6 — 16. Woche, 1. Klassenleistung (S. 85)"
+    },
+    {
+      "q": "Wer hilft Lina?",
+      "a": "Der Verkäufer (die Verkäuferin) im Kaufhaus.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Was kostet das Kleid?",
+      "a": "15 Euro.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ja, ich bin verheiratet.",
+      "a": "Bist du verheiratet?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Ich wohne in Hamburg.",
+      "a": "Wo wohnst du?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Bilde einen Fragesatz. Antwort: Lesen und Schwimmen mag ich gern.",
+      "a": "Was magst du gern?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Du – sein – nett)",
+      "a": "Du bist nett.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Ich – nehmen – das Kleid)",
+      "a": "Ich nehme das Kleid.",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Konjugiere das Verb und schreibe den Satz richtig: (Gaby – haben – 3 Kinder?)",
+      "a": "Hat Gaby 3 Kinder?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (A) B: Bilde einen Fragesatz. Antwort: Die Uhren gibt es im Erdgeschoss.",
+      "a": "Wo gibt es die Uhren?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (A) B: Bilde einen Fragesatz. Antwort: Nein, ich brauche das Kleid für ein Mädchen.",
+      "a": "Brauchst du das Kleid für einen Jungen?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (A) B: Bilde einen Fragesatz. Antwort: Tim findet das T-Shirt hübsch.",
+      "a": "Wie findet Tim das T-Shirt?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (B) B: Bilde einen Fragesatz. Antwort: Dieses Kleid ist super.",
+      "a": "Wie ist dieses Kleid?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (B) B: Bilde einen Fragesatz. Antwort: Den Schmuck finden Sie im ersten Stock.",
+      "a": "Wo finden Sie den Schmuck?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (B) B: Bilde einen Fragesatz. Antwort: Nein, ich nehme die Uhr.",
+      "a": "Nehmen Sie den Ring?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (C) B: Bilde einen Fragesatz. Antwort: Nein, ich möchte einen Computer.",
+      "a": "Möchtest du ein Tablet?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (C) B: Bilde einen Fragesatz. Antwort: Jonas kauft ein Tablet.",
+      "a": "Was kauft Jonas?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "16. Woche, Evaluation (C) B: Bilde einen Fragesatz. Antwort: Es gibt T-Shirts im Erdgeschoss.",
+      "a": "Wo gibt es T-Shirts?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "17. Woche, 1. Phase I A: Bilde einen Fragesatz. Antwort: Pia sucht das Buch „Leila und Harry“.",
+      "a": "Was sucht Pia? / Welches Buch sucht Pia?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "17. Woche, 1. Phase I A: Bilde einen Fragesatz. Antwort: Hakans Kamera ist erst drei Jahre alt.",
+      "a": "Wie alt ist Hakans Kamera?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "17. Woche, 1. Phase I A: Bilde einen Fragesatz. Antwort: Ein Paar Ohrringe kostet nur 8 Euro.",
+      "a": "Was kostet ein Paar Ohrringe?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "17. Woche, 1. Phase I A: Bilde einen Fragesatz. Antwort: Meike hat schon eine Katze.",
+      "a": "Was hat Meike schon? / Hat Meike schon eine Katze?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "17. Woche, 1. Phase I A: Bilde einen Fragesatz. Antwort: Das Fahrrad ist alt.",
+      "a": "Wie ist das Fahrrad?",
+      "src": "Modul 6 — 16. Woche, Texterfassung und 1. Klassenleistung (S. 86)"
+    },
+    {
+      "q": "Konjugiere das Verb: (Mein Hund – haben – Junge)",
+      "a": "Mein Hund hat Junge.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Konjugiere das Verb: (Jürgen – tauschen – Emma-CDs gegen Comino-Comics)",
+      "a": "Jürgen tauscht Emma-CDs gegen Comino-Comics.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Konjugiere das Verb: (Ich – sammeln – Bücher)",
+      "a": "Ich sammle Bücher.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Konjugiere das Verb: (Kilian – möchten – Gajo-Poster)",
+      "a": "Kilian möchte Gajo-Poster.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Konjugiere das Verb: (Maja – basteln – Ohrringe in Rot)",
+      "a": "Maja bastelt Ohrringe in Rot.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Wer sammelt Bücher?",
+      "a": "Pia sammelt Bücher.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Was kostet die Kamera?",
+      "a": "Die Kamera kostet 30 Euro.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Wer bastelt Ohrringe?",
+      "a": "Maja bastelt Ohrringe.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Was macht Jürgen? Liest er lieber oder hört er lieber Musik?",
+      "a": "Jürgen liest lieber Comics (er tauscht CDs gegen Comino-Comics).",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Woche, 2. Phase I: Bilde einen Aussagesatz: (Deutsch – sprechen)",
+      "a": "Beispiel: Ich spreche gut Deutsch.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Woche, 2. Phase I: Bilde einen Aussagesatz: (Pullover – neu)",
+      "a": "Beispiel: Der Pullover ist neu.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Woche, 2. Phase I: Bilde einen Aussagesatz: (Ägypten – Land)",
+      "a": "Beispiel: Ägypten ist ein schönes Land.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Woche, 2. Phase I: Bilde einen Aussagesatz: (tragen – Jacke)",
+      "a": "Beispiel: Ich trage eine Jacke.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Woche, 2. Phase I: Bilde einen Aussagesatz: (wohnen – Kairo)",
+      "a": "Beispiel: Ich wohne in Kairo.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Lisa! Ich wohne in Hamburg. Hamburg ist eine schöne Stadt in Deutschland. Alles hier ist super. Wo wohnst du lieber, im Dorf oder in der Stadt? Wie ist dein Wohnort? Was gibt es bei dir? Paula“",
+      "a": "Beispiel: Hallo Paula, ich wohne lieber in der Stadt. Mein Wohnort ist Kairo. Es ist groß und laut. Bei uns gibt es viele Geschäfte, Kinos und Schulen. Ich mag meine Stadt sehr.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Schreibe einen Aufsatz über „Dein Wohnort“ (Inhaltspunkte: Dorf – keine Kinos).",
+      "a": "Beispiel: Ich wohne in einem Dorf. Das Dorf ist klein und ruhig. Es gibt keine Kinos und keine großen Geschäfte. Aber es gibt viele Bäume und einen Markt. Ich wohne gern hier.",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Evaluation (A) 2: Bilde einen Fragesatz. Antwort: Paul spricht gut Deutsch.",
+      "a": "Wie spricht Paul Deutsch?",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Evaluation (A) 2: Bilde einen Fragesatz. Antwort: Die Comics sind nicht alt.",
+      "a": "Sind die Comics alt?",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Jonas! Ich weiß, du möchtest deine Kamera verkaufen. Ich möchte deine Kamera kaufen. Wie alt ist deine Kamera? Was kostet sie? Wann kann ich die Kamera nehmen? Jakob“",
+      "a": "Beispiel: Hallo Jakob, meine Kamera ist zwei Jahre alt. Sie kostet 30 Euro. Du kannst sie morgen um 15 Uhr bei mir zu Hause nehmen. Liebe Grüße, Jonas",
+      "src": "Modul 6 — 17. Woche, 1. Phase – Hausleistung (S. 90)"
+    },
+    {
+      "q": "17. Evaluation (B) 2: Bilde einen Fragesatz. Antwort: Adel spricht gut Deutsch.",
+      "a": "Wie spricht Adel Deutsch?",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "q": "17. Evaluation (B) 2: Bilde einen Fragesatz. Antwort: Meine kleine Katze ist süß.",
+      "a": "Wie ist deine kleine Katze?",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Maren! Ich weiß, du bastelst Ohrringe. Ich möchte gern Ohrringe kaufen. Was kostet das Paar? Wann kann ich es bekommen? Welche Farben haben die Ohrringe? Petra“",
+      "a": "Beispiel: Hallo Petra, ein Paar Ohrringe kostet 8 Euro. Du kannst sie morgen abholen. Die Ohrringe gibt es in Blau, Rot und Schwarz. Liebe Grüße, Maren",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "q": "17. Evaluation (C) II: Bilde einen Fragesatz. Antwort: Es gibt hier drei Supermärkte.",
+      "a": "Wie viele Supermärkte gibt es hier?",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "q": "17. Evaluation (C) II: Bilde einen Fragesatz. Antwort: Mein Freund spricht ein bisschen Deutsch.",
+      "a": "Wie spricht dein Freund Deutsch?",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
+    },
+    {
+      "q": "Antworte auf die E-Mail: „Hallo Lisa! Ich weiß, dein Hund hat viele Junge. Ich brauche einen Hund. Wie alt ist der junge Hund? Wie ist er denn? Und was kostet er? Paula“",
+      "a": "Beispiel: Hallo Paula, der junge Hund ist drei Monate alt. Er ist klein, süß und sehr ruhig. Er kostet 50 Euro. Du kannst ihn am Samstag abholen. Liebe Grüße, Lisa",
+      "src": "Modul 6 — 17. Woche, 17. Evaluation (B) und (C) (S. 94–95)"
     }
   ]
 }
