@@ -1147,7 +1147,7 @@
   "unitBook": "الدرس 1-11 — Circular Motion: Horizontal and Vertical",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-11.json",
-  "count": 30,
+  "count": 35,
   "lessonEn": "Circular Motion: Horizontal and Vertical"
  },
  {
@@ -1159,7 +1159,7 @@
   "unitBook": "الدرس 1-12 — Kepler’s Laws and Universal Gravitation",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-12.json",
-  "count": 6,
+  "count": 27,
   "lessonEn": "Kepler’s Laws and Universal Gravitation"
  },
  {
