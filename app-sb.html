@@ -1334,6 +1334,9 @@ button.tch-badge{cursor:pointer}
     <a href="#certificate" data-route="certificate">الشهادة</a>
     <a href="#profile" data-route="profile">حسابي</a>
   </nav>
+  <button class="icon-btn" id="reload-btn" type="button" aria-label="تحديث الموقع" title="تحديث الموقع">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11a8.5 8.5 0 1 0-2.6 6.1"/><path d="M20.5 4.5V11h-6.4"/></svg>
+  </button>
   <div class="notif-wrap">
     <button class="icon-btn" id="notif-btn" type="button" aria-label="الإشعارات" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5a6 6 0 0 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13.5 6 9.5z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></svg>
@@ -9395,6 +9398,32 @@ if ("serviceWorker" in navigator) {
 <script src="ai.js?v=33" defer></script>
 <script type="module" src="reminders-sb.js?v=1"></script>
 
+<script>
+/* زرار التحديث: بيلغي الـ service worker ويمسح الكاش ويفتح الصفحة من جديد — عشان يجيب آخر نسخة */
+(function () {
+  var b = document.getElementById("reload-btn");
+  if (!b) return;
+  b.addEventListener("click", async function () {
+    b.disabled = true;
+    try { b.style.opacity = ".5"; } catch (e) {}
+    try {
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+        var rs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(rs.map(function (r) { return r.unregister(); }));
+      }
+    } catch (e) {}
+    try {
+      if (window.caches && caches.keys) {
+        var ks = await caches.keys();
+        await Promise.all(ks.map(function (k) { return caches.delete(k); }));
+      }
+    } catch (e) {}
+    var u = new URL(location.href);
+    u.searchParams.set("r", String(Date.now()));
+    location.replace(u.toString());
+  });
+})();
+</script>
 </body>
 </html>
 <style>
