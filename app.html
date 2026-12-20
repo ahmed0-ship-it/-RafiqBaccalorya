@@ -6703,12 +6703,6 @@ function awApi() {
       }, 60000);
       return function () { clearInterval(timer); };
     },
-    signUp(name, email, pass) {
-      /* في Appwrite 2.x إنشاء الحساب مش بيعمل جلسة — بنعمل الجلسة بعدها على طول */
-      return account.create({ userId: ID.unique(), email: email, password: pass, name: name })
-        .then(function () { return account.createEmailPasswordSession({ email: email, password: pass }); })
-        .then(afterSession);
-    },
     signIn(email, pass) {
       return account.createEmailPasswordSession({ email: email, password: pass }).then(afterSession);
     },
@@ -6878,7 +6872,6 @@ function mockApi() {
   const fire = () => { if (cb) setTimeout(() => cb(M.user || null), 20); };
   return {
     onChange(f) { cb = f; fire(); },
-    signUp(name, email) { M.user = { uid: "u-" + Date.now(), name: name, email: email }; fire(); return Promise.resolve(M.user); },
     signIn(email) { M.user = M.user || { uid: "u-demo", name: "طالب تجريبي", email: email }; fire(); return Promise.resolve(M.user); },
     signInGoogle() { return Promise.resolve(null); },
     redirectResult() { return Promise.resolve(null); },
@@ -7122,7 +7115,13 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
 function authFormHTML() {
   return '<div class="gsi">' +
       '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
-      '<p class="gsi-note">لو حسابك بجوجل، دوس الدخول بحساب جوجل أو حدد كلمة سر من حسابي.</p>' + '<div class="tabs" style="margin:14px auto 12px"><button type="button" data-tab="in" class="' + (S.tab === "up" ? "" : "active") + '">دخول</button><button type="button" data-tab="up" class="' + (S.tab === "up" ? "active" : "") + '">حساب جديد</button></div>' + '<form class="form-grid single" id="gate-form" autocomplete="on">' + (S.tab === "up" ? '<label class="field"><span>اسمك</span><input id="au-name" type="text" maxlength="40" autocomplete="name" placeholder="اسمك على المنصة"></label>' : "") + '<label class="field"><span>الإيميل</span><input id="au-email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></label>' + '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="' + (S.tab === "up" ? "new-password" : "current-password") + '" placeholder="٨ حروف على الأقل"></label>' + '<button class="btn btn-gold" type="submit">' + (S.tab === "up" ? "اعمل حساب" : "دخول") + '</button></form>' +
+      '<p class="gsi-note">لو حسابك بجوجل، دوس «الدخول بحساب جوجل».</p>' +
+      '<div class="or-line">أو</div>' +
+      '<form class="form-grid single" id="gate-form" autocomplete="on">' +
+        '<label class="field"><span>اسم المستخدم (الإيميل)</span><input id="au-email" type="email" dir="ltr" autocomplete="username" placeholder="you@example.com"></label>' +
+        '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="current-password" placeholder="٨ حروف على الأقل"></label>' +
+        '<button class="btn btn-gold" type="submit">الدخول باستخدام الهاتف</button>' +
+      '</form>' +
     '</div>' + msgBox();
 }
 
@@ -7300,7 +7299,7 @@ function renderTeam() {
       '<div class="request-card">' +
         '<span class="request-icon">' + icon("team") + '</span>' +
         '<h2>الفريق بيحتاج حساب</h2>' +
-        '<p>سجّل دخول أو اعمل حساب الأول، وبعدين تقدر تعمل فريق أو تنضم بكود.</p>' +
+        '<p>سجّل دخول الأول، وبعدين تقدر تعمل فريق أو تنضم بكود.</p>' +
         '<a class="btn btn-gold btn-block" href="#profile">سجّل من صفحة حسابي</a>' +
       '</div>';
     return;
@@ -7427,22 +7426,21 @@ function setBusy(b) {
     if (lab) lab.textContent = b ? "بنجهّز الدخول…" : "الدخول بحساب جوجل";
   }
   const btn = document.querySelector("#gate-form button[type=submit], #auth-form button[type=submit]");
-  if (btn) { btn.disabled = b; btn.textContent = b ? "لحظة…" : (S.tab === "up" ? "اعمل حساب" : "دخول"); }
+  if (btn) { btn.disabled = b; btn.textContent = b ? "لحظة…" : "الدخول باستخدام الهاتف"; }
 }
 
 function doAuth(f) {
-  const email = (f.querySelector("#au-email").value || "").trim();
-  const pass = f.querySelector("#au-pass").value || "";
-  const nameEl = f.querySelector("#au-name");
-  const name = nameEl ? (nameEl.value || "").trim() : "";
+  const emailEl = f.querySelector("#au-email");
+  const passEl = f.querySelector("#au-pass");
+  const email = ((emailEl && emailEl.value) || "").trim();
+  const pass = (passEl && passEl.value) || "";
   S.err = ""; S.ok = "";
   if (!email || !pass) { S.err = "اكتب الإيميل وكلمة السر."; refreshAuth(); return; }
-  if (S.tab === "up" && !name) { S.err = "اكتب اسمك."; refreshAuth(); return; }
   if (pass.length < 8) { S.err = "كلمة السر لازم ٨ حروف على الأقل."; refreshAuth(); return; }
   setBusy(true);
-  const p = S.tab === "up" ? api.signUp(name, email, pass) : api.signIn(email, pass);
-  p.then(() => { S.ok = S.tab === "up" ? "اتعمل حسابك ✓" : "أهلاً بيك ✓"; setBusy(false); renderAll(); })
-   .catch((err) => { S.err = authMsg(err); setBusy(false); refreshAuth(); });
+  api.signIn(email, pass)
+    .then(() => { S.ok = "أهلاً بيك ✓"; setBusy(false); renderAll(); })
+    .catch((err) => { S.err = authMsg(err); setBusy(false); refreshAuth(); });
 }
 
 /* لو جوجل مش بيفتح (متصفح جوه تطبيق أو WebView): بديل واضح بدل زرار ميت */
