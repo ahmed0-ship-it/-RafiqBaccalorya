@@ -1,0 +1,28 @@
+{
+ "id": "chem-l2-le-chateliers-princip-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "مبدأ لوشاتيليه",
+ "lessonEn": "Le Chatelier's Principle",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Le Chatelier's Principle",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A soft drink bottle is opened and bubbles rapidly form. Which explanation is most accurate?",
+   "options": [
+    "Equilibrium shifts as pressure decreases.",
+    "Water becomes a catalyst.",
+    "The reaction becomes irreversible.",
+    "The temperature increases."
+   ],
+   "answer": 0,
+   "explain": "Releasing pressure shifts the dissolved-gas equilibrium towards the gas, so bubbles form."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "chem-l1-vapourliquid-equilibr-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "اتزان السائل والبخار وضغط البخار",
+ "lessonEn": "Vapour‑Liquid Equilibrium and Vapour Pressure",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Vapour‑Liquid Equilibrium and Vapour Pressure",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Why is atmospheric pressure lower at higher altitudes?",
+   "options": [
+    "Air molecules become larger.",
+    "The atmosphere contains less oxygen.",
+    "There are fewer air molecules above the location.",
+    "Water vapour disappears."
+   ],
+   "answer": 2,
+   "explain": "Pressure comes from the weight of the air column above; higher up there is less air above the location."
+  }
+ ]
+}

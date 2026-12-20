@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-electrochemical-cell-2-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "الخلية الكهروكيميائية (2) خلايا متنوعة",
+ "lessonEn": "Electrochemical Cell (2) (Various Cells)",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Electrochemical Cell (2) (Various Cells)",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "What happens to the sulfuric‑acid concentration during discharge of a lead‑acid battery?",
+   "options": [
+    "Increases",
+    "Remains constant",
+    "Decreases",
+    "Doubles"
+   ],
+   "answer": 2,
+   "explain": "Discharge consumes sulfuric acid as lead sulfate and water form, so its concentration decreases."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which substance is produced at the cathode of a hydrogen fuel cell?",
+   "options": [
+    "Hydrogen gas",
+    "Sulfuric acid",
+    "Water",
+    "Oxygen gas"
+   ],
+   "answer": 2,
+   "explain": "At the cathode oxygen reacts with protons and electrons to form water."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "chem-l2-chemical-equilibrium-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "الاتزان الكيميائي",
+ "lessonEn": "Chemical Equilibrium",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Chemical Equilibrium",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "For the reaction N₂O₄ → 2NO₂, the equilibrium constant K is correctly written as:",
+   "options": [
+    "K = [N₂O₄] ⁄ [NO₂]²",
+    "K = [NO₂]² ⁄ [N₂O₄]",
+    "K = [NO₂] ⁄ [N₂O₄]",
+    "K = [N₂O₄] ⁄ [NO₂]"
+   ],
+   "answer": 1,
+   "explain": "K = products over reactants, each raised to its coefficient: [NO₂]² ⁄ [N₂O₄]."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "chem-l2-electrolysis-2-quantit-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان",
+ "lessonEn": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which equation directly relates current and time to the quantity of electricity?",
+   "options": [
+    "PV = nRT",
+    "Q = It",
+    "π = cRT",
+    "Δt = Km"
+   ],
+   "answer": 1,
+   "explain": "Quantity of electricity Q = current I × time t."
+  }
+ ]
+}

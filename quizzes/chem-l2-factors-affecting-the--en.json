@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-factors-affecting-the--en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "العوامل المؤثرة في سرعة التفاعل",
+ "lessonEn": "Factors Affecting the Rate of Reaction",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Factors Affecting the Rate of Reaction",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Two identical reactions are performed. In Experiment A, powdered calcium carbonate is used; in Experiment B, large marble chips. Which explanation is correct for the faster reaction in A?",
+   "options": [
+    "Powder has lower activation energy.",
+    "Powder has greater surface area.",
+    "Powder increases temperature.",
+    "Powder acts as a catalyst."
+   ],
+   "answer": 1,
+   "explain": "Powdering increases the surface area exposed to the acid, so collisions are more frequent."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A reaction becomes four times faster when the temperature is increased. Which explanation is most accurate?",
+   "options": [
+    "More particles are created.",
+    "More collisions have sufficient energy to react.",
+    "Activation energy increases.",
+    "Reactants disappear instantly."
+   ],
+   "answer": 1,
+   "explain": "Raising temperature increases the fraction of collisions with energy above the activation energy."
+  }
+ ]
+}

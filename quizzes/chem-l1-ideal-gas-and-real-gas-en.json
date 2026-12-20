@@ -1,0 +1,42 @@
+{
+ "id": "chem-l1-ideal-gas-and-real-gas-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "الغاز المثالي والغاز الحقيقي",
+ "lessonEn": "Ideal Gas and Real Gas",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Ideal Gas and Real Gas",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which statement correctly describes an ideal gas?",
+   "options": [
+    "Gas molecules have finite volume and attractive forces.",
+    "Gas molecules have zero volume and no intermolecular forces.",
+    "Gas molecules have large volume but no attractive forces.",
+    "Gas molecules occupy half of the container volume."
+   ],
+   "answer": 1,
+   "explain": "An ideal gas is modelled with negligible molecular volume and no intermolecular forces."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Under which conditions will a real gas behave most like an ideal gas?",
+   "options": [
+    "Low temperature and high pressure.",
+    "High temperature and low pressure.",
+    "Low temperature and low pressure.",
+    "High temperature and high pressure."
+   ],
+   "answer": 1,
+   "explain": "High temperature and low pressure keep molecules far apart and fast, so attractions and molecular volume matter least."
+  }
+ ]
+}

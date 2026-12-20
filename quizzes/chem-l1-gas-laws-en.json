@@ -1,0 +1,42 @@
+{
+ "id": "chem-l1-gas-laws-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "قوانين الغازات",
+ "lessonEn": "Gas Laws",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Gas Laws",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A balloon is cooled while the pressure remains constant. According to Charles's law:",
+   "options": [
+    "Volume increases.",
+    "Volume decreases.",
+    "Pressure increases.",
+    "Number of moles increases."
+   ],
+   "answer": 1,
+   "explain": "Charles's law: at constant pressure, volume falls as temperature falls."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A student calculates a gas volume using the combined gas law and obtains a value larger than the initial volume. Which situation could explain this result?",
+   "options": [
+    "Pressure increased while temperature stayed constant.",
+    "Temperature increased while pressure decreased.",
+    "Temperature decreased while pressure increased.",
+    "Both temperature and volume decreased."
+   ],
+   "answer": 1,
+   "explain": "A larger volume needs a higher temperature and/or a lower pressure."
+  }
+ ]
+}

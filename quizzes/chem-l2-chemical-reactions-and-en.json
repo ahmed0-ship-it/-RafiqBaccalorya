@@ -1,0 +1,56 @@
+{
+ "id": "chem-l2-chemical-reactions-and-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "التفاعلات الكيميائية وتغيرات الإنثالبي",
+ "lessonEn": "Chemical Reactions and Enthalpy Changes",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Chemical Reactions and Enthalpy Changes",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Why is the enthalpy of combustion always negative?",
+   "options": [
+    "Products contain no energy.",
+    "Combustion absorbs heat.",
+    "Heat is released to the surroundings.",
+    "Oxygen is consumed."
+   ],
+   "answer": 2,
+   "explain": "Combustion is exothermic: heat is released, so ΔH is negative."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which type of enthalpy change occurs when an acid reacts with a base to form water?",
+   "options": [
+    "Enthalpy of formation",
+    "Enthalpy of combustion",
+    "Enthalpy of solution",
+    "Enthalpy of neutralization"
+   ],
+   "answer": 3,
+   "explain": "Acid + base forming water is neutralization, so its enthalpy change is the enthalpy of neutralization."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which statement best describes Hess's law?",
+   "options": [
+    "Enthalpy depends on reaction rate",
+    "Enthalpy depends on catalyst type",
+    "The total enthalpy change depends only on the initial and final states",
+    "Enthalpy depends on the reaction pathway."
+   ],
+   "answer": 2,
+   "explain": "Hess's law: the total enthalpy change depends only on the initial and final states, not the pathway."
+  }
+ ]
+}

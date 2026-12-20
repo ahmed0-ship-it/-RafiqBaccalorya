@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-electrochemical-cell-1-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "الخلية الكهروكيميائية (1) خلية دانيال",
+ "lessonEn": "Electrochemical Cell (1) (Daniell Cell)",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Electrochemical Cell (1) (Daniell Cell)",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which electrode gains mass during the operation of a Daniell cell?",
+   "options": [
+    "Zinc electrode",
+    "Copper electrode",
+    "Both electrodes",
+    "Neither electrode"
+   ],
+   "answer": 1,
+   "explain": "Cu²⁺ ions are reduced and deposit as copper on the copper electrode, so it gains mass."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "In a Daniell cell, oxidation occurs at the:",
+   "options": [
+    "Cathode",
+    "Electrolyte",
+    "Anode",
+    "Porous pot"
+   ],
+   "answer": 2,
+   "explain": "Oxidation always takes place at the anode (the zinc electrode here)."
+  }
+ ]
+}

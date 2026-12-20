@@ -1,0 +1,42 @@
+{
+ "id": "chem-l1-colloids-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "الغرويات (محاليل الغرويات)",
+ "lessonEn": "Colloids",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Colloids",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A beam of light becomes visible when it passes through a colloidal solution. Which property is being observed?",
+   "options": [
+    "Brownian motion",
+    "Electrophoresis",
+    "Dialysis",
+    "Tyndall effect"
+   ],
+   "answer": 3,
+   "explain": "The scattering of light by colloidal particles is the Tyndall effect."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A colloidal solution is placed in an electric field and its particles move toward the anode. What can be concluded?",
+   "options": [
+    "The particles are positively charged.",
+    "The particles are neutral.",
+    "The particles are negatively charged.",
+    "The particles contain no water."
+   ],
+   "answer": 2,
+   "explain": "Particles moving to the anode (positive electrode) carry a negative charge."
+  }
+ ]
+}

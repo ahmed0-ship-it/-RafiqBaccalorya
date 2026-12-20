@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-electrolysis-1-reactio-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "التفاعلات عند الأقطاب الكهربائية (1)",
+ "lessonEn": "Electrolysis (1) (Reactions at Electrodes)",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Electrolysis (1) (Reactions at Electrodes)",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "During electrolysis of AgNO₃(aq), silver metal deposits at the cathode because:",
+   "options": [
+    "Ag⁺ ions are easily reduced",
+    "Water is oxidized",
+    "Nitrate ions gain electrons",
+    "Silver is highly reactive"
+   ],
+   "answer": 0,
+   "explain": "Ag⁺ ions are preferentially reduced at the cathode, depositing silver metal."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which factor would most likely change the products formed during electrolysis?",
+   "options": [
+    "Colour of the container",
+    "Electrode material",
+    "Shape of the beaker",
+    "Position of the power supply"
+   ],
+   "answer": 1,
+   "explain": "The electrode material affects which species is oxidized or reduced, changing the products."
+  }
+ ]
+}

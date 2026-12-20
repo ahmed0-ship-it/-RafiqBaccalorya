@@ -1,0 +1,56 @@
+{
+ "id": "chem-l1-changes-of-state-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "تغيرات الحالة",
+ "lessonEn": "Changes of State",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Changes of State",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Two substances have similar relative molecular masses. Substance A boils at 100 °C, while Substance B boils at 35 °C. Which conclusion is most reasonable?",
+   "options": [
+    "Substance A contains fewer molecules.",
+    "Substance A has stronger intermolecular forces.",
+    "Substance A has weaker covalent bonds.",
+    "Substance A contains larger atoms."
+   ],
+   "answer": 1,
+   "explain": "With similar molecular masses, the higher boiling point means stronger intermolecular forces."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A puddle disappears several hours after rainfall. Which explanation best accounts for this observation?",
+   "options": [
+    "The water molecules were destroyed.",
+    "The water changed into hydrogen and oxygen gases.",
+    "Water molecules gained energy to enter the gaseous state.",
+    "The water reacted with oxygen in the atmosphere."
+   ],
+   "answer": 2,
+   "explain": "Evaporation: water molecules gain energy and pass into the gaseous state."
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which substance is expected to have the highest boiling point?",
+   "options": [
+    "CH₄",
+    "H₂S",
+    "H₂O",
+    "CO₂"
+   ],
+   "answer": 2,
+   "explain": "Water forms hydrogen bonds between its molecules, so extra energy is needed to separate them."
+  }
+ ]
+}

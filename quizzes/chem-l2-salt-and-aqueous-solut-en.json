@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-salt-and-aqueous-solut-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "الأملاح والمحاليل المائية",
+ "lessonEn": "Salt and Aqueous Solution",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Salt and Aqueous Solution",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which salt produces an acidic aqueous solution?",
+   "options": [
+    "NaCl",
+    "Ba(NO₃)₂",
+    "NH₄Cl",
+    "CH₃COONa"
+   ],
+   "answer": 2,
+   "explain": "NH₄Cl comes from a weak base and a strong acid, so its solution is acidic."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which ionic equation explains the action of an acetate buffer when acid is added?",
+   "options": [
+    "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O",
+    "CH₃COO⁻ + H⁺ → CH₃COOH",
+    "H⁺ + OH⁻ → H₂O",
+    "NH₄⁺ + OH⁻ → NH₃ + H₂O"
+   ],
+   "answer": 1,
+   "explain": "Added H⁺ is taken up by acetate ions to form the weak acid, so pH stays nearly constant."
+  }
+ ]
+}

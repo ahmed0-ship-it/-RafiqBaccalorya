@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-rate-of-reaction-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "سرعة التفاعل",
+ "lessonEn": "Rate of Reaction",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Rate of Reaction",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "For the reaction H₂ + I₂ → 2HI, the rate of formation of HI compared with the rate of disappearance of H₂ is:",
+   "options": [
+    "1 : 1",
+    "2 : 1",
+    "1 : 2",
+    "4 : 1"
+   ],
+   "answer": 1,
+   "explain": "Two moles of HI form for every one mole of H₂ consumed, so the ratio is 2 : 1."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which quantity changes when temperature changes?",
+   "options": [
+    "Reaction order",
+    "Stoichiometric coefficient",
+    "Rate constant (k)",
+    "Balanced equation"
+   ],
+   "answer": 2,
+   "explain": "The rate constant k depends on temperature; orders and coefficients do not."
+  }
+ ]
+}

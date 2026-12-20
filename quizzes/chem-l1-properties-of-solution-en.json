@@ -1,0 +1,42 @@
+{
+ "id": "chem-l1-properties-of-solution-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "خصائص المحاليل",
+ "lessonEn": "Properties of Solutions",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Properties of Solutions",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Glucose dissolves readily in water but is largely insoluble in hexane. Which explanation best accounts for this?",
+   "options": [
+    "Glucose and water are non‑polar.",
+    "Water and glucose have similar polarity.",
+    "Hexane and water form an ionic solvent.",
+    "Water contains ions."
+   ],
+   "answer": 1,
+   "explain": "Like dissolves like: glucose is polar and so is water, while hexane is non-polar."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A student cools a saturated solution of potassium nitrate and observes crystals forming. Which process is occurring?",
+   "options": [
+    "Neutralization",
+    "Sublimation",
+    "Recrystallization",
+    "Ionization"
+   ],
+   "answer": 2,
+   "explain": "Cooling a saturated solution to form pure crystals is recrystallization."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "chem-l1-total-pressure-and-par-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "الضغط الكلي والضغط الجزئي",
+ "lessonEn": "Total Pressure and Partial Pressure",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Total Pressure and Partial Pressure",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A sample of hydrogen is collected over water. The atmospheric pressure is 101 kPa and the water‑vapour pressure is 3 kPa. What is the partial pressure of hydrogen?",
+   "options": [
+    "98 kPa",
+    "101 kPa",
+    "104 kPa",
+    "3 kPa"
+   ],
+   "answer": 0,
+   "explain": "Partial pressure = total pressure − water-vapour pressure = 101 − 3 = 98 kPa."
+  }
+ ]
+}

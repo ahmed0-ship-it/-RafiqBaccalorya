@@ -1,0 +1,42 @@
+{
+ "id": "chem-l2-ionisation-equilibrium-en",
+ "subject": "chemistry",
+ "unit": "2",
+ "lesson": "الاتزان الأيوني",
+ "lessonEn": "Ionisation Equilibrium",
+ "lang": "en",
+ "unitBook": "Unit 2",
+ "title": "Choose the Correct Answer — Ionisation Equilibrium",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A strong electrolyte is best described as:",
+   "options": [
+    "Partially ionized",
+    "Fully ionized in solution",
+    "Insoluble in water",
+    "Non-conducting"
+   ],
+   "answer": 1,
+   "explain": "A strong electrolyte ionizes completely in solution."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Which substance is a weak electrolyte?",
+   "options": [
+    "NaCl",
+    "HCl",
+    "CH₃COOH",
+    "Glucose"
+   ],
+   "answer": 2,
+   "explain": "Acetic acid ionizes only partially, so it is a weak electrolyte."
+  }
+ ]
+}

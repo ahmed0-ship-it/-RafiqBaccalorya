@@ -1,0 +1,42 @@
+{
+ "id": "chem-l1-ideal-gas-equation-en",
+ "subject": "chemistry",
+ "unit": "1",
+ "lesson": "معادلة الغاز المثالي",
+ "lessonEn": "Ideal Gas Equation",
+ "lang": "en",
+ "unitBook": "Unit 1",
+ "title": "Choose the Correct Answer — Ideal Gas Equation",
+ "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+ "exercises": "Choose the Correct Answer",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "en",
+   "q": "Why is the value of R the same for all ideal gases?",
+   "options": [
+    "All gases have the same colour under the same conditions.",
+    "All gases have the same mass under the same conditions.",
+    "All gases behave the same way under the same conditions.",
+    "All gases have the same density under the same conditions."
+   ],
+   "answer": 2,
+   "explain": "R is a universal constant because ideal gases all follow the same behaviour under the same conditions."
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "en",
+   "q": "A chemist measures the mass, pressure, volume, and temperature of an unknown gas and uses the Ideal Gas Law to calculate its molar mass. Which quantity must be measured to find the number of moles?",
+   "options": [
+    "Atomic radius",
+    "Gas colour",
+    "Mass of the gas sample",
+    "Density of water"
+   ],
+   "answer": 2,
+   "explain": "Molar mass = mass ÷ number of moles, so the sample mass is needed."
+  }
+ ]
+}
