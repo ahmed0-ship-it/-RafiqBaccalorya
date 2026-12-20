@@ -80,11 +80,23 @@
     '.rai-head span{font-size:11.5px;color:var(--muted);display:block;margin-top:2px}' +
     '.rai-head-acts{display:flex;align-items:center;gap:6px;margin-inline-start:auto}' +
     '.rai-x{border:0;background:transparent;color:var(--muted);font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}' +
-    '.rai-body{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px;font-size:14px}' +
-    '.rai-msg{max-width:92%;padding:9px 12px;border-radius:14px;line-height:1.7;word-break:break-word}' +
-    '.rai-msg.u{align-self:flex-start;background:var(--g16);border:1px solid var(--line);color:var(--text)}' +
-    '.rai-msg.a{align-self:flex-end;background:var(--card);border:1px solid var(--line-soft);color:var(--text)}' +
+    '.rai-body{flex:1;overflow-y:auto;padding:16px 12px;display:flex;flex-direction:column;gap:14px;font-size:14px}' +
+    /* فقاعة الرسالة: زوايا 18px مع ضلع صغير ناحية صاحبها */
+    '.rai-msg{position:relative;max-width:min(90%,640px);padding:12px 15px;border-radius:18px;line-height:1.8;' +
+    'word-break:break-word;color:var(--text);box-shadow:0 10px 26px -20px rgba(0,0,0,.95)}' +
+    /* رسالة المستخدم: ذهبي واضح على أسود */
+    '.rai-msg.u{align-self:flex-start;border-start-start-radius:6px;' +
+    'background:linear-gradient(180deg,rgba(201,162,39,.26),rgba(201,162,39,.15));border:1px solid rgba(201,162,39,.46)}' +
+    /* رسالة المساعد: سطح أفتح من الخلفية بدرجة واضحة */
+    '.rai-msg.a{align-self:flex-end;border-start-end-radius:6px;' +
+    'background:var(--surface);border:1px solid rgba(255,255,255,.12)}' +
+    '.rai-msg .rai-who{display:block;font-size:10.5px;letter-spacing:.2px;margin-bottom:5px;opacity:.75}' +
+    '.rai-msg.u .rai-who{color:var(--gold-light)}' +
+    '.rai-msg.a .rai-who{color:var(--muted)}' +
     '.rai-msg.a:has(.rai-fig){max-width:100%;width:100%}' +
+    'html[data-theme="light"] .rai-msg.a{background:#fff;border-color:rgba(40,32,10,.14);box-shadow:0 10px 24px -20px rgba(0,0,0,.35)}' +
+    'html[data-theme="light"] .rai-msg.u{background:linear-gradient(180deg,rgba(184,144,31,.18),rgba(184,144,31,.09));' +
+    'border-color:rgba(184,144,31,.40)}' +
     '.rai-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}' +
     '.rai-chip{border:1px solid var(--line);background:transparent;color:var(--gold-light);border-radius:999px;' +
     'padding:6px 11px;font-size:12px;cursor:pointer;font-family:inherit;min-height:34px}' +
@@ -738,8 +750,10 @@
 
   function bubble(m) {
     var el = document.createElement('div');
-    el.className = 'rai-msg ' + (m.role === 'user' ? 'u' : 'a');
-    el.innerHTML = linkify(m.text) + (m.plan ? renderPlan(m.plan) : '') + (m.diagram ? figCard(m.diagram) : '');
+    var isUser = m.role === 'user';
+    el.className = 'rai-msg ' + (isUser ? 'u' : 'a');
+    el.innerHTML = '<span class="rai-who">' + (isUser ? 'أنت' : 'مساعد رفيق') + '</span>' +
+      linkify(m.text) + (m.plan ? renderPlan(m.plan) : '') + (m.diagram ? figCard(m.diagram) : '');
     body.appendChild(el);
     body.scrollTop = body.scrollHeight;
     return el;
