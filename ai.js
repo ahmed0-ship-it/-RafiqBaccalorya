@@ -64,6 +64,8 @@
   }
 
   var css = '' +
+    'body{padding-bottom:calc(132px + env(safe-area-inset-bottom))}' +
+    '@media (min-width:860px){body{padding-bottom:72px}}' +
     '#rafiq-ai-btn{position:fixed;inset-inline-end:14px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:70;' +
     'display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;' +
     'background:linear-gradient(180deg,var(--gold-light),var(--gold));color:#171307;font-weight:800;font-size:13.5px;' +
