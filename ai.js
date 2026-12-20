@@ -909,7 +909,7 @@
      وبناخد الأصغر (يعني لو أي مصدر قال إن الشاشة اتقلّصت، بنمشي وراه)،
      وبعدين بنحسب ارتفاع العمود كل ما الرقم يتغيّر — في لوب مستمر، مش مرة واحدة.
      كده الحالة بتشتغل مع WebView اللي بيصغّر النافذة ومع اللي بيسيبها زي ما هي. */
-  var pinRaf = 0, pinUntil = 0, pinTimer = 0, lastAvail = -1, lastVb = -1, closedH = 0, lastW = 0;
+  var pinRaf = 0, pinUntil = 0, pinTimer = 0, lastAvail = -1, lastVb = -1, closedH = 0, lastW = 0, pinShift = 0;
 
   /* آخر نقطة ظاهرة من الشاشة بإحداثيات الصفحة:
      أقل قيمة من النافذة، ومن ارتفاع المستند، ومن (visualViewport.height + offsetTop). */
@@ -967,7 +967,8 @@
     var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
     if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kbOpen ? 6 : 0;
-    var avail = Math.max(60, Math.round(vb - top - inset));
+    var target = vb - inset;
+    var avail = Math.max(60, Math.round(target - top));
     document.body.classList.toggle('rai-tight', kbOpen && avail < 420);
     if (Math.abs(avail - lastAvail) > 0.5 || Math.abs(vb - lastVb) > 0.5) {
       var wasClosed = lastVb < 0 || lastVb >= vb;
@@ -977,6 +978,18 @@
       panel.style.maxHeight = avail + 'px';
       /* أول ما الكيبورد يفتح، ننزّل الرسائل لآخرها */
       if (kbOpen && wasClosed && state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
+    }
+    /* تصحيح أخير: لو العمود مش قادر يصغر أكتر من محتواه (شاشة قصيرة/لاندسكيب)،
+       بنرفعه لفوق بمقدار الفرق — فالخانة تفضل ملزوقة في آخر الجزء الظاهر برضه */
+    var r = panel.getBoundingClientRect();
+    var naturalBottom = r.bottom - pinShift;
+    var shift = Math.round(target - naturalBottom);
+    if (Math.abs(shift) > 1) {
+      pinShift = shift;
+      panel.style.transform = 'translateY(' + shift + 'px)';
+    } else if (pinShift !== 0) {
+      pinShift = 0;
+      panel.style.transform = '';
     }
   }
   /* لوب مستمر: rAF في وقت الحركة، وفحص كل 400ms على طول الوقت —
