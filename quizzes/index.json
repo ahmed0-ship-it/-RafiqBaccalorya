@@ -1027,7 +1027,7 @@
   "unitBook": "الدرس 1-1 — Velocity Vectors and Relative Velocity",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-1.json",
-  "count": 24,
+  "count": 35,
   "lessonEn": "Velocity Vectors and Relative Velocity"
  },
  {
@@ -1039,7 +1039,7 @@
   "unitBook": "الدرس 1-2 — Horizontal Projectile Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-2.json",
-  "count": 6,
+  "count": 17,
   "lessonEn": "Horizontal Projectile Motion"
  },
  {
