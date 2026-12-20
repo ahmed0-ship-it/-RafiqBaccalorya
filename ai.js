@@ -12,7 +12,7 @@
   /* لو الرابط دالة Appwrite: بنغلّف الطلب جوه body وبنطلب تنفيذ متزامن.
      لو رابط خدمة عادية: بنبعت الرسائل على طول. */
   function askAI(messages) {
-    var payload = { messages: messages };
+    var payload = { messages: messages, model: (modelSel && modelSel.value) || 'fast' };
     if (!AI_FN) {
       return fetch(AI_API, {
         method: 'POST',
@@ -90,6 +90,8 @@
     '.rai-send{border:0;border-radius:12px;padding:11px 16px;background:linear-gradient(180deg,var(--gold-light),var(--gold));' +
     'color:#171307;font-weight:800;font-size:13.5px;cursor:pointer;font-family:inherit}' +
     '.rai-send[disabled]{opacity:.5;cursor:default}' +
+    '.rai-modelbar{display:flex;align-items:center;gap:8px;justify-content:flex-end;padding:6px 12px 0;font-size:12px;opacity:.85}' +
+    '.rai-model{border:1px solid var(--line);border-radius:9px;background:var(--card);color:inherit;padding:4px 8px;font:inherit;font-size:12px}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
     '.rai-plan h4{margin:0;padding:10px 12px;font-size:13.5px;color:var(--gold-light);border-bottom:1px solid var(--line-soft)}' +
     '.rai-plan table{width:100%;border-collapse:collapse;font-size:12.5px}' +
@@ -128,6 +130,11 @@
     '<button class="rai-x" type="button" aria-label="قفل">×</button></div>' +
     '<div class="rai-body" id="rai-body"></div>' +
     '<div class="rai-chips" id="rai-chips"></div>' +
+    '<div class="rai-modelbar"><label for="rai-model">الموديل</label>' +
+    '<select id="rai-model" class="rai-model">' +
+      '<option value="fast">سريع</option>' +
+      '<option value="smart">أدق</option>' +
+    '</select></div>' +
     '<div class="rai-foot"><textarea class="rai-in" id="rai-in" rows="1" placeholder="اكتب سؤالك…"></textarea>' +
     '<button class="rai-send" id="rai-send" type="button">ابعت</button></div>';
   document.body.appendChild(panel);
@@ -140,6 +147,15 @@
   var input = panel.querySelector('#rai-in');
   var sendBtn = panel.querySelector('#rai-send');
   var chips = panel.querySelector('#rai-chips');
+  var modelSel = panel.querySelector('#rai-model');
+  var MODEL_KEY = 'rafiq.ai.model';
+  try {
+    var savedModel = localStorage.getItem(MODEL_KEY);
+    if (savedModel === 'fast' || savedModel === 'smart') modelSel.value = savedModel;
+  } catch (e) {}
+  modelSel.addEventListener('change', function () {
+    try { localStorage.setItem(MODEL_KEY, modelSel.value); } catch (e) {}
+  });
 
   var CHIPS = [
     { label: 'ابني خطة المتراكم', text: 'عايز تبنيلي خطة المتراكم' },
