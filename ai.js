@@ -173,7 +173,7 @@
     '#view-assistant .page-head{display:none}' +
     'body.rai-page-open .topbar{position:fixed;top:0;inset-inline:0;z-index:60;background:var(--topbar-bg)}' +
     'body.rai-page-open{overflow:hidden;overscroll-behavior:none}' +
-    'html.rai-page-open{overflow:hidden;overflow:clip;overscroll-behavior:none;height:100%}' +
+    'html.rai-page-open{overflow:hidden;overflow:clip;overscroll-behavior:none}' +
     'body.rai-page-open footer{display:none!important}' +
     /* شريط التابات السفلي بيختفي في صفحة المساعد: مفيش أي حاجة تحت خانة الكتابة */
     'body.rai-page-open .tabbar{display:none!important}' +
@@ -906,16 +906,14 @@
      وبناخد الأصغر (يعني لو أي مصدر قال إن الشاشة اتقلّصت، بنمشي وراه)،
      وبعدين بنحسب ارتفاع العمود كل ما الرقم يتغيّر — في لوب مستمر، مش مرة واحدة.
      كده الحالة بتشتغل مع WebView اللي بيصغّر النافذة ومع اللي بيسيبها زي ما هي. */
-  var pinRaf = 0, pinUntil = 0, pinTimer = 0, lastAvail = -1, lastVb = -1, closedH = 0;
+  var pinRaf = 0, pinUntil = 0, pinTimer = 0, lastAvail = -1, lastVb = -1, closedH = 0, lastW = 0;
 
   /* آخر نقطة ظاهرة من الشاشة بإحداثيات الصفحة:
      أقل قيمة من النافذة، ومن ارتفاع المستند، ومن (visualViewport.height + offsetTop). */
   function visibleBottom() {
     var h = window.innerHeight || 0;
-    var dh = document.documentElement ? document.documentElement.clientHeight : 0;
     var cands = [];
     if (h > 0) cands.push(h);
-    if (dh > 0) cands.push(dh);
     var vv = window.visualViewport;
     if (vv && vv.height > 0) cands.push(Math.round(vv.height + (vv.offsetTop || 0)));
     var best = 0;
@@ -956,6 +954,9 @@
     if (!pageHost) return;
     syncHeaderPin();
     pinTabBar();
+    /* تغيّر العرض = دوران أو نافذة اتغيّرت: نصفّر المرجع ونعيد الحساب من جديد */
+    if (lastW && Math.abs(window.innerWidth - lastW) > 40) { closedH = 0; window.__raiBaseH = 0; }
+    lastW = window.innerWidth;
     var vb = visibleBottom();
     var kbOpen = kbIsOpen(vb);
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
@@ -963,7 +964,7 @@
     var inset = kbOpen ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var tbEl = document.querySelector('.tabbar');
     if (!tbEl || getComputedStyle(tbEl).display === 'none') inset = kbOpen ? 6 : 0;
-    var avail = Math.max(200, Math.round(vb - top - inset));
+    var avail = Math.max(120, Math.round(vb - top - inset));
     if (Math.abs(avail - lastAvail) > 0.5 || Math.abs(vb - lastVb) > 0.5) {
       var wasClosed = lastVb < 0 || lastVb >= vb;
       lastAvail = avail;
