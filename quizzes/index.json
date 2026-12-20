@@ -1039,7 +1039,7 @@
   "unitBook": "الدرس 1-2 — Horizontal Projectile Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-2.json",
-  "count": 33,
+  "count": 34,
   "lessonEn": "Horizontal Projectile Motion"
  },
  {
@@ -1051,7 +1051,7 @@
   "unitBook": "الدرس 1-3 — Projectile Motion at an Angle",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-3.json",
-  "count": 20,
+  "count": 38,
   "lessonEn": "Projectile Motion at an Angle"
  },
  {
@@ -1063,7 +1063,7 @@
   "unitBook": "الدرس 1-4 — Moment of a Force",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-4.json",
-  "count": 6,
+  "count": 14,
   "lessonEn": "Moment of a Force"
  },
  {
@@ -1075,7 +1075,7 @@
   "unitBook": "الدرس 1-5 — Equilibrium of Forces",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-5.json",
-  "count": 6,
+  "count": 11,
   "lessonEn": "Equilibrium of Forces"
  },
  {
