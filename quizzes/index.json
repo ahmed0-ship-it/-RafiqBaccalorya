@@ -2095,7 +2095,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-2.json",
-  "count": 20
+  "count": 45
  },
  {
   "id": "french-3",
@@ -2106,7 +2106,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-3.json",
-  "count": 15
+  "count": 38
  },
  {
   "id": "french-4",
@@ -2117,7 +2117,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-4.json",
-  "count": 18
+  "count": 35
  },
  {
   "id": "french-5",
@@ -2128,7 +2128,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-5.json",
-  "count": 16
+  "count": 35
  },
  {
   "id": "french-1",
@@ -2139,7 +2139,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-1.json",
-  "count": 20
+  "count": 134
  },
  {
   "id": "french-6",
@@ -2150,7 +2150,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-6.json",
-  "count": 29
+  "count": 233
  },
  {
   "id": "french-7",
@@ -2161,7 +2161,7 @@
   "unitBook": "",
   "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
   "file": "quizzes/french-7.json",
-  "count": 30
+  "count": 215
  },
  {
   "id": "italian-1",
