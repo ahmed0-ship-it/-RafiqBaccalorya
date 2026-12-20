@@ -2172,7 +2172,7 @@
   "unitBook": "Unità 1 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)",
   "file": "quizzes/italian-1.json",
-  "count": 108
+  "count": 293
  },
  {
   "id": "italian-2",
@@ -2183,7 +2183,7 @@
   "unitBook": "Unità 2 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
   "file": "quizzes/italian-2.json",
-  "count": 36
+  "count": 273
  },
  {
   "id": "italian-3",
@@ -2194,7 +2194,7 @@
   "unitBook": "Unità 3 — Lezioni 1–4 + Test Finale",
   "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
   "file": "quizzes/italian-3.json",
-  "count": 34
+  "count": 215
  },
  {
   "id": "programming-1",
