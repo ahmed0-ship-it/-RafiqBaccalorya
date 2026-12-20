@@ -7040,6 +7040,7 @@ function handleUser(u) {
       });
     }
     S.doc = d;
+    if (window.RAFIQ_AI && window.RAFIQ_AI.setChatReset) window.RAFIQ_AI.setChatReset(d.chatResetAt || 0);
 
     if (d.name) S.user.name = d.name;
     var _p = d.prefs || null;
@@ -9384,7 +9385,7 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-<script src="ai.js?v=24" defer></script>
+<script src="ai.js?v=25" defer></script>
 <script type="module" src="reminders.js?v=1"></script>
 
 </body>

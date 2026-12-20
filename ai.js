@@ -40,14 +40,42 @@
     });
   }
   var STORE = 'rafiq.ai.v1';
+  var RESET_KEY = 'rafiq.ai.resetAt';
   var MAX_KEEP = 40;
 
   var state = { open: false, busy: false, msgs: [] };
 
   try {
     var saved = JSON.parse(localStorage.getItem(STORE) || '[]');
+    try {
+      var resetAt = parseInt(localStorage.getItem(RESET_KEY) || '0', 10) || 0;
+      if (resetAt > 0) {
+        saved = saved.filter(function (m) { return m && (m.at || 0) >= resetAt; });
+        localStorage.setItem(STORE, JSON.stringify(saved));
+      }
+    } catch (e) {}
     if (Array.isArray(saved)) state.msgs = saved.slice(-MAX_KEEP);
   } catch (e) {}
+
+  /* بينده عليها الكود لما يجيب صف المستخدم: لو الحساب اتعمل له تصفير بعد آخر رسالة، الرسائل القديمة تتشال */
+  function setChatReset(stamp) {
+    var v = parseInt(stamp, 10) || 0;
+    if (!v) return;
+    try { localStorage.setItem(RESET_KEY, String(v)); } catch (e) {}
+    var kept = state.msgs.filter(function (m) { return m && (m.at || 0) >= v; });
+    if (kept.length !== state.msgs.length) {
+      state.msgs = kept;
+      save();
+      paint();
+    }
+  }
+  window.RAFIQ_AI = window.RAFIQ_AI || {};
+  window.RAFIQ_AI.setChatReset = setChatReset;
+  window.RAFIQ_AI.clearChat = function () {
+    state.msgs = [];
+    try { localStorage.removeItem(STORE); } catch (e) {}
+    paint();
+  };
 
   function save() {
     try { localStorage.setItem(STORE, JSON.stringify(state.msgs.slice(-MAX_KEEP))); } catch (e) {}
@@ -787,7 +815,7 @@
     text = String(text || '').trim();
     if (!text || state.busy) return;
     stopSpeak();
-    state.msgs.push({ role: 'user', text: text });
+    state.msgs.push({ role: 'user', text: text, at: Date.now() });
     bubble({ role: 'user', text: text });
     save();
     input.value = '';
