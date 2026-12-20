@@ -6700,10 +6700,11 @@ function awApi() {
       listeners.push(cb);
       refreshSession().then(function (u) { lastKey = u ? u.uid : null; cb(u); });
       /* فحص الجلسة كل دقيقة: لو انتهت أو المستخدم خرج من جهاز تاني */
+      /* فحص الجلسة كل ٥ دقايق بدل كل دقيقة (كان نداء /account كل دقيقة لكل تاب) */
       const timer = setInterval(function () {
         if (document.hidden) return;
         refreshSession().then(function (u) { if ((u ? u.uid : null) !== lastKey) notify(u); });
-      }, 60000);
+      }, 300000);
       return function () { clearInterval(timer); };
     },
     signIn(email, pass) {
@@ -7369,12 +7370,28 @@ function renderTeam() {
 }
 
 /* ---------- لائحة المتصدرين (المنصة كلها) ---------- */
-function loadBoard() {
+function loadBoard(force) {
   if (!S.user) return Promise.resolve();
+  if (!force) {
+    try {
+      const raw = localStorage.getItem(RC_BOARD);
+      if (raw) {
+        const o = JSON.parse(raw);
+        if (o && o.at && (Date.now() - o.at) < RC_BOARD_TTL && Array.isArray(o.v)) {
+          S.board = o.v; S.boardErr = ""; renderBoard();
+          return Promise.resolve();
+        }
+      }
+    } catch (e) {}
+  }
   S.board = null; S.boardErr = "";
   renderBoard();
   return api.listPublic(50)
-    .then(function (list) { S.board = list || []; renderBoard(); })
+    .then(function (list) {
+      S.board = list || [];
+      try { localStorage.setItem(RC_BOARD, JSON.stringify({ at: Date.now(), v: S.board })); } catch (e) {}
+      renderBoard();
+    })
     .catch(function () { S.boardErr = "مش قادر أجيب الترتيب — اتأكد إن صلاحيات قاعدة البيانات بتسمح بالقراءة."; renderBoard(); });
 }
 
@@ -7533,7 +7550,7 @@ document.addEventListener("click", function (e) {
   if (t.id === "setup-save") { saveSetup(); return; }
   if (t.id === "setup-cancel") { const b = document.getElementById("setup"); if (b) b.hidden = true; S.editing = false; return; }
   if (t.id === "change-track") { showSetup(true); return; }
-  if (t.id === "board-retry") { loadBoard(); return; }
+  if (t.id === "board-retry") { loadBoard(true); return; }
   if (t.hasAttribute("data-atype")) {
     S.adminTab = t.getAttribute("data-atype"); S.adminEditId = null; S.adminMsg = ""; S.afoldSel = {}; S.afoldName = "";
     renderAdmin();
@@ -7808,8 +7825,29 @@ function contentErrMsg(e) {
   }
   return "المحتوى مش بيتحمّل دلوقتي. اللي ظاهر نسخة محفوظة على جهازك وممكن تكون ناقصة.";
 }
-function refreshContent(silent) {
+/* كاش القراءات: ميزانية القراءات في الخطة المجانية ٥٠٠ ألف، فمش منطقي نقرأ
+   كل المحتوى وكل البروفايلات مع كل فتح صفحة. المحتوى بيتقرأ مرة كل ٣٠ دقيقة،
+   والترتيب مرة كل ١٠ دقايق، وأي إجراء من الأدمن بيجبر قراءة جديدة. */
+const RC_CONTENT_AT = "rafiq.content.at";
+const RC_CONTENT_TTL = 30 * 60 * 1000;
+const RC_BOARD = "rafiq.board";
+const RC_BOARD_TTL = 10 * 60 * 1000;
+
+function rdAge(key) {
+  try { return Date.now() - (parseInt(localStorage.getItem(key) || "0", 10) || 0); } catch (e) { return Infinity; }
+}
+function rdStamp(key) { try { localStorage.setItem(key, String(Date.now())); } catch (e) {} }
+
+function refreshContent(silent, force) {
+  if (!force && rdAge(RC_CONTENT_AT) < RC_CONTENT_TTL) {
+    /* الكاش لسه طازة: بنعيد بناء الواجهة من النسخة المحلية من غير أي قراءة */
+    try { applyRemoteContent(); } catch (e) {}
+    if (window.RAFIQ && window.RAFIQ.setContentState) window.RAFIQ.setContentState("ok", "");
+    renderAdmin();
+    return Promise.resolve();
+  }
   return api.listContent().then(function (docs) {
+    rdStamp(RC_CONTENT_AT);
     S.adminItems = docs || [];
     const ver = contentVersion(S.adminItems);
     let prevVer = null;
@@ -7945,7 +7983,7 @@ function createFolder() {
   const id = "fold" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
   api.saveContent(id, { type: "folder", name: name, updatedAt: Date.now(), createdBy: S.user.uid }).then(function () {
     S.afoldName = ""; S.adminMsg = "اتعمل فولدر «" + name + "» ✓"; S.adminErr = false;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أعمل فولدر — جرّب تاني."); });
 }
 
@@ -7961,7 +7999,7 @@ function deleteFolder(name) {
   Promise.all(jobs).then(function () {
     S.afoldSel = {};
     S.adminMsg = "اتمسح فولدر «" + name + "» — الملفات رجعت من غير فولدر ✓"; S.adminErr = false;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أمسح الفولدر — جرّب تاني."); });
 }
 
@@ -7973,7 +8011,7 @@ function moveSelected(target) {
     S.afoldSel = {};
     S.adminMsg = to ? ("اتنقل " + ids.length + " عنصر لفولدر «" + to + "» ✓") : "اتشالوا من الفولدر ✓";
     S.adminErr = false;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أنقل — جرّب تاني."); });
 }
 
@@ -8208,7 +8246,7 @@ function saveAdminForm(f) {
     S.adminMsg = S.adminEditId ? "اتحفظ التعديل ✓" : "اتضاف ✓";
     S.adminErr = false;
     S.adminEditId = null;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () {
     adminErr("مش قادر أحفظ — اتأكد إن حسابك في فريق الأدمن وصلاحيات الحفظ مظبوطة.");
   });
@@ -8219,7 +8257,7 @@ function deleteAdminItem(id) {
     S.adminMsg = "اتحذف ✓";
     S.adminErr = false;
     S.adminEditId = null;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () {
     adminErr("مش قادر أحذف — اتأكد إن حسابك في فريق الأدمن وصلاحيات الحذف مظبوطة.");
   });
@@ -8613,7 +8651,7 @@ function uploadAllSummaries(rows) {
       if (failed.length) msg += "، وفشل " + failed.length + " (" + failed.join(" / ") + ")";
       if (box) box.innerHTML = "";
       // refreshContent بيعيد رسم اللوحة، فالرسالة بتتكتب بعدها عشان متتمسحش
-      return refreshContent(true).then(function () { uploadMsg(msg, failed.length > 0, 100); });
+      return refreshContent(true, true).then(function () { uploadMsg(msg, failed.length > 0, 100); });
     }
     const r = good[i];
     uploadMsg("بيرفع " + (i + 1) + " من " + good.length + "… 0%", false, 0);
@@ -8976,7 +9014,7 @@ function riImport() {
       (orphanN ? orphanN + " من غير درس مطابق اتكتبت بالاسم اللي في الملف" : "") + ".";
     REVIMP.rows = null;
     REVIMP.text = "";
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { REVIMP.err = "حصلت مشكلة في الحفظ — جرّب تاني."; renderAdmin(); });
 }
 
@@ -9112,7 +9150,7 @@ function addTeacher() {
     S.adminErr = false;
     S.tSubj = subj;
     S.tOpen = id;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحفظ — اتأكد إن صلاحيات الحفظ مظبوطة."); });
 }
 
@@ -9131,7 +9169,7 @@ function addTeacherLecture(tid) {
     S.adminMsg = "اتضافت المحاضرة رقم " + no + (locked ? " (مقفولة)" : "") + " ✓";
     S.adminErr = false;
     S.tOpen = tid;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحفظ المحاضرة."); });
 }
 
@@ -9146,7 +9184,7 @@ function toggleTeacherLock(tid, no) {
     S.adminMsg = "اتغيّرت الحالة ✓";
     S.adminErr = false;
     S.tOpen = tid;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحفظ."); });
 }
 
@@ -9158,7 +9196,7 @@ function deleteTeacherLecture(tid, no) {
     S.adminMsg = "اتمسحت المحاضرة ✓";
     S.adminErr = false;
     S.tOpen = tid;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحذف."); });
 }
 
@@ -9172,7 +9210,7 @@ function saveTeacherTimes(tid) {
     S.adminMsg = times.length ? "اتحفظت المواعيد ✓" : "اتشالت المواعيد";
     S.adminErr = false;
     S.tOpen = tid;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحفظ المواعيد."); });
 }
 
@@ -9182,7 +9220,7 @@ function deleteTeacherDoc(tid) {
     S.adminMsg = "اتحذف الأستاذ ✓";
     S.adminErr = false;
     S.tOpen = null;
-    return refreshContent(true);
+    return refreshContent(true, true);
   }).catch(function () { adminErr("مش قادر أحذف."); });
 }
 
@@ -9237,11 +9275,12 @@ function bootModule() {
   }
   api.onChange(handleUser);
   setTimeout(function () { if (!S.user) renderGate(); }, 3500);
+  /* مفيش polling كل ٤٥ ثانية: بقى كل ٥ دقايق وبس لو التاب ظاهر، ومفيش قراءة للترتيب
+     من هنا — الترتيب بيتقرأ لما الطالب يفتحه (وكاش ١٠ دقايق). */
   setInterval(function () {
-    if (!S.user) return;
+    if (!S.user || document.hidden) return;
     syncNow(true);
-    if ((location.hash || "") === "#leaderboard") loadBoard();
-  }, 45000);
+  }, 300000);
   document.addEventListener("visibilitychange", function () { if (document.hidden && S.user) syncNow(true); });
   window.addEventListener("beforeunload", function () { if (S.user) syncNow(true); });
   if (window.RAFIQ) {
