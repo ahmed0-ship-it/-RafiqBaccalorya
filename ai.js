@@ -379,6 +379,12 @@
     try { saved = localStorage.getItem(MODEL_KEY); } catch (e) {}
     setModel(saved || 'fast', true);
   })();
+  /* لو الصفحة عندها ختم تصفير الشات للحساب، نطبّقه أول ما نحمّل */
+  try {
+    if (window.RAFIQ && typeof window.RAFIQ.getChatReset === 'function') {
+      setChatReset(window.RAFIQ.getChatReset());
+    }
+  } catch (e) {}
 
   /* ================= مخططات SVG ================= */
   function cv(n, fb) {

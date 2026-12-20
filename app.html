@@ -2956,6 +2956,7 @@ window.__CONTENT__ = {
   /* ---------- bridge for the accounts/teams module ---------- */
   window.RAFIQ = {
     get: function () { return { points: S.points, minutes: S.minutes, sessions: S.sessions }; },
+    getChatReset: function () { return (S.doc && S.doc.chatResetAt) || 0; },
     mergePoints: function (p) {
       var v = Math.max(0, parseInt(p, 10) || 0);
       if (v > S.points) { S.points = v; save(); }
@@ -9385,7 +9386,7 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-<script src="ai.js?v=26" defer></script>
+<script src="ai.js?v=27" defer></script>
 <script type="module" src="reminders.js?v=1"></script>
 
 </body>
