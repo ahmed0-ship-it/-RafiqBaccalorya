@@ -123,7 +123,7 @@ class Account {
       $id: j.id,
       email: j.email || "",
       name: meta.name || meta.full_name || (j.email || "").split("@")[0],
-      passwordUpdate: j.updated_at || ""
+      passwordUpdate: (Array.isArray(j.identities) && j.identities.some(function (i) { return i && i.provider === "email"; })) ? (j.updated_at || "1") : ""
     };
   }
 
