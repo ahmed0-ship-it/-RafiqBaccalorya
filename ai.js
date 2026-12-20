@@ -172,6 +172,9 @@
     '#rafiq-ai.rai-page .rai-head{position:static;border-bottom:1px solid var(--line-soft);padding-inline:4px}' +
     '#view-assistant .page-head{display:none}' +
     'body.rai-page-open .topbar{position:fixed;top:0;inset-inline:0;z-index:60;background:var(--topbar-bg)}' +
+    'body.rai-page-open{overflow:hidden}' +
+    'body.rai-page-open footer{display:none!important}' +
+
 
     '#rafiq-ai.rai-page{overflow:hidden}' +
     '#rafiq-ai.rai-page .rai-body{overflow-y:auto;flex:1 1 auto;min-height:0;padding-inline:4px}' +
