@@ -479,7 +479,7 @@ main{max-width:var(--max);margin:0 auto;padding:18px 16px 8px}
 .block{margin-top:28px}
 .block-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
 .block-head h2{font-size:19px}
-.block-link{font-size:13px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:1px}
+.block-link{font-size:13px;color:var(--accent);border-bottom:1px solid var(--line);display:inline-block;padding:7px 0 6px}
 
 /* ---------- page head ---------- */
 .page-head{margin:6px 0 18px}
@@ -502,6 +502,7 @@ main{max-width:var(--max);margin:0 auto;padding:18px 16px 8px}
 .chip{
   border:1px solid var(--line-soft);background:var(--surface);color:var(--muted);
   border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer;transition:.16s;white-space:nowrap;
+  min-height:40px;display:inline-flex;align-items:center;justify-content:center;
 }
 .chip:hover{color:var(--text);border-color:var(--line)}
 .chip.active{background:var(--g14);border-color:var(--line);color:var(--accent);font-weight:700}
@@ -704,7 +705,7 @@ button.row{background:transparent;border:0;font:inherit;color:inherit;text-align
 /* ---------- account + team ---------- */
 .account-box{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--line-soft);
   background:var(--surface);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px}
-.account-box .who{min-width:0;flex:1}
+.account-box .who{min-width:0;flex:1 1 140px}
 .account-box .who b{display:block;font-size:15.5px}
 .account-box .who span{font-size:12.5px;color:var(--muted);word-break:break-all}
 .tabs{display:flex;gap:6px;border:1px solid var(--line-soft);background:var(--surface);border-radius:999px;padding:4px;margin-bottom:14px;width:fit-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
@@ -1123,7 +1124,7 @@ button.tch-badge{cursor:pointer}
 .mt-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
 .mt-foot .small{font-size:12px;color:var(--muted)}
 .mt-actions{display:flex;gap:8px;flex-wrap:wrap}
-.mt-actions .btn{padding:6px 12px;font-size:12.5px}
+.mt-actions .btn{padding:9px 14px;font-size:12.5px}
 .mt-note{font-size:12.5px;color:var(--muted);margin:10px 0 0;line-height:1.8}
 .mt-legacy{border-style:dashed}
 .imp-card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px;background:linear-gradient(160deg,var(--g10),var(--surface) 55%)}
@@ -2191,7 +2192,7 @@ window.__CONTENT__ = {
     if (view === "teachers") renderTeachers();
     if (view === "mistakes") renderMistakes();
     if (view === "lecture") renderLecture(); else stopMarkMove();
-    if (view === "home") { renderTodayPlan(); noTrackBanner(); } function noTrackBanner() { var v = document.getElementById("view-home"); if (!v) return; var old = document.getElementById("ntb"); if (old) old.remove(); if (TRACK && TRACK.track) return; var d = document.createElement("div"); d.id = "ntb"; d.className = "rule"; d.style.cssText = "margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-align:center"; d.appendChild(document.createTextNode("اختار مسارك عشان تشوف موادك بس. ")); var b = document.createElement("button"); b.type = "button"; b.className = "btn btn-ghost"; b.id = "ntb-go"; b.style.cssText = "margin-inline-start:8px;padding:6px 12px;font-size:12.5px"; b.textContent = "اختار مسارك"; b.addEventListener("click", function () { location.hash = "#profile"; }); d.appendChild(b); v.insertBefore(d, v.firstChild); }
+    if (view === "home") { renderTodayPlan(); noTrackBanner(); } function noTrackBanner() { var v = document.getElementById("view-home"); if (!v) return; var old = document.getElementById("ntb"); if (old) old.remove(); if (TRACK && TRACK.track) return; var d = document.createElement("div"); d.id = "ntb"; d.className = "rule"; d.style.cssText = "margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-align:center"; d.appendChild(document.createTextNode("اختار مسارك عشان تشوف موادك بس. ")); var b = document.createElement("button"); b.type = "button"; b.className = "btn btn-ghost"; b.id = "ntb-go"; b.style.cssText = "margin-inline-start:8px;padding:9px 14px;font-size:12.5px"; b.textContent = "اختار مسارك"; b.addEventListener("click", function () { location.hash = "#profile"; }); d.appendChild(b); v.insertBefore(d, v.firstChild); }
     if (view === "exams") examRoute(); if (view === "assess") renderAssess();
     if (view === "profile") paintProfile();
     if (window.RAFIQ && typeof window.RAFIQ.onRoute === "function") window.RAFIQ.onRoute(view);
@@ -7000,13 +7001,13 @@ function renderAccount() {
     '</div>' +
     (hasTracks() && (S.track || effTrack())
       ? '<p class="rule">قسمك: <b>' + esc(sectionName(secNorm((effTrack() && effTrack().section) || S.section)) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
-        ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">تغيير</button></p>'
-      : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
-    (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a> <button type="button" class="btn btn-ghost" id="show-all-toggle" style="margin-inline-start:8px;padding:6px 12px;font-size:12.5px">' + (S.showAll ? "رجّع فلترة مساري" : "عرض كل المواد") + '</button></p>' : "") +
+        ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">تغيير</button></p>'
+      : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
+    (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a> <button type="button" class="btn btn-ghost" id="show-all-toggle" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">' + (S.showAll ? "رجّع فلترة مساري" : "عرض كل المواد") + '</button></p>' : "") +
     '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' +
-    '<div style="display:flex;gap:8px;align-items:center;margin:10px 0">' +
-      '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
-      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap">' + (hasPw ? '<input id="rn-pass-old" type="password" dir="ltr" autocomplete="current-password" placeholder="كلمة السر الحالية" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' : '') + '<input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (hasPw ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (hasPw ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (hasPw ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
+    '<div style="display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap">' +
+      '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1 1 160px;min-width:0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
+      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '</div>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap">' + (hasPw ? '<input id="rn-pass-old" type="password" dir="ltr" autocomplete="current-password" placeholder="كلمة السر الحالية" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' : '') + '<input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (hasPw ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (hasPw ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (hasPw ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
     '</div>' + msgBox();
   var rnBtn = box.querySelector('#rn-save'); var saBtn = box.querySelector('#show-all-toggle'); if (saBtn) saBtn.addEventListener("click", function () { S.showAll = !S.showAll; save(); location.reload(); });
   if (rnBtn) rnBtn.addEventListener('click', function () {
@@ -9352,7 +9353,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   renderAll();
 })();
 </script>
-<style>/* RB-BP-V2 */ .rb-bp2-quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px} .rb-bp2-quick button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer} #rb-bp2-end{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit} .rb-bp2-early{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13px}</style>
+<style>/* RB-BP-V2 */ .rb-bp2-quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px} .rb-bp2-quick button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;min-height:40px} #rb-bp2-end{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit} .rb-bp2-early{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13px}</style>
 <script>/* RB-BP-V2 */
 (function () {
   var KEY = 'rafiq.backlog.v2';
