@@ -6517,6 +6517,7 @@ function authMsg(err) {
   if (c === "rafiq/no-email") return "حساب جوجل ده مش فيه إيميل — جرّب حساب تاني.";
   if (c === "rafiq/no-config") return "إعدادات Appwrite لسه مش متظبطة — املا ملف appwrite-config.js بقيم مشروعك.";
   if (type === "user_already_exists" || /already exists/i.test(msg)) return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول.";
+  if (type === "email_address_invalid" || /email address.*invalid|invalid.*email address/i.test(msg)) return "الإيميل ده مش مقبول — اكتب إيميل حقيقي زي name@gmail.com.";
   if (type === "email_not_confirmed" || /email not confirmed|not confirmed/i.test(msg)) return "الإيميل لسه مش متأكد — افتح لينك التأكيد اللي بعتناه على إيميلك الأول، وبعدها ادخل.";
   if (type === "user_password_mismatch" || /old password/i.test(msg)) return "كلمة السر الحالية غلط.";
   if (type === "user_password_length" || type === "user_password_recently_used" || /password.*(least|length)/i.test(msg)) return "كلمة السر قصيرة — لازم ٨ حروف على الأقل.";
@@ -7157,8 +7158,8 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
 function authFormHTML() {
   if (S.authMode === "signup") return signupFormHTML();
   return '<div class="gsi">' +
-      '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
-      '<p class="gsi-note">لو حسابك بجوجل، دوس «الدخول بحساب جوجل».</p>' +
+      '<button type="button" class="btn-gsi" id="gsi-btn" disabled aria-disabled="true" style="opacity:.5;cursor:not-allowed">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
+      '<p class="gsi-note">الدخول بحساب جوجل متوقف مؤقتًا — سجّل دخولك بالإيميل وكلمة السر تحت.</p>' +
       '<div class="or-line">أو</div>' +
       '<form class="form-grid single" id="gate-form" autocomplete="on">' +
         '<label class="field"><span>اسم المستخدم (الإيميل)</span><input id="au-email" type="email" dir="ltr" autocomplete="username" placeholder="you@example.com"></label>' +
