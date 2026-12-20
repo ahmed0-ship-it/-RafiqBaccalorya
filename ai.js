@@ -136,6 +136,8 @@
     '#rafiq-ai.rai-page .rai-foot{position:sticky;bottom:0;z-index:6;background:var(--bg);' +
     'border-top:1px solid var(--line-soft);padding-bottom:10px}' +
     '#rafiq-ai.rai-page .rai-x{display:none}' +
+    '#rafiq-ai.rai-page .rai-head>div:first-child{display:none}' +
+    '#rafiq-ai.rai-page .rai-head{justify-content:flex-end;padding-top:2px;padding-bottom:2px}' +
     '@media (max-width:859px){#rafiq-ai.rai-page .rai-foot{bottom:calc(74px + env(safe-area-inset-bottom))}}' +
     '@media (min-width:860px){#rafiq-ai.rai-page{margin-top:8px}}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
