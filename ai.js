@@ -16,9 +16,15 @@
   function askAI(messages) {
     var payload = { messages: messages, model: curModel || 'fast' };
     if (!AI_FN) {
+      /* Supabase: الدالة بقت محتاجة توكن المستخدم — بنبعته من الجلسة المحفوظة */
+      var tok = '';
+      try { tok = (JSON.parse(localStorage.getItem('rafiq.sb.session') || '{}') || {}).access_token || ''; } catch (e) {}
+      var hdrs = { 'Content-Type': 'application/json' };
+      if (tok) hdrs['Authorization'] = 'Bearer ' + tok;
+      if (window.RAFIQ_SUPABASE_CONFIG && window.RAFIQ_SUPABASE_CONFIG.anonKey) hdrs['apikey'] = window.RAFIQ_SUPABASE_CONFIG.anonKey;
       return fetch(AI_API, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: hdrs,
         body: JSON.stringify(payload)
       }).then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
