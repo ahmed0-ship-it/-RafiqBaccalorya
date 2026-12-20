@@ -1171,7 +1171,7 @@
   "unitBook": "الدرس 2-1 — Simple Harmonic Motion",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-1.json",
-  "count": 21,
+  "count": 37,
   "lessonEn": "Simple Harmonic Motion"
  },
  {
@@ -1183,7 +1183,7 @@
   "unitBook": "الدرس 2-2 — The Mass–Spring Oscillator",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-2.json",
-  "count": 7,
+  "count": 13,
   "lessonEn": "The Mass–Spring Oscillator"
  },
  {
@@ -1195,7 +1195,7 @@
   "unitBook": "الدرس 2-3 — The Simple Pendulum",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-2-3.json",
-  "count": 7,
+  "count": 18,
   "lessonEn": "The Simple Pendulum"
  },
  {
