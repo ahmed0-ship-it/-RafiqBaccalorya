@@ -170,15 +170,16 @@
     '#rafiq-ai.rai-page{position:static;inset:auto;width:100%;max-width:900px;margin:0 auto;height:auto;' +
     'max-height:none;border:0;border-radius:0;background:transparent;box-shadow:none;display:flex}' +
     '#rafiq-ai.rai-page .rai-head{position:static;border-bottom:1px solid var(--line-soft);padding-inline:4px}' +
-    '#rafiq-ai.rai-page .rai-body{overflow:visible;flex:none;min-height:45vh;padding-inline:4px}' +
+    '#rafiq-ai.rai-page{height:calc(100vh - 84px);overflow:hidden}' +
+    '@supports (height:100dvh){#rafiq-ai.rai-page{height:calc(100dvh - 84px)}}' +
+    '#rafiq-ai.rai-page .rai-body{overflow-y:auto;flex:1 1 auto;min-height:0;padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-chips{padding-inline:4px}' +
     '#rafiq-ai.rai-page .rai-modelbar{padding-inline:4px}' +
-    '#rafiq-ai.rai-page .rai-foot{position:sticky;bottom:0;z-index:6;background:var(--bg);' +
+    '#rafiq-ai.rai-page .rai-foot{position:static;flex:0 0 auto;z-index:6;background:var(--bg);' +
     'border-top:1px solid var(--line-soft);padding-bottom:10px}' +
     '#rafiq-ai.rai-page .rai-x{display:none}' +
     '#rafiq-ai.rai-page .rai-head>div:first-child{display:none}' +
     '#rafiq-ai.rai-page .rai-head{justify-content:flex-end;padding-top:2px;padding-bottom:2px}' +
-    '@media (max-width:859px){#rafiq-ai.rai-page .rai-foot{bottom:calc(74px + env(safe-area-inset-bottom))}}' +
     '@media (min-width:860px){#rafiq-ai.rai-page{margin-top:8px}}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
     '.rai-plan h4{margin:0;padding:10px 12px;font-size:13.5px;color:var(--gold-light);border-bottom:1px solid var(--line-soft)}' +
@@ -910,26 +911,19 @@
     return 0;
   }
   function resetKeyboard() {
-    if (!footEl) return;
-    footEl.style.position = '';
-    footEl.style.bottom = '';
-    footEl.style.left = '';
-    footEl.style.right = '';
-    footEl.style.width = '';
-    footEl.style.zIndex = '';
+    panel.style.height = '';
+    panel.style.maxHeight = '';
   }
+  /* بنقصّر عمود الشات بمقدار الكيبورد، فالخانة تفضل ملزوقة فوقه بالظبط
+     (شغال في المتصفح وفي WebView بتاع الأندرويد، ومن غير fixed لأن أي transform في الأب بيكسره) */
   function applyKeyboard() {
-    if (!footEl || !pageHost) return;
+    if (!pageHost) return;
     var kb = kbHeight();
     if (kb > 40) {
-      /* الكيبورد مفتوح: الخانة تبقى ثابتة فوقه بالظبط، بنفس عرض عمود الشات */
-      var pr = panel.getBoundingClientRect();
-      footEl.style.position = 'fixed';
-      footEl.style.bottom = (kb + 6) + 'px';
-      footEl.style.left = pr.left + 'px';
-      footEl.style.right = 'auto';
-      footEl.style.width = pr.width + 'px';
-      footEl.style.zIndex = '60';
+      var top = Math.max(0, Math.round(panel.getBoundingClientRect().top));
+      var avail = Math.max(220, window.innerHeight - kb - top);
+      panel.style.height = avail + 'px';
+      panel.style.maxHeight = avail + 'px';
       if (state.msgs.length) { try { body.scrollTop = body.scrollHeight; } catch (e) {} }
     } else {
       resetKeyboard();
