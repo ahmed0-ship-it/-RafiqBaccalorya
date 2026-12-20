@@ -521,6 +521,608 @@
       "explain": "« Per questo motivo ha fatto una ricerca su Internet. Ha trovato la ricetta su YouTube … »",
       "ar": "لقت الوصفة على يوتيوب.",
       "src": "Test Finale, p. 110"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi porta il menù?",
+      "options": [
+        "Il padre",
+        "Il cameriere",
+        "Carla",
+        "Alessio"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Il cameriere porta il menù“.",
+      "ar": "الجرسون هو اللي بيجيب المنيو.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Cosa ordina il padre?",
+      "options": [
+        "La pizza e il pollo",
+        "La bistecca alla griglia",
+        "Il pollo",
+        "La pizza"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Il padre ordina … la bistecca alla griglia“.",
+      "ar": "الأب طلب ستيك مشوي.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dopo pranzo la famiglia …………",
+      "options": [
+        "prende il dolce",
+        "torna subito a casa",
+        "mangia un gelato",
+        "va al cinema"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „la famiglia mangia un gelato“.",
+      "ar": "بعد الغدا بياكلوا جيلاتي.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Vorrei un secondo piatto: …………",
+      "options": [
+        "gelato misto",
+        "salmone al forno",
+        "tiramisù",
+        "spaghetti al pomodoro"
+      ],
+      "answer": 1,
+      "explain": "Il secondo piatto è di carne o di pesce: salmone al forno.",
+      "ar": "الطبق التاني: سمك أو لحمة.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Al ristorante, come contorno prendo …………",
+      "options": [
+        "le penne all'arrabbiata",
+        "bistecca alla fiorentina",
+        "gelato al limone",
+        "insalata mista"
+      ],
+      "answer": 3,
+      "explain": "Il contorno è un vegetale: insalata mista.",
+      "ar": "الكونتورنو: سلطة خضرا.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Per un primo prendo …………",
+      "options": [
+        "salmone al forno",
+        "torta al cioccolato",
+        "risotto ai funghi",
+        "bistecca alla griglia"
+      ],
+      "answer": 2,
+      "explain": "Il primo piatto è pasta o riso: risotto ai funghi.",
+      "ar": "الطبق الأول: ريزوتو.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… è un antipasto.",
+      "options": [
+        "Bruschette al pomodoro",
+        "Spaghetti al pomodoro",
+        "bistecca alla griglia",
+        "Insalata mista"
+      ],
+      "answer": 0,
+      "explain": "Le bruschette sono un antipasto.",
+      "ar": "البروسكيتا مقبلات.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mi piace ………… per un dolce.",
+      "options": [
+        "il gelato misto",
+        "l'insalata",
+        "il risotto",
+        "la bistecca"
+      ],
+      "answer": 0,
+      "explain": "Il dolce: il gelato misto.",
+      "ar": "الحلو: جيلاتي.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Alessio e Carla hanno ordinato …………",
+      "options": [
+        "diversi piatti",
+        "stessi piatti",
+        "un solo piatto",
+        "la bistecca"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Alessio e Sara hanno ordinato gli stessi piatti“.",
+      "ar": "طلبوا نفس الأطباق.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Sara ha ordinato ………… e un dolce.",
+      "options": [
+        "solo le penne",
+        "gli spaghetti",
+        "la bistecca",
+        "due piatti"
+      ],
+      "answer": 3,
+      "explain": "Sara ha ordinato due piatti: le penne e la cotoletta.",
+      "ar": "سارة طلبت طبقين.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il quartiere è …………",
+      "options": [
+        "tranquillo",
+        "accogliente",
+        "vivace",
+        "rumoroso"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „Abito in un quartiere vivace e rumoroso“; la risposta più completa è „vivace“.",
+      "ar": "حيّ نشيط.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ieri io ………… fuori casa con le amiche.",
+      "options": [
+        "ho pranzato",
+        "hai pranzato",
+        "pranzo",
+        "abbiamo pranzato"
+      ],
+      "answer": 0,
+      "explain": "Soggetto „io“: ho pranzato.",
+      "ar": "مع io: ho pranzato.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Alessio e sua sorella sono andati in centro …………",
+      "options": [
+        "ora",
+        "stamattina",
+        "scorso",
+        "da un'ora"
+      ],
+      "answer": 1,
+      "explain": "Espressione di tempo passato: stamattina.",
+      "ar": "stamattina = الصبح النهاردة.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ieri io e Maria ………… colazione insieme.",
+      "options": [
+        "ho fatto",
+        "abbiamo fatto",
+        "avete fatto",
+        "facciamo"
+      ],
+      "answer": 1,
+      "explain": "„io e Maria“ = noi: abbiamo fatto.",
+      "ar": "أنا وماريا → abbiamo fatto.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Giulia, ………… il nuovo cellulare ieri?",
+      "options": [
+        "hanno comprato",
+        "compra",
+        "hai comprato",
+        "ho comprato"
+      ],
+      "answer": 2,
+      "explain": "Parlando a Giulia (tu): hai comprato.",
+      "ar": "مع tu: hai comprato.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Tre mesi fa Chiara e la famiglia ………… casa.",
+      "options": [
+        "ha cambiato",
+        "hanno cambiato",
+        "hai cambiato",
+        "cambiano"
+      ],
+      "answer": 1,
+      "explain": "Soggetto plurale: hanno cambiato.",
+      "ar": "فاعل جمع → hanno cambiato.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando sono al ristorante, dico: «Vorrei …………»",
+      "options": [
+        "un vestito nuovo.",
+        "le penne all'arrabbiata",
+        "una giacca nera",
+        "un libro giallo"
+      ],
+      "answer": 1,
+      "explain": "Al ristorante si ordina un piatto: le penne all'arrabbiata.",
+      "ar": "في المطعم بتطلب أكل.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Per ordinare qualcosa, dico:",
+      "options": [
+        "Ti piace il gelato?",
+        "Che cosa desidera?",
+        "Vorrei un gelato.",
+        "Desidera altro?"
+      ],
+      "answer": 2,
+      "explain": "Ordinare: „Vorrei un gelato.“",
+      "ar": "الطلب: Vorrei…",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Alessio va a mangiare la pizza con gli amici …………",
+      "options": [
+        "il venerdì sera",
+        "il sabato sera",
+        "la domenica a pranzo"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Il sabato sera usciamo sempre insieme“.",
+      "ar": "ليلة السبت.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La pizzeria «Da Mario» si trova …………",
+      "options": [
+        "vicino al centro",
+        "vicino alla scuola",
+        "fuori città"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „si trova vicino al centro“.",
+      "ar": "قريب من السنتر.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Domani vedo ………… sorella.",
+      "options": [
+        "mia",
+        "la mi",
+        "il mio",
+        "le mie"
+      ],
+      "answer": 0,
+      "explain": "„sorella“ è femminile singolare: mia sorella.",
+      "ar": "mia sorella.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ahmed ………… sempre molto attentamente durante la lezione.",
+      "options": [
+        "ascolta",
+        "ascolti",
+        "ascolto",
+        "abbiamo ascoltato"
+      ],
+      "answer": 0,
+      "explain": "Soggetto „Ahmed“ = lui: ascolta.",
+      "ar": "مفرد غائب → ascolta.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A Carlo non ………… il caffè.",
+      "options": [
+        "piacciono",
+        "piace",
+        "piaci",
+        "piaccio"
+      ],
+      "answer": 1,
+      "explain": "Soggetto singolare „il caffè“: piace.",
+      "ar": "فاعل مفرد → piace.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… amici abitano vicino a noi.",
+      "options": [
+        "Mio",
+        "Mia",
+        "I miei",
+        "Le mie"
+      ],
+      "answer": 2,
+      "explain": "„amici“ maschile plurale: I miei amici.",
+      "ar": "I miei amici.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ragazzi, ………… bene durante il viaggio?",
+      "options": [
+        "avete dormito",
+        "hanno dormito",
+        "è dormito",
+        "avete dormite"
+      ],
+      "answer": 0,
+      "explain": "„Ragazzi“ = voi: avete dormito.",
+      "ar": "مع voi: avete dormito.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo qualcosa in un ristorante, dico:",
+      "options": [
+        "Vorrei una bottiglia d'acqua, per favore.",
+        "Vorrei andare a scuola.",
+        "Vorrei incontrare mio fratello.",
+        "Vorrei un nuovo computer."
+      ],
+      "answer": 0,
+      "explain": "Al ristorante si chiede da bere o da mangiare.",
+      "ar": "طلب في المطعم.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Buona cena!» quando …………",
+      "options": [
+        "una persona va a scuola",
+        "una persona sta per mangiare",
+        "una persona prende il treno",
+        "una persona torna a casa"
+      ],
+      "answer": 1,
+      "explain": "„Buona cena“ si dice a chi sta per cenare.",
+      "ar": "بتقولها لحد هيتعشى.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Omar e i suoi amici giocano a calcio …………",
+      "options": [
+        "il venerdì pomeriggio",
+        "il sabato sera",
+        "la domenica mattina"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „Il venerdì pomeriggio ci incontriamo sempre al club sportivo“.",
+      "ar": "جمعة بعد الضهر.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Omar gioca come attaccante perché …………",
+      "options": [
+        "non sa correre",
+        "gli piace segnare i gol",
+        "vuole stare in difesa"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „perché mi piace segnare i gol“.",
+      "ar": "عشان بيحب يسجل جولات.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove vanno i ragazzi dopo la partita?",
+      "options": [
+        "A casa di Tarek",
+        "In pizzeria",
+        "Al bar del club"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „andiamo al bar del club“.",
+      "ar": "على بار النادي.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Per Omar, fare sport con gli amici serve a …………",
+      "options": [
+        "studiare per la scuola",
+        "rilassarsi e scaricare lo stress",
+        "guardare la televisione"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „il modo migliore per rilassarmi e scaricare lo stress“.",
+      "ar": "للاسترخاء وتفريغ التوتر.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Stasera esco a mangiare la pizza con ………… padre.",
+      "options": [
+        "il mio",
+        "mio",
+        "la mia",
+        "i miei"
+      ],
+      "answer": 0,
+      "explain": "„padre“ maschile singolare: con il mio padre.",
+      "ar": "il mio padre.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Daniele è molto gentile e ………… con garbo a tutti.",
+      "options": [
+        "ha risposto",
+        "rispondete",
+        "ho risposto",
+        "è risposto"
+      ],
+      "answer": 0,
+      "explain": "Passato prossimo di „rispondere“ con avere: ha risposto.",
+      "ar": "ha risposto.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I primi piatti italiani sono deliziosi, ma a Maria non ………… gli gnocchi.",
+      "options": [
+        "piace",
+        "piacciono",
+        "preferisce",
+        "vorrei"
+      ],
+      "answer": 1,
+      "explain": "Soggetto plurale „gli gnocchi“: piacciono.",
+      "ar": "جمع → piacciono.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… zii vivono in campagna.",
+      "options": [
+        "I miei",
+        "Miei",
+        "Il mio",
+        "La mia"
+      ],
+      "answer": 0,
+      "explain": "„zii“ maschile plurale: I miei zii.",
+      "ar": "I miei zii.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Martina e Silvia, quando ………… rientrate dalle vacanze?",
+      "options": [
+        "siete",
+        "sono",
+        "è",
+        "siamo"
+      ],
+      "answer": 0,
+      "explain": "„rientrare“ vuole essere; con „voi“: siete rientrate.",
+      "ar": "مع voi: siete.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Mi piacciono i piatti piccanti» quando …………",
+      "options": [
+        "chiedo possesso",
+        "chiedo qualcosa",
+        "esprimo una preferenza",
+        "esprimo possesso"
+      ],
+      "answer": 2,
+      "explain": "„Mi piace/piacciono“ esprime una preferenza.",
+      "ar": "بيعبّر عن تفضيل.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Oggi prendo solo il secondo e un'insalata» quando …………",
+      "options": [
+        "esprimo possesso",
+        "parlo dei pasti",
+        "chiedo possesso",
+        "esprimo preferenza"
+      ],
+      "answer": 1,
+      "explain": "Si parla delle portate: parlo dei pasti.",
+      "ar": "بيتكلم عن الوجبات.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
     }
   ],
   "essays": [
@@ -531,6 +1133,721 @@
     {
       "q": "Scrivi un tema su una cena speciale (Task finale, p. 106): il luogo, i piatti e le persone.",
       "a": "Esempio: L'anno scorso, per il compleanno di mia madre, abbiamo preparato una cena speciale a casa dei nonni. Eravamo dodici persone: i nonni, i miei genitori, i miei zii e i cugini. La nonna ha preparato il riso con il pesce e una grande lasagna; io ho preparato l'insalata e mio fratello ha comprato il dolce, una torta al cioccolato. Dopo cena abbiamo guardato le fotografie di famiglia e abbiamo cantato. È stata una serata bellissima: tutti erano contenti e abbiamo deciso di ripeterla ogni anno."
+    },
+    {
+      "q": "Completa: In Italia la colazione è tra ………… e …………",
+      "a": "tra le sette e le dieci",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa: A colazione gli italiani bevono …………",
+      "a": "il caffè o il cappuccino con il latte",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa: A pranzo gli italiani mangiano …………",
+      "a": "la pasta (il primo piatto) e poi la carne o il pesce",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa: Il piatto più famoso in Italia è …………",
+      "a": "la pizza",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa: In Italia la cena è tra ………… e …………",
+      "a": "tra le otto e le dieci di sera",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa il dialogo con: Grazie – desideri – Certamente – aranciata – Vuoi. Cliente: Buongiorno! (1) …………? Cameriere: Buongiorno! Sì, certo, abbiamo un tavolo, ecco il menù. (2) …………? Cliente: Vorrei una pizza margherita, per favore. Cameriere: E da bere, (3) …………? Cliente: Un'aranciata. Cameriere: E per il contorno? Cliente: (4) ………… . Cameriere: Desidera altro? Cliente: (5) ………… .",
+      "a": "1 Certamente (Avete un tavolo?) — 2 Cosa desidera? — 3 cosa desidera / Vuoi — 4 Un'insalata, grazie — 5 No, grazie",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Dove pranza la famiglia di Alessio?",
+      "a": "In un grande ristorante nel centro.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Cosa ordina la madre?",
+      "a": "La pizza.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Cosa beve Carla?",
+      "a": "Un'aranciata.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Vero o falso: La mamma prepara il pranzo la domenica.",
+      "a": "Falso (pranzano fuori casa).",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Vero o falso: La famiglia pranza a casa.",
+      "a": "Falso (pranza in un ristorante).",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Vero o falso: Alessio prende una pizza.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Vero o falso: Carla beve acqua.",
+      "a": "Falso (beve un'aranciata).",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con il participio passato: Ieri io sono ………… (andare) dal medico.",
+      "a": "andato",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con il participio passato: Stamattina i ragazzi hanno ………… (giocare) a calcio.",
+      "a": "giocato",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con il participio passato: Domenica scorsa, la mia famiglia ha ………… (cenare) al ristorante.",
+      "a": "cenato",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con il participio passato: Carlo, perché non sei ………… (venire) a scuola ieri?",
+      "a": "venuto",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con il participio passato: Due giorni fa, noi abbiamo ………… (presentare) il nostro progetto.",
+      "a": "presentato",
+      "src": "Unità 3 — settimana 13, pasti e testo sul ristorante (p. 63–64)"
+    },
+    {
+      "q": "Completa con: giocato – preparato – mangiato – stata – andati. Ieri io e mia sorella siamo ………… dai nonni alle 8:00 di mattina. La nonna è ………… molto felice e ha ………… una buona colazione. Noi abbiamo ………… e poi abbiamo ………… con il cane dei nonni nel giardino.",
+      "a": "siamo andati; è stata; ha preparato; abbiamo mangiato; abbiamo giocato",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (Ieri – guardare)",
+      "a": "Ieri ho guardato un film alla televisione.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (cenare – ristorante)",
+      "a": "Ieri sera ho cenato in un ristorante con la famiglia.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (dormire – dieci)",
+      "a": "Ieri ho dormito dieci ore.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: secondo te il pranzo è il pasto più importante della giornata; racconta a che ora pranzi e dove, con chi pranzi, che cosa mangi e bevi.",
+      "a": "Esempio: Secondo me il pranzo è il pasto più importante. Pranzo all'una e mezza a casa con la mia famiglia. Mangio la pasta, la carne e la verdura e bevo acqua. Dopo il pranzo mangio un frutto e mi riposo un po'.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Silvia, ho saputo che hai pranzato in un ristorante nuovo ieri. Dov'è questo ristorante? A che ora apre? Quali piatti offre? Sara»",
+      "a": "Esempio: Ciao Sara, il ristorante è in centro, vicino alla stazione. Apre a mezzogiorno e chiude alle undici di sera. Offre la pizza, la pasta, il pollo arrosto e molti dolci.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Completa con: pagato – mangiato – cenato – bevuto (Gruppo A). Ieri Maria ha ………… al ristorante. Ha ………… gli spaghetti e la bistecca e ha ………… succo di frutta. Alla fine ha ………… con la carta di credito.",
+      "a": "ha cenato; ha mangiato; ha bevuto; ha pagato",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Ho cenato con i miei amici.»",
+      "a": "Con chi hai cenato?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Sono arrivato al cinema alle 6.»",
+      "a": "A che ora sei arrivato al cinema?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «La madre ha preparato una buona pizza.»",
+      "a": "Che cosa ha preparato la madre?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (colazione – bar)",
+      "a": "Faccio colazione al bar ogni mattina.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (carta di credito – pagare)",
+      "a": "Ho pagato il conto con la carta di credito.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (cappuccino – prendere)",
+      "a": "Prendo un cappuccino al bar la mattina.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Completa con: bevuto – mangiato – deciso – andato (Gruppo B). Ieri io ho ………… di pranzare fuori casa. Sono ………… al ristorante. Ho ………… gli spaghetti e la bistecca e ho ………… succo di frutta.",
+      "a": "ho deciso; sono andato; ho mangiato; ho bevuto",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Vorrei gli spaghetti al pomodoro.»",
+      "a": "Che cosa desidera / Che cosa prende per primo?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «I pasti principali sono tre.»",
+      "a": "Quanti sono i pasti principali in Italia?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Pago il conto con la carta di credito.»",
+      "a": "Come paghi il conto?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (succo di limone – freddo)",
+      "a": "Mi piace bere un succo di limone freddo.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (fuori casa – cenare)",
+      "a": "Il sabato sera ceno fuori casa con gli amici.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (pizzeria – mangiare)",
+      "a": "In pizzeria mangio sempre la pizza margherita.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Completa con: bevuto – mangiato – fatto – andato (Gruppo C). Ieri ho ………… colazione a casa con la famiglia. A colazione ho ………… e ho ………… un cappuccino. Poi sono ………… a scuola.",
+      "a": "ho fatto; ho mangiato; ho bevuto; sono andato",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Gli italiani fanno colazione tra le 7:00 e le 9:00.»",
+      "a": "A che ora fanno colazione gli italiani?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Faccio colazione a casa.»",
+      "a": "Dove fai colazione?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Prendo il caffè alle 8.00 di mattina.»",
+      "a": "A che ora prendi il caffè?",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (preferire – verdura)",
+      "a": "Preferisco la verdura alla carne.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (pollo arrosto – mangiare)",
+      "a": "Ieri ho mangiato il pollo arrosto.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (bere – succo)",
+      "a": "Bevo un succo di frutta a colazione.",
+      "src": "Unità 3 — settimana 13, passato prossimo e compito (p. 65)"
+    },
+    {
+      "q": "Completa il dialogo: Mamma: Buonasera, Carla! Com'è stata la giornata? Carla: (1) ………… . Mamma: Cosa hai fatto? Carla: Ho passato la giornata in centro e (2) ………… . Mamma: (3) …………? Carla: Ho pranzato con Silvia. Mamma: Che cosa hai ordinato per un primo? Carla: (4) ………… . Mamma: I piatti sono stati buoni? Carla: (5) ………… .",
+      "a": "1 È stata una bella giornata. — 2 ho pranzato in un ristorante. — 3 Con chi hai pranzato? — 4 Ho ordinato gli spaghetti al pomodoro. — 5 Sì, sono stati buonissimi.",
+      "src": "Unità 3 — Primo periodo, settimana 14 (p. 68)"
+    },
+    {
+      "q": "Che cosa ha ordinato Alessio?",
+      "a": "Ha ordinato le penne all'arrabbiata e la cotoletta alla milanese.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Come sono stati i piatti?",
+      "a": "Sono stati saporiti e buonissimi.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Il ristorante è rumoroso?",
+      "a": "No, il ristorante è stato molto tranquillo e accogliente.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Vero o falso: Il quartiere dove abita Carla è tranquillo.",
+      "a": "Falso (è vivace e rumoroso).",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Vero o falso: Gli spaghetti al pomodoro sono un primo piatto.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Vero o falso: Sara ha ordinato la bistecca alla griglia.",
+      "a": "Falso (ha ordinato le penne all'arrabbiata e la cotoletta).",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Vero o falso: I piatti sono stati buoni.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (ieri – ordinare)",
+      "a": "Ieri ho ordinato una pizza al ristorante.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (spaghetti – primo)",
+      "a": "Gli spaghetti al pomodoro sono un primo piatto.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (stamattina – colazione)",
+      "a": "Stamattina ho fatto colazione al bar.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: sei andato al tuo ristorante preferito ieri; racconta con chi sei andato, quali piatti hai ordinato e com'è il ristorante.",
+      "a": "Esempio: Ieri sono andato al mio ristorante preferito con la mia famiglia. Ho ordinato gli spaghetti ai frutti di mare e il pesce arrosto. Il ristorante è piccolo, tranquillo e accogliente, vicino al mare. I piatti sono stati buonissimi.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Silvia, domani dopo la scuola andiamo a mangiare, secondo te… Dove possiamo mangiare? Quali piatti preferisci? Cosa facciamo dopo pranzo? Maria»",
+      "a": "Esempio: Ciao Maria, possiamo mangiare in una pizzeria vicino a scuola. Io preferisco la pizza margherita e un gelato. Dopo pranzo possiamo fare una passeggiata in centro o andare al cinema.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Coniuga al passato prossimo (Gruppo A): Ieri io e mia sorella Sara siamo andati a un ristorante qui vicino. Prima noi ………… (chiamare) il cameriere. Io ………… (ordinare) una pizza margherita. Mia sorella ………… (prendere) una pizza quattro formaggi. Alla fine noi ………… (chiedere) un dolce.",
+      "a": "abbiamo chiamato; ho ordinato; ha preso; abbiamo chiesto",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Sono andato in una pizzeria qui vicino.»",
+      "a": "Dove sei andato?",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Sono andata con la famiglia.»",
+      "a": "Con chi sei andata?",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «La pizzeria è tranquilla e accogliente.»",
+      "a": "Com'è la pizzeria?",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: fare colazione",
+      "a": "La mattina faccio colazione con il latte e il pane.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: stamattina",
+      "a": "Stamattina sono andato a scuola in autobus.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: preferito",
+      "a": "La pizza è il mio piatto preferito.",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Coniuga al passato prossimo (Gruppo B): Ieri Carlo e suo cugino Mario sono andati in una pizzeria in centro. Prima loro ………… (prendere) il menù. Carlo ………… (ordinare) una pizza napoletana e Mario ………… (preferire) una pizza quattro formaggi. Alla fine loro ………… (pagare) con la carta.",
+      "a": "hanno preso; ha ordinato; ha preferito; hanno pagato",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Ieri sono andato in pizzeria con gli amici.»",
+      "a": "Con chi sei andato in pizzeria?",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Ho ordinato una pizza margherita.»",
+      "a": "Che cosa hai ordinato?",
+      "src": "Unità 3 — settimana 14, post di Carla (p. 69–71)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Sì, la pizzeria è tranquilla.»",
+      "a": "La pizzeria è tranquilla?",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: supermercato",
+      "a": "Compro il pane al supermercato.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: la settimana scorsa",
+      "a": "La settimana scorsa sono andato al ristorante con i miei amici.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: preparare",
+      "a": "Mia madre ha preparato una buona cena.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Coniuga al passato prossimo (Gruppo C): Ieri gli amici di Chiara sono andati al nuovo ristorante. Prima Chiara ………… (prendere) il menù. Carlo e Sara ………… (ordinare) una pizza napoletana ma Chiara ………… (chiedere) una pizza quattro formaggi. Alla fine loro ………… (mangiare) un gelato.",
+      "a": "ha preso; hanno ordinato; ha chiesto; hanno mangiato",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Ieri ho pranzato a casa.»",
+      "a": "Dove hai pranzato ieri?",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Ho mangiato gli spaghetti al pomodoro e la bistecca alla griglia.»",
+      "a": "Che cosa hai mangiato?",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Sì, la mamma ha preparato il pranzo.»",
+      "a": "Chi ha preparato il pranzo?",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase al passato con la parola: cenare",
+      "a": "Ieri sera ho cenato in pizzeria con i miei amici.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase al passato con la parola: ieri sera",
+      "a": "Ieri sera ho guardato un film con mia sorella.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Scrivi una frase al passato con la parola: buono",
+      "a": "La pizza è stata buonissima.",
+      "src": "Unità 3 — Terzo periodo, settimana 14, Gruppi B e C (p. 73)"
+    },
+    {
+      "q": "Completa: La pizza con il salame piccante si chiama pizza …………",
+      "a": "Diavola",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Completa: La torta al cioccolato è un dolce molto …………",
+      "a": "dolce",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Completa: La pizza classica con pomodoro e mozzarella è la …………",
+      "a": "Margherita",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Completa: Questo piatto ha troppo sale, è molto …………",
+      "a": "salato",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Completa il dialogo: A: Ciao Alessio, dove andate a cena stasera tu e i tuoi amici? B: Andiamo in pizzeria. Il sabato sera ci piace sempre mangiare la (1) …………! A: Che bello! E tu cosa preferisci ordinare di solito? B: Io prendo quasi sempre una Margherita con le (2) ………… fritte. A: E i tuoi amici Marco e Luca cosa mangiano? B: Loro (3) ………… la pizza ai quattro formaggi. A: Prendete anche qualcosa dopo la pizza? B: Sì, dopo mangiamo sempre un bel (4) ………… artigianale! A: Buona cena e buon divertimento allora! B: (5) ………… mille!",
+      "a": "1 pizza 2 patatine 3 prendono 4 gelato 5 Grazie",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Quando esce Alessio con i suoi amici per andare a cena?",
+      "a": "Il sabato sera.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Come si chiama la pizzeria dove vanno Alessio e i suoi amici?",
+      "a": "Si chiama «Da Mario».",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Che cosa prendono da mangiare Alessio e i suoi amici dopo la pizza?",
+      "a": "Un buon gelato artigianale.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Vero o falso: Alessio ha diciassette anni e vive a Milano.",
+      "a": "Falso (vive a Roma).",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Vero o falso: La pizza preferita di Alessio è la Margherita con le patatine fritte.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Vero o falso: Marco e Luca ordinano la pizza Margherita.",
+      "a": "Falso (ordinano la quattro formaggi).",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Vero o falso: Per Alessio, la cena con gli amici è il momento più bello della settimana.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (mangiare – piatto)",
+      "a": "Mi piace mangiare un piatto di pasta a pranzo.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (vorrei – margherita)",
+      "a": "Vorrei una pizza Margherita, per favore.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (saltare – cena)",
+      "a": "Non salto mai la cena.",
+      "src": "Unità 3 — settimana 15, tipi di pizza e testo di Alessio (p. 74–76)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: sei andato a cenare in un ristorante italiano ieri; racconta dov'è questo ristorante, con chi sei andato e con quale mezzo siete andati.",
+      "a": "Esempio: Ieri sono andato a cenare in un ristorante italiano in centro, vicino al teatro. Sono andato con la mia famiglia. Siamo andati in macchina perché il ristorante è un po' lontano. Abbiamo mangiato la pizza e il tiramisù.",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao! Mi hanno detto che ami molto viaggiare. Quale città vuoi visitare? Con chi vuoi andare? Che cosa vuoi vedere e fare durante il viaggio? Un abbraccio, Roberta»",
+      "a": "Esempio: Ciao Roberta, voglio visitare Roma con i miei amici. Voglio vedere il Colosseo, i musei e le fontane, e voglio mangiare la pizza e il gelato italiano. Restiamo una settimana e facciamo molte foto.",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il mio piatto preferito è la pasta.»",
+      "a": "Qual è il tuo piatto preferito?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «A me piace il cibo piccante.»",
+      "a": "Ti piace il cibo piccante?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Ieri ho preparato una pizza deliziosa da sola.»",
+      "a": "Che cosa hai preparato ieri?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «No, non mangio mai la carne.»",
+      "a": "Mangi la carne?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Per mangiare la pizza vado in pizzeria.»",
+      "a": "Dove vai per mangiare la pizza?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Vorrei un piatto di lasagna.»",
+      "a": "Che cosa desidera / Che cosa vorresti?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «A me piace il pesce alla griglia.»",
+      "a": "Ti piace il pesce?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Preferisco la pizza napoletana.»",
+      "a": "Quale pizza preferisci?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «No, non mangio mai dopo le 19:00.»",
+      "a": "Mangi dopo le 19:00?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La nonna ha preparato questo piatto per me.»",
+      "a": "Chi ha preparato questo piatto per te?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il mio piatto preferito sono gli spaghetti al pomodoro.»",
+      "a": "Qual è il tuo piatto preferito?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «A Carla piace molto mangiare i piatti egiziani.»",
+      "a": "Che cosa piace mangiare a Carla?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Preferisco cenare a casa con la famiglia.»",
+      "a": "Dove preferisci cenare?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «No, non assaggio mai il cibo cinese.»",
+      "a": "Assaggi il cibo cinese?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «I ragazzi hanno ordinato due pizze.»",
+      "a": "Che cosa hanno ordinato i ragazzi?",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Completa con la parola adatta: Nel fine settimana vado in ………… per fare allenamento e correre.",
+      "a": "palestra",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Completa con la parola adatta: Sabato pomeriggio guardiamo la ………… di calcio alla televisione.",
+      "a": "partita",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Completa con la parola adatta: Ascoltare la ………… classica mi aiuta molto a rilassarmi.",
+      "a": "musica",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Completa con la parola adatta: Quando fa bello, preferiamo fare una passeggiata al ………… con i cani.",
+      "a": "parco",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Completa il dialogo: A: Ciao Omar, cosa fate di bello questo pomeriggio tu e i tuoi amici? B: Andiamo al campo sportivo. Il venerdì ci piace sempre giocare a (1) …………! A: Che bello! E tu in quale ruolo preferisci giocare? B: Io gioco quasi sempre come (2) ………… perché mi piace segnare i gol. A: E i tuoi amici Tarek e Youssef dove giocano? B: Loro (3) ………… stare in difesa. A: Fate qualcosa anche dopo la partita? B: Sì, dopo andiamo al bar del club a bere un (4) ………… di frutta fresco! A: Buon divertimento e buona partita allora! B: (5) ………… mille!",
+      "a": "1 calcio 2 attaccante 3 preferiscono 4 succo 5 Grazie",
+      "src": "Unità 3 — settimana 15, compito e domande (p. 77–79)"
+    },
+    {
+      "q": "Quando si incontrano Omar e i suoi amici per giocare a calcio?",
+      "a": "Il venerdì pomeriggio, al club sportivo vicino a casa di Omar.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "In quale ruolo gioca Omar durante la partita?",
+      "a": "Gioca come attaccante.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Cosa fanno Omar e i suoi amici dopo la partita?",
+      "a": "Vanno al bar del club a bere un succo di frutta e parlano dei loro calciatori preferiti.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Vero o falso: Omar ha sedici anni e vive ad Alessandria.",
+      "a": "Falso (vive al Cairo).",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Vero o falso: Il club sportivo si trova vicino alla casa di Omar.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Vero o falso: Tarek e Youssef preferiscono giocare come attaccanti.",
+      "a": "Falso (preferiscono stare in difesa).",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Vero o falso: Dopo la partita i ragazzi bevono un succo di frutta fresco.",
+      "a": "Vero.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (cucinare – amici)",
+      "a": "Mi piace cucinare per i miei amici.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (ristorante – pranzo)",
+      "a": "Ieri ho pranzato in un ristorante con la famiglia.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (pizza – calda)",
+      "a": "Mi piace mangiare la pizza calda.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: la pizza margherita è famosa in tutto il mondo; racconta che tipo di pizza ti piace di più, se preferisci mangiarla a casa o fuori e con chi vai di solito.",
+      "a": "Esempio: Mi piace molto la pizza Margherita, ma preferisco la pizza con le verdure. Preferisco mangiarla fuori, in pizzeria, perché è più buona e calda. Di solito vado a mangiare la pizza con i miei amici il sabato sera.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Maria, so che ami molto i piatti egiziani… Quale piatto egiziano preferisci di più? Quando hai mangiato questo piatto per la prima volta? E dove? Sara»",
+      "a": "Esempio: Ciao Sara, il piatto egiziano che preferisco è il molokhia con il riso. L'ho mangiato per la prima volta a casa di mia nonna, quando ero piccolo. Ancora oggi è il mio piatto preferito.",
+      "src": "Unità 3 — settimana 16, testo di Omar e grammatica (p. 81–84)"
+    },
+    {
+      "q": "Completa al passato prossimo (Gruppo A): Venerdì scorso io e Marco (partire) ………… presto per Alessandria. Noi (rimanere) ………… al mare tutto il giorno e poi la sera Marco (tornare) ………… a casa stanco.",
+      "a": "siamo partiti; siamo rimasti; è tornato",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il gelato alla fragola è molto fresco.»",
+      "a": "Com'è il gelato alla fragola?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Ieri siamo tornati a casa alle otto.»",
+      "a": "A che ora siete tornati a casa ieri?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: calde",
+      "a": "Le pizze sono ancora calde, mangiamole!",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: ristorante",
+      "a": "Il ristorante vicino al mare è molto buono.",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Completa al passato prossimo (Gruppo B): Ieri le ragazze (andare) ………… in centro a fare spese. Loro (entrare) ………… in un bel negozio e Maria (comperare) ………… un vestito rosso.",
+      "a": "sono andate; sono entrate; ha comperato",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Preferisco la pasta al pomodoro.»",
+      "a": "Quale primo preferisci?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Omar è uscito con gli amici alle nove.»",
+      "a": "A che ora è uscito Omar con gli amici?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: freddo",
+      "a": "Mi piace bere un succo freddo d'estate.",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: cenare",
+      "a": "Ieri sera abbiamo cenato in pizzeria.",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Completa al passato prossimo (Gruppo C): Ieri sera i miei genitori (arrivare) ………… tardi dal lavoro. Mio padre (restare) ………… in salotto e la mamma (preparare) ………… una cena veloce per tutti.",
+      "a": "sono arrivati; è restato; ha preparato",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «La lasagna è un piatto squisito.»",
+      "a": "Com'è la lasagna?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Siamo arrivati al club alle quattro.»",
+      "a": "A che ora siete arrivati al club?",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: amaro",
+      "a": "Il caffè amaro mi piace molto.",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: bar",
+      "a": "Facciamo colazione al bar ogni mattina.",
+      "src": "Unità 3 — Terzo periodo, Gruppi A, B, C (p. 85–86)"
     }
   ]
 }

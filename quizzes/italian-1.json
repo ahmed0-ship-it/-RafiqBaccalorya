@@ -504,6 +504,1158 @@
       "explain": "« Faccio il bagno dentro la doccia » — l'opzione corretta è « dentro ».",
       "ar": "dentro = جوه.",
       "src": "Test Finale, p. 41"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ragazzi, ………… i libri d'italiano? Sì, abbiamo i libri d'italiano.",
+      "options": [
+        "ho",
+        "avete",
+        "abbiamo",
+        "hanno"
+      ],
+      "answer": 1,
+      "explain": "„Ragazzi“ = voi: avete.",
+      "ar": "مع ragazzi (جمع مخاطب): avete.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il professore ………… fuori città.",
+      "options": [
+        "abito",
+        "abitiamo",
+        "abitano",
+        "abita"
+      ],
+      "answer": 3,
+      "explain": "Soggetto singolare: il professore abita.",
+      "ar": "فاعل مفرد → abita.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I nonni di Maria sono …………",
+      "options": [
+        "brasiliano",
+        "brasiliana",
+        "brasiliani",
+        "brasiliane"
+      ],
+      "answer": 2,
+      "explain": "„I nonni“ è maschile plurale: brasiliani.",
+      "ar": "جمع مذكر → brasiliani.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… chiavi di casa sono piccole.",
+      "options": [
+        "Gli",
+        "La",
+        "I",
+        "Le"
+      ],
+      "answer": 3,
+      "explain": "„chiavi“ è femminile plurale: Le chiavi.",
+      "ar": "chiavi جمع مؤنث → Le.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo e Bob ………… amici.",
+      "options": [
+        "sono",
+        "siamo",
+        "sei",
+        "siete"
+      ],
+      "answer": 0,
+      "explain": "„Paolo e Bob“ = loro: sono.",
+      "ar": "فاعل جمع غائب → sono.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Fatma ha ………… amica italiana.",
+      "options": [
+        "un",
+        "un'",
+        "uno",
+        "una"
+      ],
+      "answer": 1,
+      "explain": "„amica“ comincia per vocale: un'amica.",
+      "ar": "قبل حرف متحرك مؤنث: un'.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Sofia ed io ………… insieme.",
+      "options": [
+        "studiamo",
+        "studi",
+        "studiano",
+        "studiate"
+      ],
+      "answer": 0,
+      "explain": "„Sofia ed io“ = noi: studiamo.",
+      "ar": "أنا وصوفيا → noi: studiamo.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… sport di squadra sono interessanti.",
+      "options": [
+        "Il",
+        "Lo",
+        "Gli",
+        "I"
+      ],
+      "answer": 2,
+      "explain": "„sport“ comincia per s + consonante, plurale: Gli sport.",
+      "ar": "sport جمع → Gli.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mio padre a casa ………… alle sei.",
+      "options": [
+        "torno",
+        "torna",
+        "torni",
+        "tornano"
+      ],
+      "answer": 1,
+      "explain": "„Mio padre“ = lui: torna.",
+      "ar": "مفرد غائب → torna.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Io e Carla siamo …………",
+      "options": [
+        "spagnole",
+        "spagnola",
+        "spagnolo",
+        "spagnoli"
+      ],
+      "answer": 0,
+      "explain": "Due ragazze: spagnole.",
+      "ar": "بنتين → spagnole.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mia madre è ………… insegnante.",
+      "options": [
+        "uno",
+        "un",
+        "un'",
+        "una"
+      ],
+      "answer": 2,
+      "explain": "„insegnante“ comincia per vocale: un'insegnante.",
+      "ar": "قبل متحرك: un'.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo, da dove …………?",
+      "options": [
+        "vieni",
+        "viene",
+        "veniamo",
+        "vengo"
+      ],
+      "answer": 0,
+      "explain": "„Paolo“ = tu: da dove vieni?",
+      "ar": "مخاطب مفرد → vieni.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… lezioni di storia sono facili.",
+      "options": [
+        "Gli",
+        "I",
+        "Le",
+        "La"
+      ],
+      "answer": 2,
+      "explain": "„lezioni“ è femminile plurale: Le lezioni.",
+      "ar": "جمع مؤنث → Le.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Forse Marta ha ………… problema.",
+      "options": [
+        "uno",
+        "un",
+        "un'",
+        "una"
+      ],
+      "answer": 1,
+      "explain": "„problema“ è maschile: un problema.",
+      "ar": "problema مذكر → un.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Io e Maria ………… la casa oggi.",
+      "options": [
+        "pulisco",
+        "puliamo",
+        "puliscono",
+        "pulite"
+      ],
+      "answer": 1,
+      "explain": "„Io e Maria“ = noi: puliamo.",
+      "ar": "أنا وماريا → noi: puliamo.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ragazzi, perché non ………… i compiti?",
+      "options": [
+        "fanno",
+        "facciamo",
+        "fai",
+        "fate"
+      ],
+      "answer": 3,
+      "explain": "„Ragazzi“ = voi: fate.",
+      "ar": "مخاطب جمع → fate.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Signor Carlo, di dove …………?",
+      "options": [
+        "sei",
+        "è",
+        "siete",
+        "siamo"
+      ],
+      "answer": 1,
+      "explain": "„Signor Carlo“ = lui (forma di cortesia): di dove è?",
+      "ar": "صيغة الاحترام للمفرد → è.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Voglio ………… al mare con gli amici.",
+      "options": [
+        "vado",
+        "vai",
+        "andare",
+        "va"
+      ],
+      "answer": 2,
+      "explain": "Dopo „voglio“ si usa l'infinito: andare.",
+      "ar": "بعد volere: المصدر andare.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Gli studenti devono ………… per gli esami.",
+      "options": [
+        "studiare",
+        "studiano",
+        "studiate",
+        "studiamo"
+      ],
+      "answer": 0,
+      "explain": "Dopo „devono“ si usa l'infinito: studiare.",
+      "ar": "بعد dovere: المصدر.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il fine settimana tutta la famiglia ………… insieme.",
+      "options": [
+        "escono",
+        "esce",
+        "uscire",
+        "esci"
+      ],
+      "answer": 1,
+      "explain": "„la famiglia“ è singolare: esce.",
+      "ar": "فاعل مفرد → esce.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Gruppo A: Isabella va a scuola ogni giorno in …………",
+      "options": [
+        "autobus",
+        "bicicletta",
+        "treno",
+        "macchina"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „va a scuola con la madre in macchina“.",
+      "ar": "في النص: بتروح بالعربية مع مامتها.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quanti anni ha Sofia?",
+      "options": [
+        "15 anni",
+        "12 anni",
+        "11 anni",
+        "13 anni"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „ha quindici anni“.",
+      "ar": "في النص: عندها ١٥ سنة.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi è il compagno sportivo?",
+      "options": [
+        "Sofia",
+        "Martina",
+        "Antonio",
+        "Isabella"
+      ],
+      "answer": 2,
+      "explain": "Antonio ama lo sport e gioca sempre a calcio.",
+      "ar": "أنطونيو بيحب الرياضة.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I compagni di Isabella sono …………",
+      "options": [
+        "italiani",
+        "interessanti",
+        "americani",
+        "inglesi"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Tutti i compagni sono interessanti.“",
+      "ar": "في النص: كل الأصحاب مشوّقين.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Gruppo B: Come va Mario a scuola ogni giorno?",
+      "options": [
+        "In autobus",
+        "In bicicletta",
+        "In treno",
+        "In macchina"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „va a scuola con il padre in macchina“.",
+      "ar": "في النص: بالعربية مع أبوه.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quanti anni ha Paolo?",
+      "options": [
+        "11 anni",
+        "12 anni",
+        "15 anni",
+        "13 anni"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „ha quindici anni“.",
+      "ar": "في النص: ١٥ سنة.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il compagno sportivo è …………",
+      "options": [
+        "Carla",
+        "Federico",
+        "Paolo",
+        "Mario"
+      ],
+      "answer": 1,
+      "explain": "Federico ama lo sport e gioca sempre a calcio.",
+      "ar": "فيديريكو بيحب الرياضة.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I compagni di Mario sono …………",
+      "options": [
+        "italiani",
+        "interessanti",
+        "americani",
+        "inglesi"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Tutti i compagni sono interessanti.“",
+      "ar": "في النص: كلهم مشوّقين.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Gruppo C: Dov'è la scuola di Giulia?",
+      "options": [
+        "In città",
+        "Fuori città",
+        "Vicino a casa",
+        "in centro di Roma"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „la scuola è in centro“, quindi in città.",
+      "ar": "المدرسة في السنتر → في المدينة.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ogni mattina Giulia e la madre prendono …………",
+      "options": [
+        "il treno",
+        "la macchina",
+        "il metrò",
+        "l'autobus"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „va a scuola con la madre in autobus“.",
+      "ar": "في النص: بالأتوبيس.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi ama lo sport?",
+      "options": [
+        "Giulia",
+        "Martina",
+        "Anna",
+        "Silvia"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „Silvia è spagnola e ama lo sport“.",
+      "ar": "سيلفيا بتحب الرياضة.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Le compagne nuove di Giulia sono …………",
+      "options": [
+        "cinque",
+        "due",
+        "tre",
+        "quattro"
+      ],
+      "answer": 2,
+      "explain": "Martina, Anna e Silvia: tre compagne.",
+      "ar": "تلاتة: مارتينا وآنا وسيلفيا.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Che cosa c'è vicino a casa di Paolo?",
+      "options": [
+        "Un ristorante",
+        "Una farmacia",
+        "Una scuola",
+        "Un cinema"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Vicino a casa sua c'è una farmacia“.",
+      "ar": "في النص: جنب بيته صيدلية.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Con chi va al bar?",
+      "options": [
+        "Da solo",
+        "Con molti amici",
+        "Con Gianni",
+        "Con la mamma"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „fa colazione ogni giorno con il suo amico Gianni“.",
+      "ar": "مع صاحبه جياني.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dov'è la fermata dell'autobus?",
+      "options": [
+        "Vicino alla banca",
+        "Davanti al parco",
+        "Vicino alla casa di Paolo",
+        "Dietro la farmacia"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „La fermata dell'autobus è vicino alla sua casa“.",
+      "ar": "موقف الأتوبيس جنب بيته.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mia nonna deve andare ………… dentista.",
+      "options": [
+        "al",
+        "dal",
+        "del",
+        "nel"
+      ],
+      "answer": 1,
+      "explain": "Andare dal dentista (da + il = dal).",
+      "ar": "عند الدكتور: dal dentista.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Amir vuole andare ………… biblioteca della scuola per prendere in prestito un libro.",
+      "options": [
+        "in",
+        "nel",
+        "nella",
+        "nello"
+      ],
+      "answer": 0,
+      "explain": "„andare in biblioteca“ (luogo con in).",
+      "ar": "in biblioteca.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Carlo, andiamo ………… mangiare qualche panino?",
+      "options": [
+        "al",
+        "a",
+        "allo",
+        "all'"
+      ],
+      "answer": 1,
+      "explain": "Davanti a un verbo si usa „a“: andiamo a mangiare.",
+      "ar": "قبل الفعل: a + المصدر.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Oggi c'è una partita importante, Luca e gli amici vanno ………… stadio.",
+      "options": [
+        "a",
+        "alla",
+        "all'",
+        "allo"
+      ],
+      "answer": 3,
+      "explain": "„stadio“ comincia per s + consonante: allo stadio.",
+      "ar": "stadio → allo.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ragazzi, che ne dite di andare ………… montagna?",
+      "options": [
+        "da",
+        "di",
+        "a",
+        "in"
+      ],
+      "answer": 3,
+      "explain": "„andare in montagna“.",
+      "ar": "in montagna.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo l'indirizzo, dico:",
+      "options": [
+        "Scusi, sa dov'è la pizzeria?",
+        "La pizzeria è grande?",
+        "La pizzeria è vicino al ristorante.",
+        "Com'è la pizzeria?"
+      ],
+      "answer": 0,
+      "explain": "Chiedere l'indirizzo: „Scusi, sa dov'è …?“",
+      "ar": "السؤال عن العنوان: Scusi, dov'è…?",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Il cinema è qui vicino, Lei può andare a piedi.» quando …………",
+      "options": [
+        "chiedo l'indirizzo.",
+        "chiedo il mezzo di trasporto.",
+        "descrivo la strada.",
+        "descrivo il cinema."
+      ],
+      "answer": 2,
+      "explain": "La frase descrive come arrivare: descrivo la strada.",
+      "ar": "وصف الطريق.",
+      "src": "Secondo periodo — settimana 2 (p. 12)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Marco abita in un palazzo di …………",
+      "options": [
+        "4 piani",
+        "5 piani",
+        "6 piani",
+        "7 piani"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „un palazzo antico di cinque piani“.",
+      "ar": "في النص: عمارة خمس أدوار.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il palazzo di Marco è …………",
+      "options": [
+        "nuovo",
+        "moderno",
+        "vecchio",
+        "brutto"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „un palazzo antico“ = vecchio.",
+      "ar": "antico = قديم.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La nonna di Marco abita …………",
+      "options": [
+        "in un altro palazzo",
+        "in una villa",
+        "in un palazzo vicino",
+        "nello stesso palazzo"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „Al primo piano abita sua nonna“.",
+      "ar": "جدته في نفس العمارة، الدور الأول.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Alla stazione ………… molti treni.",
+      "options": [
+        "è",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": 2,
+      "explain": "Plurale: ci sono molti treni.",
+      "ar": "جمع → ci sono.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel giardino ………… una bella fontana.",
+      "options": [
+        "è",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": 1,
+      "explain": "Singolare: c'è una fontana.",
+      "ar": "مفرد → c'è.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel soggiorno ………… un grande divano.",
+      "options": [
+        "è",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": 1,
+      "explain": "Singolare: c'è un divano.",
+      "ar": "مفرد → c'è.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "it",
+      "q": "In cucina ………… un grande tavolo di legno.",
+      "options": [
+        "è",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": 1,
+      "explain": "Singolare: c'è un tavolo.",
+      "ar": "مفرد → c'è.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Vicino al palazzo ………… un parcheggio.",
+      "options": [
+        "è",
+        "c'è",
+        "ci sono",
+        "sono"
+      ],
+      "answer": 1,
+      "explain": "Singolare: c'è un parcheggio.",
+      "ar": "مفرد → c'è.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando descrivo la casa, dico:",
+      "options": [
+        "Com'è la tua casa?",
+        "Abito a casa dei nonni.",
+        "Di chi è questa casa?",
+        "La mia casa è grande."
+      ],
+      "answer": 3,
+      "explain": "Descrivere = dire com'è: „La mia casa è grande.“",
+      "ar": "الوصف: البيت كبير.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Alessio abita in un appartamento di 4 camere.» quando …………",
+      "options": [
+        "descrivo Alessio.",
+        "descrivo la famiglia di Alessio.",
+        "descrivo l'appartamento di Alessio.",
+        "indico l'indirizzo di Alessio."
+      ],
+      "answer": 2,
+      "explain": "La frase descrive l'appartamento.",
+      "ar": "الجملة بتوصف الشقة.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La camera di Paolo non è …………",
+      "options": [
+        "disordinata",
+        "comoda",
+        "tranquilla",
+        "bella"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „La camera di Paolo è ordinata, pulita“.",
+      "ar": "أوضته مرتّبة مش مكرّكة.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La camera di Fabio è piena di …………",
+      "options": [
+        "piante",
+        "libri",
+        "quaderni",
+        "giocattoli"
+      ],
+      "answer": 3,
+      "explain": "Nel testo: „la camera di suo fratello Fabio è spesso disordinata e piena di giocattoli“.",
+      "ar": "أوضة فابيو مليانة عرايس.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 86,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo mette la pianta …………",
+      "options": [
+        "sulla scrivania",
+        "vicino alla finestra",
+        "dietro la porta",
+        "sul letto"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Vicino alla finestra c'è una pianta“.",
+      "ar": "الزرعة جنب الشباك.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 87,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La libreria è ………… alla scuola.",
+      "options": [
+        "di fronte",
+        "a sinistra",
+        "a destra",
+        "lontano"
+      ],
+      "answer": 0,
+      "explain": "„di fronte a“ indica la posizione davanti.",
+      "ar": "di fronte = قصاد.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 88,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… al televisore c'è il telecomando.",
+      "options": [
+        "Lontano",
+        "A destra",
+        "A sinistra",
+        "Accanto"
+      ],
+      "answer": 3,
+      "explain": "„accanto a“ = vicino.",
+      "ar": "accanto = جنب.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 89,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Abito ………… dal centro della città.",
+      "options": [
+        "a sinistra",
+        "vicino",
+        "lontano",
+        "davanti"
+      ],
+      "answer": 2,
+      "explain": "„lontano da“ = a grande distanza.",
+      "ar": "lontano = بعيد.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 90,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il divano è ………… della porta.",
+      "options": [
+        "a destra",
+        "di fronte",
+        "lontano",
+        "davanti"
+      ],
+      "answer": 3,
+      "explain": "„davanti a“ = di fronte, molto vicino.",
+      "ar": "davanti = قدام.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 91,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il cestino è ………… la scrivania.",
+      "options": [
+        "lontano",
+        "vicino",
+        "sotto",
+        "a destra"
+      ],
+      "answer": 2,
+      "explain": "Il cestino sta sotto la scrivania.",
+      "ar": "سلة المهملات تحت المكتب.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 92,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando localizzo un oggetto nello spazio, dico:",
+      "options": [
+        "Le magliette sono belle.",
+        "Dove sono le magliette?",
+        "Le magliette sono dentro l'armadio.",
+        "Come sono le magliette?"
+      ],
+      "answer": 2,
+      "explain": "Localizzare = dire dove sta: „dentro l'armadio“.",
+      "ar": "تحديد المكان: جوّه الدولاب.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 93,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Il comodino è a destra del letto» quando …………",
+      "options": [
+        "chiedo l'indirizzo.",
+        "localizzo il comodino.",
+        "indico l'indirizzo.",
+        "localizzo il letto."
+      ],
+      "answer": 1,
+      "explain": "La frase dice dov'è il comodino.",
+      "ar": "بيحدد مكان الكومودينو.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "n": 94,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Cosa controlla il computer nella casa di Salma?",
+      "options": [
+        "Le luci e il condizionatore",
+        "Solo la televisione",
+        "Il frigorifero",
+        "La porta"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „un computer controlla le luci e il condizionatore“.",
+      "ar": "الكمبيوتر بيتحكم في النور والتكييف.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "n": 95,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi aiuta a ordinare la spesa online?",
+      "options": [
+        "Il computer",
+        "Il tablet",
+        "Il frigorifero",
+        "Il forno"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „un tablet aiuta sua madre a ordinare la spesa online“.",
+      "ar": "التابلت بيساعد في طلب المشتريات.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "n": 96,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Salma ama la sua casa perché è …………",
+      "options": [
+        "vecchia",
+        "comoda",
+        "piccola",
+        "scomoda"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „è moderna e comoda“.",
+      "ar": "حديثة ومريحة.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "n": 97,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Vado a scuola ………… autobus.",
+      "options": [
+        "in",
+        "con",
+        "su",
+        "per"
+      ],
+      "answer": 0,
+      "explain": "Il mezzo di trasporto con „in“: in autobus.",
+      "ar": "وسيلة المواصلات بـ in.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 98,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Andiamo al mare ………… la macchina di mio padre.",
+      "options": [
+        "in",
+        "con",
+        "su",
+        "per"
+      ],
+      "answer": 1,
+      "explain": "Con l'articolo determinato si usa „con“: con la macchina.",
+      "ar": "مع أداة التعريف: con la macchina.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 99,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mario va al lavoro ………… treno delle sette.",
+      "options": [
+        "in",
+        "nel",
+        "con",
+        "nell'"
+      ],
+      "answer": 2,
+      "explain": "„con il treno delle sette“.",
+      "ar": "con il treno.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 100,
+      "type": "mcq",
+      "lang": "it",
+      "q": "A Paolo piace fare una passeggiata ………… bicicletta con gli amici.",
+      "options": [
+        "in",
+        "con",
+        "nella",
+        "per"
+      ],
+      "answer": 0,
+      "explain": "„in bicicletta“ è l'espressione fissa.",
+      "ar": "in bicicletta.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 101,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Il signor Stefano e sua moglie partono per l'Italia ………… l'aereo delle 22:00.",
+      "options": [
+        "in",
+        "con",
+        "su",
+        "per"
+      ],
+      "answer": 1,
+      "explain": "„con l'aereo“ (mezzo con articolo).",
+      "ar": "con l'aereo.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 102,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo il mezzo di trasporto, dico:",
+      "options": [
+        "Come vai a scuola?",
+        "Di solito vado a scuola in autobus.",
+        "L'autobus della scuola è veloce.",
+        "Com'è l'autobus della scuola?"
+      ],
+      "answer": 0,
+      "explain": "„Come vai …?“ chiede il mezzo.",
+      "ar": "السؤال عن الوسيلة: Come vai?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "n": 103,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Il volo dura tre ore e parte alle nove.» quando …………",
+      "options": [
+        "descrivo la casa.",
+        "do informazioni su un viaggio.",
+        "chiedo un indirizzo.",
+        "descrivo un elettrodomestico."
+      ],
+      "answer": 1,
+      "explain": "Durata e partenza di un volo: informazioni su un viaggio.",
+      "ar": "معلومات عن رحلة.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
     }
   ],
   "essays": [
@@ -514,6 +1666,946 @@
     {
       "q": "Scrivi un tema e descrivi la tua casa dei sogni (Task finale, p. 36): il luogo, i mobili e gli elettrodomestici, e la smart home.",
       "a": "Esempio: La mia casa dei sogni si trova in campagna, vicino a un piccolo lago e non lontano dal mare. È una casa moderna e luminosa con quattro camere da letto, un soggiorno grande, una cucina moderna e due bagni. Nel soggiorno ci sono due divani comodi, una libreria e un grande televisore; in cucina ci sono il frigorifero, il forno, la lavastoviglie e la lavatrice. La casa è una smart home: le luci si accendono automaticamente quando entro in una stanza e il condizionatore regola la temperatura da solo. In bagno lo specchio mostra le notizie del giorno. Vorrei anche un balcone con una bella vista sul lago, dove fare colazione la mattina."
+    },
+    {
+      "q": "Coniuga al presente indicativo: Io e Mario ………… (essere) amici.",
+      "a": "Io e Mario siamo amici.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "q": "Coniuga al presente indicativo: Signore, ………… (avere) la mappa della città.",
+      "a": "Signore, ha la mappa della città.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "q": "Coniuga al presente indicativo: Gli amici ………… (uscire) insieme il sabato.",
+      "a": "Gli amici escono insieme il sabato.",
+      "src": "Ripasso — Primo periodo, settimana 1 (p. 4)"
+    },
+    {
+      "q": "Coniuga al presente indicativo: Mio zio ………… (partire) per Milano oggi.",
+      "a": "Mio zio parte per Milano oggi.",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Coniuga al presente indicativo: Paolo, dove ………… (andare) tu e Marco?",
+      "a": "Paolo, dove andate tu e Marco?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Coniuga al presente indicativo: Signora, che lavoro ………… (fare)?",
+      "a": "Signora, che lavoro fa?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Metti una domanda adatta alla risposta: «Sono italiano di Roma.»",
+      "a": "Di dove sei? / Di dove siete?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Metti una domanda adatta alla risposta: «Vado a scuola con gli amici.»",
+      "a": "Con chi vai a scuola?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Metti una domanda adatta alla risposta: «Ho 16 anni.»",
+      "a": "Quanti anni hai?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Metti una domanda adatta alla risposta: «Andiamo al cinema in treno.»",
+      "a": "Come andate al cinema?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Metti una domanda adatta alla risposta: «L'insegnante nuovo si chiama Alberto.»",
+      "a": "Come si chiama l'insegnante nuovo?",
+      "src": "Ripasso — Primo periodo a casa e Secondo periodo, settimana 1 (p. 5)"
+    },
+    {
+      "q": "Forma una frase giusta con le due parole: (Madre – insegnante)",
+      "a": "Mia madre è un'insegnante.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Forma una frase giusta con le due parole: (Scuola – autobus)",
+      "a": "Vado a scuola in autobus.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Forma una frase giusta con le due parole: (studiare – materie)",
+      "a": "Studio molte materie a scuola.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Forma una frase giusta con le due parole: (Italia – famosa)",
+      "a": "L'Italia è famosa per la pizza.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Forma una frase giusta con le due parole: (Amici – uscire)",
+      "a": "Gli amici escono insieme il sabato.",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Abbina: 1. A che ora vai a scuola? 2. Vieni con me al cinema? 3. Come vai al mare? 4. Con chi andate al Cairo? — a) Con la famiglia. b) In treno. c) Alle 8.00. d) Sì, certo.",
+      "a": "1-c, 2-d, 3-b, 4-a",
+      "src": "Ripasso — Secondo periodo, settimana 1, Prestazione a casa (p. 6)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Khaled, oggi sei in una nuova scuola. Com'è questa scuola? Quanti compagni hai? Samir»",
+      "a": "Esempio: Ciao Samir, la mia nuova scuola è grande e moderna. Ho molti compagni simpatici: venticinque studenti. I professori sono gentili e le lezioni sono interessanti. Mi piace molto questa scuola.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Carmen, Sara ha un bel cane. Come si chiama il cane? Quanti anni ha? Amira»",
+      "a": "Esempio: Ciao Amira, il cane di Sara si chiama Perla. Ha tre anni ed è molto simpatico. Gioca sempre con noi in giardino.",
+      "src": "Terzo periodo — settimana 1, Gruppo A (p. 7)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Adel, il tuo gatto è bello, ma… Come si chiama? Quanti anni ha? Amir»",
+      "a": "Esempio: Ciao Amir, grazie! Il mio gatto si chiama Leo. Ha due anni ed è molto simpatico. Gioca sempre in casa e dorme sul divano.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Per comprare le medicine vado in …………",
+      "a": "farmacia",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Quando vuoi giocare con i videogiochi, vai all' …………",
+      "a": "all'Internet point (Internet caffè)",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Maria va con gli amici al ………… per guardare un film.",
+      "a": "cinema",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Vorrei prendere in prestito un libro, devo andare in …………",
+      "a": "biblioteca",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Dopo il lavoro Carlo e Stefano vanno al ………… per mangiare.",
+      "a": "ristorante",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Completa il dialogo con: dritto – la farmacia – grazie – a sinistra – vicino. A: Scusi, sa, dov'è (1) …………? B: Vai sempre (2) ………… per circa 200 metri. A: Poi, cosa devo fare? B: Gira (3) ………… . A: La farmacia è lontana? B: No, è (4) ………… al supermercato. A: (5) ………… mille! B: Di niente!",
+      "a": "1 la farmacia, 2 dritto, 3 a sinistra, 4 vicino, 5 grazie",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Com'è il quartiere di Paolo?",
+      "a": "È un quartiere tranquillo e moderno nel centro di Perugia, con molti negozi e un piccolo supermercato.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Che cosa c'è di fronte alla farmacia?",
+      "a": "Ci sono una panetteria e un bar.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Ci sono pochi negozi nel quartiere di Paolo?",
+      "a": "No, ci sono molti negozi e un piccolo supermercato.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Vero o falso: Paolo abita in un quartiere tranquillo.",
+      "a": "Vero.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Vero o falso: La farmacia è un luogo dove si può giocare con gli amici.",
+      "a": "Falso (in farmacia si comprano le medicine).",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Vero o falso: Accanto al bar c'è una banca.",
+      "a": "Vero.",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Vero o falso: Paolo ama passeggiare la mattina.",
+      "a": "Falso (passeggia nel pomeriggio).",
+      "src": "Terzo periodo — settimana 1, Gruppo C (p. 9)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (appartamento – piano)",
+      "a": "Abito in un appartamento al terzo piano.",
+      "src": "Secondo periodo — settimana 2, esercizi e compito (p. 13)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (pranzare – ristorante)",
+      "a": "Oggi pranzo al ristorante con i miei amici.",
+      "src": "Secondo periodo — settimana 2, esercizi e compito (p. 13)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (abitare – strada)",
+      "a": "Abito in una strada tranquilla vicino al centro.",
+      "src": "Secondo periodo — settimana 2, esercizi e compito (p. 13)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: abiti in un quartiere nel centro della città; racconta com'è la tua strada, a quale piano abiti e se il tuo appartamento è grande o piccolo.",
+      "a": "Esempio: Abito in un quartiere nel centro della città. La mia strada è stretta e rumorosa, con molti negozi e bar. Abito al quarto piano di un palazzo moderno. Il mio appartamento non è grande: ci sono due camere, un soggiorno e una cucina piccola, ma è comodo e luminoso.",
+      "src": "Secondo periodo — settimana 2, esercizi e compito (p. 13)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Chiara, il tuo palazzo è fantastico, ma… Com'è l'appartamento? A quale piano è? C'è un ascensore? Anna»",
+      "a": "Esempio: Ciao Anna, il mio appartamento è piccolo ma molto comodo. È al secondo piano e c'è un ascensore nuovo. Ha una camera da letto, un soggiorno e una cucina moderna. Mi piace molto vivere qui.",
+      "src": "Secondo periodo — settimana 2, esercizi e compito (p. 13)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo A): Carla vive ………… Firenze con la sua famiglia. Abita ………… un appartamento ………… terzo piano. Ogni mattina va a scuola ………… piedi.",
+      "a": "Carla vive a Firenze con la sua famiglia. Abita in un appartamento al terzo piano. Ogni mattina va a scuola a piedi.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Abito a Firenze.»",
+      "a": "Dove abiti? / Dove abitate?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Vado a scuola in treno.»",
+      "a": "Come vai a scuola?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «La stazione è davanti alla biblioteca.»",
+      "a": "Dov'è la stazione?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: rumoroso",
+      "a": "Il mio quartiere è molto rumoroso la sera.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: lontano",
+      "a": "La scuola non è lontano da casa mia.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: stazione",
+      "a": "La stazione è davanti alla biblioteca.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo B): Anna vive ………… Milano con la sua famiglia. Abita ………… un palazzo vecchio ………… primo piano. Ogni mattina va ………… scuola alle otto.",
+      "a": "Anna vive a Milano con la sua famiglia. Abita in un palazzo vecchio al primo piano. Ogni mattina va a scuola alle otto.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Abito con la famiglia.»",
+      "a": "Con chi abiti?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La mia casa è grande.»",
+      "a": "Com'è la tua casa?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «No, la mia casa non è vicina alla scuola.»",
+      "a": "La tua casa è vicina alla scuola?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: calmo",
+      "a": "Il mio quartiere è calmo e silenzioso.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: ristorante",
+      "a": "La sera mangiamo in un ristorante italiano.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: di fronte",
+      "a": "Di fronte a casa mia c'è un supermercato.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo C): Alessio abita ………… un palazzo moderno. La mattina incontra Mario ………… bar e vanno a scuola insieme. Dopo la scuola vanno ………… pizzeria ………… mangiare.",
+      "a": "Alessio abita in un palazzo moderno. La mattina incontra Mario al bar e vanno a scuola insieme. Dopo la scuola vanno in pizzeria a mangiare.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «La mia casa è in centro.»",
+      "a": "Dov'è la tua casa?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Abito con i miei genitori.»",
+      "a": "Con chi abiti?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Vado al lavoro in treno.»",
+      "a": "Come vai al lavoro?",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: piccolo",
+      "a": "Il mio appartamento è piccolo ma comodo.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: palazzo",
+      "a": "Abito in un palazzo moderno di dieci piani.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: tornare",
+      "a": "Torno a casa alle tre del pomeriggio.",
+      "src": "Terzo periodo — settimana 2, Gruppi A e B (p. 14–15)"
+    },
+    {
+      "q": "Completa con il luogo adatto: La mamma prepara il pranzo in …………",
+      "a": "cucina",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Di solito pranzo con la mia famiglia nella …………",
+      "a": "sala da pranzo",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Vado in ………… per fare la doccia.",
+      "a": "bagno",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Completa con il luogo adatto: A casa guardo la televisione nel …………",
+      "a": "soggiorno",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Nella ………… ci sono un letto e un armadio.",
+      "a": "camera da letto",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Completa il dialogo: A: Buongiorno, cerco un appartamento in affitto. B: Buongiorno, c'è un appartamento nel palazzo n. 8. A: (1) …………? B: È al terzo piano. A: Com'è questo appartamento? B: (2) ………… . A: (3) …………? B: Ha due camere da letto. A: (4) ………… posso vederlo? B: Può vederlo domani alle 10:00. A: (5) ………… . B: Prego.",
+      "a": "1 A quale piano è? — 2 È grande e luminoso, con un soggiorno e una cucina. — 3 Quante camere da letto ha? — 4 Quando posso vederlo? — 5 Va bene, grazie.",
+      "src": "Unità 1 — Primo periodo, settimana 3 (p. 16)"
+    },
+    {
+      "q": "Dov'è l'appartamento di Marco?",
+      "a": "È in un palazzo antico di cinque piani vicino alla stazione, all'ultimo piano.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "A quale piano abita la nonna di Marco?",
+      "a": "Al primo piano.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Quante stanze ha l'appartamento di Marco?",
+      "a": "Ha il soggiorno, il salotto, tre camere da letto, il bagno e la cucina: sette stanze.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Vero o falso: Nel palazzo di Marco c'è l'ascensore.",
+      "a": "Falso (non c'è l'ascensore).",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Vero o falso: L'appartamento di Marco è al quinto piano.",
+      "a": "Vero (abita all'ultimo piano di un palazzo di cinque piani).",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Vero o falso: Il salotto è accanto al soggiorno.",
+      "a": "Vero.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Vero o falso: Il balcone ha una splendida vista sul giardino.",
+      "a": "Vero („un balcone che dà su un bel giardino“).",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (ci sono – tre camere da letto)",
+      "a": "Nel mio appartamento ci sono tre camere da letto.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (palazzo – pulito)",
+      "a": "Il mio palazzo è pulito e tranquillo.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (abitare – al secondo piano)",
+      "a": "Abito al secondo piano.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: abiti in un palazzo nel centro della città; racconta com'è il tuo appartamento, a quale piano abiti e quante stanze ha.",
+      "a": "Esempio: Abito in un palazzo nel centro della città, al terzo piano. Il mio appartamento è moderno e luminoso. Ha un soggiorno grande, due camere da letto, una cucina piccola e un bagno. C'è anche un balcone con una bella vista sulla strada.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Carlo, il tuo appartamento dà su un bel giardino, ma… Con chi abiti? Quante camere da letto ha l'appartamento? Il balcone è grande o piccolo? Paolo»",
+      "a": "Esempio: Ciao Paolo, abito con i miei genitori e mia sorella. L'appartamento ha due camere da letto. Il balcone non è grande, ma è molto comodo: ci mettiamo un tavolino e due sedie. La mattina facciamo colazione lì.",
+      "src": "Unità 1 — Primo periodo, settimana 3, compito (p. 17)"
+    },
+    {
+      "q": "Completa con c'è o ci sono (Gruppo A): Vicino al mio palazzo ………… un parcheggio. Nella casa ………… tre camere da letto. Nel soggiorno ………… due comodi divani per guardare la TV. Nella camera da letto ………… un letto e un comodino.",
+      "a": "Vicino al mio palazzo c'è un parcheggio. Nella casa ci sono tre camere da letto. Nel soggiorno ci sono due comodi divani per guardare la TV. Nella camera da letto c'è un letto e un comodino.",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Carla abita in un palazzo vicino al centro.»",
+      "a": "Dove abita Carla?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il suo appartamento è grande.»",
+      "a": "Com'è il suo appartamento?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Carla abita all'ultimo piano.»",
+      "a": "A quale piano abita Carla?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: moderno",
+      "a": "Il mio palazzo è moderno e ha l'ascensore.",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: vicino",
+      "a": "La farmacia è vicino a casa mia.",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: stanza",
+      "a": "Nel mio appartamento ci sono cinque stanze.",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Completa con c'è o ci sono (Gruppo B): Vicino alla mia casa ………… una piazza. Nella casa ………… una sala da pranzo e un soggiorno. Nel bagno ………… una vasca per fare la doccia. Nell'appartamento ………… due balconi splendidi.",
+      "a": "Vicino alla mia casa c'è una piazza. Nella casa ci sono una sala da pranzo e un soggiorno. Nel bagno c'è una vasca per fare la doccia. Nell'appartamento ci sono due balconi splendidi.",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Maria abita in un appartamento accanto alla stazione.»",
+      "a": "Dove abita Maria?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Il suo appartamento è luminoso.»",
+      "a": "Com'è il suo appartamento?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Carla abita al secondo piano.»",
+      "a": "A quale piano abita Carla?",
+      "src": "Terzo periodo — settimana 3, Gruppi A e B (p. 20)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: pulito",
+      "a": "Il mio quartiere è pulito e tranquillo.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: accanto",
+      "a": "Accanto alla banca c'è una farmacia.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: soggiorno",
+      "a": "Nel soggiorno guardiamo la televisione insieme.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Completa con c'è o ci sono (Gruppo C): Vicino al mio appartamento ………… una piazza. Nella piazza ………… una libreria e una pasticceria. Nella mia camera da letto ………… l'aria condizionata. Nel balcone ………… tre sedie.",
+      "a": "Vicino al mio appartamento c'è una piazza. Nella piazza ci sono una libreria e una pasticceria. Nella mia camera da letto c'è l'aria condizionata. Nel balcone ci sono tre sedie.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Giulia abita in una casa vicino alla piazza.»",
+      "a": "Dove abita Giulia?",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il suo appartamento ha tre camere da letto.»",
+      "a": "Quante camere da letto ha il suo appartamento?",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Giulia abita al terzo piano.»",
+      "a": "A quale piano abita Giulia?",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: nuovo",
+      "a": "Il mio appartamento nuovo è luminoso.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: cucina",
+      "a": "La cucina è piccola ma moderna.",
+      "src": "Terzo periodo — settimana 3, Gruppi B e C (p. 21)"
+    },
+    {
+      "q": "Completa con la parola adatta: Nella camera da letto ci sono un letto, ………… e un comodino.",
+      "a": "un armadio",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Completa con la parola adatta: Nella sala da pranzo vedo una tavola e …………",
+      "a": "le sedie",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Completa con la parola adatta: Ci sono un asciugamano, uno specchio e ………… nel bagno.",
+      "a": "un lavandino",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Completa con la parola adatta: In ………… vedo un forno, il frigorifero e i fornelli.",
+      "a": "cucina",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Completa con la parola adatta: Ci sono un divano, un televisore, una poltrona, un tavolino e una libreria nel …………",
+      "a": "soggiorno",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Completa il dialogo: Anna: Com'è il tuo appartamento nuovo? Maria: (1) ………… . Anna: Quante stanze ha? Maria: (2) ………… . Anna: Quali mobili ci sono nel soggiorno? Maria: (3) ………… . Anna: (4) …………? Maria: Sì, c'è un balcone grande con una vista sulla strada. Anna: (5) ………… . Maria: Sì, mi piace molto. La zona è tranquilla e vicina a tutti i servizi.",
+      "a": "1 È grande, moderno e luminoso. — 2 Ha tre stanze: un soggiorno, una camera da letto e una cucina. — 3 Ci sono un divano, una poltrona, un tavolino e un televisore. — 4 C'è un balcone? — 5 Ti piace questo appartamento?",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Com'è la camera di Paolo?",
+      "a": "È ordinata, pulita e molto bella; è piccola ma comoda e luminosa.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Che cosa c'è nella sua camera?",
+      "a": "Ci sono un armadio, un letto, una scrivania e una sedia; sulla scrivania ci sono penne, quaderni e libri, e vicino alla finestra una pianta.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Perché lui ama la sua camera?",
+      "a": "Perché è l'unico posto tranquillo della casa dove può leggere e studiare.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Vero o falso: Paolo condivide la camera con suo fratello.",
+      "a": "Falso (la camera di Fabio è un'altra camera).",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Vero o falso: La camera di Paolo è sempre pulita.",
+      "a": "Vero.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Vero o falso: La camera di Fabio è ordinata e calma.",
+      "a": "Falso (è spesso disordinata e piena di giocattoli).",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Vero o falso: A Paolo piace la sua camera.",
+      "a": "Vero.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (c'è – letto)",
+      "a": "Nella camera c'è un letto grande.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (a destra – scrivania)",
+      "a": "A destra della scrivania c'è una sedia.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (vicino – mettere)",
+      "a": "Metto il comodino vicino al letto.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: Carmen abita in una casa con due amiche straniere; parla della sua camera (la descrizione della camera, i mobili, il balcone).",
+      "a": "Esempio: La mia camera è piccola ma molto accogliente. Ci sono un letto, un armadio, una scrivania e una sedia. Sulle pareti ci sono delle foto. C'è anche un balcone con due sedie e una pianta, dove leggo la sera.",
+      "src": "Unità 1 — Primo periodo, settimana 4 (p. 22–23)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Fatma, so che tu abiti presso una famiglia italiana, ma… Dov'è la casa di questa famiglia? Com'è la tua camera? Cosa c'è dentro la camera? Nadia»",
+      "a": "Esempio: Ciao Nadia, la casa della famiglia è in centro, vicino alla stazione. La mia camera è piccola ma comoda e luminosa. Dentro ci sono un letto, un armadio, una scrivania e una sedia. C'è anche una finestra grande con una bella vista.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Completa con l'espressione di luogo adatta (Gruppo A): Carla abita ………… dal centro della città. Nel suo appartamento la sala da pranzo è ………… della cucina. Il soggiorno è ………… al salotto. Il bagno è ………… alla sua camera da letto.",
+      "a": "Carla abita lontano dal centro della città. Nel suo appartamento la sala da pranzo è accanto alla cucina. Il soggiorno è accanto al salotto. Il bagno è di fronte alla sua camera da letto.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il mio appartamento è piccolo ma moderno.»",
+      "a": "Com'è il tuo appartamento?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Nella mia camera ci sono un letto, un armadio, una scrivania e una sedia.»",
+      "a": "Che cosa c'è nella tua camera?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Amo la mia camera perché è tranquilla e luminosa.»",
+      "a": "Perché ami la tua camera?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: dentro",
+      "a": "Dentro l'armadio ci sono i miei vestiti.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: divano",
+      "a": "Il divano è davanti al televisore.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: dormire",
+      "a": "Dormo otto ore ogni notte.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Completa con l'espressione di luogo adatta (Gruppo B): Maria abita ………… al centro della città. Nel suo appartamento la sala da pranzo è ………… alla cucina. Il soggiorno è ………… al salotto. Il balcone è ………… dalla porta.",
+      "a": "Maria abita vicino al centro della città. Nel suo appartamento la sala da pranzo è accanto alla cucina. Il soggiorno è di fronte al salotto. Il balcone è lontano dalla porta.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La cucina è grande e luminosa.»",
+      "a": "Com'è la cucina?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Metto il vaso sopra il tavolo.»",
+      "a": "Dove metti il vaso?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Nella mia camera da letto ci sono un armadio e un letto.»",
+      "a": "Che cosa c'è nella tua camera da letto?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: a sinistra",
+      "a": "A sinistra del letto c'è il comodino.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: specchio",
+      "a": "Lo specchio è nel bagno, sopra il lavandino.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: vedere",
+      "a": "Dalla finestra vedo un bel giardino.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Completa con l'espressione di luogo adatta (Gruppo C): Alessio vive ………… dalla stazione. Nella sua camera la tastiera è ………… al computer. Il suo cellulare è ………… il cassetto. Il cestino è ………… il tavolo.",
+      "a": "Alessio vive lontano dalla stazione. Nella sua camera la tastiera è accanto al computer. Il suo cellulare è dentro il cassetto. Il cestino è sotto il tavolo.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Abito con la mia famiglia.»",
+      "a": "Con chi abiti?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «In cucina ci sono un forno e il frigorifero.»",
+      "a": "Che cosa c'è in cucina?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «I libri sono sopra gli scaffali.»",
+      "a": "Dove sono i libri?",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: armadio",
+      "a": "Nell'armadio ci sono i vestiti e le scarpe.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: a destra",
+      "a": "A destra della porta c'è una libreria.",
+      "src": "Unità 1 — settimana 4, compito e Gruppo A (p. 25)"
+    },
+    {
+      "q": "Completa con l'elettrodomestico adatto: Per lavare i vestiti uso …………",
+      "a": "la lavatrice",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Completa con l'elettrodomestico adatto: Per conservare il cibo fresco uso …………",
+      "a": "il frigorifero",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Completa con l'elettrodomestico adatto: Per cucinare la pizza uso …………",
+      "a": "il forno",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Completa con l'elettrodomestico adatto: Per pulire il pavimento velocemente uso …………",
+      "a": "l'aspirapolvere",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Completa con l'elettrodomestico adatto: In estate, per rinfrescare la casa, uso …………",
+      "a": "il condizionatore",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Completa il dialogo con: computer – comoda – pannelli solari – mille – il tablet. Sara: Com'è la tua casa, Anna? Anna: È una casa (1) ………… e moderna. Sara: Chi controlla le luci in salotto? Anna: Le luci si accendono da sole grazie al (2) ………… . Sara: E chi prepara la cena? Anna: (3) ………… mi aiuta a preparare la cena. Sara: Da dove viene l'energia della casa? Anna: Dai (4) ………… sul tetto. Sara: Che bella casa! Anna: Grazie (5) ………… !",
+      "a": "1 comoda, 2 computer, 3 il tablet, 4 pannelli solari, 5 mille",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Dove abita Salma?",
+      "a": "In una casa intelligente al Cairo.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Cosa succede quando Salma entra in soggiorno?",
+      "a": "Le luci si accendono da sole.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "A che cosa serve il tablet in cucina?",
+      "a": "Serve ad aiutare sua madre a ordinare la spesa online.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Vero o falso: La casa di Salma è vecchia.",
+      "a": "Falso (è moderna e intelligente).",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Vero o falso: Le luci si accendono da sole.",
+      "a": "Vero.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Vero o falso: In cucina non c'è nessun tablet.",
+      "a": "Falso (c'è un tablet in cucina).",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Vero o falso: I pannelli solari sono sul tetto della casa.",
+      "a": "Vero.",
+      "src": "Unità 1 — Primo periodo, settimana 5 (p. 27–28)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (metropolitana – centro)",
+      "a": "Prendo la metropolitana per andare in centro.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (proteggere – bicicletta)",
+      "a": "Uso la bicicletta per proteggere l'ambiente.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (camminare – salute)",
+      "a": "Camminare ogni giorno fa bene alla salute.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole su una casa moderna dove vuoi vivere nel futuro (dove si trova, com'è, quali dispositivi moderni ci sono).",
+      "a": "Esempio: Nel futuro voglio vivere in una casa moderna vicino al mare. La casa è grande e intelligente: un computer controlla le luci e il condizionatore, i pannelli solari producono energia e un robot pulisce il pavimento. C'è anche una piscina nel giardino.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Karim, domani andiamo tutti al parco divertimenti. A che ora andiamo? Come andiamo, in autobus o in macchina? Chi viene con noi? Amir»",
+      "a": "Esempio: Ciao Amir, andiamo alle nove del mattino. Prendiamo la macchina di mio padre, così arriviamo prima. Vengono con noi anche mia sorella e tuo cugino. Ci vediamo davanti a casa mia alle otto e mezza.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Abbina (Gruppo A): 1. Nella smart home, un computer centrale… 2. Quando la persona entra nel soggiorno,… 3. Sul tavolo della cucina c'è un tablet… 4. In camera da letto, le finestre si chiudono… — a) le luci si accendono automaticamente b) Controlla ogni stanza c) Se c'è vento o se piove d) Per ordinare il cibo",
+      "a": "1-b, 2-a, 3-d, 4-c",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Vado a scuola in autobus.»",
+      "a": "Come vai a scuola?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il viaggio dura venti minuti.»",
+      "a": "Quanto dura il viaggio?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «No, il bar non è lontano da casa mia.»",
+      "a": "Il bar è lontano da casa tua?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: veloce",
+      "a": "La metropolitana è più veloce dell'autobus.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: biglietto",
+      "a": "Compro il biglietto del treno alla stazione.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Abbina (Gruppo B): 1. Nel bagno, lo specchio… 2. Il tetto è coperto di pannelli solari… 3. Questa casa consuma… 4. La casa del futuro è… — a) per produrre elettricità pulita. b) mostra il meteo del giorno. c) molto tecnologica e comoda. d) poca energia e protegge l'ambiente.",
+      "a": "1-b, 2-a, 3-d, 4-c",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Vado a scuola in bicicletta.»",
+      "a": "Come vai a scuola?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Il volo dura due ore.»",
+      "a": "Quanto dura il volo?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Sì, prendo la metropolitana ogni giorno.»",
+      "a": "Prendi la metropolitana ogni giorno?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: comodo",
+      "a": "Il treno è comodo e veloce.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: viaggio",
+      "a": "Il viaggio per Alessandria dura due ore.",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Abbina (Gruppo C): 1. Il computer centrale nella smart home… 2. Le luci nel soggiorno… 3. C'è un tablet sul tavolo della cucina… 4. Le finestre in camera da letto si chiudono… — a) se c'è vento o se piove. b) per ordinare il cibo. c) controlla ogni stanza. d) si accendono automaticamente.",
+      "a": "1-c, 2-d, 3-b, 4-a",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Vado a scuola a piedi.»",
+      "a": "Come vai a scuola?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il pullman parte alle otto.»",
+      "a": "A che ora parte il pullman?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Sì, la stazione è vicina a casa mia.»",
+      "a": "La stazione è vicina a casa tua?",
+      "src": "Unità 1 — Secondo periodo, settimana 5 (p. 29–30)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: economico",
+      "a": "Questo ristorante è buono ed economico.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: metropolitana",
+      "a": "Prendo la metropolitana per andare a scuola.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: ambiente",
+      "a": "La bicicletta protegge l'ambiente.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Venezia è una città egiziana?",
+      "a": "No, Venezia è una città italiana, famosa in tutto il mondo.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Che cosa c'è invece delle strade normali?",
+      "a": "Ci sono tanti canali con l'acqua.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Qual è il posto più famoso della città?",
+      "a": "Piazza San Marco.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Com'è la città di Venezia?",
+      "a": "È antica, molto romantica, speciale e piena di turisti.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Perché si usano le barche?",
+      "a": "Perché a Venezia ci sono i canali invece delle strade, quindi ci si muove con le barche e le gondole.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Abbina: 1. Venezia è… 2. A Venezia ci sono… 3. Le gondole sono famose… 4. Venezia si trova… 5. Piazza San Marco è… — a) nel nord dell'Italia b) una piazza famosa di Venezia c) una città bella e famosa d) molti canali e) in tutto il mondo",
+      "a": "1-c, 2-d, 3-e, 4-a, 5-b",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Dove si trova Alessandria?",
+      "a": "In Egitto, sul Mar Mediterraneo.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Com'è Alessandria?",
+      "a": "È una città bella, famosa, importante e tranquilla, con belle spiagge e molti ristoranti.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Qual è la biblioteca più famosa di Alessandria?",
+      "a": "La Biblioteca di Alessandria.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Perché molti turisti vanno ad Alessandria?",
+      "a": "Per visitare la città, la Biblioteca e la cittadella, e per passeggiare sul mare.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Ti piace Alessandria? (Rispondi in italiano)",
+      "a": "Sì, mi piace molto Alessandria perché è bella e tranquilla.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Abbina: 1. Alessandria è… 2. Ad Alessandria ci sono… 3. Ad Alessandria c'è… 4. Alessandria si trova… 5. I turisti passeggiano… — a) sul mare Mediterraneo. b) in Egitto c) una città famosa nel mondo. d) molte belle spiagge. e) La cittadella di Qaitbay.",
+      "a": "1-c, 2-d, 3-e, 4-b, 5-a",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole per descrivere un palazzo dove vuoi abitare (dove si trova, com'è, quanti piani ha).",
+      "a": "Esempio: Vorrei abitare in un palazzo moderno nel centro della città, vicino al mare. Il palazzo è grande, bianco e ha dieci piani con l'ascensore. Al primo piano c'è un bar e c'è anche un parcheggio per le macchine.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Antonio, ho visto molti video di Alessandria. Vorrei visitarla… Dove si trova questa città? Com'è? Che cosa posso visitare lì? Marco»",
+      "a": "Esempio: Ciao Marco, Alessandria si trova in Egitto, sul Mar Mediterraneo. È una città grande e bella, con molte spiagge. Puoi visitare la Biblioteca di Alessandria, la cittadella di Qaitbay e passeggiare sul mare la sera.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole per descrivere le stanze dell'appartamento di Chiara (quante sono, come sono i mobili, qual è la stanza più grande).",
+      "a": "Esempio: L'appartamento di Chiara ha quattro stanze: un soggiorno, due camere da letto e una cucina. I mobili sono moderni e chiari. Nel soggiorno ci sono un divano grande e una libreria. La stanza più grande è il soggiorno.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Omar, stasera andiamo al teatro dell'Opera, ma non so la strada… Dov'è il teatro dell'Opera? È vicino o lontano? Come possiamo andare? Ahmed»",
+      "a": "Esempio: Ciao Ahmed, il teatro dell'Opera è in centro, vicino alla piazza. Non è lontano da casa tua: sono dieci minuti a piedi. Potete andare anche in metropolitana e scendere alla fermata del teatro.",
+      "src": "Unità 1 — settimana 6, testo su Venezia (p. 33–34)"
     }
   ]
 }

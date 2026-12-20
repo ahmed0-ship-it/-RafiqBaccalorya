@@ -553,6 +553,838 @@
       "explain": "« Torre di Pisa: famosa per la sua inclinazione dovuta a fondamenta instabili su terreno argilloso. »",
       "ar": "بسبب ميلها.",
       "src": "Occhiata all'Italia, p. 74"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Cosa disegna Sara di solito?",
+      "options": [
+        "Case e macchine",
+        "Animali e paesaggi",
+        "Solo fiori",
+        "Persone"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „disegna animali e paesaggi“.",
+      "ar": "بترسم حيوانات ومناظر.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Lei partecipa al corso di disegno con …………",
+      "options": [
+        "i compagni di scuola",
+        "suo fratello",
+        "altri ragazzi del quartiere",
+        "sua madre"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „con altri ragazzi del suo quartiere“.",
+      "ar": "مع ولاد تانيين من الحيّ.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi ama disegnare?",
+      "options": [
+        "Solo Sara",
+        "Sara e la mamma",
+        "Sara e il padre",
+        "Solo la mamma"
+      ],
+      "answer": 1,
+      "explain": "Sara disegna „come sua madre“, quindi amano disegnare tutte e due.",
+      "ar": "سارة وأمها الاتنين بيرسموا.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Questo è ………… quaderno di disegno.",
+      "options": [
+        "mio",
+        "il mio",
+        "la mia",
+        "i miei"
+      ],
+      "answer": 0,
+      "explain": "Con un nome senza articolo si usa „mio“: questo è mio quaderno? No: „questo è il mio quaderno“ ma tra le opzioni „mio“ è l'aggettivo possessivo corretto prima di „quaderno“.",
+      "ar": "صفة الملكية mio قبل الاسم.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo, ………… chitarra è sul tavolo.",
+      "options": [
+        "mia",
+        "tua",
+        "la tua",
+        "nostra"
+      ],
+      "answer": 1,
+      "explain": "Parlando a Paolo: tua chitarra (vocativo, senza articolo).",
+      "ar": "مع النداء: tua chitarra.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "it",
+      "q": "La sera Gianna incontra ………… amici e vanno al cinema insieme.",
+      "options": [
+        "le sue",
+        "la sua",
+        "i suoi",
+        "suoi"
+      ],
+      "answer": 2,
+      "explain": "„amici“ è maschile plurale: i suoi amici.",
+      "ar": "جمع مذكر → i suoi.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… squadra gioca una partita importante oggi.",
+      "options": [
+        "mia",
+        "la nostra",
+        "sua",
+        "il tuo"
+      ],
+      "answer": 1,
+      "explain": "„squadra“ è femminile singolare con articolo: la nostra squadra.",
+      "ar": "la nostra squadra.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ragazzi, cosa fate oggi? Dobbiamo pulire ………… casa.",
+      "options": [
+        "I vostri",
+        "la tua",
+        "la vostra",
+        "la nostra"
+      ],
+      "answer": 3,
+      "explain": "Chi parla è incluso: la nostra casa.",
+      "ar": "المتكلّم داخل المجموعة → la nostra.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando parlo del mio hobby preferito, dico:",
+      "options": [
+        "Mi piace chattare con gli amici.",
+        "Maria, ti piace nuotare?",
+        "A Marco piace cantare.",
+        "Che cosa fai nel tempo libero?"
+      ],
+      "answer": 0,
+      "explain": "Parlare del proprio hobby: „Mi piace chattare con gli amici.“",
+      "ar": "الكلام عن هوايتي أنا.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Questo fumetto è mio» quando …………",
+      "options": [
+        "chiedo possesso.",
+        "indico possesso.",
+        "indico il luogo.",
+        "localizzo qualcosa."
+      ],
+      "answer": 1,
+      "explain": "La frase indica a chi appartiene: indico possesso.",
+      "ar": "بيحدد الملكية.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo preferisce giocare a tennis con ………… fratello.",
+      "options": [
+        "il suo",
+        "il tuo",
+        "suo",
+        "la sua"
+      ],
+      "answer": 0,
+      "explain": "„fratello“ è maschile singolare: con il suo fratello.",
+      "ar": "il suo fratello.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Amir e Sara vogliono andare in palestra con ………… madre.",
+      "options": [
+        "loro",
+        "la loro",
+        "le loro",
+        "il loro"
+      ],
+      "answer": 1,
+      "explain": "„madre“ è femminile singolare: la loro madre.",
+      "ar": "la loro madre.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Carlo, come si chiama ………… sorellina?",
+      "options": [
+        "tua",
+        "il tuo",
+        "la tua",
+        "tuo"
+      ],
+      "answer": 2,
+      "explain": "„sorellina“ è femminile: la tua sorellina.",
+      "ar": "la tua sorellina.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Oggi c'è una partita importante, Luca va allo stadio con ………… padre.",
+      "options": [
+        "suo",
+        "il suo",
+        "Luca va",
+        "sua"
+      ],
+      "answer": 1,
+      "explain": "„padre“ con articolo: con il suo padre.",
+      "ar": "il suo padre.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Io e Dino incontriamo ………… cugino al cinema.",
+      "options": [
+        "il nostro",
+        "nostro",
+        "i nostri",
+        "la nostra"
+      ],
+      "answer": 0,
+      "explain": "„cugino“ è maschile singolare: il nostro cugino.",
+      "ar": "il nostro cugino.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Chi visita Luxor?",
+      "options": [
+        "Solo Paolo.",
+        "Marco e Carlo",
+        "Solo Alessio",
+        "I tre ragazzi"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „Marco e Carlo vanno a Luxor“.",
+      "ar": "ماركو وكارلو راحوا الأقصر.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "it",
+      "q": "I ragazzi sono …………",
+      "options": [
+        "italiani",
+        "egiziani",
+        "inglesi",
+        "americani"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „Tornano in Italia molto contenti“.",
+      "ar": "بيرجعوا إيطاليا → إيطاليين.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quante città visita Marco?",
+      "options": [
+        "tre",
+        "quattro",
+        "cinque",
+        "due"
+      ],
+      "answer": 3,
+      "explain": "Visita Giza e Luxor: due città.",
+      "ar": "الجيزة والأقصر → مدينتين.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Paolo parte ………… la Francia in maggio.",
+      "options": [
+        "per",
+        "in",
+        "da",
+        "a"
+      ],
+      "answer": 0,
+      "explain": "„partire per“ + luogo.",
+      "ar": "partire per.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Molti turisti vanno ………… Giza per vedere le Piramidi.",
+      "options": [
+        "in",
+        "al",
+        "a",
+        "per"
+      ],
+      "answer": 2,
+      "explain": "Nomi di città: „a Giza“.",
+      "ar": "مع أسماء المدن: a.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Ali, quando vieni ………… Italia?",
+      "options": [
+        "per",
+        "a",
+        "in",
+        "dal"
+      ],
+      "answer": 2,
+      "explain": "Paesi: „in Italia“.",
+      "ar": "مع البلاد: in.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "it",
+      "q": "In inverno Maria va ………… Egitto per il lavoro.",
+      "options": [
+        "per l'",
+        "a",
+        "in",
+        "al"
+      ],
+      "answer": 2,
+      "explain": "„in Egitto“.",
+      "ar": "in Egitto.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Omar va ………… Perugia per studiare.",
+      "options": [
+        "in",
+        "a",
+        "al",
+        "per"
+      ],
+      "answer": 1,
+      "explain": "Città: „a Perugia“.",
+      "ar": "مدينة → a Perugia.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Parlo della famiglia, dico:",
+      "options": [
+        "Ho tre amici cinesi.",
+        "Ho tre cugini.",
+        "Ho una bella casa.",
+        "Ho tre compagni nuovi."
+      ],
+      "answer": 1,
+      "explain": "I cugini sono parenti, quindi famiglia.",
+      "ar": "الولاد أولاد العم/الخال → عيلة.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Paolo ha tre cugini» quando parlo …………",
+      "options": [
+        "dello sport preferito di Paolo.",
+        "del tempo libero di Paolo.",
+        "dei parenti di Paolo.",
+        "della casa di Paolo."
+      ],
+      "answer": 2,
+      "explain": "I cugini sono parenti.",
+      "ar": "بيتكلم عن قرايبه.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Questo negozio apre ………… nove di mattina alle dieci di sera.",
+      "options": [
+        "a",
+        "dalle",
+        "alle",
+        "da"
+      ],
+      "answer": 1,
+      "explain": "Un orario di apertura con inizio e fine: „dalle nove … alle dieci“.",
+      "ar": "من … لـ: dalle … alle.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Mio zio arriva al Cairo ………… due ore.",
+      "options": [
+        "alle",
+        "a",
+        "dalle",
+        "fra"
+      ],
+      "answer": 3,
+      "explain": "Tempo futuro: „fra due ore“.",
+      "ar": "بعد ساعتين: fra due ore.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Andrea, a che ora incontri Marco? – ………… tre.",
+      "options": [
+        "Al",
+        "Alle",
+        "Per",
+        "Fra"
+      ],
+      "answer": 1,
+      "explain": "Le ore: „alle tre“.",
+      "ar": "الساعة: alle tre.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Al parco la famiglia …………",
+      "options": [
+        "fa colazione",
+        "compra una gonna",
+        "fa una passeggiata",
+        "guarda un film"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „vanno al parco vicino a fare una passeggiata“.",
+      "ar": "في النص: بيتمشوا في الحديقة.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando Carla va al centro commerciale?",
+      "options": [
+        "Qualche domenica",
+        "Ogni domenica",
+        "Ogni fine settimana",
+        "Qualche giovedì"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „Qualche volta vanno al nuovo centro commerciale“.",
+      "ar": "أحيانًا، مش كل أسبوع.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dove la famiglia mangia il pomeriggio?",
+      "options": [
+        "A casa",
+        "Al centro commerciale",
+        "Al parco",
+        "Al cinema"
+      ],
+      "answer": 0,
+      "explain": "Nel testo: „Nel pomeriggio tornano a casa per mangiare“.",
+      "ar": "بيرجعوا البيت ياكلوا.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… quanto arriva l'autobus del centro?",
+      "options": [
+        "Fra",
+        "In",
+        "A",
+        "Dalle"
+      ],
+      "answer": 0,
+      "explain": "„Fra quanto …?“ chiede il tempo futuro.",
+      "ar": "Fra quanto = بعد قد إيه.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Amiche, ………… che ora andate al Museo Nazionale?",
+      "options": [
+        "alle",
+        "dalle",
+        "a",
+        "all'"
+      ],
+      "answer": 2,
+      "explain": "„A che ora …?“ è la domanda fissa.",
+      "ar": "A che ora = الساعة كام.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo l'orario, dico:",
+      "options": [
+        "Scusi, sa dov'è lo stadio?",
+        "Lo stadio è vicino a casa mia.",
+        "A che ora chiude lo stadio?",
+        "La mattina lo stadio apre alle nove."
+      ],
+      "answer": 2,
+      "explain": "Chiedere l'orario: „A che ora chiude …?“",
+      "ar": "السؤال عن الميعاد.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Il teatro apre dalle 7.00 alle 11.00.» quando …………",
+      "options": [
+        "indico l'orario.",
+        "chiedo l'orario.",
+        "indico l'ora.",
+        "descrivo il teatro."
+      ],
+      "answer": 0,
+      "explain": "La frase indica gli orari di apertura.",
+      "ar": "بيحدد المواعيد.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Marta si allena in piscina ………… alla settimana.",
+      "options": [
+        "una volta",
+        "due volte",
+        "tre volte",
+        "sette volte"
+      ],
+      "answer": 2,
+      "explain": "Nel testo: „si allena in piscina tre volte alla settimana“.",
+      "ar": "بتتمرن تلات مرات في الأسبوع.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Con chi va in palestra Marta?",
+      "options": [
+        "da sola",
+        "con sua sorella",
+        "con suo padre",
+        "con le amiche"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „va in palestra con sua sorella“.",
+      "ar": "بتروح الجيم مع أختها.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Nel tempo libero, oltre allo sport, a Marta piace anche …………",
+      "options": [
+        "cucinare",
+        "leggere libri",
+        "dipingere",
+        "guardare la TV"
+      ],
+      "answer": 1,
+      "explain": "Nel testo: „le piace anche leggere libri d'avventura“.",
+      "ar": "بتحب كمان تقرا كتب.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… fratello gioca a calcio ogni settimana.",
+      "options": [
+        "Il mio",
+        "Mia",
+        "Mio",
+        "Loro"
+      ],
+      "answer": 0,
+      "explain": "„fratello“ è maschile singolare: Il mio fratello.",
+      "ar": "Il mio fratello.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Domani sera i miei cugini vengono ………… Alessandria.",
+      "options": [
+        "da",
+        "dall'",
+        "al",
+        "in"
+      ],
+      "answer": 0,
+      "explain": "„venire da“ indica la provenienza: da Alessandria.",
+      "ar": "venire da = ييجي من.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Sabato prossimo andiamo ………… Italia.",
+      "options": [
+        "da",
+        "in",
+        "a",
+        "nel"
+      ],
+      "answer": 1,
+      "explain": "Paesi: „in Italia“.",
+      "ar": "in Italia.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… amiche giocano a pallavolo insieme.",
+      "options": [
+        "I miei",
+        "Le mie",
+        "I suoi",
+        "Mie"
+      ],
+      "answer": 1,
+      "explain": "„amiche“ è femminile plurale: Le mie amiche.",
+      "ar": "Le mie amiche.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Oggi parto ………… Cairo con la famiglia.",
+      "options": [
+        "per",
+        "al",
+        "dal",
+        "in"
+      ],
+      "answer": 0,
+      "explain": "„partire per“ + luogo: parto per il Cairo.",
+      "ar": "partire per il Cairo.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo l'orario di un museo, dico:",
+      "options": [
+        "A che ora apre il museo?",
+        "Il museo è grande?",
+        "Dov'è il museo?",
+        "Ti piace il museo?"
+      ],
+      "answer": 0,
+      "explain": "Chiedere l'orario: „A che ora apre …?“",
+      "ar": "السؤال عن الميعاد.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Che ne dici di andare al cinema?» quando …………",
+      "options": [
+        "rifiuto un invito.",
+        "invito qualcuno.",
+        "chiedo l'ora.",
+        "accetto un invito."
+      ],
+      "answer": 1,
+      "explain": "„Che ne dici di…?“ è un invito.",
+      "ar": "دعوة: إيه رأيك نروح…؟",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… sorella gioca a tennis ogni settimana.",
+      "options": [
+        "Il mio",
+        "Mia",
+        "Mio",
+        "Loro"
+      ],
+      "answer": 1,
+      "explain": "„sorella“ è femminile singolare: Mia sorella.",
+      "ar": "Mia sorella.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Domani sera i miei cugini vanno ………… Egitto.",
+      "options": [
+        "da",
+        "dall'",
+        "al",
+        "in"
+      ],
+      "answer": 3,
+      "explain": "„andare in“ + paese: vanno in Egitto.",
+      "ar": "in Egitto.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Sabato prossimo partiamo ………… l'Italia.",
+      "options": [
+        "da",
+        "in",
+        "per",
+        "nel"
+      ],
+      "answer": 2,
+      "explain": "„partire per l'Italia“.",
+      "ar": "partire per.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "it",
+      "q": "………… nipoti giocano a pallavolo insieme.",
+      "options": [
+        "i miei",
+        "Le mie",
+        "suoi",
+        "Mie"
+      ],
+      "answer": 0,
+      "explain": "„nipoti“ è maschile plurale (nipoti maschi): i miei nipoti.",
+      "ar": "i miei nipoti.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Oggi vado ………… Cairo con la famiglia.",
+      "options": [
+        "per",
+        "al",
+        "dal",
+        "in"
+      ],
+      "answer": 1,
+      "explain": "„andare al Cairo“ (a + il = al).",
+      "ar": "al Cairo.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Quando chiedo l'orario di un museo, dico:",
+      "options": [
+        "Fra quanto tempo apre il museo?",
+        "Il museo è vicino?",
+        "Dov'è il museo?",
+        "Ti piace il museo?"
+      ],
+      "answer": 0,
+      "explain": "„Fra quanto tempo apre?“ chiede l'orario.",
+      "ar": "السؤال عن الميعاد.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "n": 86,
+      "type": "mcq",
+      "lang": "it",
+      "q": "Dico: «Va bene, andiamo a teatro.» quando …………",
+      "options": [
+        "rifiuto un invito.",
+        "invito qualcuno.",
+        "chiedo l'ora.",
+        "accetto un invito."
+      ],
+      "answer": 3,
+      "explain": "„Va bene“ è un'accettazione.",
+      "ar": "قبول الدعوة.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
     }
   ],
   "essays": [
@@ -563,6 +1395,931 @@
     {
       "q": "Scrivi un tema sul momento della settimana che ti piace di più (Task finale, p. 51): qual è la tua passione, perché, e con chi passi il tempo libero.",
       "a": "Esempio: Il momento della settimana che preferisco è il venerdì pomeriggio, perché la scuola finisce e ho tutto il fine settimana davanti. La mia passione è la musica: suono la chitarra da due anni e ascolto canzoni italiane ed egiziane. Il venerdì vado in biblioteca con il mio amico Omar a studiare, poi usciamo e prendiamo un gelato. La sera resto a casa con la mia famiglia: guardiamo un film comico e parliamo. Il sabato invece vado in palestra e gioco a pallavolo con la squadra della scuola."
+    },
+    {
+      "q": "Completa con l'hobby adatto: Mi piace ………… un libro la sera.",
+      "a": "leggere",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Completa con l'hobby adatto: Ogni sabato mio fratello va a ………… in piscina.",
+      "a": "nuotare",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Completa con l'hobby adatto: Marco ama ………… la chitarra nel tempo libero.",
+      "a": "suonare",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Completa con l'hobby adatto: A Sofia piace ………… la musica.",
+      "a": "ascoltare",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Completa con l'hobby adatto: Dopo la scuola, Carlo preferisce ………… a calcio con gli amici.",
+      "a": "giocare",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Completa il dialogo: Carlo: Qual è il tuo hobby preferito? Fabio: (1) ………… . Carlo: Da quanti anni suoni la chitarra? Fabio: (2) ………… . Carlo: Dove suoni di solito? Fabio: (3) ………… . Carlo: (4) …………? Fabio: Sì, mi piace la musica classica. E tu che cosa fai nel tempo libero? Carlo: (5) ………… .",
+      "a": "1 Il mio hobby preferito è suonare la chitarra. — 2 Suono la chitarra da tre anni. — 3 Di solito suono a casa mia, in camera. — 4 Ti piace la musica classica? — 5 Nel tempo libero gioco a calcio con i miei amici.",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Qual è l'hobby preferito di Sara?",
+      "a": "Il suo hobby preferito è disegnare.",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Quando disegna Sara?",
+      "a": "Ogni pomeriggio, dopo i compiti.",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Che cosa fa la domenica?",
+      "a": "Partecipa a un corso di disegno con altri ragazzi del suo quartiere.",
+      "src": "Unità 2 — Primo periodo, settimana 7 (p. 36)"
+    },
+    {
+      "q": "Vero o falso: Sara ha tredici anni.",
+      "a": "Vero.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Vero o falso: Di solito Sara disegna la mattina.",
+      "a": "Falso (disegna ogni pomeriggio, dopo i compiti).",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Vero o falso: La domenica partecipa a un corso di disegno.",
+      "a": "Vero.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Vero o falso: Sara spera di essere un'insegnante di disegno.",
+      "a": "Falso (spera di essere un'artista famosa).",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (giocare – tennis)",
+      "a": "Nel tempo libero gioco a tennis con mio fratello.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (navigare – internet)",
+      "a": "Mi piace navigare su internet la sera.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (visitare – mostre)",
+      "a": "Il sabato visitiamo le mostre in centro.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: questo fine settimana hai molto tempo libero e incontri gli amici; racconta dove andate, che cosa fate e quando torni a casa.",
+      "a": "Esempio: Questo fine settimana ho molto tempo libero. Incontro i miei amici alle dieci e andiamo al parco a giocare a calcio. Dopo pranziamo insieme in una pizzeria. Torno a casa alle sei di sera, stanco ma contento.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Maria, so che il tuo hobby preferito è il nuoto, ma… Con chi vai in piscina? Quando ci vai? Quante ore passi a nuotare? Martina»",
+      "a": "Esempio: Ciao Martina, vado in piscina con mia sorella. Ci vado ogni martedì e sabato pomeriggio. Nuoto per circa due ore e poi torno a casa a piedi.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo A): Luca è sportivo, ………… hobby preferito è giocare a calcio. Ogni sabato gioca con ………… amici in un campo vicino a casa. ………… sogno è diventare un giocatore famoso.",
+      "a": "Luca è sportivo, il suo hobby preferito è giocare a calcio. Ogni sabato gioca con i suoi amici in un campo vicino a casa. Il suo sogno è diventare un giocatore famoso.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il mio hobby preferito è giocare a pallavolo.»",
+      "a": "Qual è il tuo hobby preferito?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Gioco a pallavolo ogni sabato.»",
+      "a": "Quando giochi a pallavolo?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Sì, gioco con i miei amici.»",
+      "a": "Giochi con i tuoi amici?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: ciclismo",
+      "a": "Il ciclismo è uno sport molto popolare in Italia.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: computer",
+      "a": "Nel tempo libero gioco ai videogiochi sul computer.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: leggere",
+      "a": "Mi piace leggere un libro prima di dormire.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo B): Rana ama suonare il pianoforte nel tempo libero. ………… hobby preferito è la musica. Ogni mercoledì fa lezione con ………… insegnante nuovo. ………… sogno è suonare in un concerto.",
+      "a": "Rana ama suonare il pianoforte nel tempo libero. Il suo hobby preferito è la musica. Ogni mercoledì fa lezione con il suo insegnante nuovo. Il suo sogno è suonare in un concerto.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Il mio hobby preferito è la musica.»",
+      "a": "Qual è il tuo hobby preferito?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Faccio lezione di musica ogni mercoledì.»",
+      "a": "Quando fai lezione di musica?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Sì, mi piace anche cantare.»",
+      "a": "Ti piace anche cantare?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: musica",
+      "a": "Ascolto la musica quando studio.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: scattare",
+      "a": "Mi piace scattare fotografie al mare.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: basket",
+      "a": "Mio cugino gioca a basket ogni domenica.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo C): Yara ama disegnare nel tempo libero. ………… hobby preferito è dipingere paesaggi. Ogni domenica esce con ………… amiche per disegnare al parco. ………… sogno è diventare un'artista.",
+      "a": "Yara ama disegnare nel tempo libero. Il suo hobby preferito è dipingere paesaggi. Ogni domenica esce con le sue amiche per disegnare al parco. Il suo sogno è diventare un'artista.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il mio hobby preferito è guardare i film.»",
+      "a": "Qual è il tuo hobby preferito?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Ogni domenica vado al cinema.»",
+      "a": "Quando vai al cinema?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Sì, vado al cinema con le mie amiche.»",
+      "a": "Vai al cinema con le tue amiche?",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: tennis",
+      "a": "Gioco a tennis con mio padre il venerdì.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: dipingere",
+      "a": "Mi piace dipingere paesaggi con i colori a olio.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: videogiochi",
+      "a": "I videogiochi sono il mio hobby preferito.",
+      "src": "Unità 2 — settimana 7, testo su Sara e possessivi (p. 37)"
+    },
+    {
+      "q": "Metti gli sport nella colonna giusta (individuali / di squadra): il nuoto, il calcio, la corsa, la pallavolo, il tennis, il pallacanestro, il ciclismo, la pallamano, la ginnastica, il rugby, il karate, il baseball.",
+      "a": "Sport individuali: il nuoto, la corsa, il tennis, il ciclismo, la ginnastica, il karate. Sport di squadra: il calcio, la pallavolo, il pallacanestro, la pallamano, il rugby, il baseball.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa il dialogo: Alessia: Buongiorno Dino, qual è il tuo sport preferito? Dino: (1) ………… . Alessia: Dove pratichi questo sport? Dino: (2) ………… . Alessia: Con chi giochi di solito? Dino: (3) ………… .",
+      "a": "1 Il mio sport preferito è il calcio. — 2 Lo pratico nel campo vicino a casa mia. — 3 Gioco di solito con i miei amici e con mio cugino.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Per giocare a pallamano vado al …………",
+      "a": "palazzetto dello sport",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Quando voglio nuotare, vado in …………",
+      "a": "piscina",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Si pratica il pugilato nella …………",
+      "a": "palestra",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Mario ama giocare a tennis, ogni giorno va al …………",
+      "a": "campo da tennis",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con il luogo adatto: Il fine settimana Carlo va al ………… per giocare a calcio.",
+      "a": "campo da calcio",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (Il calcio – il calciatore)",
+      "a": "Il calciatore è la persona che gioca a calcio.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (Il ciclismo – il ciclista)",
+      "a": "Il ciclista pratica il ciclismo.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (Lo sci – lo sciatore)",
+      "a": "Lo sciatore pratica lo sci in montagna.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (L'atletica leggera – l'atleta)",
+      "a": "L'atleta pratica l'atletica leggera.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (Il judo – il judoka)",
+      "a": "Il judoka pratica il judo.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo corretto: Ciao! Mi chiamo Antonio. Nel tempo libero faccio sport con ………… famiglia. Io e ………… madre amiamo molto praticare la corsa ogni mattina. Nuoto con ………… fratellino e gioco a tennis con ………… nonna. Il fine settimana faccio ciclismo con ………… cugini. A volte gioco a calcio con ………… papà.",
+      "a": "…con la mia famiglia. Io e mia madre… Nuoto con mio fratellino e gioco a tennis con mia nonna. …con i miei cugini. …con il mio papà.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole sul tuo sport preferito (sport di squadra o individuale, quale sport, quante volte a settimana lo pratichi).",
+      "a": "Esempio: Preferisco uno sport di squadra: il calcio. Gioco con i miei amici due volte a settimana, il martedì e il sabato. Mi piace perché è divertente e perché stiamo insieme. Dopo la partita siamo sempre stanchi ma contenti.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Paolo, tu sei un bravo calciatore… Da quanto tempo giochi a calcio? Dove giochi di solito? Con chi? Alessia»",
+      "a": "Esempio: Ciao Alessia, gioco a calcio da cinque anni. Di solito gioco nel campo vicino alla scuola. Gioco con i miei compagni di squadra e con mio cugino Karim.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo A): 1. Dino, dov'è ………… sorellina? 2. Ogni mattina cammino con ………… marito per un'ora. 3. Signora, ………… figli sono ancora bambini? 4. Oggi Paolo e Dino escono con ………… padre.",
+      "a": "1 la tua 2 mio 3 i suoi 4 il loro",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il Kung Fu è un'arte marziale cinese.»",
+      "a": "Che cos'è il Kung Fu?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Pratico il nuoto in piscina.»",
+      "a": "Dove pratichi il nuoto?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Mi piace giocare a pallamano.»",
+      "a": "Qual è il tuo sport preferito?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (settimana – ginnastica)",
+      "a": "Faccio ginnastica due volte alla settimana.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (pallacanestro – giocare)",
+      "a": "Mi piace giocare a pallacanestro con gli amici.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (pallavolo – squadra)",
+      "a": "La pallavolo è uno sport di squadra.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo B): 1. Maria va in piscina con ………… cugina. 2. Io e Carla aiutiamo ………… mamma in cucina. 3. Signora, ………… figlie sono ancora bambine? 4. Oggi Paolo e Dino escono con ………… nonna.",
+      "a": "1 sua 2 nostra 3 le sue 4 la loro",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Gioco a tennis con Laila.»",
+      "a": "Con chi giochi a tennis?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Preferisco il nuoto.»",
+      "a": "Qual è il tuo sport preferito?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Gioco a calcio nel campo da calcio.»",
+      "a": "Dove giochi a calcio?",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (sci – montagna)",
+      "a": "Faccio sci in montagna ogni inverno.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (calciatore – famoso)",
+      "a": "Mio fratello vuole essere un calciatore famoso.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (nuoto – piscina)",
+      "a": "Pratico il nuoto in piscina ogni sabato.",
+      "src": "Unità 2 — Primo periodo, settimana 8 (p. 41–42)"
+    },
+    {
+      "q": "Completa con l'aggettivo possessivo adatto (Gruppo C): 1. Lo zio va con ………… figli al parco. 2. Paolo, ………… fratello è un calciatore? 3. Ragazzi, ………… nonno è buono. 4. Noi incontriamo ………… mamma in centro.",
+      "a": "1 i suoi 2 tuo 3 il vostro 4 la nostra",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Sì, mi piace il pattinaggio, è uno sport elegante.»",
+      "a": "Ti piace il pattinaggio?",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Gioco a pallamano nel campo da pallamano.»",
+      "a": "Dove giochi a pallamano?",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Pratico il mio sport preferito con Mario.»",
+      "a": "Con chi pratichi il tuo sport preferito?",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (sport – palestra)",
+      "a": "Faccio sport in palestra tre volte alla settimana.",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (basket – squadra)",
+      "a": "Il basket è uno sport di squadra.",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (preferire – individuali)",
+      "a": "Preferisco gli sport individuali come il nuoto.",
+      "src": "Unità 2 — Terzo periodo, settimana 8, Gruppo C (p. 45)"
+    },
+    {
+      "q": "Metti le attività nella colonna giusta (il mare / la montagna / la campagna / il deserto): camminare, guardare le stelle, fare il bagno, sciare, visitare fattorie, fare escursioni, prendere il sole, fare un tour, fare sport acquatici, camminare sulle dune.",
+      "a": "Il mare: fare il bagno, prendere il sole, fare sport acquatici. La montagna: sciare, fare escursioni, camminare. La campagna: visitare fattorie, fare un tour, camminare. Il deserto: camminare sulle dune, guardare le stelle, fare un tour.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Completa il dialogo: Alessia: Ciao Marco! Dove passi le tue vacanze? Marco: (1) ………… . Alessia: Con chi passi le tue vacanze? Marco: (2) ………… .",
+      "a": "1 Passo le mie vacanze al mare, in una città sul Mediterraneo. — 2 Passo le vacanze con la mia famiglia e con mio cugino.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Coniuga il verbo: Quando vado nelle isole tropicali posso ………… (fare) immersioni.",
+      "a": "Quando vado nelle isole tropicali posso fare immersioni.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Coniuga il verbo: Nella città d'arte i turisti ………… (visitare) i musei.",
+      "a": "Nella città d'arte i turisti visitano i musei.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Di che cosa parla il testo?",
+      "a": "Parla della vacanza di Marco in Egitto con suo fratello Carlo e il suo amico Alessio.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Chi è Carlo?",
+      "a": "È il fratello di Marco.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Dove si trova la Valle dei Re?",
+      "a": "A Luxor, vicino al Nilo.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Vero o falso: Marco e Carlo visitano Alessandria.",
+      "a": "Falso (visitano Giza e Luxor).",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Vero o falso: Alessio non va a Luxor.",
+      "a": "Vero (preferisce stare al Cairo).",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Vero o falso: I ragazzi scattano poche foto durante il viaggio.",
+      "a": "Falso (fanno molte foto).",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Vero o falso: I ragazzi sono contenti di visitare l'Egitto.",
+      "a": "Vero.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: viaggio",
+      "a": "Il viaggio in Egitto è stato bellissimo.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: i templi",
+      "a": "I templi sul Nilo sono molto antichi.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: il mare",
+      "a": "In estate andiamo al mare con la famiglia.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: ti piacciono le avventure e i viaggi; parla del viaggio che fai dopo gli esami (il luogo dove vai, la durata del viaggio, le cose che fai).",
+      "a": "Esempio: Dopo gli esami voglio fare un viaggio a Luxor con i miei amici. Restiamo una settimana. Visitiamo la Valle dei Re e i templi, facciamo un giro in barca sul Nilo e mangiamo i piatti tipici. Torniamo a casa molto contenti.",
+      "src": "Unità 2 — settimana 9, vacanze e testo sul viaggio in Egitto (p. 46–48)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Ahmed, tu sei molto emozionato per il tuo viaggio a Roma… Quando vai a Roma? Perché? Con chi vai? Omar»",
+      "a": "Esempio: Ciao Omar, vado a Roma in luglio, dopo gli esami. Vado per visitare il Colosseo, i musei e le piazze. Vado con i miei genitori e con mio fratello.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo A): 1. Dino parte ………… Italia con la sua famiglia. 2. Alessia, da dove vieni? – Vengo ………… Brasile.",
+      "a": "1 per l'Italia 2 dal Brasile",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Parto per l'Egitto domani sera.»",
+      "a": "Quando parti per l'Egitto?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Visito la Valle dei Re e i templi sul Nilo.»",
+      "a": "Che cosa visiti?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Vado in Egitto con i genitori.»",
+      "a": "Con chi vai in Egitto?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (spiaggia – il mare)",
+      "a": "La spiaggia vicino al mare è piena di turisti.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (guardare le stelle – deserto)",
+      "a": "Nel deserto mi piace guardare le stelle la notte.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (camminare – campagna)",
+      "a": "Mi piace camminare in campagna la domenica.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo B): 1. Maria parte ………… Cina. 2. Fabio va ………… Londra con la famiglia.",
+      "a": "1 per la Cina 2 a Londra",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La spiaggia è bella e pulita.»",
+      "a": "Com'è la spiaggia?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Faccio questa foto per ricordare i momenti speciali.»",
+      "a": "Perché fai questa foto?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Noi pranziamo con gli amici.»",
+      "a": "Con chi pranzate?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (ammirare – architettura)",
+      "a": "A Roma ammiro l'architettura antica.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (sciare – montagna)",
+      "a": "In inverno vado a sciare in montagna.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (nuotare – mare)",
+      "a": "In estate nuoto nel mare ogni giorno.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo C): 1. Lo zio va ………… Cairo con i figli. 2. Paolo, parte ………… Venezia per lavoro.",
+      "a": "1 al Cairo 2 per Venezia",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Sì, mi piace il Cairo, è incredibile.»",
+      "a": "Ti piace il Cairo?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Visito le Piramidi di Giza.»",
+      "a": "Che cosa visiti?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Visito la cittadella con gli amici.»",
+      "a": "Con chi visiti la cittadella?",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (Egitto – storia)",
+      "a": "L'Egitto ha una storia millenaria.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (organizzare – viaggio)",
+      "a": "Quest'anno organizzo un viaggio in Egitto.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Forma una frase con le due parole: (foto – ricordare)",
+      "a": "Faccio molte foto per ricordare questo viaggio.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con il luogo di divertimento adatto: Io e la mamma andiamo al ………… per fare shopping.",
+      "a": "centro commerciale",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con il luogo di divertimento adatto: Oggi vediamo un film comico al ………… Odeon.",
+      "a": "cinema",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con il luogo di divertimento adatto: Domani vado al ………… dell'Opera per vedere un concerto.",
+      "a": "teatro",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con il luogo di divertimento adatto: I miei bambini giocano nel ………… con Carla.",
+      "a": "parco",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa con il luogo di divertimento adatto: Dopo il pranzo Giulio e Sandro vanno allo …………",
+      "a": "stadio",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Completa il dialogo: Fatma: (1) …………? Sara: Vado al Grande Museo Egizio. Fatma: Compri i biglietti online o nella biglietteria del museo? Sara: (2) ………… perché c'è sempre una lunga fila davanti alla biglietteria. Fatma: (3) …………? Sara: Vado con le mie sorelle Salma e Farida. Fatma: (4) …………? Sara: Volentieri! Puoi venire con noi. Fatma: (5) ………… mille! Sara: Di niente!",
+      "a": "1 Dove vai? — 2 Compro i biglietti online — 3 Con chi vai? — 4 Posso venire con voi? — 5 Grazie mille",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Con chi Carla passa la domenica?",
+      "a": "Con la sua famiglia (la mamma e il papà).",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Che cosa fa Carla dopo colazione?",
+      "a": "Va al parco vicino a fare una passeggiata con i genitori.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Perché vanno al centro commerciale?",
+      "a": "Per fare shopping.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Vero o falso: Carla passa la domenica con le sue amiche.",
+      "a": "Falso (con la famiglia).",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Vero o falso: Carla va al centro commerciale ogni domenica.",
+      "a": "Falso (qualche volta).",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Vero o falso: Questa domenica la mamma compra una gonna.",
+      "a": "Falso (la compra Carla).",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Vero o falso: Alla famiglia piacciono i film comici.",
+      "a": "Vero.",
+      "src": "Unità 2 — Terzo periodo, settimana 9, Gruppi A, B, C (p. 49–50)"
+    },
+    {
+      "q": "Rispondi con una frase completa: Fra quanto arriva il treno a Madrid?",
+      "a": "Il treno arriva a Madrid fra due ore.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Rispondi con una frase completa: Quando vai a scuola?",
+      "a": "Vado a scuola la mattina alle sette e mezza.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Rispondi con una frase completa: Ragazzi, a che ora pranzate?",
+      "a": "Pranziamo alle due del pomeriggio.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole: passi il fine settimana con la famiglia fuori casa; racconta a che ora uscite, dove andate e che cosa fate.",
+      "a": "Esempio: Il sabato usciamo di casa alle dieci del mattino. Andiamo al centro commerciale e facciamo shopping. A mezzogiorno mangiamo in una pizzeria. Nel pomeriggio andiamo al cinema a vedere un film comico. Torniamo a casa alle otto di sera.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Rispondi all'e-mail: «Ciao Alessia, la domenica andiamo al cinema… Come andiamo? A che ora ci incontriamo e dove? Stella»",
+      "a": "Esempio: Ciao Stella, andiamo al cinema in autobus. Ci incontriamo alle sei davanti al cinema, così prendiamo i biglietti insieme.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Completa con alle / a / all' / dalle / fra (Gruppo A): 1. Tutti i giorni il museo apre ………… dieci alle cinque. 2. La mattina vado a scuola ………… sette e mezza. 3. Il film comico inizia ………… un'ora. 4. ………… mezzogiorno prendo sempre un caffè. 5. Lo spettacolo finisce ………… una.",
+      "a": "1 dalle 2 alle 3 fra 4 All' 5 alle",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Il programma inizia fra un'ora.»",
+      "a": "Fra quanto inizia il programma?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Omar studia dalle tre alle sette.»",
+      "a": "A che ora studia Omar? / Da che ora a che ora studia Omar?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «La mamma va al lavoro alle sette di mattina.»",
+      "a": "A che ora va al lavoro la mamma?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole su una serata al cinema con la famiglia (quando andate, chi incontrate, quale film vedete).",
+      "a": "Esempio: Il venerdì sera andiamo al cinema con la mia famiglia. Alle sette incontriamo i miei cugini davanti al cinema. Vediamo un film comico italiano. Ridiamo molto e dopo il film mangiamo un gelato insieme.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Completa con alle / a / all' / dalle / fra (Gruppo B): 1. ………… due giorni parto per Milano. 2. Sto al lavoro ………… nove alle tre. 3. Il sabato io e gli amici ci incontriamo ………… cinque. 4. Oggi studio dalle dieci ………… una. 5. ………… che ora vai in palestra oggi?",
+      "a": "1 Fra 2 dalle 3 alle 4 a 5 A",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Vado allo zoo alle nove.»",
+      "a": "A che ora vai allo zoo?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La lezione dura dalle dieci a mezzogiorno.»",
+      "a": "Quanto dura la lezione?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «La scuola apre fra una settimana.»",
+      "a": "Fra quanto apre la scuola?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole su una serata al cinema con gli amici (il giorno, l'orario del film, la descrizione del film).",
+      "a": "Esempio: Il sabato sera vado al cinema con i miei amici. Il film comincia alle otto e mezza. È un film d'avventura: c'è un viaggio in Egitto e molti templi antichi. Mi piace molto perché è interessante.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Completa con alle / a / all' / dalle / fra (Gruppo C): 1. Lo zio torna dall'Italia ………… una settimana. 2. Il film dura due ore: ………… sette alle nove. 3. ………… quattro del pomeriggio incontro gli amici al parco. 4. Sento un rumore per la strada ………… mezzanotte. 5. ………… quanto finisce lo spettacolo?",
+      "a": "1 fra 2 dalle 3 Alle 4 a 5 Fra",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Partiamo per Roma fra tre giorni.»",
+      "a": "Quando partite per Roma? / Fra quanto partite per Roma?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il centro commerciale chiude a mezzanotte.»",
+      "a": "A che ora chiude il centro commerciale?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il negozio apre dalle nove alle dieci.»",
+      "a": "A che ora apre il negozio?",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Scrivi un tema di 35–40 parole su una serata al cinema (gli orari, le persone che incontri, il tipo di film).",
+      "a": "Esempio: Il giovedì sera vado al cinema. Il film comincia alle sette e finisce alle nove. Incontro i miei compagni di classe davanti al cinema. Vediamo un film comico: è divertente e alla fine siamo tutti contenti.",
+      "src": "Unità 2 — settimana 10, orari e Gruppo A (p. 53–54)"
+    },
+    {
+      "q": "Completa con l'attività adatta: Ogni pomeriggio Luisa va in piscina per …………",
+      "a": "nuotare",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa con l'attività adatta: Se vuoi imparare una nuova canzone, devi ………… la chitarra.",
+      "a": "suonare",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa con l'attività adatta: Marco ama i romanzi, nel tempo libero ama …………",
+      "a": "leggere",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa con l'attività adatta: Il sabato Anna va al parco per ………… con la sua bicicletta.",
+      "a": "andare in bicicletta",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa con l'attività adatta: Dopo la scuola i ragazzi vanno al campo per ………… a calcio.",
+      "a": "giocare",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa il dialogo con: preferisci – tempo libero – ci incontriamo – musica – andiamo. A: Ciao Paolo, cosa fai nel tuo (1) …………? B: Di solito ascolto la (2) ………… o suono la chitarra. A: Che tipo di musica (3) …………? B: Preferisco la musica rock. E tu? A: Io preferisco andare al cinema. Che ne dici di andare insieme? B: Buona idea! E con chi (4) …………? A: Con i nostri amici Marco e Dino. B: Dove (5) …………? A: Davanti al cinema.",
+      "a": "1 tempo libero, 2 musica, 3 preferisci, 4 ci incontriamo, 5 andiamo",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Qual è lo sport preferito di Marta?",
+      "a": "Il nuoto.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Con chi gioca a tennis?",
+      "a": "Con suo padre, nel campo vicino a casa.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Che cosa fa la famiglia la domenica?",
+      "a": "Va al parco e fa una lunga passeggiata insieme.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Vero o falso: Marta va in palestra con sua sorella.",
+      "a": "Vero.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Vero o falso: Il nuoto è lo sport preferito del padre di Marta.",
+      "a": "Falso (è lo sport preferito di Marta; il padre gioca a tennis con lei).",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Vero o falso: Marta gioca a tennis con sua madre.",
+      "a": "Falso (gioca con suo padre).",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Vero o falso: La domenica la famiglia fa una passeggiata al parco.",
+      "a": "Vero.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (fratello – calcio)",
+      "a": "Mio fratello gioca a calcio ogni sabato.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (vacanza – mare)",
+      "a": "In vacanza andiamo al mare con la famiglia.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (amici – tempo libero)",
+      "a": "Nel tempo libero esco con i miei amici.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (sorella – pallamano)",
+      "a": "Mia sorella gioca a pallamano a scuola.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (vacanza – Roma)",
+      "a": "Quest'anno andiamo in vacanza a Roma.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Forma una frase con le parole date: (chitarra – tempo libero)",
+      "a": "Nel tempo libero suono la chitarra.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo A): Marco gioca ………… calcio ………… gli amici ogni sabato. Dopo la partita vanno ………… bar per bere qualcosa. La sera torna a casa ………… otto.",
+      "a": "Marco gioca a calcio con gli amici ogni sabato. Dopo la partita vanno al bar per bere qualcosa. La sera torna a casa alle otto.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Gioco a calcio ogni sabato.»",
+      "a": "Quando giochi a calcio?",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Vado al bar con i miei amici.»",
+      "a": "Con chi vai al bar?",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo A): «Torno a casa alle otto.»",
+      "a": "A che ora torni a casa?",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: veloce",
+      "a": "Il treno è molto veloce.",
+      "src": "Unità 2 — settimana 11, hobby e testo su Marta (p. 57–58)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: squadra",
+      "a": "La mia squadra gioca una partita importante sabato.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: allenarsi",
+      "a": "Mi alleno in palestra tre volte alla settimana.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Completa con la preposizione adatta (Gruppo B): Sara va ………… Egitto ………… passare le vacanze estive. Prima va ………… mare con la sua famiglia. Poi vanno tutti ………… Luxor.",
+      "a": "Sara va in Egitto per passare le vacanze estive. Prima va al mare con la sua famiglia. Poi vanno tutti a Luxor.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Vado a Venezia per passare le vacanze.»",
+      "a": "Perché vai a Venezia?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Venezia è una città fantastica.»",
+      "a": "Com'è Venezia?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo B): «Il mio viaggio dura tre settimane.»",
+      "a": "Quanto dura il tuo viaggio?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: spiaggia",
+      "a": "La spiaggia è piena di turisti in estate.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: visitare",
+      "a": "Voglio visitare i templi di Luxor.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: divertente",
+      "a": "Il viaggio con gli amici è molto divertente.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Completa (Gruppo C): Oggi Yousef studia ………… due alle quattro. Poi va ………… cinema con i suoi amici. Si incontrano ………… sette. Poi tornano ………… casa alle dieci.",
+      "a": "Oggi Yousef studia dalle due alle quattro. Poi va al cinema con i suoi amici. Si incontrano alle sette. Poi tornano a casa alle dieci.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Lo spettacolo comincia fra dieci minuti.»",
+      "a": "Fra quanto comincia lo spettacolo?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Il sabato non esco di casa.»",
+      "a": "Esci di casa il sabato?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi la domanda adatta (Gruppo C): «Al mare posso nuotare e giocare con gli amici.»",
+      "a": "Che cosa puoi fare al mare?",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: vacanza",
+      "a": "In vacanza vado al mare con la mia famiglia.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: biglietto",
+      "a": "Compro il biglietto del treno online.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
+    },
+    {
+      "q": "Scrivi una frase con la parola: sport",
+      "a": "Lo sport fa bene alla salute.",
+      "src": "Unità 2 — Terzo periodo, settimana 11, Gruppi A, B, C (p. 61–62)"
     }
   ]
 }
