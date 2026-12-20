@@ -9761,3 +9761,165 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   });
 })();
 </script>
+<script>/* RB-CARDS-V1 — كروت المراجعة مربوطة بالدروس: خانه لكل درس + تاب جوه الدرس */
+(function () {
+  var SUBN = { arabic: "اللغة العربية", english: "English", history: "التاريخ", finance: "الثقافة المالية",
+    programming: "البرمجة", chemistry: "الكيمياء", physics: "الفيزياء", math: "الرياضيات",
+    accounting: "المحاسبة", business: "إدارة الأعمال", psychology: "علم النفس والاجتماع",
+    french: "الفرنساوي", german: "الألماني", italian: "الإيطالي" };
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
+  function norm(s) { return String(s == null ? "" : s).replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+    .replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/\s+/g, " ").trim(); }
+
+  function cards() {
+    try {
+      var raw = localStorage.getItem("rafiq.content.v1");
+      if (!raw) return [];
+      var o = JSON.parse(raw);
+      return (o && o.cards) || [];
+    } catch (e) { return []; }
+  }
+
+  /* تجميع: { subject: { lesson: [cards] } } */
+  function grouped() {
+    var g = {};
+    cards().forEach(function (c) {
+      var s = String(c.subject || ""), les = String(c.kind || "");
+      if (!s || !les) return;
+      g[s] = g[s] || {};
+      g[s][les] = g[s][les] || [];
+      g[s][les].push(c);
+    });
+    return g;
+  }
+
+  var P = { list: [], i: 0, back: false, title: "", host: null, backHref: null };
+
+  function panelHTML() {
+    var c = P.list[P.i];
+    if (!c) return '<div class="plan-empty">مفيش كروت في الدرس ده.</div>';
+    return '<div class="quiz-head"><span class="quiz-count">' + esc(P.title) + '</span>' +
+      '<button type="button" class="btn btn-ghost" id="rbc-close">قفل</button></div>' +
+      '<div class="flash' + (P.back ? " back" : "") + '" id="rbc-flash">' +
+        '<span class="flash-tag">' + esc(P.title) + '</span>' +
+        '<p class="flash-front" dir="auto">' + esc(P.back ? c.back : c.front) + '</p>' +
+        '<span class="flash-hint">' + (P.back ? "ده المعنى — دوس ترجع للسؤال" : "دوس على الكارت تشوف الإجابة") + '</span>' +
+      '</div>' +
+      '<div class="flash-nav">' +
+        '<button type="button" class="btn btn-ghost" id="rbc-prev">السابق</button>' +
+        '<span class="quiz-count">' + (P.i + 1) + " من " + P.list.length + '</span>' +
+        '<button type="button" class="btn btn-gold" id="rbc-next">اللي بعده</button>' +
+      '</div>';
+  }
+
+  function paintPanel() {
+    if (!P.host) return;
+    P.host.innerHTML = panelHTML();
+    var f = document.getElementById("rbc-flash");
+    if (f) f.addEventListener("click", function () { P.back = !P.back; paintPanel(); });
+    var c = document.getElementById("rbc-close");
+    if (c) c.addEventListener("click", function () { P.host.innerHTML = ""; P.host = null; if (P.onClose) P.onClose(); });
+    var pv = document.getElementById("rbc-prev");
+    if (pv) pv.addEventListener("click", function () { P.i = (P.i - 1 + P.list.length) % P.list.length; P.back = false; paintPanel(); });
+    var nx = document.getElementById("rbc-next");
+    if (nx) nx.addEventListener("click", function () { P.i = (P.i + 1) % P.list.length; P.back = false; paintPanel(); });
+  }
+
+  function openLesson(subject, lesson, host, onClose) {
+    var g = grouped();
+    var list = (g[subject] && g[subject][lesson]) || [];
+    if (!list.length) return false;
+    P.list = list; P.i = 0; P.back = false;
+    P.title = (SUBN[subject] || subject) + " · " + lesson;
+    P.host = host; P.onClose = onClose || null;
+    paintPanel();
+    return true;
+  }
+
+  /* ---------- 1) قسم كروت المراجعة: خانه لكل درس ---------- */
+  function paintCardsPage() {
+    var root = document.getElementById("cards-root");
+    if (!root) return;
+    if (P.host && P.host === root) return;
+    var g = grouped();
+    var subs = Object.keys(g);
+    if (!subs.length) return;
+    var h = '<p class="rule">كل كارت تابع لدرسه — اختار الدرس تشوف كروته.</p><div class="sum-grid">';
+    subs.forEach(function (s) {
+      Object.keys(g[s]).forEach(function (les) {
+        h += '<button type="button" class="sum-card" data-rbc-open="' + esc(s + "\u0001" + les) + '">' +
+          '<span class="sum-name" dir="auto">' + esc(les) + '</span>' +
+          '<span class="sum-count">' + g[s][les].length + ' كارت · ' + esc(SUBN[s] || s) + '</span>' +
+          '</button>';
+      });
+    });
+    h += "</div>";
+    root.innerHTML = h;
+    root.querySelectorAll("[data-rbc-open]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var parts = b.getAttribute("data-rbc-open").split("\u0001");
+        var box = document.createElement("div");
+        box.className = "quiz";
+        root.innerHTML = "";
+        root.appendChild(box);
+        openLesson(parts[0], parts[1], box, function () { paintCardsPage(); });
+      });
+    });
+  }
+
+  /* ---------- 2) تاب كروت المراجعة جوه صفحة الدرس ---------- */
+  function decorateLessons() {
+    var rows = document.querySelectorAll("#sum-root .sum-lesson");
+    if (!rows.length) return;
+    var g = grouped();
+    var head = document.querySelector("#sum-root .page-head h1");
+    var headTxt = norm(head ? head.textContent : "");
+    rows.forEach(function (row) {
+      if (row.querySelector("[data-rbc-lesson]")) return;
+      var t = row.querySelector(".sum-title");
+      if (!t) return;
+      var les = String(t.textContent || "").trim();
+      var subj = null;
+      Object.keys(g).forEach(function (s) {
+        if (subj) return;
+        if (!g[s][les]) return;
+        if (!headTxt || norm(SUBN[s] || s) === headTxt) subj = s;
+      });
+      if (!subj) {
+        Object.keys(g).forEach(function (s) { if (!subj && g[s][les]) subj = s; });
+      }
+      if (!subj) return;
+      var acts = row.querySelector(".sum-actions");
+      if (!acts) return;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn btn-ghost";
+      btn.setAttribute("data-rbc-lesson", subj + "\u0001" + les);
+      btn.textContent = "كروت المراجعة";
+      btn.addEventListener("click", function () {
+        var box = document.getElementById("sum-quiz");
+        if (!box) { box = document.createElement("div"); box.id = "sum-quiz"; document.getElementById("sum-root").appendChild(box); }
+        box.innerHTML = "";
+        var wrap = document.createElement("div");
+        wrap.className = "quiz";
+        box.appendChild(wrap);
+        openLesson(subj, les, wrap, null);
+        box.scrollIntoView({ block: "center", behavior: "smooth" });
+      });
+      acts.appendChild(btn);
+    });
+  }
+
+  function tick() {
+    if (location.hash.indexOf("#cards") === 0) paintCardsPage();
+    if (location.hash.indexOf("#summaries") === 0) decorateLessons();
+  }
+
+  window.addEventListener("hashchange", function () { setTimeout(tick, 400); setTimeout(tick, 1200); });
+  document.addEventListener("click", function () { setTimeout(tick, 500); });
+  setInterval(tick, 1500);
+  setTimeout(tick, 1500);
+})();
+</script>
