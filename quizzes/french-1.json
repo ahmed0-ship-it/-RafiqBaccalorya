@@ -329,6 +329,666 @@
       "src": "Activité 2, p. 31",
       "n": 20,
       "lang": "fr"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Quelle est l'idée générale du texte ?",
+      "options": [
+        "Présenter un nouveau restaurant.",
+        "Présenter les promotions d'un supermarché.",
+        "Présenter une recette de cuisine.",
+        "Présenter les horaires d'une école."
+      ],
+      "answer": 1,
+      "explain": "Le texte est une publicité : « SUPERMARCHÉ BONPRIX – PROMOTIONS DE LA SEMAINE ! »",
+      "ar": "النص إعلان عن عروض سوبر ماركت.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Le supermarché Bonprix est ouvert …",
+      "options": [
+        "de 8h à 20h.",
+        "de 9h à 22h.",
+        "de 8h à 22h.",
+        "toute la nuit."
+      ],
+      "answer": 2,
+      "explain": "« ouvert tous les jours de 8h à 22h ».",
+      "ar": "مفتوح من ٨ الصبح لـ١٠ بالليل.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Que peut-on acheter à moitié prix ?",
+      "options": [
+        "Le fromage et le yaourt.",
+        "Les tomates et les pommes.",
+        "Le jus d'orange.",
+        "Le pain et le lait."
+      ],
+      "answer": 1,
+      "explain": "« Rayon fruits et légumes : les tomates et les pommes à moitié prix. »",
+      "ar": "الطماطم والتفاح بنص السعر.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Qu'est-ce qu'on reçoit gratuitement avec le fromage ?",
+      "options": [
+        "Un jus d'orange.",
+        "Une pomme.",
+        "Un yaourt.",
+        "Une tomate."
+      ],
+      "answer": 2,
+      "explain": "« achetez du fromage et recevez un yaourt gratuit ».",
+      "ar": "مع الجبنة بتاخد زبادي ببلاش.",
+      "src": "Unité 1 — Révision générale : Compréhension 3 et 4 (p. 20)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Combien coûte le jus d'orange ?",
+      "options": [
+        "10 livres.",
+        "15 livres.",
+        "20 livres.",
+        "25 livres."
+      ],
+      "answer": 1,
+      "explain": "« le jus d'orange à 15 livres la bouteille ».",
+      "ar": "عصير البرتقان بـ١٥ جنيه.",
+      "src": "Unité 1 — Révision générale : Compréhension 3 et 4 (p. 20)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Que faut-il présenter à la caisse pour profiter des promotions ?",
+      "options": [
+        "Une carte d'identité.",
+        "Une carte de fidélité.",
+        "Un ticket de caisse.",
+        "Un passeport."
+      ],
+      "answer": 1,
+      "explain": "« présentez votre carte de fidélité à la caisse avant le 30 du mois ».",
+      "ar": "لازم تعرض كارت الولاء.",
+      "src": "Unité 1 — Révision générale : Compréhension 3 et 4 (p. 20)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 (le mail de Karim) : Quel est le sujet principal du mail ?",
+      "options": [
+        "Les vacances de Karim.",
+        "Le programme des repas de la semaine de Karim.",
+        "Les loisirs de Karim.",
+        "Les courses de la famille de Karim."
+      ],
+      "answer": 1,
+      "explain": "L'objet du mail est « Les repas de la semaine chez moi ».",
+      "ar": "موضوع الإيميل برنامج أكل الأسبوع.",
+      "src": "Unité 1 — Révision générale : Compréhension 3 et 4 (p. 20)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que mange la famille de Karim le lundi ?",
+      "options": [
+        "Du poisson et des légumes.",
+        "Du poulet, du riz et de la salade.",
+        "De la pizza.",
+        "De la soupe."
+      ],
+      "answer": 1,
+      "explain": "« Le lundi, nous mangeons du poulet avec du riz et de la salade. »",
+      "ar": "الاتنين: فراخ ورز وسلطة.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Quel est le jour préféré de Karim ?",
+      "options": [
+        "Le lundi.",
+        "Le mercredi.",
+        "Le jeudi.",
+        "Le dimanche."
+      ],
+      "answer": 2,
+      "explain": "« Le jeudi, c'est mon jour préféré : nous mangeons de la pizza ! »",
+      "ar": "يومه المفضل الخميس.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Où va la famille le samedi ?",
+      "options": [
+        "Au supermarché.",
+        "Au restaurant.",
+        "À l'école.",
+        "Chez la grand-mère."
+      ],
+      "answer": 1,
+      "explain": "« Le samedi, nous allons souvent au restaurant pour manger du poisson grillé. »",
+      "ar": "السبت بيروحوا مطعم.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que mangent-ils le dimanche ?",
+      "options": [
+        "De la pizza.",
+        "Du poisson grillé.",
+        "De la soupe et du pain.",
+        "De la viande et des pâtes."
+      ],
+      "answer": 2,
+      "explain": "« Le dimanche, nous mangeons léger : de la soupe et du pain. »",
+      "ar": "الحد: شوربة وعيش.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que boit le père de Karim ?",
+      "options": [
+        "Du jus de fruits.",
+        "Du café.",
+        "Du thé.",
+        "De l'eau."
+      ],
+      "answer": 2,
+      "explain": "« je bois toujours du jus de fruits, mais mon père préfère le thé ».",
+      "ar": "أبوه بيفضل الشاي.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que peut-on comprendre sur la famille de Karim ?",
+      "options": [
+        "Ils mangent toujours la même chose.",
+        "Ils mangent des plats différents chaque jour.",
+        "Ils ne mangent jamais au restaurant.",
+        "Ils ne boivent jamais de jus."
+      ],
+      "answer": 1,
+      "explain": "Le mail montre un plat différent chaque jour de la semaine.",
+      "ar": "كل يوم أكل مختلف.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Le lundi, Karim mange du poisson avec des légumes.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "Le lundi : du poulet avec du riz et de la salade. Le poisson avec des légumes, c'est le mardi.",
+      "ar": "الاتنين فراخ مش سمك.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Le jeudi est le jour préféré de Karim.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Le jeudi, c'est mon jour préféré. »",
+      "ar": "الخميس يومه المفضل.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : La famille de Karim ne va jamais au restaurant.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "« Le samedi, nous allons souvent au restaurant. »",
+      "ar": "بيروحوا المطعم كتير.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Le dimanche, ils mangent un repas léger.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Le dimanche, nous mangeons léger : de la soupe et du pain. »",
+      "ar": "الحد أكل خفيف.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Le père de Karim boit du café le matin.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "Le texte dit que le père préfère le thé ; le café n'est pas mentionné.",
+      "ar": "أبوه بيفضل الشاي مش القهوة.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Toute la famille déjeune ensemble le vendredi.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Le vendredi, toute la famille déjeune ensemble. »",
+      "ar": "الجمعة كل الأسرة بتتغدى مع بعض.",
+      "src": "Unité 1 — Révision générale : Compréhension 4 et Vrai/Faux (p. 21)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Qui accompagne Nadia au marché ?",
+      "options": [
+        "Sa mère",
+        "Sa grand-mère",
+        "Sa sœur",
+        "Son père"
+      ],
+      "answer": 1,
+      "explain": "« Nadia va au marché avec sa grand-mère. »",
+      "ar": "نادية بتروح السوق مع جدتها.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Quand vont-elles au marché ?",
+      "options": [
+        "Le vendredi",
+        "Le samedi matin",
+        "Le dimanche soir",
+        "Le lundi"
+      ],
+      "answer": 1,
+      "explain": "« Le samedi matin, Nadia va au marché. »",
+      "ar": "صباح السبت.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Que choisit la grand-mère chez le marchand de fruits et légumes ?",
+      "options": [
+        "Des pommes et des bananes",
+        "Des tomates, des concombres et des oranges",
+        "Des poires et des fraises",
+        "Des carottes et des pommes de terre"
+      ],
+      "answer": 1,
+      "explain": "« La grand-mère choisit des tomates, des concombres et des oranges. »",
+      "ar": "جابت طماطم وخيار وبرتقان.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Où achètent-elles du pain ?",
+      "options": [
+        "Au supermarché",
+        "Chez le boulanger",
+        "Chez le fromager",
+        "Au marché aux fruits"
+      ],
+      "answer": 1,
+      "explain": "« elles vont chez le boulanger pour acheter du pain chaud ».",
+      "ar": "بيشتروا العيش من الفرن.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Que boivent-elles dans le petit café ?",
+      "options": [
+        "Du thé",
+        "Du café",
+        "Un jus de fruits frais",
+        "Du lait chaud"
+      ],
+      "answer": 2,
+      "explain": "« elles s'arrêtent dans un petit café pour boire un jus de fruits frais ».",
+      "ar": "شربوا عصير فواكه طازج.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Pourquoi cette sortie est-elle importante pour Nadia ?",
+      "options": [
+        "Parce qu'elle achète des vêtements",
+        "Parce qu'elle passe du temps avec sa grand-mère et apprend à choisir de bons produits",
+        "Parce qu'elle rencontre ses amis",
+        "Parce qu'elle va à l'école"
+      ],
+      "answer": 1,
+      "explain": "« elles passent du temps ensemble et elle apprend à choisir de bons produits ».",
+      "ar": "بتقضي وقت مع جدتها وبتتعلم تختار منتجات كويسة.",
+      "src": "Unité 1 — Révision générale : Compréhension 5 (p. 22)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le vendredi, nous allons ………… supermarché.",
+      "options": [
+        "au",
+        "à la",
+        "à l'",
+        "aux"
+      ],
+      "answer": 0,
+      "explain": "« supermarché » est masculin singulier : au supermarché.",
+      "ar": "supermarché مذكر → au.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ahmed va ………… boulangerie pour acheter du pain.",
+      "options": [
+        "au",
+        "à la",
+        "à l'",
+        "aux"
+      ],
+      "answer": 1,
+      "explain": "« boulangerie » est féminin singulier : à la boulangerie.",
+      "ar": "boulangerie مؤنث → à la.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je vais ………… épicerie du quartier.",
+      "options": [
+        "au",
+        "à la",
+        "à l'",
+        "aux"
+      ],
+      "answer": 2,
+      "explain": "« épicerie » commence par une voyelle : à l'épicerie.",
+      "ar": "épicerie بتبدأ بحرف متحرك → à l'.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "J'ai très ………… , je vais boire de l'eau.",
+      "options": [
+        "faim",
+        "soif",
+        "froid",
+        "chaud"
+      ],
+      "answer": 1,
+      "explain": "On boit de l'eau quand on a soif.",
+      "ar": "لما نعطش بنشرب مياه: soif.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ali va à Paris en hiver, il a …………",
+      "options": [
+        "faim",
+        "soif",
+        "froid",
+        "chaud"
+      ],
+      "answer": 2,
+      "explain": "En hiver, on a froid.",
+      "ar": "في الشتا بيبقى فيه برد: froid.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… tu manges au petit-déjeuner ?",
+      "options": [
+        "Qu'est-ce que",
+        "Est-ce que",
+        "Qui",
+        "Quel"
+      ],
+      "answer": 0,
+      "explain": "On demande l'objet avec « Qu'est-ce que » : Qu'est-ce que tu manges ?",
+      "ar": "سؤال عن المفعول: Qu'est-ce que.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… boisson préfères-tu ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« boisson » est féminin singulier : Quelle boisson.",
+      "ar": "boisson مؤنث مفرد → Quelle.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je ne bois pas ………… café le soir.",
+      "options": [
+        "du",
+        "de la",
+        "des",
+        "de"
+      ],
+      "answer": 3,
+      "explain": "À la forme négative, le partitif devient « de » : je ne bois pas de café.",
+      "ar": "في النفي بنستخدم de: pas de café.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous ………… acheter des légumes.",
+      "options": [
+        "aller",
+        "va",
+        "allons",
+        "vont"
+      ],
+      "answer": 2,
+      "explain": "Futur proche avec « nous » : nous allons acheter.",
+      "ar": "مع nous: allons.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Mona et Sara ………… manger une pizza ce soir.",
+      "options": [
+        "vais",
+        "vont",
+        "va",
+        "allons"
+      ],
+      "answer": 1,
+      "explain": "Futur proche avec « Mona et Sara » (elles) : vont manger.",
+      "ar": "مع هما: vont.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… ton sandwich avant de sortir !",
+      "options": [
+        "Manger",
+        "Mange",
+        "Manges",
+        "Mangez"
+      ],
+      "answer": 1,
+      "explain": "Impératif à la deuxième personne du singulier : mange (pas de s pour les verbes en -er).",
+      "ar": "أمر للمفرد: Mange.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre ami vous demande : « Qu'est-ce que tu manges au petit-déjeuner ? » Que dites-vous ?",
+      "options": [
+        "Je vais à l'école à huit heures.",
+        "Je mange du pain et je bois du lait.",
+        "Je joue au football avec mes amis.",
+        "Je voyage à Alexandrie en été."
+      ],
+      "answer": 1,
+      "explain": "La question porte sur le petit-déjeuner ; seule la réponse B décrit ce qu'on mange et boit.",
+      "ar": "السؤال عن الفطار، والإجابة ب هي اللي بترد.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous avez faim. Que dites-vous ?",
+      "options": [
+        "J'ai froid.",
+        "J'ai faim, je vais manger quelque chose.",
+        "J'ai soif.",
+        "Je suis fatigué."
+      ],
+      "answer": 1,
+      "explain": "Avoir faim = avoir besoin de manger.",
+      "ar": "جوعان = عايز آكل.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le garçon vous demande : « Que désirez-vous ? » Que dites-vous ?",
+      "options": [
+        "Je voudrais une pizza et un jus d'orange, s'il vous plaît.",
+        "Je vais au restaurant.",
+        "J'aime les vêtements modernes.",
+        "Le restaurant ferme à minuit."
+      ],
+      "answer": 0,
+      "explain": "Au restaurant, on répond à « Que désirez-vous ? » en commandant : « Je voudrais… ».",
+      "ar": "في المطعم بنطلب: Je voudrais…",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous voulez savoir le prix d'un plat. Que dites-vous ?",
+      "options": [
+        "Quel est ce plat ?",
+        "Quel est le prix de ce plat ?",
+        "Où est ce plat ?",
+        "Qui a préparé ce plat ?"
+      ],
+      "answer": 1,
+      "explain": "Pour demander le prix : « Quel est le prix de ce plat ? »",
+      "ar": "السؤال عن السعر.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre mère vous demande ce que vous voulez acheter au supermarché. Que dites-vous ?",
+      "options": [
+        "Je veux acheter du pain, du fromage et des fruits.",
+        "Je vais à l'école.",
+        "Je fais du sport.",
+        "Je regarde la télévision."
+      ],
+      "answer": 0,
+      "explain": "La réponse doit nommer les achats.",
+      "ar": "الإجابة بتذكر المشتريات.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous êtes invité(e) à dîner chez un ami. Que dites-vous en arrivant ?",
+      "options": [
+        "Bon appétit !",
+        "Merci de m'avoir invité(e), c'est délicieux !",
+        "Au revoir !",
+        "Je suis fatigué(e)."
+      ],
+      "answer": 1,
+      "explain": "En arrivant chez un ami qui vous invite, on le remercie et on complimente le repas.",
+      "ar": "لما تتعزم بتشكر وتقول الأكل لذيذ.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
     }
   ],
   "essays": [
@@ -339,6 +999,356 @@
     {
       "q": "Vous faites les courses pour la semaine : écrivez votre liste en la classant par rayon (fruits et légumes, boucherie, produits laitiers, épicerie) et justifiez vos choix en deux phrases.",
       "a": "Exemple : Ma liste : à la boucherie, du poulet et du poisson ; aux fruits et légumes, des tomates, des courgettes, des carottes et des pommes ; aux produits laitiers, du lait et du yaourt ; à l'épicerie, du riz, du pain, des pâtes et de l'huile. J'ai choisi ces produits parce qu'ils permettent de préparer des repas variés et équilibrés pour toute la semaine. En plus, les produits frais ne sont pas chers au marché du quartier."
+    },
+    {
+      "q": "Compréhension 1 (Le petit-déjeuner de Léa) : Quelle est l'idée principale de ce texte ?",
+      "a": "Le petit-déjeuner de Léa et de sa famille, et l'importance de ce repas pour bien commencer la journée.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 1 : À quelle heure Léa se réveille-t-elle chaque matin ?",
+      "a": "Elle se réveille à sept heures.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 1 : Qu'est-ce que Léa mange au petit-déjeuner ?",
+      "a": "Elle mange du pain avec de la confiture et un peu de fromage.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 1 : Que boit le père de Léa ?",
+      "a": "Il boit du café noir.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 1 : Comment est le petit-déjeuner du week-end ?",
+      "a": "Il est plus copieux : la famille mange des croissants, du fromage et des fruits frais, et boit du jus.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 1 : Pourquoi le petit-déjeuner est-il important pour Léa ?",
+      "a": "Parce qu'il donne de l'énergie pour bien démarrer la matinée.",
+      "src": "Unité 1 — Révision générale : Compréhension 1 et 2 (p. 18)"
+    },
+    {
+      "q": "Compréhension 2 (Le blog de la gastronomie) : Quelle est l'idée principale du texte ?",
+      "a": "Quatre adolescents de pays différents parlent de leurs repas préférés.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : Qui aime manger du kochari ?",
+      "a": "Karim, d'Égypte.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : Que prépare la grand-mère d'Amina ?",
+      "a": "Elle prépare des pâtes.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : Que mange Léo le samedi soir avec ses amis ?",
+      "a": "Il mange une pizza.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : Quand Chloé prend-elle son goûter ?",
+      "a": "Après l'école.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : Que boit Amina avec son repas ?",
+      "a": "Elle boit du thé à la menthe.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Compréhension 2 : À votre avis, pourquoi ces adolescents ont-ils des goûts différents ?",
+      "a": "Parce qu'ils viennent de pays différents (Égypte, Maroc, Canada, France), donc leurs habitudes alimentaires et leurs plats traditionnels sont différents.",
+      "src": "Unité 1 — Révision générale : Compréhension 2 et 3 (p. 19)"
+    },
+    {
+      "q": "Complétez avec l'article partitif qui convient (du – de la – des – de l' – de) : Au petit-déjeuner, je mange …… pain avec …… confiture.",
+      "a": "Au petit-déjeuner, je mange du pain avec de la confiture.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Ma mère achète …… viande et …… légumes au supermarché.",
+      "a": "Ma mère achète de la viande et des légumes au supermarché.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Nous buvons …… eau et …… jus d'orange.",
+      "a": "Nous buvons de l'eau et du jus d'orange.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Pour le dessert, il prend …… gâteau et …… fruits.",
+      "a": "Pour le dessert, il prend du gâteau et des fruits.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Je ne mange jamais …… viande le vendredi.",
+      "a": "Je ne mange jamais de viande le vendredi. (À la forme négative, le partitif devient « de ».)",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Elle boit …… café chaque matin.",
+      "a": "Elle boit du café chaque matin.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Vous voulez …… salade avec votre plat ?",
+      "a": "Vous voulez de la salade avec votre plat ?",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Ils achètent …… œufs et …… lait.",
+      "a": "Ils achètent des œufs et du lait.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Le matin, nous prenons …… café avec …… lait.",
+      "a": "Le matin, nous prenons du café avec du lait.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Au marché, on trouve …… fruits et …… légumes frais.",
+      "a": "Au marché, on trouve des fruits et des légumes frais.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Elle ne boit jamais …… soda, elle préfère …… eau.",
+      "a": "Elle ne boit jamais de soda, elle préfère de l'eau.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Complétez avec l'article partitif : Pour le goûter, les enfants mangent …… pain et …… chocolat.",
+      "a": "Pour le goûter, les enfants mangent du pain et du chocolat.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… du pain au petit-déjeuner. (manger)",
+      "a": "Je mange du pain au petit-déjeuner.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… souvent au restaurant le week-end. (aller)",
+      "a": "Nous allons souvent au restaurant le week-end.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Elle ………… du jus d'orange chaque matin. (boire)",
+      "a": "Elle boit du jus d'orange chaque matin.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… quoi comme dessert ? (prendre)",
+      "a": "Vous prenez quoi comme dessert ?",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Ils ………… des fruits frais au marché. (acheter)",
+      "a": "Ils achètent des fruits frais au marché.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… votre repas avant huit heures. (finir)",
+      "a": "Vous finissez votre repas avant huit heures.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… manger une salade de fruits. (vouloir)",
+      "a": "Je veux manger une salade de fruits.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Elles ………… les courses tous les samedis. (faire)",
+      "a": "Elles font les courses tous les samedis.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… déjeuner ensemble aujourd'hui. (pouvoir)",
+      "a": "Nous pouvons déjeuner ensemble aujourd'hui.",
+      "src": "Unité 1 — Révision générale : les partitifs, la conjugaison, QCM (p. 23)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je mange de la viande le vendredi.",
+      "a": "Je ne mange pas de viande le vendredi.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Mettez à la forme négative : Il boit du café le matin.",
+      "a": "Il ne boit pas de café le matin.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Mettez à la forme négative : Elle mange du pain le matin.",
+      "a": "Elle ne mange pas de pain le matin.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Mettez à la forme négative : Nous buvons du café après le déjeuner.",
+      "a": "Nous ne buvons pas de café après le déjeuner.",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Je mange du pain au petit-déjeuner.",
+      "a": "Qu'est-ce que tu manges au petit-déjeuner ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Elle boit du jus d'orange.",
+      "a": "Qu'est-ce qu'elle boit ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Nous allons au supermarché.",
+      "a": "Où allez-vous ? / Où est-ce que vous allez ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Il achète des légumes pour préparer le dîner.",
+      "a": "Qu'est-ce qu'il achète pour préparer le dîner ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Je préfère manger du poisson.",
+      "a": "Qu'est-ce que tu préfères manger ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Mon plat préféré est le kochari.",
+      "a": "Quel est ton plat préféré ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Nous dînons à vingt heures.",
+      "a": "À quelle heure dînez-vous ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Elle prend un café au petit-déjeuner.",
+      "a": "Qu'est-ce qu'elle prend au petit-déjeuner ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Je vais acheter du pain et du fromage.",
+      "a": "Qu'est-ce que tu vas acheter ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Trouvez la question : Ils achètent des tomates parce qu'elles sont fraîches.",
+      "a": "Pourquoi achètent-ils des tomates ?",
+      "src": "Unité 1 — Révision générale : QCM, forme négative, trouver la question (p. 24)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : Fruits et légumes (pomme – poulet – jus d'orange – fromage – poisson – orange – lait – tomate – thé – œufs – yaourt – café)",
+      "a": "Fruits et légumes : la pomme – l'orange – la tomate.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : Produits laitiers (pomme – poulet – jus d'orange – fromage – poisson – orange – lait – tomate – thé – œufs – yaourt – café)",
+      "a": "Produits laitiers : le fromage – le lait – le yaourt.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : Boissons (pomme – poulet – jus d'orange – fromage – poisson – orange – lait – tomate – thé – œufs – yaourt – café)",
+      "a": "Boissons : le jus d'orange – le thé – le café.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : Viandes et poissons (pomme – poulet – jus d'orange – fromage – poisson – orange – lait – tomate – thé – œufs – yaourt – café)",
+      "a": "Viandes et poissons : le poulet – le poisson – les œufs.",
+      "src": "Unité 1 — Révision générale : classement et situations (p. 25)"
+    },
+    {
+      "q": "Complétez : Au petit-déjeuner, j'aime manger ………… et boire …………",
+      "a": "Exemple : Au petit-déjeuner, j'aime manger du pain avec du fromage et boire du lait.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Mon plat préféré est …………",
+      "a": "Exemple : Mon plat préféré est le kochari.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Quand j'ai faim, je préfère manger …………",
+      "a": "Exemple : Quand j'ai faim, je préfère manger un sandwich au fromage.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Quand j'ai soif, je bois …………",
+      "a": "Exemple : Quand j'ai soif, je bois de l'eau ou un jus d'orange.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Le vendredi, je déjeune avec …………",
+      "a": "Exemple : Le vendredi, je déjeune avec ma famille.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Mon dessert préféré est …………",
+      "a": "Exemple : Mon dessert préféré est la tarte aux pommes.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : J'aime beaucoup ………… , mais je n'aime pas …………",
+      "a": "Exemple : J'aime beaucoup les fruits, mais je n'aime pas le poisson.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Ce week-end, je vais aller au restaurant pour manger …………",
+      "a": "Exemple : Ce week-end, je vais aller au restaurant pour manger du poisson grillé.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Pour préparer un repas équilibré, il faut manger …………",
+      "a": "Exemple : Pour préparer un repas équilibré, il faut manger des légumes, des fruits, des protéines et boire beaucoup d'eau.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Au marché, j'aime acheter …………",
+      "a": "Exemple : Au marché, j'aime acheter des tomates, des concombres et des oranges.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Quand je vais au restaurant, je commande …………",
+      "a": "Exemple : Quand je vais au restaurant, je commande du poulet avec du riz et un jus d'orange.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Complétez : Pour un anniversaire, on mange …………",
+      "a": "Exemple : Pour un anniversaire, on mange un gâteau et des fruits.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 1 : Mon petit-déjeuner. Décrivez ce que vous mangez et buvez chaque matin.",
+      "a": "Exemple : Chaque matin, je prends mon petit-déjeuner avec ma famille. Je mange du pain avec du fromage et de la confiture. Je bois un verre de lait chaud ou du jus d'orange. Le petit-déjeuner me donne de l'énergie pour toute la journée.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 2 : Au supermarché. Vous faites les courses avec votre famille. Décrivez ce que vous achetez.",
+      "a": "Exemple : Le samedi, je vais au supermarché avec ma famille. Nous achetons des fruits, des légumes, du fromage et du lait. Je mets les produits dans le panier. Ma mère paie à la caisse et nous rentrons à la maison.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 3 : Mon plat préféré. Quel est votre plat préféré ? Décrivez-le et expliquez pourquoi vous l'aimez.",
+      "a": "Exemple : Mon plat préféré est le kochari. Il est préparé avec du riz, des lentilles, des pâtes et de la sauce tomate. J'aime ce plat parce qu'il est délicieux et traditionnel en Égypte. Je le mange souvent avec ma famille.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 4 : Au restaurant. Vous dînez au restaurant avec des amis. Décrivez ce que vous commandez.",
+      "a": "Exemple : Hier soir, je suis allé au restaurant avec mes amis. Comme entrée, j'ai pris une salade. Comme plat, j'ai commandé du poulet avec du riz. J'ai bu un jus d'orange et, à la fin, j'ai demandé l'addition.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 5 : Un repas équilibré. Expliquez ce qu'il faut manger pour avoir une alimentation saine.",
+      "a": "Exemple : Pour un repas équilibré, il faut manger des légumes et des fruits frais. On doit aussi prendre des protéines comme le poisson ou le poulet, et des produits laitiers. Il faut boire beaucoup d'eau et éviter les boissons sucrées et les gâteaux.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 6 : Un repas en famille. Décrivez un repas que vous partagez souvent avec votre famille : quand, où, et ce que vous mangez.",
+      "a": "Exemple : Chaque vendredi, je déjeune avec ma famille à la maison. Ma mère prépare du poisson avec du riz et une salade. Nous buvons du jus de fruits et, après le repas, nous mangeons des fruits frais ensemble.",
+      "src": "Unité 1 — Révision générale : complétez et production écrite (p. 26)"
     }
   ]
 }

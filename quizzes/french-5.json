@@ -265,6 +265,230 @@
       "explain": "Le dialogue d'évaluation montre la forme polie : « je voudrais … s'il vous plaît ». Et le garçon demande « Que voulez-vous ? »",
       "ar": "الطلب المؤدب: Je voudrais… s'il vous plaît.",
       "src": "Évaluation, p. 45"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Karim est au ………… avec sa famille.",
+      "options": [
+        "supermarché",
+        "restaurant",
+        "marché",
+        "magasin"
+      ],
+      "answer": 1,
+      "explain": "« Au restaurant, Karim regarde le menu avec sa famille. »",
+      "ar": "كريم في المطعم.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Karim commande …………",
+      "options": [
+        "du poulet et du riz",
+        "une salade",
+        "un café",
+        "des fruits"
+      ],
+      "answer": 0,
+      "explain": "« Il commande du poulet et du riz. »",
+      "ar": "طلب فراخ ورز.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : La sœur de Karim boit …………",
+      "options": [
+        "du lait",
+        "de l'eau",
+        "un jus d'orange",
+        "un café"
+      ],
+      "answer": 2,
+      "explain": "« Sa sœur prend une salade et elle boit un jus d'orange. »",
+      "ar": "أخته بتشرب عصير برتقان.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (entrée – plat – dessert – boisson) : Je prends une salade en ……",
+      "options": [
+        "entrée",
+        "plat",
+        "dessert",
+        "boisson"
+      ],
+      "answer": 0,
+      "explain": "La salade est servie en entrée.",
+      "ar": "السلطة بتتقدم كمقبلات: entrée.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (entrée – plat – dessert – boisson) : Je choisis du poulet comme ………… principal.",
+      "options": [
+        "entrée",
+        "plat",
+        "dessert",
+        "boisson"
+      ],
+      "answer": 1,
+      "explain": "Le poulet est le plat principal.",
+      "ar": "الفراخ هي الطبق الرئيسي: plat.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (entrée – plat – dessert – boisson) : Après le repas, je prends un gâteau comme ……",
+      "options": [
+        "entrée",
+        "plat",
+        "dessert",
+        "boisson"
+      ],
+      "answer": 2,
+      "explain": "Le gâteau est un dessert.",
+      "ar": "الكيكة حلو بعد الأكل: dessert.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (entrée – plat – dessert – boisson) : Je commande un jus comme ……",
+      "options": [
+        "entrée",
+        "plat",
+        "dessert",
+        "boisson"
+      ],
+      "answer": 3,
+      "explain": "Le jus est une boisson.",
+      "ar": "العصير مشروب: boisson.",
+      "src": "Unité 1 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 15)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous ………… du pain au petit-déjeuner.",
+      "options": [
+        "mange",
+        "manges",
+        "mangeons",
+        "manger"
+      ],
+      "answer": 2,
+      "explain": "« manger » avec « nous » : nous mangeons.",
+      "ar": "مع nous: mangeons.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ahmed, ………… ce plat, il est délicieux !",
+      "options": [
+        "prend",
+        "prends",
+        "prenez",
+        "prendre"
+      ],
+      "answer": 1,
+      "explain": "Impératif à la deuxième personne du singulier : prends.",
+      "ar": "أمر للمفرد: prends.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Dina et Sara ………… les courses au supermarché.",
+      "options": [
+        "fait",
+        "faites",
+        "font",
+        "faire"
+      ],
+      "answer": 2,
+      "explain": "« faire » avec « Dina et Sara » (elles) : font.",
+      "ar": "مع هما (elles): font.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Au restaurant, je peux prendre ………… poulet.",
+      "options": [
+        "du",
+        "de la",
+        "des",
+        "de l'"
+      ],
+      "answer": 0,
+      "explain": "« poulet » est masculin singulier : du poulet.",
+      "ar": "poulet مذكر → du.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Comme boisson, je commande …………",
+      "options": [
+        "un jus",
+        "du poulet",
+        "une salade",
+        "du riz"
+      ],
+      "answer": 0,
+      "explain": "Le jus est une boisson ; le poulet, la salade et le riz sont des plats.",
+      "ar": "العصير مشروب.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pour manger, je commande …………",
+      "options": [
+        "de l'eau",
+        "du poulet",
+        "un café",
+        "un jus"
+      ],
+      "answer": 1,
+      "explain": "Le poulet est un plat ; l'eau, le café et le jus sont des boissons.",
+      "ar": "الفراخ أكل.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Après le repas, je demande …………",
+      "options": [
+        "le menu",
+        "l'addition",
+        "le panier",
+        "la caisse"
+      ],
+      "answer": 1,
+      "explain": "Au restaurant, on demande l'addition à la fin du repas.",
+      "ar": "في الآخر بنطلب الحساب: l'addition.",
+      "src": "Unité 1 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 16)"
     }
   ],
   "essays": [
@@ -275,6 +499,21 @@
     {
       "q": "Vous invitez un ami français à un restaurant égyptien : décrivez en quelques phrases les ingrédients du koshari et du falafel (p. 40).",
       "a": "Exemple : Le koshari se compose de riz, de lentilles, de pâtes, de pois chiches, d'oignons frits et de sauce tomate. On ajoute parfois du vinaigre et du piment. Le falafel se compose de fèves écrasées, d'oignons, d'ail, de persil et d'épices ; on forme des boules et on les fait frire. Les deux plats sont végétariens et pas chers, et on les mange souvent avec du pain et de la salade."
+    },
+    {
+      "q": "Groupe (A) : Écrivez 3 phrases en répondant aux questions : Qu'est-ce que vous faites au restaurant ? Avec qui ? Quand ?",
+      "a": "Exemple : Au restaurant, je mange du poulet avec du riz. Je vais au restaurant avec ma famille. Nous allons au restaurant le vendredi soir.",
+      "src": "Unité 1 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 17)"
+    },
+    {
+      "q": "Groupe (B) : Vous allez au restaurant. Écrivez 3 phrases pour choisir un plat, une boisson et demander l'addition.",
+      "a": "Exemple : Comme plat, je prends une salade et du poisson. Comme boisson, je commande un jus d'orange. À la fin du repas, je demande l'addition au serveur.",
+      "src": "Unité 1 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 17)"
+    },
+    {
+      "q": "Groupe (C) : Vous allez au restaurant avec vos copains. Écrivez 3 phrases pour exprimer vos choix.",
+      "a": "Exemple : Avec mes copains, nous allons au restaurant samedi. Nous choisissons du poulet, du riz et une salade. Nous buvons de l'eau et du jus, puis nous demandons l'addition.",
+      "src": "Unité 1 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 17)"
     }
   ]
 }

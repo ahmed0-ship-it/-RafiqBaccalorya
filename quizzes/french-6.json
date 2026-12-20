@@ -471,6 +471,1690 @@
       "explain": "Pour exprimer un avis négatif : c'est démodé (contraire de « à la mode »).",
       "ar": "رأي سلبي: démodé.",
       "src": "2.4 Activité 3, p. 83"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Pourquoi Samir va-t-il au magasin ?",
+      "options": [
+        "Pour acheter un pantalon noir",
+        "Pour acheter une tenue de fête",
+        "Pour acheter une veste bleue",
+        "Pour acheter des chaussures"
+      ],
+      "answer": 1,
+      "explain": "« Il cherche une tenue pour une fête. »",
+      "ar": "بيروح يشوف لبس لحفلة.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : De quelle couleur est la chemise de Samir ?",
+      "options": [
+        "Bleue",
+        "Rouge",
+        "Blanche",
+        "Noire"
+      ],
+      "answer": 2,
+      "explain": "« Il regarde une chemise blanche » et « Finalement, Samir choisit la chemise blanche ».",
+      "ar": "القميص أبيض.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Que préfère sa sœur ?",
+      "options": [
+        "Une chemise blanche",
+        "Une veste bleue",
+        "Un pantalon noir",
+        "Une robe rouge"
+      ],
+      "answer": 1,
+      "explain": "« Sa sœur préfère une veste bleue. »",
+      "ar": "أخته بتفضل جاكيت أزرق.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous cherchez une chemise. Choisissez la bonne question :",
+      "options": [
+        "Quel chemise cherchez-vous ?",
+        "Quelle chemise cherchez-vous ?",
+        "Quels chemise cherchez-vous ?",
+        "Quelles chemise cherchez-vous ?"
+      ],
+      "answer": 1,
+      "explain": "« chemise » est féminin singulier : quelle chemise.",
+      "ar": "chemise مؤنث مفرد → quelle.",
+      "src": "Unité 2 — Leçon 1 : Période 2, questions et justification (p. 28)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous cherchez des pantalons. Choisissez la bonne question :",
+      "options": [
+        "Quel pantalons cherchez-vous ?",
+        "Quelle pantalons cherchez-vous ?",
+        "Quels pantalons cherchez-vous ?",
+        "Quelles pantalons cherchez-vous ?"
+      ],
+      "answer": 2,
+      "explain": "« pantalons » est masculin pluriel : quels pantalons.",
+      "ar": "pantalons مذكر جمع → quels.",
+      "src": "Unité 2 — Leçon 1 : Période 2, questions et justification (p. 28)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous cherchez une robe. Choisissez la bonne question :",
+      "options": [
+        "Quel robe préférez-vous ?",
+        "Quelle robe préférez-vous ?",
+        "Quels robe préférez-vous ?",
+        "Quelles robe préférez-vous ?"
+      ],
+      "answer": 1,
+      "explain": "« robe » est féminin singulier : quelle robe.",
+      "ar": "robe مؤنث مفرد → quelle.",
+      "src": "Unité 2 — Leçon 1 : Période 2, questions et justification (p. 28)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous cherchez des chaussures. Choisissez la bonne question :",
+      "options": [
+        "Quel chaussures voulez-vous ?",
+        "Quelle chaussures voulez-vous ?",
+        "Quels chaussures voulez-vous ?",
+        "Quelles chaussures voulez-vous ?"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : quelles chaussures.",
+      "ar": "chaussures مؤنث جمع → quelles.",
+      "src": "Unité 2 — Leçon 1 : Période 2, questions et justification (p. 28)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : ………… robe préférez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« robe » est féminin singulier : quelle robe.",
+      "ar": "robe مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (A) et (B) (p. 29)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : ………… pantalons aimez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 2,
+      "explain": "« pantalons » est masculin pluriel : quels pantalons.",
+      "ar": "pantalons مذكر جمع → Quels.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (A) et (B) (p. 29)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : ………… chemise choisissez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« chemise » est féminin singulier : quelle chemise.",
+      "ar": "chemise مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (A) et (B) (p. 29)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : Hazem porte une chemise …………",
+      "options": [
+        "blanc",
+        "blanche",
+        "blancs",
+        "blanches"
+      ],
+      "answer": 1,
+      "explain": "« chemise » est féminin singulier : une chemise blanche.",
+      "ar": "chemise مؤنث → blanche.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (B) et (C) (p. 30)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : ………… chaussures préférez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : quelles chaussures.",
+      "ar": "chaussures مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (B) et (C) (p. 30)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : Vous choisissez des chaussures …………",
+      "options": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : des chaussures noires.",
+      "ar": "chaussures مؤنث جمع → noires.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (B) et (C) (p. 30)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Comment est le style de Nadia pour aller au lycée ?",
+      "options": [
+        "Élégant et classique",
+        "Simple et pratique",
+        "Chic et moderne",
+        "Original et coloré"
+      ],
+      "answer": 1,
+      "explain": "« Nadia aime avoir un style simple et pratique. »",
+      "ar": "ستايلها بسيط وعملي.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Quel accessoire porte-t-elle pour aller au lycée ?",
+      "options": [
+        "Une montre",
+        "Un chapeau",
+        "Une cravate",
+        "Une ceinture"
+      ],
+      "answer": 0,
+      "explain": "« Elle met aussi une montre et prend un petit sac. »",
+      "ar": "بتلبس ساعة.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Que préfère-t-elle le week-end ?",
+      "options": [
+        "Un jean et un petit sac",
+        "Une robe et un collier",
+        "Un tee-shirt et des baskets",
+        "Un pantalon et un chapeau"
+      ],
+      "answer": 1,
+      "explain": "« Le week-end, elle préfère une tenue plus élégante avec une robe, une ceinture, un chapeau et un collier. »",
+      "ar": "في الويك إند بتحب فستان وعقد.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… pantalon est très confortable.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 0,
+      "explain": "« pantalon » est masculin singulier commençant par une consonne : ce pantalon.",
+      "ar": "pantalon مذكر مفرد بحرف ساكن → Ce.",
+      "src": "Unité 2 — Leçon 2 : les démonstratifs et justification (p. 32)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… accessoire est élégant.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 1,
+      "explain": "« accessoire » est masculin singulier commençant par une voyelle : cet accessoire.",
+      "ar": "accessoire مذكر بحرف متحرك → Cet.",
+      "src": "Unité 2 — Leçon 2 : les démonstratifs et justification (p. 32)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… robe est à la mode.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 2,
+      "explain": "« robe » est féminin singulier : cette robe.",
+      "ar": "robe مؤنث → Cette.",
+      "src": "Unité 2 — Leçon 2 : les démonstratifs et justification (p. 32)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… chaussures sont pratiques.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est pluriel : ces chaussures.",
+      "ar": "chaussures جمع → Ces.",
+      "src": "Unité 2 — Leçon 2 : les démonstratifs et justification (p. 32)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) A : ………… pantalon préférez-vous ?",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 0,
+      "explain": "« pantalon » est masculin singulier : ce pantalon.",
+      "ar": "pantalon مذكر → Ce.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) B : Choisissez-vous ………… accessoire ?",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 1,
+      "explain": "« accessoire » est masculin singulier commençant par une voyelle : cet accessoire.",
+      "ar": "accessoire مذكر بحرف متحرك → cet.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) A : ………… robe aimez-vous ?",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 2,
+      "explain": "« robe » est féminin singulier : cette robe.",
+      "ar": "robe مؤنث → Cette.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) B : Portez-vous ………… chaussures ?",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est pluriel : ces chaussures.",
+      "ar": "chaussures جمع → ces.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) A : Préférez-vous ………… sac ?",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 0,
+      "explain": "« sac » est masculin singulier commençant par une consonne : ce sac.",
+      "ar": "sac مذكر بحرف ساكن → ce.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupe (C) (p. 34)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) B : Aimez-vous ………… accessoires ?",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 3,
+      "explain": "« accessoires » est pluriel : ces accessoires.",
+      "ar": "accessoires جمع → ces.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupe (C) (p. 34)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Comment Mariam choisit-elle ses vêtements ?",
+      "options": [
+        "Selon la saison",
+        "Selon la couleur",
+        "Selon le prix",
+        "Selon la mode"
+      ],
+      "answer": 0,
+      "explain": "« Mariam aime choisir ses vêtements selon la saison. »",
+      "ar": "بتختار هدومها حسب الفصل.",
+      "src": "Unité 2 — Leçon 3 : Tâche de classe, Activité 1 (p. 35)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Que porte-t-elle en hiver ?",
+      "options": [
+        "Une robe et des sandales",
+        "Un pull et des bottes",
+        "Une veste et des baskets",
+        "Un tee-shirt et un short"
+      ],
+      "answer": 1,
+      "explain": "« En hiver, elle porte un manteau en laine, un pull chaud et des bottes. »",
+      "ar": "في الشتا: بالطو صوف وبلوفر وجزم.",
+      "src": "Unité 2 — Leçon 3 : Tâche de classe, Activité 1 (p. 35)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : De quelle matière est la robe de Mariam en été ?",
+      "options": [
+        "En laine",
+        "En cuir",
+        "En coton",
+        "En jean"
+      ],
+      "answer": 2,
+      "explain": "« En été, elle met une robe en coton et des sandales. »",
+      "ar": "فستانها الصيفي قطن.",
+      "src": "Unité 2 — Leçon 3 : Tâche de classe, Activité 1 (p. 35)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… vêtement préférez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« vêtement » est masculin singulier : quel vêtement.",
+      "ar": "vêtement مذكر مفرد → Quel.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… matière préférez-vous pour un pull ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« matière » est féminin singulier : quelle matière.",
+      "ar": "matière مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… tenue portez-vous en hiver ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« tenue » est féminin singulier : quelle tenue.",
+      "ar": "tenue مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… chaussures choisissez-vous pour l'été ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : quelles chaussures.",
+      "ar": "chaussures مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) A : ………… accessoires préférez-vous en hiver ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 2,
+      "explain": "« accessoires » est masculin pluriel : quels accessoires.",
+      "ar": "accessoires مذكر جمع → Quels.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) B : Mariam porte une robe ………… coton.",
+      "options": [
+        "en",
+        "au",
+        "aux",
+        "à la"
+      ],
+      "answer": 0,
+      "explain": "La matière s'exprime avec « en » : une robe en coton.",
+      "ar": "المادة بنقولها بـ en: en coton.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) A : ………… chaussures préférez-vous pour l'été ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : quelles chaussures.",
+      "ar": "chaussures مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) B : Sara porte une blouse en coton ………… printemps.",
+      "options": [
+        "en",
+        "au",
+        "aux",
+        "à la"
+      ],
+      "answer": 1,
+      "explain": "« printemps » est masculin singulier : au printemps.",
+      "ar": "printemps مذكر → au printemps.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) A : ………… style préférez-vous pour l'été ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« style » est masculin singulier : quel style.",
+      "ar": "style مذكر مفرد → Quel.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupe (C) (p. 39)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) B : Khaled porte un pantalon en coton ………… été.",
+      "options": [
+        "en",
+        "au",
+        "aux",
+        "à la"
+      ],
+      "answer": 0,
+      "explain": "« été » est masculin singulier mais la forme correcte est « en été » ; parmi les choix proposés, c'est « en ».",
+      "ar": "الصيف بنقول en été، فالإجابة الصح en.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupe (C) (p. 39)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Pourquoi Tarek va-t-il au supermarché ?",
+      "options": [
+        "Pour aller à l'école",
+        "Pour préparer une fête",
+        "Pour faire du sport",
+        "Pour voyager en train"
+      ],
+      "answer": 1,
+      "explain": "« Samedi, Tarek prépare une petite fête avec sa famille. Il achète du pain, des fruits et du jus au supermarché. »",
+      "ar": "بيروح السوبر ماركت عشان يحضّر حفلة.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Que porte Tarek pour la fête ?",
+      "options": [
+        "Un manteau et des bottes",
+        "Une chemise et des chaussures",
+        "Un pull et un pantalon",
+        "Un short et des sandales"
+      ],
+      "answer": 1,
+      "explain": "« il choisit une chemise légère et des chaussures confortables ».",
+      "ar": "لبس قميص خفيف وجزمة مريحة.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : À quelle saison la fête a-t-elle lieu ?",
+      "options": [
+        "En hiver",
+        "En été",
+        "Au printemps",
+        "En automne"
+      ],
+      "answer": 2,
+      "explain": "« Comme la fête a lieu au printemps… »",
+      "ar": "الحفلة في الربيع.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Quels accessoires choisit-il ?",
+      "options": [
+        "Une montre et une ceinture",
+        "Une casquette et un sac",
+        "Des lunettes et un chapeau",
+        "Une écharpe et des gants"
+      ],
+      "answer": 0,
+      "explain": "« Il ajoute une belle montre et une ceinture. »",
+      "ar": "ضاف ساعة وحزام.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous préparez une fête. Vous achetez ………… jus et des fruits.",
+      "options": [
+        "des",
+        "de la",
+        "de",
+        "du"
+      ],
+      "answer": 3,
+      "explain": "« jus » est masculin singulier : du jus.",
+      "ar": "jus مذكر مفرد → du.",
+      "src": "Unité 2 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 41)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… robe choisissez-vous pour la fête ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« robe » est féminin singulier : quelle robe.",
+      "ar": "robe مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 41)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Sara porte une veste bleue et des chaussures …………",
+      "options": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : des chaussures noires.",
+      "ar": "chaussures مؤنث جمع → noires.",
+      "src": "Unité 2 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 41)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous invitez un ami à votre fête. Que dites-vous ?",
+      "options": [
+        "« Je viens à ta fête. »",
+        "« Je t'invite à ma fête. »",
+        "« Je ne peux pas venir. »",
+        "« Merci pour l'invitation. »"
+      ],
+      "answer": 1,
+      "explain": "Pour inviter quelqu'un, on dit : « Je t'invite à ma fête. »",
+      "ar": "لما تعزم حد بتقول: Je t'invite.",
+      "src": "Unité 2 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 41)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) A : Vous préparez une fête. Vous achetez ………… tarte.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 1,
+      "explain": "« tarte » est féminin singulier : de la tarte.",
+      "ar": "tarte مؤنث → de la.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (A) et (B) (p. 42)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) B : ………… boissons choisissez-vous pour votre fête ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« boissons » est féminin pluriel : quelles boissons.",
+      "ar": "boissons مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (A) et (B) (p. 42)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) A : Sara porte une robe ………… et des chaussures blanches.",
+      "options": [
+        "bleu",
+        "bleue",
+        "bleus",
+        "bleues"
+      ],
+      "answer": 1,
+      "explain": "« robe » est féminin singulier : une robe bleue.",
+      "ar": "robe مؤنث → bleue.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (A) et (B) (p. 42)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) B : ………… saisons préférez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« saisons » est féminin pluriel : quelles saisons.",
+      "ar": "saisons مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (A) et (B) (p. 42)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) A : Vous préparez la fête. Vous achetez ………… nouveaux vêtements.",
+      "options": [
+        "du",
+        "de la",
+        "de",
+        "des"
+      ],
+      "answer": 3,
+      "explain": "« vêtements » est au pluriel : des vêtements.",
+      "ar": "vêtements جمع → des.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (B) et (C) (p. 43)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) B : ………… couleur préférez-vous ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« couleur » est féminin singulier : quelle couleur.",
+      "ar": "couleur مؤنث → Quelle.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (B) et (C) (p. 43)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Quelle est l'idée générale du texte ?",
+      "options": [
+        "Présenter un restaurant.",
+        "Présenter les promotions d'un magasin de vêtements.",
+        "Présenter une école de mode.",
+        "Présenter un supermarché."
+      ],
+      "answer": 1,
+      "explain": "Le texte est une publicité du magasin « Fashion Style » avec ses offres.",
+      "ar": "إعلان عن عروض محل هدوم.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 (p. 45)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Le magasin Fashion Style est fermé …",
+      "options": [
+        "le lundi.",
+        "le vendredi.",
+        "le samedi.",
+        "le jeudi."
+      ],
+      "answer": 1,
+      "explain": "« ouvert du samedi au jeudi » : il est donc fermé le vendredi.",
+      "ar": "فاتح من السبت للخميس، يعني مقفول الجمعة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 (p. 45)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Quelle est la réduction sur les robes et les jupes ?",
+      "options": [
+        "10%.",
+        "20%.",
+        "30%.",
+        "50%."
+      ],
+      "answer": 2,
+      "explain": "« Robes et jupes : 30% sur toute la collection. »",
+      "ar": "خصم ٣٠٪ على الفساتين والجيبات.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 (p. 45)"
+    },
+    {
+      "n": 86,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Qu'est-ce qu'on reçoit gratuitement en achetant une paire de chaussures ?",
+      "options": [
+        "Un sac.",
+        "Une paire de chaussettes.",
+        "Une casquette.",
+        "Des lunettes."
+      ],
+      "answer": 1,
+      "explain": "« achetez une paire, recevez une paire de chaussettes gratuite ».",
+      "ar": "مع الجزمة بتاخد شراب ببلاش.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 87,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : À partir de combien coûtent les accessoires ?",
+      "options": [
+        "30 livres.",
+        "50 livres.",
+        "70 livres.",
+        "100 livres."
+      ],
+      "answer": 1,
+      "explain": "« Accessoires (sacs, lunettes, casquettes) : à partir de 50 livres seulement. »",
+      "ar": "الإكسسوارات بتبدأ من ٥٠ جنيه.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 88,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : En quelle matière sont les vêtements du magasin ?",
+      "options": [
+        "En laine.",
+        "En soie.",
+        "En coton.",
+        "En cuir."
+      ],
+      "answer": 2,
+      "explain": "« Tous nos vêtements sont en coton de qualité. »",
+      "ar": "الهدوم قطن.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 89,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 (le mail de Nour) : Quel est le sujet principal du mail ?",
+      "options": [
+        "Les repas de Nour.",
+        "Les tenues de Nour pour différentes occasions.",
+        "Les loisirs de Nour.",
+        "Le style de la cousine de Nour."
+      ],
+      "answer": 1,
+      "explain": "L'objet du mail est « Ma tenue pour la fête » et Nour décrit ses tenues selon les occasions.",
+      "ar": "الإيميل عن لبسها في المناسبات المختلفة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 90,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que porte Nour pour la fête de l'école ?",
+      "options": [
+        "Une robe rose.",
+        "Une jupe bleue et un chemisier blanc.",
+        "Un jean et un tee-shirt.",
+        "Une robe verte."
+      ],
+      "answer": 1,
+      "explain": "« Pour la fête de l'école, je porte une jupe bleue et un chemisier blanc. »",
+      "ar": "في حفلة المدرسة: جيبة زرقاء وقميص أبيض.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 91,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que porte-t-elle pour l'anniversaire de sa cousine ?",
+      "options": [
+        "Une robe rose et des chaussures blanches.",
+        "Une jupe bleue.",
+        "Un pantalon noir.",
+        "Un survêtement."
+      ],
+      "answer": 0,
+      "explain": "« Pour l'anniversaire de ma cousine, je mets une robe rose et des chaussures blanches. »",
+      "ar": "في عيد ميلاد بنت خالتها: فستان وردي وجزمة بيضاء.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 3 et 4 (p. 46)"
+    },
+    {
+      "n": 92,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Pourquoi préfère-t-elle des vêtements colorés pour Sham El-Nessim ?",
+      "options": [
+        "Parce qu'il fait froid.",
+        "Parce que c'est une fête égyptienne joyeuse.",
+        "Parce qu'elle va à l'école.",
+        "Parce qu'elle va au restaurant."
+      ],
+      "answer": 1,
+      "explain": "Sham El-Nessim est une fête égyptienne joyeuse du printemps, ce qui explique les vêtements colorés et confortables.",
+      "ar": "شم النسيم عيد مصري مبهج.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 93,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Quelle couleur de robe va-t-elle porter pour le mariage de son oncle ?",
+      "options": [
+        "Rouge.",
+        "Bleue.",
+        "Verte.",
+        "Noire."
+      ],
+      "answer": 2,
+      "explain": "« Pour le mariage de mon oncle, je vais porter une belle robe verte avec un collier en argent. »",
+      "ar": "في فرح عمها: فستان أخضر.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 94,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Quels accessoires aime porter Nour ?",
+      "options": [
+        "Une montre et des boucles d'oreilles.",
+        "Un sac et des lunettes.",
+        "Une ceinture et un chapeau.",
+        "Des gants et un foulard."
+      ],
+      "answer": 0,
+      "explain": "« Comme accessoires, j'aime toujours porter une montre et des boucles d'oreilles. »",
+      "ar": "بتحب ساعة وحلق.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 95,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que peut-on comprendre sur Nour ?",
+      "options": [
+        "Elle porte toujours la même tenue.",
+        "Elle choisit sa tenue selon l'occasion.",
+        "Elle n'aime pas les accessoires.",
+        "Elle déteste les fêtes."
+      ],
+      "answer": 1,
+      "explain": "« Je choisis toujours une tenue différente selon l'occasion. »",
+      "ar": "بتختار لبسها حسب المناسبة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 96,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Nour porte toujours la même tenue.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "Elle choisit une tenue différente selon l'occasion.",
+      "ar": "بتغيّر لبسها حسب المناسبة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 97,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Pour la fête de l'école, elle porte une jupe bleue.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Pour la fête de l'école, je porte une jupe bleue et un chemisier blanc. »",
+      "ar": "جيبة زرقاء في حفلة المدرسة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 98,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Pour l'anniversaire de sa cousine, elle porte un jean.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "Elle porte une robe rose et des chaussures blanches ; le jean, c'est pour le week-end.",
+      "ar": "في عيد ميلاد بنت خالتها فستان مش جينز.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 99,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Pour le mariage de son oncle, elle va porter une robe verte.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Pour le mariage de mon oncle, je vais porter une belle robe verte. »",
+      "ar": "فستان أخضر في فرح عمها.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 100,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Le week-end, elle porte une tenue élégante.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "« Le week-end, je porte simplement un jean et un tee-shirt. »",
+      "ar": "في الويك إند جينز وتيشيرت بسيط.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 101,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vrai ou faux (d'après le mail) : Elle aime porter une montre et des boucles d'oreilles.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Comme accessoires, j'aime toujours porter une montre et des boucles d'oreilles. »",
+      "ar": "بتحب الساعة والحلق.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 4 et Vrai/Faux (p. 47)"
+    },
+    {
+      "n": 102,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Qui parle dans ce dialogue ?",
+      "options": [
+        "Deux amies",
+        "Une vendeuse et une cliente",
+        "Une mère et sa fille",
+        "Deux vendeuses"
+      ],
+      "answer": 1,
+      "explain": "La vendeuse demande « Je peux vous aider ? » et Sara cherche un pantalon.",
+      "ar": "بيعية وزبونة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 103,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Que cherche Sara ?",
+      "options": [
+        "Une robe",
+        "Un pantalon pour l'école",
+        "Des chaussures",
+        "Un manteau"
+      ],
+      "answer": 1,
+      "explain": "« Je cherche un pantalon pour l'école. »",
+      "ar": "بتدور على بنطلون للمدرسة.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 104,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Quelle est la taille de Sara ?",
+      "options": [
+        "Trente-six",
+        "Trente-sept",
+        "Trente-huit",
+        "Quarante"
+      ],
+      "answer": 2,
+      "explain": "« Je fais du trente-huit. »",
+      "ar": "مقاسها ٣٨.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 105,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : De quelle couleur est le pantalon ?",
+      "options": [
+        "Bleu",
+        "Noir",
+        "Blanc",
+        "Gris"
+      ],
+      "answer": 1,
+      "explain": "« Voici un joli pantalon noir. »",
+      "ar": "البنطلون أسود.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 106,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Combien coûte le pantalon ?",
+      "options": [
+        "Cent livres",
+        "Cent dix livres",
+        "Cent vingt livres",
+        "Cent trente livres"
+      ],
+      "answer": 2,
+      "explain": "« Il coûte cent vingt livres. »",
+      "ar": "بـ١٢٠ جنيه.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 107,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 5 : Que décide Sara à la fin ?",
+      "options": [
+        "Elle n'achète rien",
+        "Elle achète le pantalon",
+        "Elle achète une robe",
+        "Elle revient demain"
+      ],
+      "answer": 1,
+      "explain": "« D'accord, je le prends. »",
+      "ar": "قررت تشتري البنطلون.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 5, le dialogue (p. 48)"
+    },
+    {
+      "n": 108,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec l'adjectif interrogatif convenable : ………… est le prix de cette robe ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« prix » est masculin singulier : quel est le prix.",
+      "ar": "prix مذكر → Quel.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 109,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… vêtements préfères-tu ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 2,
+      "explain": "« vêtements » est masculin pluriel : quels vêtements.",
+      "ar": "vêtements مذكر جمع → Quels.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 110,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… est ta taille ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« taille » est féminin singulier : quelle est ta taille.",
+      "ar": "taille مؤنث → Quelle.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 111,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… chaussures veux-tu acheter ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : quelles chaussures.",
+      "ar": "chaussures مؤنث جمع → Quelles.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 112,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… belle tenue !",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« tenue » est féminin singulier : quelle belle tenue !",
+      "ar": "tenue مؤنث → Quelle.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 113,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… est ton avis sur ce pull ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« avis » est masculin singulier : quel est ton avis.",
+      "ar": "avis مذكر → Quel.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 114,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… accessoires préfères-tu ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 2,
+      "explain": "« accessoires » est masculin pluriel : quels accessoires.",
+      "ar": "accessoires مذكر جمع → Quels.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 115,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… joli manteau !",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« manteau » est masculin singulier : quel joli manteau !",
+      "ar": "manteau مذكر → Quel.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 116,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… est le style de Tom ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 0,
+      "explain": "« style » est masculin singulier : quel est le style.",
+      "ar": "style مذكر → Quel.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 117,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… vêtements achètes-tu pour l'été ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 2,
+      "explain": "« vêtements » est masculin pluriel : quels vêtements.",
+      "ar": "vêtements مذكر جمع → Quels.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 118,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez : ………… est la matière de ce pull ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quels",
+        "Quelles"
+      ],
+      "answer": 1,
+      "explain": "« matière » est féminin singulier : quelle est la matière.",
+      "ar": "matière مؤنث → Quelle.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 119,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Les chaussures de Rana sont …………",
+      "options": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est féminin pluriel : noires.",
+      "ar": "chaussures مؤنث جمع → noires.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 120,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Elle porte une robe …………",
+      "options": [
+        "bleu",
+        "bleue",
+        "bleus",
+        "bleues"
+      ],
+      "answer": 1,
+      "explain": "« robe » est féminin singulier : bleue.",
+      "ar": "robe مؤنث → bleue.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 121,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Préfères-tu ………… chemise ?",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 2,
+      "explain": "« chemise » est féminin singulier : cette chemise.",
+      "ar": "chemise مؤنث → cette.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "n": 122,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… manteau est très chaud.",
+      "options": [
+        "Ce",
+        "Cet",
+        "Cette",
+        "Ces"
+      ],
+      "answer": 0,
+      "explain": "« manteau » est masculin singulier commençant par une consonne : ce manteau.",
+      "ar": "manteau مذكر → Ce.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 123,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je vais acheter ………… chaussures.",
+      "options": [
+        "ce",
+        "cet",
+        "cette",
+        "ces"
+      ],
+      "answer": 3,
+      "explain": "« chaussures » est pluriel : ces chaussures.",
+      "ar": "chaussures جمع → ces.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 124,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le pull de Karim est …………",
+      "options": [
+        "vert",
+        "verte",
+        "verts",
+        "vertes"
+      ],
+      "answer": 0,
+      "explain": "« pull » est masculin singulier : vert.",
+      "ar": "pull مذكر مفرد → vert.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 125,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "J'aime cette jupe, elle est très …………",
+      "options": [
+        "jolis",
+        "joli",
+        "jolie",
+        "jolies"
+      ],
+      "answer": 2,
+      "explain": "« jupe » est féminin singulier : jolie.",
+      "ar": "jupe مؤنث → jolie.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 126,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Cette veste est ………… que ce manteau.",
+      "options": [
+        "plus élégant",
+        "plus élégante",
+        "plus élégants",
+        "plus élégantes"
+      ],
+      "answer": 1,
+      "explain": "« veste » est féminin singulier : plus élégante (comparatif).",
+      "ar": "veste مؤنث → plus élégante.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 127,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… cette jupe, elle est très chic !",
+      "options": [
+        "Regarder",
+        "Regarde",
+        "Regardes",
+        "Regardez"
+      ],
+      "answer": 1,
+      "explain": "Impératif à la deuxième personne du singulier : regarde (verbe en -er, pas de s).",
+      "ar": "أمر للمفرد: Regarde.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "n": 128,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Un ami vous demande : « Quel est ton style préféré ? » Qu'est-ce que vous dites ?",
+      "options": [
+        "J'aime le style sportif, je porte des baskets.",
+        "Je mange du poulet.",
+        "Je vais à l'école à huit heures.",
+        "Je bois du jus d'orange."
+      ],
+      "answer": 0,
+      "explain": "Seule la réponse A parle du style et des vêtements.",
+      "ar": "الإجابة اللي بتتكلم عن الستايل.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "n": 129,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous voulez inviter un ami à une fête. Qu'est-ce que vous dites ?",
+      "options": [
+        "Tu peux venir à ma fête ?",
+        "Quel est ton avis ?",
+        "Où vas-tu ?",
+        "Que portes-tu ?"
+      ],
+      "answer": 0,
+      "explain": "Pour inviter : « Tu peux venir à ma fête ? »",
+      "ar": "للعزومة: Tu peux venir à ma fête ?",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "n": 130,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre ami vous invite à une fête, mais vous êtes occupé(e). Qu'est-ce que vous dites ?",
+      "options": [
+        "Oui, avec plaisir !",
+        "Désolé(e), je suis occupé(e).",
+        "Quel est le prix ?",
+        "J'adore les fêtes."
+      ],
+      "answer": 1,
+      "explain": "On s'excuse : « Désolé(e), je suis occupé(e). »",
+      "ar": "لما تكون مشغول: Désolé, je suis occupé.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "n": 131,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le vendeur vous demande votre avis sur une robe. Qu'est-ce que vous dites ?",
+      "options": [
+        "Elle est très chic, je l'aime beaucoup.",
+        "Le magasin ferme à vingt heures.",
+        "Je vais au restaurant.",
+        "J'ai faim."
+      ],
+      "answer": 0,
+      "explain": "Donner son avis sur la robe : « Elle est très chic, je l'aime beaucoup. »",
+      "ar": "رأيك في الفستان.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "n": 132,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous voulez savoir le prix d'un pantalon. Qu'est-ce que vous dites ?",
+      "options": [
+        "Quelle est votre taille ?",
+        "Quel est le prix de ce pantalon ?",
+        "Où est ce pantalon ?",
+        "Qui porte ce pantalon ?"
+      ],
+      "answer": 1,
+      "explain": "Pour demander le prix : « Quel est le prix de ce pantalon ? »",
+      "ar": "السؤال عن السعر.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "n": 133,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous cherchez une taille plus grande. Qu'est-ce que vous dites ?",
+      "options": [
+        "Avez-vous une taille plus grande ?",
+        "Quel est le prix ?",
+        "Je n'aime pas le shopping.",
+        "Le magasin est fermé."
+      ],
+      "answer": 0,
+      "explain": "On demande une autre taille : « Avez-vous une taille plus grande ? »",
+      "ar": "بتسأل عن مقاس أكبر.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "n": 134,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre ami porte une nouvelle tenue. Qu'est-ce que vous lui dites ?",
+      "options": [
+        "J'ai faim.",
+        "Tu es très élégant(e) aujourd'hui !",
+        "Il fait froid.",
+        "Je suis fatigué(e)."
+      ],
+      "answer": 1,
+      "explain": "On complimente : « Tu es très élégant(e) aujourd'hui ! »",
+      "ar": "بتجامله: شكلك شيك النهارده.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "n": 135,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous voulez essayer un vêtement. Qu'est-ce que vous dites ?",
+      "options": [
+        "Je peux l'essayer, s'il vous plaît ?",
+        "Combien de temps ouvert ?",
+        "Où est la sortie ?",
+        "Je voudrais un café."
+      ],
+      "answer": 0,
+      "explain": "Pour essayer : « Je peux l'essayer, s'il vous plaît ? »",
+      "ar": "بتطلب تجرب اللبس.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
     }
   ],
   "essays": [
@@ -481,6 +2165,486 @@
     {
       "q": "Vous allez à la fête du mariage de votre cousin : décrivez votre tenue et vos accessoires en 6 à 8 phrases, et expliquez pourquoi vous aimez cette tenue (2.2, Activité 4).",
       "a": "Exemple : Pour le mariage de mon cousin, je vais porter un costume bleu marine et une chemise blanche en coton. Je mets des chaussures noires en cuir et une ceinture noire. Comme accessoire, j'ai une montre en argent et un petit mouchoir blanc dans la poche. Je préfère cette tenue parce qu'elle est élégante mais simple, et parce que le bleu marine va avec tout. Ma sœur porte une robe longue en soie et des sandales dorées. J'aime aussi son style, mais je préfère les vêtements classiques."
+    },
+    {
+      "q": "Complétez : Pour une fête — Vêtement : ………… / Couleur : …………",
+      "a": "Exemple : Pour une fête — Vêtement : une robe / Couleur : rouge.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "q": "Complétez : Pour l'école — Vêtement : ………… / Couleur : …………",
+      "a": "Exemple : Pour l'école — Vêtement : un pantalon et une chemise / Couleur : bleu et blanc.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "q": "Complétez : Pour une sortie — Vêtement : ………… / Couleur : …………",
+      "a": "Exemple : Pour une sortie — Vêtement : un jean et un tee-shirt / Couleur : bleu et noir.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "q": "Choisissez une tenue et présentez-la en une phrase : Pour ………… , je porte …………",
+      "a": "Exemple : Pour une fête, je porte une chemise blanche et un pantalon noir.",
+      "src": "Unité 2 — Leçon 1 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 27)"
+    },
+    {
+      "q": "Observez, choisissez et justifiez : Vous préparez une tenue pour une sortie avec votre famille. Vous avez une chemise blanche, un pantalon noir, une veste bleue et des chaussures noires. Quelle tenue choisissez-vous ? Pourquoi ?",
+      "a": "Je choisis la chemise blanche, le pantalon noir, la veste bleue et les chaussures noires. Parce que ces couleurs vont bien ensemble (le blanc et le noir sont classiques et la veste bleue ajoute une touche élégante), et cette tenue est à la fois simple, pratique et convenable pour une sortie en famille.",
+      "src": "Unité 2 — Leçon 1 : Période 2, questions et justification (p. 28)"
+    },
+    {
+      "q": "Groupe (A) 2 : Vous allez à une fête. Écrivez deux phrases pour décrire votre tenue.",
+      "a": "Exemple : Pour la fête, je porte une chemise blanche et un pantalon noir. Je mets aussi des chaussures noires et une montre.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (A) et (B) (p. 29)"
+    },
+    {
+      "q": "Groupe (B) 2 : Vous sortez avec votre famille. Écrivez deux phrases pour décrire votre tenue.",
+      "a": "Exemple : Pour sortir avec ma famille, je porte un jean bleu et un tee-shirt blanc. Je prends une veste légère et des baskets.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (A) et (B) (p. 29)"
+    },
+    {
+      "q": "Groupe (C) 2 : Vous allez au magasin. Écrivez deux phrases pour dire ce que vous achetez.",
+      "a": "Exemple : Je vais au magasin pour acheter une chemise blanche et un pantalon noir. J'achète aussi des chaussures noires pour aller avec ma tenue.",
+      "src": "Unité 2 — Leçon 1 : Évaluation hebdomadaire, groupes (B) et (C) (p. 30)"
+    },
+    {
+      "q": "Classez les accessoires dans le tableau : Pour la tête (une montre – une casquette – un collier – des lunettes – un sac à main – une ceinture)",
+      "a": "Pour la tête : une casquette – des lunettes.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "q": "Classez les accessoires dans le tableau : Pour le poignet (une montre – une casquette – un collier – des lunettes – un sac à main – une ceinture)",
+      "a": "Pour le poignet : une montre.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "q": "Classez les accessoires dans le tableau : Pour compléter la tenue (une montre – une casquette – un collier – des lunettes – un sac à main – une ceinture)",
+      "a": "Pour compléter la tenue : un collier – un sac à main – une ceinture.",
+      "src": "Unité 2 — Leçon 2 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 31)"
+    },
+    {
+      "q": "Observez, choisissez et justifiez : Vous préparez une tenue pour une sortie en famille au club. Tenue A : un jean bleu, un tee-shirt blanc et des baskets. Tenue B : une robe élégante, un collier et des chaussures à talons. Quelle tenue choisissez-vous ? Pourquoi ?",
+      "a": "Je choisis la tenue A. Parce que la sortie au club est une activité décontractée où l'on marche et bouge, donc le jean, le tee-shirt et les baskets sont plus pratiques et confortables ; la robe et les talons conviennent mieux à une fête ou à un dîner.",
+      "src": "Unité 2 — Leçon 2 : les démonstratifs et justification (p. 32)"
+    },
+    {
+      "q": "Groupe (A) 2 : Vous décrivez en 2 phrases votre style préféré à la maison à votre ami français.",
+      "a": "Exemple : À la maison, je préfère un style simple et confortable. Je porte un pantalon de sport et un tee-shirt léger, et je mets des chaussons.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "q": "Groupe (B) 2 : Vous décrivez en 2 phrases votre tenue sportive préférée à vos camarades.",
+      "a": "Exemple : Ma tenue sportive préférée est un survêtement bleu et des baskets blanches. Je mets aussi une casquette et j'emporte une petite bouteille d'eau.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupes (A) et (B) (p. 33)"
+    },
+    {
+      "q": "Groupe (C) 2 : Vous décrivez en 2 phrases votre style préféré pour une fête.",
+      "a": "Exemple : Pour une fête, je préfère une tenue élégante et colorée. Je porte une robe rouge avec des chaussures noires, et j'ajoute un collier et un sac à main.",
+      "src": "Unité 2 — Leçon 2 : Évaluation hebdomadaire, groupe (C) (p. 34)"
+    },
+    {
+      "q": "Classez les vêtements selon les saisons (un manteau – des sandales – un pull – une robe – des bottes – une veste légère) : En hiver ……",
+      "a": "En hiver : un manteau – un pull – des bottes.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "q": "Classez les vêtements selon les saisons : Au printemps ……",
+      "a": "Au printemps : une veste légère.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "q": "Classez les vêtements selon les saisons : En été ……",
+      "a": "En été : des sandales – une robe.",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "q": "Classez les vêtements selon les saisons : En automne ……",
+      "a": "En automne : un pull (avec un pantalon, comme le dit le texte : « En automne, elle choisit un pantalon et un pull »).",
+      "src": "Unité 2 — Leçon 3 : classement par saison et mots interrogatifs (p. 36)"
+    },
+    {
+      "q": "Observez, choisissez et justifiez : Vous préparez une tenue pour une journée d'hiver. Vous avez un manteau en laine, un tee-shirt, des sandales et des bottes. Choisissez deux vêtements adaptés et justifiez votre choix par le temps qu'il fait.",
+      "a": "Je choisis le manteau en laine et les bottes. Parce qu'en hiver il fait froid et il pleut : le manteau en laine garde la chaleur et les bottes protègent les pieds du froid et de l'eau. Le tee-shirt et les sandales ne conviennent pas au temps d'hiver.",
+      "src": "Unité 2 — Leçon 3 : observer, choisir et justifier (p. 37)"
+    },
+    {
+      "q": "Groupe (A) 2 : Décrivez votre tenue préférée d'hiver en 2 phrases.",
+      "a": "Exemple : En hiver, je porte un manteau chaud, un pull en laine et un pantalon. Je mets aussi des bottes et une écharpe.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "q": "Groupe (B) 2 : Décrivez votre tenue préférée d'été en 2 phrases.",
+      "a": "Exemple : En été, je préfère un tee-shirt en coton et un short léger. Je porte des sandales et une casquette pour me protéger du soleil.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupes (A) et (B) (p. 38)"
+    },
+    {
+      "q": "Groupe (C) 2 : Décrivez votre tenue préférée de printemps en 2 phrases.",
+      "a": "Exemple : Au printemps, j'aime porter une veste légère et un jean. Je mets des baskets et je prends un petit sac.",
+      "src": "Unité 2 — Leçon 3 : Évaluation hebdomadaire, groupe (C) (p. 39)"
+    },
+    {
+      "q": "Classez les éléments de la fête selon leur catégorie (du pain – des fruits – du jus – une chemise – un collier – une montre – des chaussures) : Vêtements ……",
+      "a": "Vêtements : une chemise – des chaussures.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "q": "Classez les éléments de la fête selon leur catégorie : Accessoires ……",
+      "a": "Accessoires : un collier – une montre.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "q": "Classez les éléments de la fête selon leur catégorie : Aliments et boissons ……",
+      "a": "Aliments et boissons : du pain – des fruits – du jus.",
+      "src": "Unité 2 — Leçon 4 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 40)"
+    },
+    {
+      "q": "Observez, choisissez et justifiez : C'est le printemps. Vous allez à une fête. Tenue 1 : une robe légère et des chaussures confortables. Tenue 2 : un manteau chaud et des bottes. Je choisis : la tenue ………… / Pourquoi ? ………… (Boîte à mots : printemps / fête / chaud / beau)",
+      "a": "Je choisis la tenue 1, parce qu'au printemps il fait beau et pas chaud, et la fête est un moment joyeux : une robe légère et des chaussures confortables sont adaptées. La tenue 2 (manteau chaud et bottes) convient à l'hiver, pas au printemps.",
+      "src": "Unité 2 — Leçon 4 : Activité 2 et Tâche à domicile 2 (p. 41)"
+    },
+    {
+      "q": "Groupe (A) 2 : Vous organisez une fête au printemps. Écrivez trois phrases : dites ce que vous préparez, ce que vous portez et ce que vous proposez à vos invités.",
+      "a": "Exemple : J'organise une fête au printemps et je prépare des sandwichs, des fruits et du jus. Je porte une chemise légère et des chaussures confortables. Je propose à mes invités de la musique et un gâteau.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (A) et (B) (p. 42)"
+    },
+    {
+      "q": "Groupe (B) 2 : Vous invitez vos amis à une fête. Écrivez trois phrases : dites la saison, votre tenue et un aliment ou une boisson que vous proposez.",
+      "a": "Exemple : J'invite mes amis à une fête au printemps. Je porte une chemise blanche et un pantalon noir. Je propose des fruits, un gâteau et du jus d'orange.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (B) et (C) (p. 43)"
+    },
+    {
+      "q": "Groupe (C) 2 : Vous préparez une fête avec votre famille. Écrivez trois phrases : dites ce que vous allez acheter, ce que vous allez porter et ce que vous allez proposer à vos invités.",
+      "a": "Exemple : Avec ma famille, nous allons acheter des fruits, du pain et du jus. Je vais porter une robe bleue et des chaussures blanches. Nous allons proposer de la musique, un gâteau et des boissons à nos invités.",
+      "src": "Unité 2 — Leçon 4 : Évaluation hebdomadaire, groupes (B) et (C) (p. 43)"
+    },
+    {
+      "q": "Compréhension 1 (La tenue de Yasmine) : Quelle est l'idée principale de ce texte ?",
+      "a": "La tenue de Yasmine et ses achats de vêtements au centre commercial pour son anniversaire.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 1 : Que porte Yasmine pour aller au lycée ?",
+      "a": "Elle porte un jean bleu, un tee-shirt blanc et des baskets noires.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 1 : Où va-t-elle le week-end avec sa mère ?",
+      "a": "Au centre commercial, pour regarder les nouvelles collections.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 1 : Que veut-elle acheter pour son anniversaire ?",
+      "a": "Une robe rouge et une paire de chaussures.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 1 : Combien coûte la robe en soie ?",
+      "a": "Cent cinquante livres.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 1 : Quels accessoires choisit-elle ?",
+      "a": "Un collier et des boucles d'oreilles.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 (Notre style préféré) : Quelle est l'idée principale du texte ?",
+      "a": "Quatre adolescents de pays différents parlent de leur style préféré.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : Qui aime le style sportif ?",
+      "a": "Omar, d'Égypte.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : Quelle est la couleur préférée d'Omar ?",
+      "a": "Le bleu.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : Que porte Laila le week-end ?",
+      "a": "Des robes et des jupes colorées, avec des accessoires comme des bracelets et un collier.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : Comment est le style de Tom ?",
+      "a": "Il aime le style classique : une chemise et un pantalon élégant.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : Que porte Emma habituellement ?",
+      "a": "Un jean et un pull confortable (style décontracté).",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Compréhension 2 : À votre avis, pourquoi ces adolescents ont-ils des styles différents ?",
+      "a": "Parce qu'ils viennent de pays différents, ont des goûts, des âges et des occasions différents ; le style dépend aussi de la mode, du climat et de la personnalité.",
+      "src": "Unité 2 — Révision unité 2 : Compréhension 1 et 2 (p. 44)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… un jean bleu pour aller au lycée. (porter)",
+      "a": "Je porte un jean bleu pour aller au lycée.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… souvent des baskets. (mettre)",
+      "a": "Nous mettons souvent des baskets.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Elle s'……… toujours à la mode. (s'habiller)",
+      "a": "Elle s'habille toujours à la mode.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… le style classique ou le style sportif ? (préférer)",
+      "a": "Vous préférez le style classique ou le style sportif ?",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Ils ………… des vêtements neufs pour la fête. (acheter)",
+      "a": "Ils achètent des vêtements neufs pour la fête.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… cette robe avant de l'acheter. (essayer)",
+      "a": "Vous essayez cette robe avant de l'acheter.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Ce pull te ………… très bien ! (aller)",
+      "a": "Ce pull te va très bien !",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Elles ………… toujours des couleurs vives. (choisir)",
+      "a": "Elles choisissent toujours des couleurs vives.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… de style selon la saison. (changer)",
+      "a": "Je change de style selon la saison.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… un uniforme à l'école. (porter)",
+      "a": "Nous portons un uniforme à l'école.",
+      "src": "Unité 2 — Révision unité 2 : adjectifs interrogatifs, conjugaison, QCM (p. 49)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Elle porte une jupe ……… (jaune)",
+      "a": "Elle porte une jupe jaune. (« jaune » est invariable en genre.)",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Il préfère les chaussures ……… (noir)",
+      "a": "Il préfère les chaussures noires.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : J'aime les chemises ……… (blanc)",
+      "a": "J'aime les chemises blanches.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Ma sœur porte une écharpe ……… (violet)",
+      "a": "Ma sœur porte une écharpe violette.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Nous achetons des baskets ……… (gris)",
+      "a": "Nous achetons des baskets grises.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Elle porte des chaussures ……… (marron)",
+      "a": "Elle porte des chaussures marron. (« marron » est invariable.)",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : J'aime les robes ……… (rose)",
+      "a": "J'aime les robes roses.",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Accordez l'adjectif de couleur : Il porte une chemise ……… (orange)",
+      "a": "Il porte une chemise orange. (« orange » est invariable.)",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Je porte une robe rouge pour la fête.",
+      "a": "Qu'est-ce que tu portes pour la fête ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Elle achète des chaussures noires.",
+      "a": "Qu'est-ce qu'elle achète ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Nous allons au magasin avec notre mère.",
+      "a": "Avec qui allez-vous au magasin ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Cette robe coûte cent livres.",
+      "a": "Combien coûte cette robe ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Mon style préféré est le style sportif.",
+      "a": "Quel est ton style préféré ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Il porte un pull en laine.",
+      "a": "Qu'est-ce qu'il porte ? / En quelle matière est son pull ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Je préfère les vêtements modernes.",
+      "a": "Quels vêtements préfères-tu ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Elle met une écharpe parce qu'il fait froid.",
+      "a": "Pourquoi met-elle une écharpe ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Ma pointure est le trente-huit.",
+      "a": "Quelle est ta pointure ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Je vais porter une robe verte pour le mariage.",
+      "a": "Qu'est-ce que tu vas porter pour le mariage ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Sara achète un pantalon noir au magasin.",
+      "a": "Qu'est-ce que Sara achète au magasin ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Trouvez la question : Le vendeur montre une jolie robe à Yasmine.",
+      "a": "Qu'est-ce que le vendeur montre à Yasmine ?",
+      "src": "Unité 2 — Révision unité 2 : QCM, accord des adjectifs, trouver la question (p. 50)"
+    },
+    {
+      "q": "Classez les mots (jean – tee-shirt – robe – baskets – sandales – pull – jupe – bottes – chemise – écharpe) : Vêtements ……",
+      "a": "Vêtements : le jean – le tee-shirt – la robe – le pull – la jupe – la chemise.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "q": "Classez les mots : Chaussures ……",
+      "a": "Chaussures : les baskets – les sandales – les bottes.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "q": "Classez les mots : Accessoires ……",
+      "a": "Accessoires : l'écharpe.",
+      "src": "Unité 2 — Révision unité 2 : classement et situations (p. 51)"
+    },
+    {
+      "q": "Complétez : Pour aller au lycée, je porte …………",
+      "a": "Exemple : Pour aller au lycée, je porte un jean bleu, un tee-shirt blanc et des baskets.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Mon style préféré est ………… parce que …………",
+      "a": "Exemple : Mon style préféré est le style sportif parce qu'il est confortable et pratique.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Ma couleur préférée est …………",
+      "a": "Exemple : Ma couleur préférée est le bleu.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Le week-end, j'aime porter …………",
+      "a": "Exemple : Le week-end, j'aime porter un jean et un pull confortable.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Pour une fête, je préfère mettre …………",
+      "a": "Exemple : Pour une fête, je préfère mettre une chemise blanche et un pantalon noir.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Comme accessoires, j'aime porter …………",
+      "a": "Exemple : Comme accessoires, j'aime porter une montre et une casquette.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : En hiver, je mets ………… , mais en été, je préfère …………",
+      "a": "Exemple : En hiver, je mets un manteau chaud et des bottes, mais en été, je préfère un tee-shirt et des sandales.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : J'aime beaucoup ………… , mais je n'aime pas …………",
+      "a": "Exemple : J'aime beaucoup les robes, mais je n'aime pas les chaussures à talons.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Pour la prochaine fête, je vais porter …………",
+      "a": "Exemple : Pour la prochaine fête, je vais porter une chemise bleue et un pantalon noir.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Je préfère faire les courses de vêtements avec …………",
+      "a": "Exemple : Je préfère faire les courses de vêtements avec ma mère.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Au magasin, j'aime essayer …………",
+      "a": "Exemple : Au magasin, j'aime essayer les nouvelles chemises et les vestes.",
+      "src": "Unité 2 — Révision unité 2 : situations et complétez (p. 52)"
+    },
+    {
+      "q": "Complétez : Pour le sport, je porte …………",
+      "a": "Exemple : Pour le sport, je porte un survêtement et des baskets.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Complétez : Ma tenue préférée pour l'école est …………",
+      "a": "Exemple : Ma tenue préférée pour l'école est un pantalon bleu et une chemise blanche.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Complétez : En été, je porte souvent …………",
+      "a": "Exemple : En été, je porte souvent un tee-shirt en coton et un short léger.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 1 : Mon style préféré. Quels vêtements vous aimez porter et pourquoi.",
+      "a": "Exemple : Mon style préféré est le style simple et confortable. J'aime porter un jean bleu, un tee-shirt blanc et des baskets. Ces vêtements sont pratiques pour l'école et pour sortir avec mes amis, et ils vont bien ensemble.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 2 : Ma tenue de fête. Décrivez vos vêtements pour une fête.",
+      "a": "Exemple : Pour une fête, je porte une chemise blanche et un pantalon noir. Je mets des chaussures noires et une belle montre. Cette tenue est élégante et simple à la fois, et je me sens bien dedans.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 3 : Au magasin de vêtements. Vous faites du shopping avec un(e) ami(e). Décrivez vos achats.",
+      "a": "Exemple : Samedi, je suis allé au magasin avec mon ami. J'ai acheté une chemise bleue et un pantalon noir. Mon ami a choisi une veste grise. Nous avons payé à la caisse et nous sommes rentrés contents.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 4 : Les vêtements et les saisons. Décrivez vos vêtements en été et en hiver.",
+      "a": "Exemple : En été, je porte un tee-shirt en coton, un short et des sandales, parce qu'il fait chaud. En hiver, je mets un manteau en laine, un pull chaud et des bottes pour me protéger du froid et de la pluie.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 5 : Mes accessoires préférés. Quels accessoires aimez-vous porter ? Pourquoi ?",
+      "a": "Exemple : Mes accessoires préférés sont une montre et une casquette. Je porte la montre tous les jours pour connaître l'heure, et la casquette en été pour me protéger du soleil. J'aime aussi un petit sac pour mes affaires.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 6 : Un jour de shopping. Racontez une sortie shopping avec un(e) ami(e) ou un membre de votre famille.",
+      "a": "Exemple : Vendredi, je suis allée au centre commercial avec ma mère. Nous avons regardé les nouvelles robes et j'ai essayé une robe rouge. Elle m'a plu et nous l'avons achetée. Nous avons bu un jus et nous sommes rentrées à la maison.",
+      "src": "Unité 2 — Révision unité 2 : complétez et production écrite (p. 53)"
     }
   ]
 }

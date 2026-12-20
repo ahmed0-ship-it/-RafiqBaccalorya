@@ -297,6 +297,144 @@
       "explain": "La liste : « Des protéines : la viande, les poissons, les œufs et le poulet. »",
       "ar": "البيض بروتين.",
       "src": "Activité 2, p. 31"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Sara fait les courses avec sa mère.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "« Au supermarché, Sara fait les courses avec sa mère. »",
+      "ar": "سارة بتتسوق مع مامتها.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Elles achètent seulement des boissons.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "« Elles achètent des fruits, des légumes et du lait » : ce ne sont pas seulement des boissons.",
+      "ar": "بيشتروا فواكه وخضار ولبن، مش مشروبات بس.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Sara paie à la caisse.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "« Sara met les produits dans le panier et sa mère paie à la caisse. » C'est la mère qui paie.",
+      "ar": "مامتها اللي بتدفع، مش سارة.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Au supermarché, j'………… des pommes.",
+      "options": [
+        "achète",
+        "achètes",
+        "achetez",
+        "acheter"
+      ],
+      "answer": 0,
+      "explain": "« acheter » avec « je » : j'achète (accent grave).",
+      "ar": "مع je: j'achète.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous ………… les produits dans le panier.",
+      "options": [
+        "mets",
+        "met",
+        "mettons",
+        "mettre"
+      ],
+      "answer": 2,
+      "explain": "« mettre » avec « nous » : nous mettons.",
+      "ar": "مع nous: mettons.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je vais ………… à la caisse.",
+      "options": [
+        "paie",
+        "paies",
+        "payons",
+        "payer"
+      ],
+      "answer": 3,
+      "explain": "Après « aller » (futur proche), on emploie l'infinitif : je vais payer.",
+      "ar": "بعد aller بنستخدم المصدر: payer.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (panier – caisse – fruits – légumes) : Je mets les produits dans le ……",
+      "options": [
+        "panier",
+        "caisse",
+        "fruits",
+        "légumes"
+      ],
+      "answer": 0,
+      "explain": "On met les produits dans le panier.",
+      "ar": "بنحط المنتجات في السلة: panier.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (panier – caisse – fruits – légumes) : Je paie à la ……",
+      "options": [
+        "panier",
+        "caisse",
+        "fruits",
+        "légumes"
+      ],
+      "answer": 1,
+      "explain": "On paie à la caisse.",
+      "ar": "بندفع عند الكاشير: caisse.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (panier – caisse – fruits – légumes) : J'achète des ………… et des …………",
+      "options": [
+        "panier … caisse",
+        "caisse … panier",
+        "fruits … légumes",
+        "légumes … panier"
+      ],
+      "answer": 2,
+      "explain": "On achète des fruits et des légumes (des produits à manger), pas un panier ni une caisse.",
+      "ar": "بنشتري فواكه وخضار.",
+      "src": "Unité 1 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 13)"
     }
   ],
   "essays": [
@@ -307,6 +445,36 @@
     {
       "q": "Pourquoi est-il important de choisir des aliments variés lors des courses ? Répondez en deux ou trois phrases (p. 28).",
       "a": "Il est important de choisir des aliments variés parce que le corps a besoin de différents nutriments : des protéines pour les muscles, des fruits et des légumes pour les vitamines, et des féculents pour l'énergie. Un panier varié évite les carences et permet de préparer des repas équilibrés toute la semaine. De plus, varier les aliments coûte souvent moins cher, parce qu'on profite des produits de saison."
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : (pommes – carottes – lait – oranges – tomates – eau). Fruits : ……",
+      "a": "Fruits : les pommes – les oranges.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : (pommes – carottes – lait – oranges – tomates – eau). Légumes : ……",
+      "a": "Légumes : les carottes – les tomates.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : (pommes – carottes – lait – oranges – tomates – eau). Boissons : ……",
+      "a": "Boissons : le lait – l'eau.",
+      "src": "Unité 1 — Leçon 3 : Tâche de classe, Activité 1 et Tâche à domicile 1 (p. 12)"
+    },
+    {
+      "q": "Groupe (A) : Vous êtes au supermarché. Écrivez 3 phrases pour décrire vos achats.",
+      "a": "Exemple : Je suis au supermarché avec ma mère. J'achète des pommes, des tomates et du lait. Je mets les produits dans le panier et je paie à la caisse.",
+      "src": "Unité 1 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 14)"
+    },
+    {
+      "q": "Groupe (B) : Vous faites les courses avec votre famille. Écrivez 3 phrases pour décrire le supermarché.",
+      "a": "Exemple : Le supermarché est grand et il y a beaucoup de produits. Avec ma famille, nous achetons des fruits, des légumes et des boissons. Ma mère paie à la caisse et nous rentrons à la maison.",
+      "src": "Unité 1 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 14)"
+    },
+    {
+      "q": "Groupe (C) : Vous allez au supermarché. Écrivez 3 phrases pour décrire votre liste d'achats.",
+      "a": "Exemple : Sur ma liste, il y a des pommes et des bananes. J'achète aussi des légumes, du pain et du fromage. Enfin, je prends de l'eau et du jus d'orange.",
+      "src": "Unité 1 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 14)"
     }
   ]
 }

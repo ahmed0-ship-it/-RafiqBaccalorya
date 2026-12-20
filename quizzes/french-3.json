@@ -249,6 +249,243 @@
       "explain": "Les tableaux de l'activité 3 donnent : Prends des fruits ! Mangez des légumes ! Ajoutons de l'huile !",
       "ar": "الأوامر الصح: Prends / Mangez / Ajoutons.",
       "src": "Activité 3, p. 22"
+    },
+    {
+      "n": 16,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Que préparent Adam et sa sœur ?",
+      "options": [
+        "Un repas",
+        "Un dessert",
+        "Un gâteau",
+        "Un sandwich"
+      ],
+      "answer": 0,
+      "explain": "« Le samedi, Adam prépare un repas avec sa sœur. »",
+      "ar": "آدم وأخته بيحضّروا وجبة.",
+      "src": "Unité 1 — Leçon 2 : Tâche de classe, Activité 1 (p. 8)"
+    },
+    {
+      "n": 17,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Quels aliments choisissent Adam et sa sœur ?",
+      "options": [
+        "Des œufs et du poisson",
+        "Du pain et du lait",
+        "Du riz et du poulet",
+        "Des tomates et des carottes"
+      ],
+      "answer": 3,
+      "explain": "« Ils choisissent des tomates, des carottes et des pommes. »",
+      "ar": "اختاروا طماطم وجزر وتفاح.",
+      "src": "Unité 1 — Leçon 2 : Tâche de classe, Activité 1 (p. 8)"
+    },
+    {
+      "n": 18,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Quelles boissons prennent-ils ?",
+      "options": [
+        "Du lait et du café",
+        "De l'eau et du jus d'orange",
+        "Du thé et de l'eau",
+        "Du jus de pomme et du lait"
+      ],
+      "answer": 1,
+      "explain": "« Pour les boissons, ils prennent de l'eau et du jus d'orange. »",
+      "ar": "بيشربوا مياه وعصير برتقان.",
+      "src": "Unité 1 — Leçon 2 : Tâche de classe, Activité 1 (p. 8)"
+    },
+    {
+      "n": 19,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (La pomme – du lait – du beurre) : On peut mettre ………… sur le pain au petit déjeuner.",
+      "options": [
+        "La pomme",
+        "du lait",
+        "du beurre"
+      ],
+      "answer": 2,
+      "explain": "On met du beurre sur le pain : « du beurre » convient pour tartiner le pain.",
+      "ar": "بنحط زبدة على العيش: du beurre.",
+      "src": "Unité 1 — Leçon 2 : Complétez et Tâche à domicile, Activité 1 (p. 9)"
+    },
+    {
+      "n": 20,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (La pomme – du lait – du beurre) : Comme boisson, je peux prendre …………",
+      "options": [
+        "La pomme",
+        "du lait",
+        "du beurre"
+      ],
+      "answer": 1,
+      "explain": "Le lait est une boisson ; la pomme est un fruit et le beurre un produit laitier à tartiner.",
+      "ar": "اللبن شراب: du lait.",
+      "src": "Unité 1 — Leçon 2 : Complétez et Tâche à domicile, Activité 1 (p. 9)"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (La pomme – du lait – du beurre) : ………… est un fruit.",
+      "options": [
+        "La pomme",
+        "du lait",
+        "du beurre"
+      ],
+      "answer": 0,
+      "explain": "La pomme est un fruit.",
+      "ar": "التفاحة فاكهة: La pomme.",
+      "src": "Unité 1 — Leçon 2 : Complétez et Tâche à domicile, Activité 1 (p. 9)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pour le goûter, ………… votre pomme !",
+      "options": [
+        "mangent",
+        "manges",
+        "mangez",
+        "manger"
+      ],
+      "answer": 2,
+      "explain": "Impératif avec « votre » (vouvoiement) : mangez.",
+      "ar": "أمر مع صيغة الاحترام: mangez.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… du fromage sur ta pizza !",
+      "options": [
+        "Ajoutes",
+        "Ajoute",
+        "Ajouter",
+        "Ajoutent"
+      ],
+      "answer": 1,
+      "explain": "Impératif à la deuxième personne du singulier (ta pizza) : ajoute (les verbes en -er perdent le s).",
+      "ar": "أمر للمفرد المخاطب: Ajoute.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "………… tes fruits frais !",
+      "options": [
+        "Prends",
+        "Prend",
+        "Prennent",
+        "Prendre"
+      ],
+      "answer": 0,
+      "explain": "Impératif de « prendre » à la deuxième personne du singulier : prends.",
+      "ar": "أمر: Prends.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : Quel aliment est un fruit ?",
+      "options": [
+        "La carotte",
+        "Le fromage",
+        "La banane",
+        "Le poulet"
+      ],
+      "answer": 2,
+      "explain": "La banane est un fruit ; la carotte est un légume.",
+      "ar": "الموز فاكهة.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : On peut ………… du pain au déjeuner !",
+      "options": [
+        "mange",
+        "manges",
+        "manger",
+        "mangeons"
+      ],
+      "answer": 2,
+      "explain": "Après « on peut », on emploie l'infinitif : manger.",
+      "ar": "بعد on peut بنستخدم المصدر: manger.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : Quel aliment est un légume ?",
+      "options": [
+        "L'orange",
+        "La pomme",
+        "La carotte",
+        "Le fromage"
+      ],
+      "answer": 2,
+      "explain": "La carotte est un légume ; l'orange et la pomme sont des fruits.",
+      "ar": "الجزر خضار.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : Il faut ………… de l'huile sur la salade !",
+      "options": [
+        "ajouter",
+        "ajoutes",
+        "ajoutez",
+        "ajoutons"
+      ],
+      "answer": 0,
+      "explain": "Après « il faut », on emploie l'infinitif : ajouter.",
+      "ar": "بعد il faut بنستخدم المصدر: ajouter.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : Quelle boisson voulez-vous ?",
+      "options": [
+        "Le lait",
+        "Le fromage",
+        "La banane",
+        "Le poulet"
+      ],
+      "answer": 0,
+      "explain": "Le lait est une boisson ; le fromage, la banane et le poulet ne sont pas des boissons.",
+      "ar": "اللبن شراب.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : Vous voulez ………… un sandwich ?",
+      "options": [
+        "prends",
+        "prendre",
+        "prenez",
+        "prenons"
+      ],
+      "answer": 1,
+      "explain": "Après « vouloir », on emploie l'infinitif : prendre.",
+      "ar": "بعد vouloir بنستخدم المصدر: prendre.",
+      "src": "Unité 1 — Leçon 2 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 11)"
     }
   ],
   "essays": [
@@ -259,6 +496,36 @@
     {
       "q": "Exprimez vos goûts alimentaires en 4 phrases : deux aliments que vous aimez et deux que vous n'aimez pas, avec une justification (« parce que c'est délicieux / trop sucré… »).",
       "a": "Exemple : J'aime les fraises parce que c'est délicieux et frais. J'aime aussi le fromage parce qu'il est bon avec du pain. Je ne préfère pas la confiture parce que c'est trop sucré. Et je n'aime pas le café parce que c'est amer ; je bois du thé à la place."
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : (pomme – carotte – banane – tomate – orange – concombre). Fruits : ……",
+      "a": "Fruits : la pomme – la banane – l'orange.",
+      "src": "Unité 1 — Leçon 2 : Complétez et Tâche à domicile, Activité 1 (p. 9)"
+    },
+    {
+      "q": "Classez les mots dans la bonne catégorie : (pomme – carotte – banane – tomate – orange – concombre). Légumes : ……",
+      "a": "Légumes : la carotte – la tomate – le concombre.",
+      "src": "Unité 1 — Leçon 2 : Complétez et Tâche à domicile, Activité 1 (p. 9)"
+    },
+    {
+      "q": "Complétez et conjuguez avec le verbe qui convient (manger – prendre – ajouter) : Je ………… des fruits au petit-déjeuner.",
+      "a": "Je mange des fruits au petit-déjeuner. — « manger », première personne du singulier : je mange.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "q": "Complétez et conjuguez avec le verbe qui convient (manger – prendre – ajouter) : Nous ………… le déjeuner à midi.",
+      "a": "Nous prenons le déjeuner à midi. — « prendre », première personne du pluriel : nous prenons.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "q": "Complétez et conjuguez avec le verbe qui convient (manger – prendre – ajouter) : Tu ………… du fromage sur le pain.",
+      "a": "Tu ajoutes du fromage sur le pain. — « ajouter », deuxième personne du singulier : tu ajoutes.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
+    },
+    {
+      "q": "Complétez et conjuguez avec le verbe qui convient (manger – prendre – ajouter) : Ils ………… une salade au déjeuner.",
+      "a": "Ils prennent une salade au déjeuner. — « prendre », troisième personne du pluriel : ils prennent.",
+      "src": "Unité 1 — Leçon 2 : Activité 2 et Tâche à domicile 2 (p. 10)"
     }
   ]
 }

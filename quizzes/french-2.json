@@ -326,6 +326,304 @@
       "explain": "Faux — il déjeune avec sa famille.",
       "ar": "غلط — مع عيلته.",
       "src": "Activité 1, p. 10"
+    },
+    {
+      "n": 21,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Zahra prend son petit-déjeuner le matin.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "Le texte dit : « Chaque matin, Zahra prend son petit-déjeuner. »",
+      "ar": "زهرة بتفطر الصبح.",
+      "src": "Unité 1 — Leçon 1 : Tâche de classe, Activité 1 (p. 4)"
+    },
+    {
+      "n": 22,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : La famille prend le déjeuner le soir.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 1,
+      "explain": "Le texte dit : « À midi, sa mère prépare le déjeuner. » Le déjeuner est à midi, pas le soir.",
+      "ar": "الغدا الضهر مش بالليل.",
+      "src": "Unité 1 — Leçon 1 : Tâche de classe, Activité 1 (p. 4)"
+    },
+    {
+      "n": 23,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Zahra prend un goûter l'après-midi.",
+      "options": [
+        "Vrai",
+        "Faux"
+      ],
+      "answer": 0,
+      "explain": "Le texte dit : « L'après-midi, Zahra prend un goûter. »",
+      "ar": "زهرة بتاخد وجبة خفيفة بعد الضهر.",
+      "src": "Unité 1 — Leçon 1 : Tâche de classe, Activité 1 (p. 4)"
+    },
+    {
+      "n": 24,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel repas prend-elle le matin ?",
+      "options": [
+        "Le dîner",
+        "Le petit-déjeuner",
+        "Le déjeuner",
+        "Le goûter"
+      ],
+      "answer": 1,
+      "explain": "Le matin, on prend le petit-déjeuner.",
+      "ar": "الصبح بنفطر (petit-déjeuner).",
+      "src": "Unité 1 — Leçon 1 : Tâche de classe, Activité 1 (p. 4)"
+    },
+    {
+      "n": 25,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Quel repas prenez-vous à midi ?",
+      "options": [
+        "Le goûter",
+        "Le déjeuner",
+        "Le dîner",
+        "Le petit-déjeuner"
+      ],
+      "answer": 1,
+      "explain": "À midi, on prend le déjeuner.",
+      "ar": "الضهر بنتغدى (déjeuner).",
+      "src": "Unité 1 — Leçon 1 : Tâche de classe, Activité 1 (p. 4)"
+    },
+    {
+      "n": 26,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (petit-déjeuner – déjeuner – goûter – dîner) : Le matin, je prends mon ……",
+      "options": [
+        "petit-déjeuner",
+        "déjeuner",
+        "goûter",
+        "dîner"
+      ],
+      "answer": 0,
+      "explain": "Le matin, on prend le petit-déjeuner.",
+      "ar": "الصبح = petit-déjeuner.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 27,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (petit-déjeuner – déjeuner – goûter – dîner) : À midi, je prends mon ……",
+      "options": [
+        "petit-déjeuner",
+        "déjeuner",
+        "goûter",
+        "dîner"
+      ],
+      "answer": 1,
+      "explain": "À midi, on prend le déjeuner.",
+      "ar": "الضهر = déjeuner.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 28,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (petit-déjeuner – déjeuner – goûter – dîner) : L'après-midi, je prends mon ……",
+      "options": [
+        "petit-déjeuner",
+        "déjeuner",
+        "goûter",
+        "dîner"
+      ],
+      "answer": 2,
+      "explain": "L'après-midi, on prend le goûter.",
+      "ar": "بعد الضهر = goûter.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 29,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (petit-déjeuner – déjeuner – goûter – dîner) : Le soir, je prends mon ……",
+      "options": [
+        "petit-déjeuner",
+        "déjeuner",
+        "goûter",
+        "dîner"
+      ],
+      "answer": 3,
+      "explain": "Le soir, on prend le dîner.",
+      "ar": "بالليل = dîner.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 30,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je mange ………… pain le matin.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "« pain » est masculin singulier : du pain.",
+      "ar": "pain مذكر مفرد، فبنستخدم du.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Elle boit ………… café au petit-déjeuner.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "« café » est masculin singulier : du café.",
+      "ar": "café مذكر مفرد → du.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous préparons ………… salade pour le déjeuner.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 1,
+      "explain": "« salade » est féminin singulier : de la salade.",
+      "ar": "salade مؤنث مفرد → de la.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ils mangent ………… fruits au goûter.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 3,
+      "explain": "« fruits » est au pluriel : des fruits.",
+      "ar": "fruits جمع → des.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile 1 et Tâche de classe, Activité 2 (p. 5)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : Le soir, je prends mon …………",
+      "options": [
+        "déjeuner",
+        "goûter",
+        "dîner",
+        "petit-déjeuner"
+      ],
+      "answer": 2,
+      "explain": "Le soir, on prend le dîner.",
+      "ar": "بالليل بنتعشى = dîner.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : Je bois ………… lait au petit-déjeuner.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "« lait » est masculin singulier : du lait.",
+      "ar": "lait مذكر مفرد → du.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : À midi, je prends mon …………",
+      "options": [
+        "dîner",
+        "déjeuner",
+        "goûter",
+        "petit-déjeuner"
+      ],
+      "answer": 1,
+      "explain": "À midi, on prend le déjeuner.",
+      "ar": "الضهر = déjeuner.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : Je mange ………… salade au déjeuner.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 1,
+      "explain": "« salade » est féminin singulier : de la salade.",
+      "ar": "salade مؤنث → de la.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : À 8 heures du matin, je prends mon …………",
+      "options": [
+        "goûter",
+        "dîner",
+        "petit-déjeuner",
+        "déjeuner"
+      ],
+      "answer": 2,
+      "explain": "Le matin, on prend le petit-déjeuner.",
+      "ar": "الصبح = petit-déjeuner.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : Je bois ………… eau après chaque repas.",
+      "options": [
+        "du",
+        "de la",
+        "de l'",
+        "des"
+      ],
+      "answer": 2,
+      "explain": "« eau » commence par une voyelle : de l'eau.",
+      "ar": "eau بتبدأ بحرف متحرك → de l'.",
+      "src": "Unité 1 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 7)"
     }
   ],
   "essays": [
@@ -336,6 +634,26 @@
     {
       "q": "Présentez votre repas préféré en utilisant : l'heure et le lieu du repas, le plat préféré, les boissons (Activité 4).",
       "a": "Exemple : Mon repas préféré est le déjeuner. Je déjeune à quatorze heures, le vendredi, chez ma grand-mère. Comme plat principal, je mange du riz avec du poulet et de la salade verte. Je bois du jus de mangue et, comme dessert, je prends un fruit. J'aime ce repas parce que toute la famille est ensemble et parce que ma grand-mère cuisine très bien."
+    },
+    {
+      "q": "Conjuguez le verbe entre parenthèses au présent : Je ………… du pain le matin. (manger)",
+      "a": "Je mange du pain le matin. — « manger » à la première personne du singulier : je mange.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile, Activité 2 (p. 6)"
+    },
+    {
+      "q": "Conjuguez le verbe entre parenthèses au présent : Nous ………… le déjeuner à midi. (prendre)",
+      "a": "Nous prenons le déjeuner à midi. — « prendre » à la première personne du pluriel : nous prenons.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile, Activité 2 (p. 6)"
+    },
+    {
+      "q": "Conjuguez le verbe entre parenthèses au présent : Tu ………… du lait au petit-déjeuner. (boire)",
+      "a": "Tu bois du lait au petit-déjeuner. — « boire » à la deuxième personne du singulier : tu bois.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile, Activité 2 (p. 6)"
+    },
+    {
+      "q": "Conjuguez le verbe entre parenthèses au présent : Ils ………… le dîner à huit heures. (prendre)",
+      "a": "Ils prennent le dîner à huit heures. — « prendre » à la troisième personne du pluriel : ils prennent.",
+      "src": "Unité 1 — Leçon 1 : Tâche à domicile, Activité 2 (p. 6)"
     }
   ]
 }

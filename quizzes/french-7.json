@@ -489,6 +489,1334 @@
       "explain": "« tâches » est féminin pluriel : Quelles tâches…",
       "ar": "مؤنث جمع: Quelles.",
       "src": "3.4 Activité 3, p. 123"
+    },
+    {
+      "n": 31,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le soir, toute la famille regarde un ………… à la télévision.",
+      "options": [
+        "journal",
+        "film",
+        "livre",
+        "dessin"
+      ],
+      "answer": 1,
+      "explain": "On regarde un film à la télévision.",
+      "ar": "بنتفرج على فيلم.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 32,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "En été, je préfère ………… avec ma famille.",
+      "options": [
+        "voyager",
+        "acheter",
+        "étudier",
+        "réparer"
+      ],
+      "answer": 0,
+      "explain": "En été, on préfère voyager avec sa famille (loisir).",
+      "ar": "في الصيف بنسافر مع العيلة.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 33,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (surfer — écouter — jouer — lire) : J'aime ………… de la musique dans ma chambre.",
+      "options": [
+        "surfer",
+        "écouter",
+        "jouer",
+        "lire"
+      ],
+      "answer": 1,
+      "explain": "On écoute de la musique.",
+      "ar": "بنسمع موسيقى: écouter.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 34,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (surfer — écouter — jouer — lire) : Le week-end, nous aimons ………… au football.",
+      "options": [
+        "surfer",
+        "écouter",
+        "jouer",
+        "lire"
+      ],
+      "answer": 2,
+      "explain": "On joue au football.",
+      "ar": "بنلعب كورة: jouer.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 35,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (surfer — écouter — jouer — lire) : Noura préfère ………… sur Internet.",
+      "options": [
+        "surfer",
+        "écouter",
+        "jouer",
+        "lire"
+      ],
+      "answer": 0,
+      "explain": "On surfe sur Internet.",
+      "ar": "بنتصفح الإنترنت: surfer.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 36,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (surfer — écouter — jouer — lire) : Ma sœur adore ………… des romans policiers.",
+      "options": [
+        "surfer",
+        "écouter",
+        "jouer",
+        "lire"
+      ],
+      "answer": 3,
+      "explain": "On lit des romans.",
+      "ar": "بتقرأ روايات: lire.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 37,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ma sœur et moi, nous ………… du vélo tous les soirs.",
+      "options": [
+        "faites",
+        "font",
+        "faisons",
+        "fais"
+      ],
+      "answer": 2,
+      "explain": "« faire » avec « nous » : nous faisons.",
+      "ar": "مع nous: faisons.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 38,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Le petit garçon ………… aux jeux vidéo.",
+      "options": [
+        "joues",
+        "joue",
+        "jouons",
+        "jouent"
+      ],
+      "answer": 1,
+      "explain": "« jouer » avec « le petit garçon » (il) : joue.",
+      "ar": "مع هو: joue.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 39,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je ne regarde ………… la télévision, je préfère lire un livre de voyages.",
+      "options": [
+        "toujours",
+        "jamais",
+        "souvent",
+        "parfois"
+      ],
+      "answer": 1,
+      "explain": "La négation « ne … jamais » exprime l'absence totale : je ne regarde jamais la télévision.",
+      "ar": "النفي بـ jamais: عمري ما بتفرج.",
+      "src": "Unité 3 — Leçon 1 : tâches de classe et à domicile (p. 54)"
+    },
+    {
+      "n": 40,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (A) : Ton ami te demande : « Qu'est-ce que tu fais pendant ton temps libre ? » Qu'est-ce que vous répondez ?",
+      "options": [
+        "Je fais mes devoirs dans la classe.",
+        "J'écoute de la musique dans ma chambre.",
+        "Je prends mon petit-déjeuner à 7 heures.",
+        "Je vais à l'école tôt le matin."
+      ],
+      "answer": 1,
+      "explain": "Écouter de la musique est un loisir du temps libre.",
+      "ar": "سماع الموسيقى في وقت الفراغ.",
+      "src": "Unité 3 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 56)"
+    },
+    {
+      "n": 41,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (B) : Vous demandez à votre ami ses loisirs préférés. Qu'est-ce que vous dites ?",
+      "options": [
+        "Quelles activités aimes-tu pratiquer ?",
+        "Où passes-tu vos vacances d'été ?",
+        "À quelle heure vas-tu à l'école ?",
+        "Pourquoi aimes-tu le dessin ?"
+      ],
+      "answer": 0,
+      "explain": "Pour connaître les loisirs : « Quelles activités aimes-tu pratiquer ? »",
+      "ar": "بتسأله عن الأنشطة اللي بيحبها.",
+      "src": "Unité 3 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 56)"
+    },
+    {
+      "n": 42,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Groupe (C) : Un ami vous demande quelle activité sportive vous pratiquez le week-end. Qu'est-ce que vous répondez ?",
+      "options": [
+        "Je fais mon devoir.",
+        "Je joue au tennis.",
+        "Je vais à l'école.",
+        "Je range ma chambre."
+      ],
+      "answer": 1,
+      "explain": "Le tennis est une activité sportive.",
+      "ar": "التنس نشاط رياضي.",
+      "src": "Unité 3 — Leçon 1 : Évaluation hebdomadaire, groupes (A), (B) et (C) (p. 56)"
+    },
+    {
+      "n": 43,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pour jouer au football sur le terrain, on utilise un …………",
+      "options": [
+        "raquette",
+        "ballon",
+        "volant",
+        "maillot de bain"
+      ],
+      "answer": 1,
+      "explain": "Au football, on utilise un ballon.",
+      "ar": "الكورة بالكورة: ballon.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 44,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Mariam fait de la ………… à la piscine municipale.",
+      "options": [
+        "boxe",
+        "course à pied",
+        "natation",
+        "gymnastique"
+      ],
+      "answer": 2,
+      "explain": "À la piscine, on fait de la natation.",
+      "ar": "في حمام السباحة: سباحة natation.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 45,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (volant — raquette — gants — casque) : Pour faire du vélo en sécurité, je mets un …………",
+      "options": [
+        "volant",
+        "raquette",
+        "gants",
+        "casque"
+      ],
+      "answer": 3,
+      "explain": "Pour le vélo, on met un casque.",
+      "ar": "للعجلة بنلبس خوذة: casque.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 46,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (volant — raquette — gants — casque) : Pour jouer au tennis, j'ai besoin d'une …………",
+      "options": [
+        "volant",
+        "raquette",
+        "gants",
+        "casque"
+      ],
+      "answer": 1,
+      "explain": "Au tennis, on utilise une raquette.",
+      "ar": "التنس بمضرب: raquette.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 47,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (volant — raquette — gants — casque) : Pour faire de la boxe, il faut des …………",
+      "options": [
+        "volant",
+        "raquette",
+        "gants",
+        "casque"
+      ],
+      "answer": 2,
+      "explain": "Pour la boxe, il faut des gants.",
+      "ar": "الملاكمة بجوانتي: gants.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 48,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (volant — raquette — gants — casque) : Pour pratiquer le badminton, on utilise un …………",
+      "options": [
+        "volant",
+        "raquette",
+        "gants",
+        "casque"
+      ],
+      "answer": 0,
+      "explain": "Au badminton, on utilise un volant.",
+      "ar": "البادمنتون بالريشة: volant.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 49,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Mon frère joue ………… football avec ses amis après l'école.",
+      "options": [
+        "au",
+        "à",
+        "à la",
+        "aux"
+      ],
+      "answer": 0,
+      "explain": "« jouer à + sport masculin » : jouer au football.",
+      "ar": "jouer au football.",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 50,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Chaque semaine, nous jouons ………… piano.",
+      "options": [
+        "du",
+        "de",
+        "de la",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "« jouer de + instrument » : jouer du piano.",
+      "ar": "jouer du piano (آلة موسيقية بـ du).",
+      "src": "Unité 3 — Leçon 2 : Mes sports préférés (p. 57)"
+    },
+    {
+      "n": 51,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Rami voyage à Alexandrie en …………",
+      "options": [
+        "bus",
+        "train",
+        "voiture",
+        "avion"
+      ],
+      "answer": 1,
+      "explain": "« Ils prennent le train parce qu'il est rapide et confortable. »",
+      "ar": "بيسافروا بالقطر.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 52,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Pendant les vacances, la famille va à la plage pour …………",
+      "options": [
+        "lire",
+        "courir",
+        "nager",
+        "escalader"
+      ],
+      "answer": 2,
+      "explain": "« Il va avec sa famille à la plage pour nager. »",
+      "ar": "بيروحوا الشاطئ يعوموا.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 53,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Le soir, Rami va au cinéma pour …………",
+      "options": [
+        "voyager en train",
+        "surfer sur Internet",
+        "manger un sandwich",
+        "regarder un film"
+      ],
+      "answer": 3,
+      "explain": "« Le soir, Rami va au cinéma avec son frère pour regarder un film. »",
+      "ar": "بالليل بيروح السينما يتفرج على فيلم.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 54,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (train – campagne – avion – musée) : Pour visiter les monuments, nous allons au …………",
+      "options": [
+        "train",
+        "campagne",
+        "avion",
+        "musée"
+      ],
+      "answer": 3,
+      "explain": "On va au musée pour voir les monuments et les objets anciens.",
+      "ar": "بنروح المتحف: musée.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 55,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (train – campagne – avion – musée) : Mon oncle habite dans un petit village calme à la …………",
+      "options": [
+        "train",
+        "campagne",
+        "avion",
+        "musée"
+      ],
+      "answer": 1,
+      "explain": "Un village calme se trouve à la campagne.",
+      "ar": "القرية الهادية في الريف: campagne.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 56,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (train – campagne – avion – musée) : Pour voyager très loin et rapidement, je prends l'………",
+      "options": [
+        "train",
+        "campagne",
+        "avion",
+        "musée"
+      ],
+      "answer": 2,
+      "explain": "L'avion est le moyen le plus rapide pour un long voyage.",
+      "ar": "للمسافات البعيدة: الطيارة avion.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 57,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (train – campagne – avion – musée) : Je préfère prendre le ………… pour aller à Louxor.",
+      "options": [
+        "train",
+        "campagne",
+        "avion",
+        "musée"
+      ],
+      "answer": 0,
+      "explain": "On prend le train pour aller à Louxor.",
+      "ar": "للأقصر: القطر train.",
+      "src": "Unité 3 — Leçon 3 : Les voyages et les vacances (p. 60)"
+    },
+    {
+      "n": 58,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Je viens ………… prendre le bus pour aller au centre-ville.",
+      "options": [
+        "de",
+        "de la",
+        "du",
+        "des"
+      ],
+      "answer": 0,
+      "explain": "« venir de + infinitif » : je viens de prendre.",
+      "ar": "venir de + مصدر.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 59,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous allons ………… piscine pour nager.",
+      "options": [
+        "au",
+        "à",
+        "aux",
+        "à la"
+      ],
+      "answer": 3,
+      "explain": "« piscine » est féminin singulier : à la piscine.",
+      "ar": "piscine مؤنث → à la.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 60,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Mon frère ………… d'acheter un billet d'avion.",
+      "options": [
+        "viens",
+        "vient",
+        "venons",
+        "viennent"
+      ],
+      "answer": 1,
+      "explain": "« venir » avec « mon frère » (il) : vient.",
+      "ar": "مع هو: vient.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 61,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Rami aime conduire. Pour aller à la campagne, il prend …………",
+      "options": [
+        "le bateau",
+        "la voiture",
+        "l'avion",
+        "le métro"
+      ],
+      "answer": 1,
+      "explain": "Puisqu'il aime conduire, il prend la voiture.",
+      "ar": "بيحب يسوق، فبياخد العربية.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 62,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Elles viennent de ………… au parc d'attractions.",
+      "options": [
+        "s'amuser",
+        "s'amuse",
+        "s'amusent",
+        "s'amusez"
+      ],
+      "answer": 0,
+      "explain": "Après « venir de », on emploie l'infinitif : s'amuser.",
+      "ar": "بعد venir de بنستخدم المصدر: s'amuser.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 63,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pour lire des livres, je vais à …………",
+      "options": [
+        "la plage",
+        "la bibliothèque",
+        "la gare",
+        "la piscine"
+      ],
+      "answer": 1,
+      "explain": "On lit des livres à la bibliothèque.",
+      "ar": "القراءة في المكتبة: bibliothèque.",
+      "src": "Unité 3 — Leçon 3 : Activité 2 et Tâche à domicile 2 (p. 61)"
+    },
+    {
+      "n": 64,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Salma va à l'école …………",
+      "options": [
+        "à pied",
+        "en bus",
+        "en voiture",
+        "en métro"
+      ],
+      "answer": 1,
+      "explain": "« elle va à l'école en bus ».",
+      "ar": "بتروح المدرسة بالأتوبيس.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 65,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : À la maison, Salma …………",
+      "options": [
+        "fait du sport",
+        "aide sa famille",
+        "fait les boutiques",
+        "va au cinéma"
+      ],
+      "answer": 1,
+      "explain": "« elle aide sa mère dans les tâches ménagères ».",
+      "ar": "بتساعد مامتها في البيت.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 66,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le texte : Salma se réveille à …………",
+      "options": [
+        "6 h 30",
+        "7 h 00",
+        "8 h 30",
+        "9 h 00"
+      ],
+      "answer": 0,
+      "explain": "« Salma se réveille à six heures et demie. »",
+      "ar": "بتصحى ٦:٣٠.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 67,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (aspirateur – vaisselle – devoirs – lit) : Après le repas, je fais la ………… dans la cuisine.",
+      "options": [
+        "aspirateur",
+        "vaisselle",
+        "devoirs",
+        "lit"
+      ],
+      "answer": 1,
+      "explain": "On fait la vaisselle dans la cuisine.",
+      "ar": "بنغسل المواعين: la vaisselle.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 68,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (aspirateur – vaisselle – devoirs – lit) : Après l'école, je fais mes ………… dans ma chambre.",
+      "options": [
+        "aspirateur",
+        "vaisselle",
+        "devoirs",
+        "lit"
+      ],
+      "answer": 2,
+      "explain": "On fait ses devoirs après l'école.",
+      "ar": "بعمل الواجب: les devoirs.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 69,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (aspirateur – vaisselle – devoirs – lit) : Pour nettoyer le tapis, je passe l'………",
+      "options": [
+        "aspirateur",
+        "vaisselle",
+        "devoirs",
+        "lit"
+      ],
+      "answer": 0,
+      "explain": "On passe l'aspirateur pour nettoyer le tapis.",
+      "ar": "بنشفط السجادة بالمكنسة: l'aspirateur.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 70,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Complétez avec (aspirateur – vaisselle – devoirs – lit) : Avant d'aller à l'école, je range mon …………",
+      "options": [
+        "aspirateur",
+        "vaisselle",
+        "devoirs",
+        "lit"
+      ],
+      "answer": 3,
+      "explain": "On range son lit avant de partir.",
+      "ar": "بنرتب السرير: le lit.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 71,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ma sœur ………… la chambre chaque matin.",
+      "options": [
+        "ranger",
+        "range",
+        "ranges",
+        "rangeons"
+      ],
+      "answer": 1,
+      "explain": "« ranger » avec « ma sœur » (elle) : range.",
+      "ar": "مع هي: range.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 72,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous ………… à sept heures du matin.",
+      "options": [
+        "me lève",
+        "te lèves",
+        "nous levons",
+        "se lèvent"
+      ],
+      "answer": 2,
+      "explain": "Verbe pronominal avec « nous » : nous nous levons → dans les choix, « nous levons ».",
+      "ar": "مع nous: nous levons.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 73,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "À 15h, je rentre à la maison pour …………",
+      "options": [
+        "me reposer",
+        "te reposer",
+        "se reposer",
+        "nous reposer"
+      ],
+      "answer": 0,
+      "explain": "Avec « je », le pronom réfléchi est « me » : pour me reposer.",
+      "ar": "مع je: me reposer.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "n": 74,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Quelle est l'idée générale du texte ?",
+      "options": [
+        "Présenter les activités sportives d'un lycée.",
+        "Présenter un programme d'activités d'été.",
+        "Présenter les cours de français du lycée.",
+        "Présenter les vacances d'un professeur."
+      ],
+      "answer": 1,
+      "explain": "Le texte présente un club d'été avec plusieurs ateliers et activités.",
+      "ar": "النص عن برنامج أنشطة صيفية.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "n": 75,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Qui prépare l'atelier de dessin ?",
+      "options": [
+        "M. Karim",
+        "Mme Mona",
+        "Mme Sara",
+        "Le directeur du lycée"
+      ],
+      "answer": 2,
+      "explain": "« Atelier dessin : … Mme Sara, professeur d'arts plastiques, guide les élèves. »",
+      "ar": "ورشة الرسم مع مس سارة.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "n": 76,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Quand a lieu le club de sport ?",
+      "options": [
+        "Le dimanche et le mardi matin.",
+        "Le lundi et le mercredi matin.",
+        "Le lundi et le jeudi après-midi.",
+        "Du dimanche au jeudi après-midi."
+      ],
+      "answer": 1,
+      "explain": "« Club de sport : lundi et mercredi, de 9 h à 11 h. »",
+      "ar": "نادي الرياضة الاتنين والأربع الصبح.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 77,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Que vont faire les élèves à l'atelier théâtre ?",
+      "options": [
+        "Ils vont jouer au football.",
+        "Ils vont dessiner la nature.",
+        "Ils vont préparer de petites scènes.",
+        "Ils vont faire des affiches."
+      ],
+      "answer": 2,
+      "explain": "« Mme Mona … prépare avec les élèves de petites scènes. »",
+      "ar": "هيجهزوا مشاهد صغيرة.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 78,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Combien coûte une semaine de sport ?",
+      "options": [
+        "cent livres",
+        "cent vingt livres",
+        "cent cinquante livres",
+        "deux cent livres"
+      ],
+      "answer": 2,
+      "explain": "« Club de sport : … Prix : 150 livres par semaine. »",
+      "ar": "الرياضة بـ١٥٠ جنيه في الأسبوع.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 79,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Où sont les activités ?",
+      "options": [
+        "Dans un club sportif.",
+        "Dans un parc.",
+        "Dans une bibliothèque.",
+        "Dans un lycée."
+      ],
+      "answer": 3,
+      "explain": "« Les activités ont lieu dans le lycée. »",
+      "ar": "الأنشطة في المدرسة.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 80,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 3 : Lina aime jouer au football et elle est libre le mercredi matin. Quelle activité peut-elle choisir ?",
+      "options": [
+        "L'atelier dessin.",
+        "Le club de sport.",
+        "L'atelier théâtre.",
+        "Les cours de français."
+      ],
+      "answer": 1,
+      "explain": "Le club de sport a lieu le mercredi matin (9 h-11 h) et propose du football.",
+      "ar": "نادي الرياضة الأربع الصبح فيه كورة.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 81,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 (le mail de Jacques) : Quel est le sujet principal du mail ?",
+      "options": [
+        "Les repas de la famille de Jacques.",
+        "Le programme des tâches ménagères de Jacques.",
+        "Les activités scolaires de Jacques.",
+        "Les loisirs de la famille de Jacques."
+      ],
+      "answer": 1,
+      "explain": "L'objet du mail est « Les tâches ménagères » et il décrit le programme de chaque jour.",
+      "ar": "الإيميل عن برنامج شغل البيت.",
+      "src": "Unité 3 — Révision générale : Compréhension 3 et 4 (p. 68)"
+    },
+    {
+      "n": 82,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Quand la mère de Jacques fait-elle les courses ?",
+      "options": [
+        "Le lundi vers 17 h.",
+        "Le mardi vers 20 h.",
+        "Le mercredi à 16 h 30.",
+        "Le vendredi à 19 h 30."
+      ],
+      "answer": 0,
+      "explain": "« Le lundi, ma mère fait les courses après son travail, vers 17 h. »",
+      "ar": "الاتنين الساعة ٥ بتشتري.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 83,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Qui utilise le lave-vaisselle ?",
+      "options": [
+        "Jacques.",
+        "Le père de Jacques.",
+        "Julie.",
+        "La mère de Jacques."
+      ],
+      "answer": 2,
+      "explain": "« Le mardi, ma sœur Julie fait la vaisselle… Elle utilise le lave-vaisselle. »",
+      "ar": "جولي بتستخدم غسالة الأطباق.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 84,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que fait Jacques le mercredi à 16 h 30 ?",
+      "options": [
+        "Il fait les courses.",
+        "Il passe l'aspirateur.",
+        "Il fait la vaisselle.",
+        "Il prépare le dîner."
+      ],
+      "answer": 1,
+      "explain": "« Le mercredi, je passe l'aspirateur dans ma chambre à 16 h 30. »",
+      "ar": "الأربع بيشفط أوضته.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 85,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Quelle machine la mère de Jacques utilise-t-elle le mercredi ?",
+      "options": [
+        "Le lave-vaisselle.",
+        "L'aspirateur.",
+        "La machine à laver.",
+        "Le four."
+      ],
+      "answer": 2,
+      "explain": "« Ma mère utilise la machine à laver pour laver les vêtements. »",
+      "ar": "بتستخدم الغسالة.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 86,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que fait toute la famille le samedi matin ?",
+      "options": [
+        "Elle prépare le déjeuner.",
+        "Elle fait les courses.",
+        "Elle nettoie la maison.",
+        "Elle regarde un film."
+      ],
+      "answer": 2,
+      "explain": "« Le samedi matin, toute la famille nettoie la maison. »",
+      "ar": "السبت الصبح بينضفوا البيت.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 87,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Compréhension 4 : Que peut-on comprendre sur la famille de Jacques ?",
+      "options": [
+        "Seuls les parents font les tâches ménagères.",
+        "Jacques fait toutes les tâches de la maison.",
+        "Chaque membre de la famille a des tâches à faire.",
+        "La famille fait toutes les tâches ménagères le week-end."
+      ],
+      "answer": 2,
+      "explain": "« Chez nous, toute la famille participe » : chacun a des tâches.",
+      "ar": "كل فرد في الأسرة ليه مهام.",
+      "src": "Unité 3 — Révision générale : Compréhension 4 (p. 69)"
+    },
+    {
+      "n": 88,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Lina adore le cyclisme. Elle fait ………… du vélo le week-end.",
+      "options": [
+        "jamais",
+        "souvent",
+        "rarement",
+        "parfois"
+      ],
+      "answer": 1,
+      "explain": "« adorer » implique une fréquence élevée : souvent.",
+      "ar": "بتحب العجلة جدًا → souvent.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "n": 89,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Paul déteste le sport. Il ne fait ………… de sport pendant son temps libre.",
+      "options": [
+        "toujours",
+        "souvent",
+        "jamais",
+        "parfois"
+      ],
+      "answer": 2,
+      "explain": "« détester » + négation : ne … jamais.",
+      "ar": "بيكره الرياضة → jamais.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "n": 90,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Mon frère fait du football tous les jours après l'école. Il joue ………… au football.",
+      "options": [
+        "rarement",
+        "parfois",
+        "jamais",
+        "toujours"
+      ],
+      "answer": 3,
+      "explain": "« tous les jours » correspond à « toujours ».",
+      "ar": "كل يوم = toujours.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 91,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "J'aime beaucoup jouer ………… football avec mes amis.",
+      "options": [
+        "au",
+        "à la",
+        "du",
+        "de la"
+      ],
+      "answer": 0,
+      "explain": "« jouer à + sport masculin » : jouer au football.",
+      "ar": "jouer au football.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 92,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Ma sœur aime jouer ………… tennis après l'école.",
+      "options": [
+        "à la",
+        "au",
+        "du",
+        "de"
+      ],
+      "answer": 1,
+      "explain": "« jouer au tennis ».",
+      "ar": "jouer au tennis.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 93,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous aimons pratiquer ………… natation pendant les vacances.",
+      "options": [
+        "le",
+        "la",
+        "de la",
+        "à la"
+      ],
+      "answer": 2,
+      "explain": "« pratiquer de la natation » (partitif avec un nom de sport).",
+      "ar": "pratiquer de la natation.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 94,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Pendant les vacances, nous allons ………… France avec notre famille.",
+      "options": [
+        "au",
+        "aux",
+        "en",
+        "à la"
+      ],
+      "answer": 2,
+      "explain": "Devant un pays féminin, on emploie « en » : en France.",
+      "ar": "en France.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 95,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Marie s'entraîne 3 fois par semaine. Elle est ………… et dynamique.",
+      "options": [
+        "sportif",
+        "sportive",
+        "sportives",
+        "sportifs"
+      ],
+      "answer": 1,
+      "explain": "« Marie » est féminin singulier : sportive.",
+      "ar": "مؤنث مفرد → sportive.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 96,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "J'ai une nouvelle raquette. C'est ………… raquette de tennis.",
+      "options": [
+        "mon",
+        "ma",
+        "mes",
+        "leur"
+      ],
+      "answer": 1,
+      "explain": "« raquette » est féminin singulier : ma raquette.",
+      "ar": "raquette مؤنث → ma.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 97,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Nous avons deux vélos. Ce sont ………… vélos.",
+      "options": [
+        "notre",
+        "nos",
+        "leur",
+        "leurs"
+      ],
+      "answer": 1,
+      "explain": "« vélos » est pluriel : nos vélos.",
+      "ar": "جمع → nos.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "n": 98,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre ami vous demande : « Quel est ton loisir préféré ? »",
+      "options": [
+        "Je joue au football avec mon frère.",
+        "J'aime beaucoup écouter de la musique.",
+        "Je vais à l'école à huit heures.",
+        "Je voyage à Alexandrie en train."
+      ],
+      "answer": 1,
+      "explain": "« écouter de la musique » est un loisir ; la question demande le loisir préféré.",
+      "ar": "سماع الموسيقى هواية.",
+      "src": "Unité 3 — Révision générale : situations (p. 72)"
+    },
+    {
+      "n": 99,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous parlez de votre sport préféré. Que dites-vous ?",
+      "options": [
+        "Je préfère le tennis, c'est amusant.",
+        "Je vais à la campagne en été.",
+        "Je fais mon lit chaque matin.",
+        "Je prends le train avec ma famille."
+      ],
+      "answer": 0,
+      "explain": "Seule la réponse A parle d'un sport préféré.",
+      "ar": "التنس رياضة مفضلة.",
+      "src": "Unité 3 — Révision générale : situations (p. 72)"
+    },
+    {
+      "n": 100,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre professeur vous demande : « Où vas-tu pendant les vacances ? »",
+      "options": [
+        "Je pars avec mes parents.",
+        "Je vais à Alexandrie.",
+        "Je prends le train.",
+        "Je reste une semaine."
+      ],
+      "answer": 1,
+      "explain": "La question porte sur le lieu : « Je vais à Alexandrie. »",
+      "ar": "السؤال عن المكان.",
+      "src": "Unité 3 — Révision générale : situations (p. 72)"
+    },
+    {
+      "n": 101,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous voulez dire avec qui vous voyagez. Que dites-vous ?",
+      "options": [
+        "Je voyage en avion.",
+        "Je voyage en juillet.",
+        "Je voyage avec ma famille.",
+        "Je voyage à Paris."
+      ],
+      "answer": 2,
+      "explain": "« avec ma famille » indique la personne.",
+      "ar": "مع مين: avec ma famille.",
+      "src": "Unité 3 — Révision générale : situations (p. 72)"
+    },
+    {
+      "n": 102,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous partez en vacances en France. Quel moyen de transport choisissez-vous ?",
+      "options": [
+        "Je prends l'avion.",
+        "Je visite un musée.",
+        "Je reste à l'hôtel.",
+        "Je nage dans la mer."
+      ],
+      "answer": 0,
+      "explain": "Un moyen de transport : « Je prends l'avion. »",
+      "ar": "وسيلة السفر: الطيارة.",
+      "src": "Unité 3 — Révision générale : situations (p. 72)"
+    },
+    {
+      "n": 103,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous expliquez à votre ami pourquoi vous aimez voyager en train.",
+      "options": [
+        "Parce que le train est confortable.",
+        "Parce que je pars le vendredi.",
+        "Parce que je vais à Paris.",
+        "Parce que je voyage avec ma sœur."
+      ],
+      "answer": 0,
+      "explain": "La raison du choix du train : il est confortable.",
+      "ar": "السبب: القطر مريح.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "n": 104,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre mère vous demande ce que vous faites le matin avant d'aller à l'école.",
+      "options": [
+        "Je fais mon lit et je range ma chambre.",
+        "Je vais à la plage avec mes amis.",
+        "Je visite un musée à Paris.",
+        "Je joue au football au stade."
+      ],
+      "answer": 0,
+      "explain": "Faire son lit et ranger sa chambre sont des tâches du matin avant l'école.",
+      "ar": "شغل الصبح قبل المدرسة.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "n": 105,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre père vous demande : « Qu'est-ce que tu fais pour aider à la maison ? »",
+      "options": [
+        "Je range ma chambre.",
+        "Je vais à la montagne.",
+        "Je joue au tennis au club.",
+        "Je prends le train pour Paris."
+      ],
+      "answer": 0,
+      "explain": "Ranger sa chambre est une aide à la maison.",
+      "ar": "مساعدة في البيت: ترتيب الأوضة.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "n": 106,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le document : Où se trouve la famille Martin ?",
+      "options": [
+        "Au club de sport",
+        "Au centre commercial",
+        "À la maison",
+        "Au cinéma"
+      ],
+      "answer": 1,
+      "explain": "« Toute la famille Martin est au centre commercial. »",
+      "ar": "الأسرة في المول.",
+      "src": "Révision générale (première partie) : compréhension écrite (p. 75)"
+    },
+    {
+      "n": 107,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le document : Qu'est-ce que Thomas achète dans le magasin de sport ?",
+      "options": [
+        "Un pantalon de ski",
+        "Un manteau de pluie",
+        "Un maillot de football",
+        "Des chaussures de ville"
+      ],
+      "answer": 2,
+      "explain": "« Thomas va dans un magasin de sport pour acheter un maillot de football. »",
+      "ar": "توماس اشترى تيشيرت كورة.",
+      "src": "Révision générale (première partie) : compréhension écrite (p. 75)"
+    },
+    {
+      "n": 108,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "D'après le document : Que boit Sarah au restaurant ?",
+      "options": [
+        "Du jus d'orange",
+        "De l'eau minérale",
+        "Du café chaud",
+        "Du coca"
+      ],
+      "answer": 1,
+      "explain": "« Sarah préfère une salade composée et une bouteille d'eau minérale. »",
+      "ar": "سارة بتشرب مياه معدنية.",
+      "src": "Révision générale (première partie) : compréhension écrite (p. 75)"
+    },
+    {
+      "n": 109,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous demandez à votre ami quel sport il pratique. Qu'est-ce que vous dites ?",
+      "options": [
+        "Il joue au football le week-end.",
+        "Quel sport préfères-tu pratiquer ?",
+        "Tu joues le football avec un ballon.",
+        "Je fais de la natation à la piscine."
+      ],
+      "answer": 1,
+      "explain": "Pour poser la question : « Quel sport préfères-tu pratiquer ? »",
+      "ar": "السؤال: Quel sport préfères-tu ?",
+      "src": "Révision générale (première partie) : vocabulaire et grammaire (p. 76)"
+    },
+    {
+      "n": 110,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre ami vous demande ce qu'il faut pour jouer au tennis. Qu'est-ce que vous dites ?",
+      "options": [
+        "Il faut un ballon et un maillot.",
+        "Il faut un volant et un filet.",
+        "Il faut une raquette et une balle.",
+        "Il faut un maillot de bain et un bonnet."
+      ],
+      "answer": 2,
+      "explain": "Au tennis, il faut une raquette et une balle.",
+      "ar": "التنس: مضرب وكورة.",
+      "src": "Révision générale (première partie) : vocabulaire et grammaire (p. 76)"
+    },
+    {
+      "n": 111,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous demandez à votre ami ce qu'il aime manger au dîner. Qu'est-ce que vous dites ?",
+      "options": [
+        "Qu'est-ce que tu prends au dîner ?",
+        "À quelle heure tu dînes ?",
+        "Où dînes-tu le soir ?",
+        "Combien coûte le dîner ?"
+      ],
+      "answer": 0,
+      "explain": "La question porte sur ce qu'il mange : « Qu'est-ce que tu prends au dîner ? »",
+      "ar": "بتسأله بياكل إيه في العشا.",
+      "src": "Révision générale (première partie) : situations (p. 77)"
+    },
+    {
+      "n": 112,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Vous demandez à votre ami pourquoi il préfère la campagne. Qu'est-ce qu'il dit ?",
+      "options": [
+        "Parce qu'il y a beaucoup de bruit et de pollution.",
+        "Parce que la vie est calme et l'air est pur.",
+        "Je n'aime pas la campagne.",
+        "La campagne est loin de la capitale."
+      ],
+      "answer": 1,
+      "explain": "La raison positive de préférer la campagne : la vie est calme et l'air est pur.",
+      "ar": "الريف هادي وهوا نضيف.",
+      "src": "Révision générale (première partie) : situations (p. 77)"
+    },
+    {
+      "n": 113,
+      "type": "mcq",
+      "lang": "fr",
+      "q": "Votre amie vous demande : « Qu'est-ce que tu portes aujourd'hui ? » Qu'est-ce que vous dites ?",
+      "options": [
+        "Aujourd'hui, je porte un jean et un t-shirt blanc.",
+        "Aujourd'hui, je vais acheter une robe rouge.",
+        "Aujourd'hui, je donne un pull bleu à mon ami.",
+        "Aujourd'hui, je regarde une chemise à la vitrine."
+      ],
+      "answer": 0,
+      "explain": "La question porte sur les vêtements portés : « je porte un jean et un t-shirt blanc ».",
+      "ar": "بلبس إيه النهارده.",
+      "src": "Révision générale (première partie) : situations (p. 77)"
     }
   ],
   "essays": [
@@ -499,6 +1827,506 @@
     {
       "q": "Un correspondant français veut connaître votre journée : réalisez votre emploi du temps quotidien (les heures, les activités, les moments de la journée) — 6 à 8 phrases (3.4, Activité 4).",
       "a": "Exemple : Le matin, je me réveille à six heures et demie. Je me lève, je me lave et je me brosse les dents, puis je prends mon petit-déjeuner. À sept heures et quart, je vais à l'école en bus. Après les cours, je rentre à la maison à trois heures et je déjeune avec ma famille. L'après-midi, je fais mes devoirs et j'aide ma mère : je range ma chambre et je mets la table. Le soir, je me repose un peu, je dîne à huit heures et je me couche à vingt-deux heures."
+    },
+    {
+      "q": "Conjuguez au présent : Ma famille ………… à la plage pendant l'été. (aller)",
+      "a": "Ma famille va à la plage pendant l'été.",
+      "src": "Unité 3 — Leçon 1 : conjugaison (p. 55)"
+    },
+    {
+      "q": "Conjuguez au présent : Noura et Sama ………… des photos pendant les vacances. (prendre)",
+      "a": "Noura et Sama prennent des photos pendant les vacances.",
+      "src": "Unité 3 — Leçon 1 : conjugaison (p. 55)"
+    },
+    {
+      "q": "Conjuguez au présent : Jean ………… faire du vélo. (préférer)",
+      "a": "Jean préfère faire du vélo.",
+      "src": "Unité 3 — Leçon 1 : conjugaison (p. 55)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… surfer sur Internet. (aimer)",
+      "a": "Nous aimons surfer sur Internet.",
+      "src": "Unité 3 — Leçon 1 : conjugaison (p. 55)"
+    },
+    {
+      "q": "Conjuguez au présent : Mes amis ………… le basket-ball au club. (pratiquer)",
+      "a": "Mes amis pratiquent le basket-ball au club.",
+      "src": "Unité 3 — Leçon 2 : conjugaison (p. 58)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… de la natation trois fois par semaine. (faire)",
+      "a": "Nous faisons de la natation trois fois par semaine.",
+      "src": "Unité 3 — Leçon 2 : conjugaison (p. 58)"
+    },
+    {
+      "q": "Conjuguez au présent : Tu ………… au tennis le week-end ? (jouer)",
+      "a": "Tu joues au tennis le week-end ?",
+      "src": "Unité 3 — Leçon 2 : conjugaison (p. 58)"
+    },
+    {
+      "q": "Conjuguez au présent : Elles ………… les sports dangereux. (détester)",
+      "a": "Elles détestent les sports dangereux.",
+      "src": "Unité 3 — Leçon 2 : conjugaison (p. 58)"
+    },
+    {
+      "q": "Groupe (A) 1 : Faites une phrase complète à l'aide de ces deux mots : aimer – football.",
+      "a": "Exemple : J'aime jouer au football avec mes amis.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (A) 2 : Faites une phrase complète : faire – natation.",
+      "a": "Exemple : Je fais de la natation à la piscine le samedi.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (B) 1 : Faites une phrase complète : jouer – ballon.",
+      "a": "Exemple : Les enfants jouent avec un ballon sur le terrain.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (B) 2 : Faites une phrase complète : préférer – la natation.",
+      "a": "Exemple : Je préfère la natation au football.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (C) 1 : Faites une phrase complète : pratiquer – tennis.",
+      "a": "Exemple : Mon frère pratique le tennis au club chaque semaine.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (C) 2 : Faites une phrase complète : porter – un maillot de bain.",
+      "a": "Exemple : Pour nager, je porte un maillot de bain.",
+      "src": "Unité 3 — Leçon 2 : Évaluation hebdomadaire, faites une phrase (p. 59)"
+    },
+    {
+      "q": "Groupe (A) : Écrivez 3 phrases pour présenter vos activités préférées pendant les vacances.",
+      "a": "Exemple : Pendant les vacances, j'aime nager à la plage avec mes amis. Le soir, je lis des romans et j'écoute de la musique. Le week-end, je fais du vélo avec ma famille.",
+      "src": "Unité 3 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 62)"
+    },
+    {
+      "q": "Groupe (B) : Vous voyagez pendant les vacances avec votre famille. Écrivez 3 phrases pour décrire votre destination, votre moyen de transport et votre activité.",
+      "a": "Exemple : Pendant les vacances, je voyage à Alexandrie avec ma famille. Nous prenons le train parce qu'il est rapide et confortable. Là-bas, nous allons à la plage pour nager et nous visitons la bibliothèque.",
+      "src": "Unité 3 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 62)"
+    },
+    {
+      "q": "Groupe (C) : Vous allez au centre commercial le week-end. Écrivez 3 phrases pour indiquer où vous allez et pourquoi.",
+      "a": "Exemple : Le week-end, je vais au centre commercial avec mes amis. Nous y allons pour acheter des vêtements et voir les nouvelles collections. Après, nous buvons un jus et nous rentrons à la maison.",
+      "src": "Unité 3 — Leçon 3 : Évaluation hebdomadaire, expression écrite (p. 62)"
+    },
+    {
+      "q": "Complétez : Chaque matin, Noha ………… tôt à six heures et demie pour aller à l'école.",
+      "a": "Chaque matin, Noha se réveille tôt à six heures et demie pour aller à l'école.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "q": "Complétez : Après le dîner, Sama et sa mère ………… la vaisselle.",
+      "a": "Après le dîner, Sama et sa mère font la vaisselle.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "q": "Complétez : À la fin de la journée, elle ………… à vingt-deux heures.",
+      "a": "À la fin de la journée, elle se couche à vingt-deux heures.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "q": "Complétez : Avant de se coucher, elle ………… les dents.",
+      "a": "Avant de se coucher, elle se brosse les dents.",
+      "src": "Unité 3 — Leçon 4 : Ma routine quotidienne (p. 63)"
+    },
+    {
+      "q": "Groupe (A) : Écrivez 3 phrases pour décrire votre routine quotidienne du matin au soir.",
+      "a": "Exemple : Le matin, je me réveille à six heures et demie et je prends mon petit-déjeuner. Je vais à l'école à sept heures et je rentre à la maison à trois heures. Le soir, je fais mes devoirs et je me couche à dix heures.",
+      "src": "Unité 3 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 65)"
+    },
+    {
+      "q": "Groupe (B) : Écrivez 3 phrases pour décrire les tâches ménagères que vous faites à la maison.",
+      "a": "Exemple : À la maison, je range ma chambre et je fais mon lit. J'aide ma mère et je fais la vaisselle après le repas. Le week-end, je passe l'aspirateur dans le salon.",
+      "src": "Unité 3 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 65)"
+    },
+    {
+      "q": "Groupe (C) : Écrivez 3 phrases pour décrire la routine quotidienne de votre sœur.",
+      "a": "Exemple : Ma sœur se réveille à sept heures et elle prend son petit-déjeuner. Elle va à l'école en bus et elle rentre l'après-midi. Le soir, elle fait ses devoirs et elle se couche à neuf heures et demie.",
+      "src": "Unité 3 — Leçon 4 : Évaluation hebdomadaire, expression écrite (p. 65)"
+    },
+    {
+      "q": "Compréhension 1 (Une star du sport) : Quelle est l'idée principale de ce texte ?",
+      "a": "Ce qu'il faut faire pour devenir une star du sport : choisir un sport qu'on aime, s'entraîner, bien manger, bien dormir et participer à des compétitions.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 1 : Que faut-il faire d'abord pour devenir une star de sport ?",
+      "a": "Il faut d'abord choisir un sport qu'on aime.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 1 : Combien de fois un bon sportif doit-il s'entraîner ?",
+      "a": "Il doit s'entraîner beaucoup et aller au club chaque jour.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 1 : Qu'est-ce qu'une star sportive doit manger ?",
+      "a": "Des fruits, des légumes et des céréales, et elle doit boire beaucoup d'eau.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 1 : Pourquoi un sportif doit-il bien dormir ?",
+      "a": "Pour être en forme.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 1 : Que partagent les jeunes stars du sport sur Internet ?",
+      "a": "Leur routine quotidienne, leurs entraînements et leurs habitudes alimentaires avec leurs fans.",
+      "src": "Unité 3 — Révision générale : Compréhension 1 (p. 66)"
+    },
+    {
+      "q": "Compréhension 2 (Le blog des loisirs) : Quelle est l'idée principale du texte ?",
+      "a": "Quatre adolescents de pays différents parlent de leurs loisirs préférés.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : Qui aime jouer au football avec ses amis ?",
+      "a": "Youssef, d'Égypte.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : Que fait Inès quand elle a du temps libre ?",
+      "a": "Elle dessine dans sa chambre (et elle écoute de la musique).",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : Où Adam aime-t-il se promener ?",
+      "a": "Dans les parcs, avec son frère.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : Quand Sophie regarde-t-elle souvent un film avec ses parents ?",
+      "a": "Le samedi soir.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : Comment Adam passe-t-il son temps libre avec son frère ?",
+      "a": "Il fait du vélo et se promène dans les parcs avec son frère ; en hiver, il fait du ski avec sa famille.",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Compréhension 2 : À votre avis, pourquoi ces quatre adolescents ont-ils des loisirs différents ?",
+      "a": "Parce qu'ils viennent de pays différents, n'ont pas le même âge ni le même caractère, et que le climat et le milieu influencent les loisirs (le ski au Canada, par exemple).",
+      "src": "Unité 3 — Révision générale : Compréhension 2 et 3 (p. 67)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… du football avec mes amis. (jouer)",
+      "a": "Je joue du football avec mes amis. (On dit plutôt « je joue au football ».)",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… souvent au cinéma le week-end. (aller)",
+      "a": "Nous allons souvent au cinéma le week-end.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au présent : Elle ………… de la musique pendant son temps libre. (écouter)",
+      "a": "Elle écoute de la musique pendant son temps libre.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… le vélo pendant les vacances. (faire)",
+      "a": "Vous faites le vélo pendant les vacances.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au présent : Ils ………… voyager en famille. (aimer)",
+      "a": "Ils aiment voyager en famille.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au passé récent : Je ………… mes devoirs. (finir)",
+      "a": "Je viens de finir mes devoirs.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au passé récent : Nous ………… du cinéma. (sortir)",
+      "a": "Nous venons de sortir du cinéma.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au passé récent : Elle ………… un film. (regarder)",
+      "a": "Elle vient de regarder un film.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au passé récent : Vous ………… une partie de football. (faire)",
+      "a": "Vous venez de faire une partie de football.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Conjuguez au passé récent : Ils ………… de leurs vacances. (parler)",
+      "a": "Ils viennent de parler de leurs vacances.",
+      "src": "Unité 3 — Révision générale : conjugaison et QCM (p. 70)"
+    },
+    {
+      "q": "Mettez à la forme négative : J'aime jouer au football avec mes amis.",
+      "a": "Je n'aime pas jouer au football avec mes amis.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je regarde encore la télévision le soir.",
+      "a": "Je ne regarde plus la télévision le soir. (« encore » devient « plus » à la forme négative.)",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je vais toujours à la piscine le week-end.",
+      "a": "Je ne vais jamais à la piscine le week-end.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je fais souvent du vélo pendant les vacances.",
+      "a": "Je ne fais pas souvent de vélo pendant les vacances.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je voyage encore en train avec ma famille.",
+      "a": "Je ne voyage plus en train avec ma famille.",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je joue au football avec mes amis.",
+      "a": "Avec qui joues-tu au football ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je fais du vélo le week-end.",
+      "a": "Quand fais-tu du vélo ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je vais à la mer avec ma famille pendant les vacances.",
+      "a": "Avec qui vas-tu à la mer pendant les vacances ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je vais à Alexandrie en été.",
+      "a": "Où vas-tu en été ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je préfère voyager en train.",
+      "a": "Comment préfères-tu voyager ? / En quel moyen de transport préfères-tu voyager ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : J'aime faire du sport parce que c'est amusant.",
+      "a": "Pourquoi aimes-tu faire du sport ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je pratique le tennis deux fois par semaine.",
+      "a": "Combien de fois par semaine pratiques-tu le tennis ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Mon activité préférée est la lecture.",
+      "a": "Quelle est ton activité préférée ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je me lève à sept heures chaque matin.",
+      "a": "À quelle heure te lèves-tu chaque matin ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Posez une question sur la partie soulignée : Je vais passer mes vacances à la montagne.",
+      "a": "Où vas-tu passer tes vacances ?",
+      "src": "Unité 3 — Révision générale : QCM, forme négative, questions (p. 71)"
+    },
+    {
+      "q": "Complétez : Pendant mon temps libre, j'aime …………",
+      "a": "Exemple : Pendant mon temps libre, j'aime écouter de la musique et lire des romans.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Mon sport préféré est ………… Je le pratique …………",
+      "a": "Exemple : Mon sport préféré est le tennis. Je le pratique deux fois par semaine au club.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Pendant les vacances, j'aime aller ………… avec …………",
+      "a": "Exemple : Pendant les vacances, j'aime aller à la plage avec ma famille.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Pour voyager, je préfère prendre ………… , c'est …………",
+      "a": "Exemple : Pour voyager, je préfère prendre le train, c'est rapide et confortable.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Pendant les vacances, je préfère aller à …………",
+      "a": "Exemple : Pendant les vacances, je préfère aller à Alexandrie.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Chaque matin, je ………… à ………… heures, puis je …………",
+      "a": "Exemple : Chaque matin, je me réveille à six heures et demie, puis je prends mon petit-déjeuner.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : Quand j'ai du temps libre, je préfère ………… et …………",
+      "a": "Exemple : Quand j'ai du temps libre, je préfère lire un livre et faire du vélo.",
+      "src": "Unité 3 — Révision générale : situations et complétez (p. 73)"
+    },
+    {
+      "q": "Complétez : J'aime beaucoup ………… , mais je n'aime pas …………",
+      "a": "Exemple : J'aime beaucoup la natation, mais je n'aime pas le football.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Complétez : Le week-end prochain, je vais ………… en …………",
+      "a": "Exemple : Le week-end prochain, je vais voyager en train.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Complétez : Pendant les vacances, je vais ………… en ………… et je reste …………",
+      "a": "Exemple : Pendant les vacances, je vais à Alexandrie en train et je reste une semaine.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 1 : Loisirs préférés. Quels sont vos loisirs préférés en hiver ?",
+      "a": "Exemple : En hiver, mes loisirs préférés sont la lecture et les jeux de société avec ma famille. J'aime aussi regarder des films à la télévision le soir. Le week-end, je vais au club pour nager dans la piscine couverte.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 2 : Sports préférés. Quel est votre sport préféré ? Décrivez-le et expliquez à votre ami français pourquoi vous choisissez ce sport.",
+      "a": "Exemple : Mon sport préféré est le football. On joue avec un ballon, sur un terrain, avec deux équipes de onze joueurs. Je choisis ce sport parce qu'il est amusant, qu'il demande un travail d'équipe et qu'il me garde en forme.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 3 : Voyages et vacances. Vous passez vos vacances avec votre famille. Écrivez 3 phrases pour dire où vous allez, avec qui et ce que vous faites.",
+      "a": "Exemple : Pendant les vacances, je vais à Alexandrie avec ma famille. Nous prenons le train parce qu'il est rapide. Là-bas, nous allons à la plage pour nager et nous visitons la bibliothèque.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 4 : Moyens de transport. Pour partir en vacances, choisissez un moyen de transport et écrivez 3 phrases pour expliquer votre choix.",
+      "a": "Exemple : Pour partir en vacances, je choisis le train. Il est rapide, confortable et moins cher que l'avion. En plus, on peut regarder le paysage pendant le voyage et arriver au centre-ville.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Production écrite (35-40 mots), sujet 5 : Routine quotidienne. Décrivez votre journée habituelle en 4 phrases, du matin au soir.",
+      "a": "Exemple : Le matin, je me réveille à six heures et demie et je prends mon petit-déjeuner. Je vais à l'école en bus à sept heures et je rentre à trois heures. L'après-midi, je fais mes devoirs et j'aide ma mère. Le soir, je dîne avec ma famille et je me couche à dix heures.",
+      "src": "Unité 3 — Révision générale : complétez et production écrite (p. 74)"
+    },
+    {
+      "q": "Complétez d'après le document : La famille Martin est au ………… La mère veut un manteau en ………… Le père achète une veste ………… Thomas va au magasin de ………… , la famille va au restaurant. Sarah mange une ………… et boit de l'eau.",
+      "a": "La famille Martin est au centre commercial. La mère veut un manteau en laine. Le père achète une veste noire. Thomas va au magasin de sport, la famille va au restaurant. Sarah mange une salade composée et boit de l'eau.",
+      "src": "Révision générale (première partie) : compréhension écrite (p. 75)"
+    },
+    {
+      "q": "Justifiez : Est-ce que Thomas et sa sœur Sarah mangent exactement le même plat principal au restaurant ? Justifiez votre réponse d'après le document.",
+      "a": "Non, ils ne mangent pas le même plat. Thomas commande un poulet rôti avec des frites, tandis que Sarah préfère une salade composée. Ils prennent le même dessert (une tarte aux fraises), mais pas le même plat principal.",
+      "src": "Révision générale (première partie) : compréhension écrite (p. 75)"
+    },
+    {
+      "q": "Trouvez la question correspondant à la réponse : Ce manteau coûte 80 euros.",
+      "a": "Combien coûte ce manteau ?",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Trouvez la question correspondant à la réponse : Je porte une taille Moyenne.",
+      "a": "Quelle taille portez-vous ? / Quelle taille fais-tu ?",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Trouvez la question correspondant à la réponse : Non, je ne mange pas de viande le soir.",
+      "a": "Est-ce que tu manges de la viande le soir ?",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… du café ou du thé ? (prendre)",
+      "a": "Vous prenez du café ou du thé ?",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Les enfants ………… des gâteaux. (manger)",
+      "a": "Les enfants mangent des gâteaux.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… un grand verre d'eau. (boire)",
+      "a": "Je bois un grand verre d'eau.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Tu ………… quel blouson ? (mettre)",
+      "a": "Tu mets quel blouson ?",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Vous ………… le judo deux fois par semaine. (pratiquer)",
+      "a": "Vous pratiquez le judo deux fois par semaine.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Les élèves ………… au basket-ball après les cours. (jouer)",
+      "a": "Les élèves jouent au basket-ball après les cours.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… du vélo dans le parc. (faire)",
+      "a": "Nous faisons du vélo dans le parc.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Je ………… un roman pendant mon temps libre. (lire)",
+      "a": "Je lis un roman pendant mon temps libre.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Conjuguez au présent : Nous ………… pour aller jouer à la fête. (s'habiller)",
+      "a": "Nous nous habillons pour aller jouer à la fête.",
+      "src": "Révision générale (première partie) : trouver la question et conjugaison (p. 78)"
+    },
+    {
+      "q": "Mettez à la forme négative : Luc prend du poisson et de la salade au déjeuner.",
+      "a": "Luc ne prend pas de poisson ni de salade au déjeuner.",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Mettez à la forme négative : Elle achète une robe rouge pour la fête.",
+      "a": "Elle n'achète pas de robe rouge pour la fête.",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Mettez à la forme négative : Je vais toujours au club le vendredi.",
+      "a": "Je ne vais jamais au club le vendredi.",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Mettez à la forme négative : Il mange quelque chose au goûter.",
+      "a": "Il ne mange rien au goûter.",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Mettez à la forme négative : Vous voyagez souvent en avion ?",
+      "a": "Vous ne voyagez pas souvent en avion ?",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Production écrite : Répondez à ce mail par trois phrases complètes. « Salut, J'aime beaucoup mes loisirs et je passe de bons moments le week-end. Et toi, quels sont tes loisirs préférés ? Qu'est-ce que tu fais pendant ton temps libre ? Avec qui ? »",
+      "a": "Exemple : Salut ! Mes loisirs préférés sont le football et la lecture. Pendant mon temps libre, je joue au football avec mes amis et je lis des romans dans ma chambre. Le week-end, je fais du vélo avec mon frère.",
+      "src": "Révision générale (première partie) : forme négative et production écrite (p. 79)"
+    },
+    {
+      "q": "Production écrite : Répondez à ce mail par trois phrases complètes. « Salut, J'aime beaucoup prendre un petit-déjeuner équilibré avec du fromage et du jus d'orange. Et toi, qu'est-ce que tu manges au petit-déjeuner ? Quelles boissons préfères-tu ? À quelle heure prends-tu ton petit-déjeuner ? »",
+      "a": "Exemple : Salut ! Au petit-déjeuner, je mange du pain avec du fromage et un peu de confiture. Je préfère le lait chaud ou le jus d'orange. Je prends mon petit-déjeuner à sept heures, avant d'aller à l'école.",
+      "src": "Révision générale (première partie) : production écrite (p. 80)"
+    },
+    {
+      "q": "Production écrite (35-40 mots) : Quels vêtements aimez-vous porter le week-end et quel est votre repas préféré ?",
+      "a": "Exemple : Le week-end, j'aime porter un jean bleu, un tee-shirt blanc et des baskets, parce qu'ils sont confortables. Mon repas préféré est le kochari : il est délicieux et ma mère le prépare très bien.",
+      "src": "Révision générale (première partie) : production écrite (p. 80)"
+    },
+    {
+      "q": "Production écrite (35-40 mots) : Présentez votre programme de loisirs et de sports pendant le week-end.",
+      "a": "Exemple : Le week-end, je me réveille tard et je prends un bon petit-déjeuner. Le samedi, je joue au football avec mes amis et je vais au club. Le dimanche, je lis un livre et je me promène avec ma famille dans un parc.",
+      "src": "Révision générale (première partie) : production écrite (p. 80)"
     }
   ]
 }
