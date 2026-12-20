@@ -1207,6 +1207,10 @@ button.tch-badge{cursor:pointer}
 .rem-time{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
 .rem-time input{height:42px;border-radius:11px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;padding:0 10px}
 .rem-row .btn{padding:9px 14px;font-size:13.5px}
+.rem-note{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);margin-top:10px}
+.rem-note input{width:100%;height:42px;border-radius:11px;border:1px solid var(--line-soft);background:var(--bg-2);color:var(--text);font:inherit;font-size:14px;padding:0 12px}
+.rem-note input::placeholder{color:var(--muted);opacity:.85}
+@media (min-width:860px){.rem-note{max-width:520px}}
 
 /* ---------- امتحان محاكاة ---------- */
 .mock-card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px;background:linear-gradient(160deg,var(--g12),var(--surface) 60%)}
@@ -5771,7 +5775,7 @@ window.__CONTENT__ = {
 
   /* ================= تذكير النهاردة ================= */
   var RKEY = "rafiq.remind.v1";
-  var REM = { time: "16:00", on: false, last: "" };
+  var REM = { time: "16:00", on: false, last: "", note: "" };
   try { var rraw = localStorage.getItem(RKEY); if (rraw) REM = Object.assign(REM, JSON.parse(rraw)); } catch (e) {}
 
   function remSave() { try { localStorage.setItem(RKEY, JSON.stringify(REM)); } catch (e) {} }
@@ -5938,6 +5942,11 @@ window.__CONTENT__ = {
     var lines = String(text || "").split("\n");
     var head = (lines[0] || "تذكير").replace(/^[⏰📌]\s*/, "").trim();
     var body = lines.slice(1).filter(function (l) { return l.trim() && /^[•\-]/.test(l.trim()); });
+    if (REM.note) {
+      var cnt = body.length;
+      head = REM.note + (cnt > 1 ? " — " + cnt + " دروس" : "");
+      text = head + (body.length ? "\n" + body.join("\n") : "");
+    }
     var r = route || "#study";
     var items = [];
     if (body.length) {
@@ -6023,6 +6032,8 @@ window.__CONTENT__ = {
     if (!box) return;
     box.innerHTML = '<div class="block-head"><h2>تذكير النهاردة</h2><span class="small">' + (REM.on ? "التذكير شغال" : "التذكير مقفول") + "</span></div>" +
       '<p class="rule">التذكير بيتبعت للمساعد جوه المنصة في الميعاد اللي تختاره، أو فعّل إشعار من المتصفح. الإشعار بيوصل طول ما الصفحة مفتوحة.</p>' +
+      '<div class="rem-note"><label for="rem-note">تذكير بإيه؟</label>' +
+        '<input type="text" id="rem-note" maxlength="80" placeholder="مثال: مراجعة الأحياء / تسليم البحث" value="' + esc(REM.note || "") + '"></div>' +
       '<div class="rem-row">' +
         '<label class="rem-time">الميعاد <input type="time" id="rem-time" value="' + esc(REM.time) + '"></label>' +
         '<button type="button" class="btn btn-ghost" id="rem-on">' + (REM.on ? "قفل التذكير" : "فعّل التذكير") + "</button>" +
@@ -6031,6 +6042,8 @@ window.__CONTENT__ = {
         '<button type="button" class="btn btn-gold" id="rem-ai">' + svg("bell") + " ذكّرني في المساعد</button>" +
         '<button type="button" class="btn btn-ghost" id="rem-tg">تيليجرام</button>' +
       "</div>";
+    var nt = document.getElementById("rem-note");
+    if (nt) nt.addEventListener("input", function () { REM.note = nt.value.slice(0, 80); remSave(); });
     var tm = document.getElementById("rem-time");
     if (tm) tm.addEventListener("change", function () { REM.time = tm.value || "16:00"; remSave(); });
     var on = document.getElementById("rem-on");
