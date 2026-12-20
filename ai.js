@@ -91,7 +91,7 @@
     'color:#171307;font-weight:800;font-size:13.5px;cursor:pointer;font-family:inherit}' +
     '.rai-send[disabled]{opacity:.5;cursor:default}' +
     '.rai-modelbar{display:flex;align-items:center;gap:8px;justify-content:flex-end;padding:6px 12px 0;font-size:12px;opacity:.85}' +
-    '.rai-model{border:1px solid var(--line);border-radius:9px;background:var(--card);color:inherit;padding:4px 8px;font:inherit;font-size:12px}' +
+    '.rai-model{border:1px solid var(--line);border-radius:9px;background:var(--card);color:inherit;padding:4px 8px;font:inherit;font-size:12px;max-width:100%}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
     '.rai-plan h4{margin:0;padding:10px 12px;font-size:13.5px;color:var(--gold-light);border-bottom:1px solid var(--line-soft)}' +
     '.rai-plan table{width:100%;border-collapse:collapse;font-size:12.5px}' +
@@ -132,8 +132,9 @@
     '<div class="rai-chips" id="rai-chips"></div>' +
     '<div class="rai-modelbar"><label for="rai-model">الموديل</label>' +
     '<select id="rai-model" class="rai-model">' +
-      '<option value="fast">سريع</option>' +
-      '<option value="smart">أدق</option>' +
+      '<option value="fast">سريع — Gemini 3.5 Flash Lite</option>' +
+      '<option value="smart">أدق — Gemini 3 Flash</option>' +
+      '<option value="groq">Groq — gpt-oss-120b</option>' +
     '</select></div>' +
     '<div class="rai-foot"><textarea class="rai-in" id="rai-in" rows="1" placeholder="اكتب سؤالك…"></textarea>' +
     '<button class="rai-send" id="rai-send" type="button">ابعت</button></div>';
@@ -151,7 +152,7 @@
   var MODEL_KEY = 'rafiq.ai.model';
   try {
     var savedModel = localStorage.getItem(MODEL_KEY);
-    if (savedModel === 'fast' || savedModel === 'smart') modelSel.value = savedModel;
+    if (savedModel === 'fast' || savedModel === 'smart' || savedModel === 'groq') modelSel.value = savedModel;
   } catch (e) {}
   modelSel.addEventListener('change', function () {
     try { localStorage.setItem(MODEL_KEY, modelSel.value); } catch (e) {}
