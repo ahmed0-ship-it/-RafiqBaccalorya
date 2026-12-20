@@ -1,1 +1,3678 @@
-[{"id":"history-u3-l1","subject":"history","unit":"9","lesson":"حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي","unitBook":"الوحدة الثالثة — الدرس الأول","book":"التاريخ الوطني — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/history-u3-l1.json","count":9,"sections":["ar"]},{"id":"finance-l1-en","subject":"finance","unit":"1","lesson":"دور النقود","lang":"en","sections":["lang"],"unitBook":"Lesson 1 — Role of Money","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l1-en.json","count":5},{"id":"finance-l1-ar","subject":"finance","unit":"1","lesson":"دور النقود","lang":"ar","sections":["ar"],"unitBook":"الدرس الأول — دور النقود","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l1-ar.json","count":5},{"id":"finance-l2-en","subject":"finance","unit":"2","lesson":"دور التمويل في المجتمع","lang":"en","sections":["lang"],"unitBook":"Lesson 2 — Role of Finance in Society","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l2-en.json","count":5},{"id":"finance-l2-ar","subject":"finance","unit":"2","lesson":"دور التمويل في المجتمع","lang":"ar","sections":["ar"],"unitBook":"الدرس الثاني — دور التمويل في المجتمع","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l2-ar.json","count":5},{"id":"finance-l3-en","subject":"finance","unit":"3","lesson":"البنية الأساسية للاقتصاد","lang":"en","sections":["lang"],"unitBook":"Lesson 3 — Basic Structure of the Economy","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l3-en.json","count":5},{"id":"finance-l3-ar","subject":"finance","unit":"3","lesson":"البنية الأساسية للاقتصاد","lang":"ar","sections":["ar"],"unitBook":"الدرس الثالث — البنية الأساسية للاقتصاد","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l3-ar.json","count":5},{"id":"finance-l4-en","subject":"finance","unit":"4","lesson":"فهم الزكاة","lang":"en","sections":["lang"],"unitBook":"Lesson 4 — Understanding Zakat","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l4-en.json","count":5},{"id":"finance-l4-ar","subject":"finance","unit":"4","lesson":"فهم الزكاة","lang":"ar","sections":["ar"],"unitBook":"الدرس الرابع — فهم الزكاة","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l4-ar.json","count":5},{"id":"finance-l5-en","subject":"finance","unit":"5","lesson":"ما المنشأة؟","lang":"en","sections":["lang"],"unitBook":"Lesson 5 — What Is a Business?","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l5-en.json","count":5},{"id":"finance-l5-ar","subject":"finance","unit":"5","lesson":"ما المنشأة؟","lang":"ar","sections":["ar"],"unitBook":"الدرس الخامس — ما المنشأة؟","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l5-ar.json","count":5},{"id":"finance-l6-en","subject":"finance","unit":"6","lesson":"عمليات الأعمال والاقتصاد","lang":"en","sections":["lang"],"unitBook":"Lesson 6 — Business Operations and the Economy","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l6-en.json","count":5},{"id":"finance-l6-ar","subject":"finance","unit":"6","lesson":"عمليات الأعمال والاقتصاد","lang":"ar","sections":["ar"],"unitBook":"الدرس السادس — عمليات الأعمال والاقتصاد","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l6-ar.json","count":5},{"id":"finance-l7-en","subject":"finance","unit":"7","lesson":"الدخل والنفقات والسلوك الاقتصادي","lang":"en","sections":["lang"],"unitBook":"Lesson 7 — Income, Expenses, and Economic Behavior","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l7-en.json","count":5},{"id":"finance-l7-ar","subject":"finance","unit":"7","lesson":"الدخل والنفقات والسلوك الاقتصادي","lang":"ar","sections":["ar"],"unitBook":"الدرس السابع — الدخل والنفقات والسلوك الاقتصادي","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l7-ar.json","count":5},{"id":"finance-l9-en","subject":"finance","unit":"9","lesson":"الموازنة وتخصيص الموارد","lang":"en","sections":["lang"],"unitBook":"Lesson 9 — Budgeting and Resource Allocation","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l9-en.json","count":5},{"id":"finance-l9-ar","subject":"finance","unit":"9","lesson":"الموازنة وتخصيص الموارد","lang":"ar","sections":["ar"],"unitBook":"الدرس التاسع — الموازنة وتخصيص الموارد","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l9-ar.json","count":5},{"id":"finance-l10-en","subject":"finance","unit":"10","lesson":"الادخار والاستقرار والتخطيط للمستقبل","lang":"en","sections":["lang"],"unitBook":"Lesson 10 — Saving, Stability, and Future Planning","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l10-en.json","count":5},{"id":"finance-l10-ar","subject":"finance","unit":"10","lesson":"الادخار والاستقرار والتخطيط للمستقبل","lang":"ar","sections":["ar"],"unitBook":"الدرس العاشر — الادخار والاستقرار والتخطيط للمستقبل","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l10-ar.json","count":5},{"id":"finance-l11-en","subject":"finance","unit":"11","lesson":"العقود والشروط والمسؤولية المالية","lang":"en","sections":["lang"],"unitBook":"Lesson 11 — Contracts, Terms, and Financial Responsibility","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l11-en.json","count":5},{"id":"finance-l11-ar","subject":"finance","unit":"11","lesson":"العقود والشروط والمسؤولية المالية","lang":"ar","sections":["ar"],"unitBook":"الدرس الحادي عشر — العقود والشروط والمسؤولية المالية","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l11-ar.json","count":5},{"id":"finance-l13-en","subject":"finance","unit":"13","lesson":"ما ريادة الأعمال؟","lang":"en","sections":["lang"],"unitBook":"Lesson 13 — What Is Entrepreneurship?","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l13-en.json","count":5},{"id":"finance-l13-ar","subject":"finance","unit":"13","lesson":"ما ريادة الأعمال؟","lang":"ar","sections":["ar"],"unitBook":"الدرس الثالث عشر — ما ريادة الأعمال؟","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l13-ar.json","count":5},{"id":"finance-l14-en","subject":"finance","unit":"14","lesson":"نماذج العمل وهياكل الإيراد","lang":"en","sections":["lang"],"unitBook":"Lesson 14 — Business Models and Revenue Structures","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l14-en.json","count":5},{"id":"finance-l14-ar","subject":"finance","unit":"14","lesson":"نماذج العمل وهياكل الإيراد","lang":"ar","sections":["ar"],"unitBook":"الدرس الرابع عشر — نماذج العمل وهياكل الإيراد","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l14-ar.json","count":5},{"id":"finance-l15-en","subject":"finance","unit":"15","lesson":"التكاليف والأرباح وإعادة الاستثمار","lang":"en","sections":["lang"],"unitBook":"Lesson 15 — Costs, Profits, and Reinvestment","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l15-en.json","count":5},{"id":"finance-l15-ar","subject":"finance","unit":"15","lesson":"التكاليف والأرباح وإعادة الاستثمار","lang":"ar","sections":["ar"],"unitBook":"الدرس الخامس عشر — التكاليف والأرباح وإعادة الاستثمار","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l15-ar.json","count":5},{"id":"finance-l17-en","subject":"finance","unit":"17","lesson":"ما الاستثمار؟","lang":"en","sections":["lang"],"unitBook":"Lesson 17 — What Is Investing?","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l17-en.json","count":5},{"id":"finance-l17-ar","subject":"finance","unit":"17","lesson":"ما الاستثمار؟","lang":"ar","sections":["ar"],"unitBook":"الدرس السابع عشر — ما الاستثمار؟","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l17-ar.json","count":5},{"id":"finance-l18-en","subject":"finance","unit":"18","lesson":"ما الأسهم؟","lang":"en","sections":["lang"],"unitBook":"Lesson 18 — What Are Stocks?","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l18-en.json","count":5},{"id":"finance-l18-ar","subject":"finance","unit":"18","lesson":"ما الأسهم؟","lang":"ar","sections":["ar"],"unitBook":"الدرس الثامن عشر — ما الأسهم؟","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l18-ar.json","count":5},{"id":"finance-l19-en","subject":"finance","unit":"19","lesson":"التنويع وتقييم الشركة","lang":"en","sections":["lang"],"unitBook":"Lesson 19 — Diversification and Company Evaluation","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l19-en.json","count":5},{"id":"finance-l19-ar","subject":"finance","unit":"19","lesson":"التنويع وتقييم الشركة","lang":"ar","sections":["ar"],"unitBook":"الدرس التاسع عشر — التنويع وتقييم الشركة","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l19-ar.json","count":5},{"id":"finance-l21-en","subject":"finance","unit":"21","lesson":"شركات الذكاء الاصطناعي ونماذج عملها","lang":"en","sections":["lang"],"unitBook":"Lesson 21 — AI Companies and Business Models","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l21-en.json","count":5},{"id":"finance-l21-ar","subject":"finance","unit":"21","lesson":"شركات الذكاء الاصطناعي ونماذج عملها","lang":"ar","sections":["ar"],"unitBook":"الدرس الحادي والعشرون — شركات الذكاء الاصطناعي ونماذج الأعمال","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l21-ar.json","count":5},{"id":"finance-l22-en","subject":"finance","unit":"22","lesson":"أثر الذكاء الاصطناعي والوعي به","lang":"en","sections":["lang"],"unitBook":"Lesson 22 — AI Impact and Literacy","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l22-en.json","count":5},{"id":"finance-l22-ar","subject":"finance","unit":"22","lesson":"أثر الذكاء الاصطناعي والوعي به","lang":"ar","sections":["ar"],"unitBook":"الدرس الثاني والعشرون — أثر الذكاء الاصطناعي والوعي به","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l22-ar.json","count":5},{"id":"finance-l8-en","subject":"finance","unit":"8","lesson":"توسّع: ابحث عن شركة تعرفها","lang":"en","sections":["lang"],"unitBook":"Lesson 8 — Expand: Research a Company Around You","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l8-en.json","count":5},{"id":"finance-l8-ar","subject":"finance","unit":"8","lesson":"توسّع: ابحث عن شركة تعرفها","lang":"ar","sections":["ar"],"unitBook":"الدرس الثامن — توسّع: ابحث عن شركة حولك","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l8-ar.json","count":5},{"id":"finance-l12-en","subject":"finance","unit":"12","lesson":"توسّع: جدول بيانات لإدارة المصروف","lang":"en","sections":["lang"],"unitBook":"Lesson 12 — Expand: Use a Spreadsheet to Manage Your Allowance","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l12-en.json","count":5},{"id":"finance-l12-ar","subject":"finance","unit":"12","lesson":"توسّع: جدول بيانات لإدارة المصروف","lang":"ar","sections":["ar"],"unitBook":"الدرس الثاني عشر — توسّع: استخدم جدول بيانات لإدارة مصروفك","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l12-ar.json","count":5},{"id":"finance-l16-en","subject":"finance","unit":"16","lesson":"توسّع: أنشئ خطة عمل","lang":"en","sections":["lang"],"unitBook":"Lesson 16 — Expand: Create a Business Plan","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l16-en.json","count":5},{"id":"finance-l16-ar","subject":"finance","unit":"16","lesson":"توسّع: أنشئ خطة عمل","lang":"ar","sections":["ar"],"unitBook":"الدرس السادس عشر — توسّع: اعمل خطة عمل","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l16-ar.json","count":5},{"id":"finance-l20-en","subject":"finance","unit":"20","lesson":"توسّع: استثمر في شركتك","lang":"en","sections":["lang"],"unitBook":"Lesson 20 — Expand: Invest in the Company You Created in 16","book":"Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1","file":"quizzes/finance-l20-en.json","count":5},{"id":"finance-l20-ar","subject":"finance","unit":"20","lesson":"توسّع: استثمر في شركتك","lang":"ar","sections":["ar"],"unitBook":"الدرس العشرون — توسّع: استثمر في الشركة التي أنشأتها في الدرس ١٦","book":"الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول","file":"quizzes/finance-l20-ar.json","count":5},{"id":"chemistry-1-1","subject":"chemistry","unit":"1","lesson":"تغيرات الحالة","lang":"ar","unitBook":"الدرس 1-1 — تغيرات الحالة (Changes of State)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-1.json","count":5,"lessonEn":"Changes of State","sections":["ar"]},{"id":"chemistry-1-2","subject":"chemistry","unit":"1","lesson":"اتزان السائل والبخار وضغط البخار","lang":"ar","unitBook":"الدرس 1-2 — الاتزان بين السائل والبخار وضغط البخار (Vapour-Liquid Equilibrium and Vapour Pressure)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-2.json","count":5,"lessonEn":"Vapour-Liquid Equilibrium and Vapour Pressure","sections":["ar"]},{"id":"chemistry-1-3","subject":"chemistry","unit":"1","lesson":"مخطط الطور","lang":"ar","unitBook":"الدرس 1-3 — منحنى الأطوار (Phase Diagram)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-3.json","count":5,"lessonEn":"Phase Diagram","sections":["ar"]},{"id":"chemistry-1-4","subject":"chemistry","unit":"1","lesson":"قوانين الغازات","lang":"ar","unitBook":"الدرس 1-4 — قوانين الغازات (Gas Laws)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-4.json","count":5,"lessonEn":"Gas Laws","sections":["ar"]},{"id":"chemistry-1-5","subject":"chemistry","unit":"1","lesson":"معادلة الغاز المثالي","lang":"ar","unitBook":"الدرس 1-5 — Ideal Gas Equation","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-5.json","count":5,"lessonEn":"Ideal Gas Equation","sections":["ar"]},{"id":"chemistry-1-6","subject":"chemistry","unit":"1","lesson":"الضغط الكلي والضغط الجزئي","lang":"ar","unitBook":"الدرس 1-6 — Total Pressure and Partial Pressure","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-6.json","count":5,"lessonEn":"Total Pressure and Partial Pressure","sections":["ar"]},{"id":"chemistry-1-7","subject":"chemistry","unit":"1","lesson":"الغاز المثالي والغاز الحقيقي","lang":"ar","unitBook":"الدرس 1-7 — Ideal Gas and Real Gas","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-7.json","count":5,"lessonEn":"Ideal Gas and Real Gas","sections":["ar"]},{"id":"chemistry-1-8","subject":"chemistry","unit":"1","lesson":"خصائص المحاليل","lang":"ar","unitBook":"الدرس 1-8 — Properties of Solutions","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-8.json","count":5,"lessonEn":"Properties of Solutions","sections":["ar"]},{"id":"chemistry-1-9","subject":"chemistry","unit":"1","lesson":"ارتفاع درجة الغليان وانخفاض درجة التجمد","lang":"ar","unitBook":"الدرس 1-9 — Boiling Point Elevation and Freezing Point Depression","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-9.json","count":5,"lessonEn":"Boiling Point Elevation and Freezing Point Depression","sections":["ar"]},{"id":"chemistry-1-10","subject":"chemistry","unit":"1","lesson":"الضغط الأسموزي","lang":"ar","unitBook":"الدرس 1-10 — Osmotic Pressure","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-10.json","count":5,"lessonEn":"Osmotic Pressure","sections":["ar"]},{"id":"chemistry-1-11","subject":"chemistry","unit":"1","lesson":"الغرويات (محاليل الغرويات)","lang":"ar","unitBook":"الدرس 1-11 — Colloids","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-11.json","count":5,"lessonEn":"Colloids","sections":["ar"]},{"id":"chemistry-1-12","subject":"chemistry","unit":"1","lesson":"بنية البلورات الفلزية","lang":"ar","unitBook":"الدرس 1-12 — Structure of Metallic Crystals","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-12.json","count":5,"lessonEn":"Structure of Metallic Crystals","sections":["ar"]},{"id":"chemistry-1-13","subject":"chemistry","unit":"1","lesson":"بنية البلورات الأيونية","lang":"ar","unitBook":"الدرس 1-13 — Structure of Ionic Crystals","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-1-13.json","count":5,"lessonEn":"Structure of Ionic Crystals","sections":["ar"]},{"id":"chemistry-2-1","subject":"chemistry","unit":"2","lesson":"التفاعلات الكيميائية وتغيرات الإنثالبي","lang":"ar","unitBook":"الدرس 2-1 — Chemical Reactions and Enthalpy Changes","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-1.json","count":5,"lessonEn":"Chemical Reactions and Enthalpy Changes","sections":["ar"]},{"id":"chemistry-2-2","subject":"chemistry","unit":"2","lesson":"قانون هس","lang":"ar","unitBook":"الدرس 2-2 — Hess’s Law","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-2.json","count":5,"lessonEn":"Hess’s Law","sections":["ar"]},{"id":"chemistry-2-3","subject":"chemistry","unit":"2","lesson":"الخلية الكهروكيميائية (1) خلية دانيال","lang":"ar","unitBook":"الدرس 2-3 — Electrochemical Cell (1) (Daniell Cell)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-3.json","count":5,"lessonEn":"Electrochemical Cell (1) (Daniell Cell)","sections":["ar"]},{"id":"chemistry-2-4","subject":"chemistry","unit":"2","lesson":"الخلية الكهروكيميائية (2) خلايا متنوعة","lang":"ar","unitBook":"الدرس 2-4 — Electrochemical Cell (2) (Various Cells)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-4.json","count":5,"lessonEn":"Electrochemical Cell (2) (Various Cells)","sections":["ar"]},{"id":"chemistry-2-5","subject":"chemistry","unit":"2","lesson":"التفاعلات عند الأقطاب الكهربائية (1)","lang":"ar","unitBook":"الدرس 2-5 — Electrolysis (1) (Reactions at Electrodes)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-5.json","count":5,"lessonEn":"Electrolysis (1) (Reactions at Electrodes)","sections":["ar"]},{"id":"chemistry-2-6","subject":"chemistry","unit":"2","lesson":"التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان","lang":"ar","unitBook":"الدرس 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-6.json","count":5,"lessonEn":"Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)","sections":["ar"]},{"id":"chemistry-2-7","subject":"chemistry","unit":"2","lesson":"سرعة التفاعل","lang":"ar","unitBook":"الدرس 2-7 — Rate of Reaction","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-7.json","count":5,"lessonEn":"Rate of Reaction","sections":["ar"]},{"id":"chemistry-2-8","subject":"chemistry","unit":"2","lesson":"العوامل المؤثرة في سرعة التفاعل","lang":"ar","unitBook":"الدرس 2-8 — Factors Affecting the Rate of Reaction","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-8.json","count":5,"lessonEn":"Factors Affecting the Rate of Reaction","sections":["ar"]},{"id":"chemistry-2-9","subject":"chemistry","unit":"2","lesson":"الاتزان الكيميائي","lang":"ar","unitBook":"الدرس 2-9 — Chemical Equilibrium","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-9.json","count":5,"lessonEn":"Chemical Equilibrium","sections":["ar"]},{"id":"chemistry-2-10","subject":"chemistry","unit":"2","lesson":"مبدأ لوشاتيليه","lang":"ar","unitBook":"الدرس 2-10 — Le Chatelier’s Principle","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-10.json","count":5,"lessonEn":"Le Chatelier’s Principle","sections":["ar"]},{"id":"chemistry-2-11","subject":"chemistry","unit":"2","lesson":"الاتزان الأيوني","lang":"ar","unitBook":"الدرس 2-11 — Ionisation Equilibrium","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-11.json","count":5,"lessonEn":"Ionisation Equilibrium","sections":["ar"]},{"id":"chemistry-2-12","subject":"chemistry","unit":"2","lesson":"الأملاح والمحاليل المائية","lang":"ar","unitBook":"الدرس 2-12 — Salt and Aqueous Solution","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-12.json","count":5,"lessonEn":"Salt and Aqueous Solution","sections":["ar"]},{"id":"chemistry-2-13","subject":"chemistry","unit":"2","lesson":"حاصل الإذابة","lang":"ar","unitBook":"الدرس 2-13 — Solubility Product","book":"الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/chemistry-2-13.json","count":5,"lessonEn":"Solubility Product","sections":["ar"]},{"id":"physics-1-1","subject":"physics","unit":"1","lesson":"متجهات السرعة والسرعة النسبية","lang":"ar","unitBook":"الدرس 1-1 — Velocity Vectors and Relative Velocity","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-1.json","count":5,"lessonEn":"Velocity Vectors and Relative Velocity"},{"id":"physics-1-2","subject":"physics","unit":"1","lesson":"حركة المقذوفات الأفقية","lang":"ar","unitBook":"الدرس 1-2 — Horizontal Projectile Motion","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-2.json","count":5,"lessonEn":"Horizontal Projectile Motion"},{"id":"physics-1-3","subject":"physics","unit":"1","lesson":"حركة المقذوفات بزاوية","lang":"ar","unitBook":"الدرس 1-3 — Projectile Motion at an Angle","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-3.json","count":5,"lessonEn":"Projectile Motion at an Angle"},{"id":"physics-1-4","subject":"physics","unit":"1","lesson":"عزم القوة","lang":"ar","unitBook":"الدرس 1-4 — Moment of a Force","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-4.json","count":5,"lessonEn":"Moment of a Force"},{"id":"physics-1-5","subject":"physics","unit":"1","lesson":"اتزان القوى","lang":"ar","unitBook":"الدرس 1-5 — Equilibrium of Forces","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-5.json","count":5,"lessonEn":"Equilibrium of Forces"},{"id":"physics-1-6","subject":"physics","unit":"1","lesson":"القدرة والكفاءة","lang":"ar","unitBook":"الدرس 1-6 — Power and Efficiency","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-6.json","count":5,"lessonEn":"Power and Efficiency"},{"id":"physics-1-7","subject":"physics","unit":"1","lesson":"كمية التحرك والدفع","lang":"ar","unitBook":"الدرس 1-7 — Momentum and Impulse","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-7.json","count":5,"lessonEn":"Momentum and Impulse"},{"id":"physics-1-8","subject":"physics","unit":"1","lesson":"حفظ كمية الحركة","lang":"ar","unitBook":"الدرس 1-8 — The Law of Conservation of Momentum","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-8.json","count":5,"lessonEn":"The Law of Conservation of Momentum"},{"id":"physics-1-9","subject":"physics","unit":"1","lesson":"كمية التحرك والطاقة الميكانيكية","lang":"ar","unitBook":"الدرس 1-9 — Momentum and Mechanical Energy","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-9.json","count":5,"lessonEn":"Momentum and Mechanical Energy"},{"id":"physics-1-10","subject":"physics","unit":"1","lesson":"الحركة الدائرية المنتظمة والقوة المركزية","lang":"ar","unitBook":"الدرس 1-10 — Uniform Circular Motion and Centripetal Force","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-10.json","count":5,"lessonEn":"Uniform Circular Motion and Centripetal Force"},{"id":"physics-1-11","subject":"physics","unit":"1","lesson":"الحركة الدائرية: الأفقية والرأسية","lang":"ar","unitBook":"الدرس 1-11 — Circular Motion: Horizontal and Vertical","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-11.json","count":5,"lessonEn":"Circular Motion: Horizontal and Vertical"},{"id":"physics-1-12","subject":"physics","unit":"1","lesson":"قوانين كبلر والجاذبية الكونية","lang":"ar","unitBook":"الدرس 1-12 — Kepler’s Laws and Universal Gravitation","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-1-12.json","count":5,"lessonEn":"Kepler’s Laws and Universal Gravitation"},{"id":"physics-2-1","subject":"physics","unit":"2","lesson":"الحركة التوافقية البسيطة","lang":"ar","unitBook":"الدرس 2-1 — Simple Harmonic Motion","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-1.json","count":5,"lessonEn":"Simple Harmonic Motion"},{"id":"physics-2-2","subject":"physics","unit":"2","lesson":"البندول الزنبركي","lang":"ar","unitBook":"الدرس 2-2 — The Mass–Spring Oscillator","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-2.json","count":6,"lessonEn":"The Mass–Spring Oscillator"},{"id":"physics-2-3","subject":"physics","unit":"2","lesson":"البندول البسيط","lang":"ar","unitBook":"الدرس 2-3 — The Simple Pendulum","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-3.json","count":6,"lessonEn":"The Simple Pendulum"},{"id":"physics-2-4","subject":"physics","unit":"2","lesson":"الموجات الجيبية","lang":"ar","unitBook":"الدرس 2-4 — Sine Waves","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-4.json","count":6,"lessonEn":"Sine Waves"},{"id":"physics-2-5","subject":"physics","unit":"2","lesson":"تداخل الموجات والموجات الموقوفة","lang":"ar","unitBook":"الدرس 2-5 — Wave Interference and Standing Waves","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-5.json","count":6,"lessonEn":"Wave Interference and Standing Waves"},{"id":"physics-2-6","subject":"physics","unit":"2","lesson":"انكسار الموجات","lang":"ar","unitBook":"الدرس 2-6 — Refraction of Waves","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-6.json","count":7,"lessonEn":"Refraction of Waves"},{"id":"physics-2-7","subject":"physics","unit":"2","lesson":"تداخل موجات الصوت","lang":"ar","unitBook":"الدرس 2-7 — Interference of Sound","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-7.json","count":6,"lessonEn":"Interference of Sound"},{"id":"physics-2-8","subject":"physics","unit":"2","lesson":"تأثير دوبلر","lang":"ar","unitBook":"الدرس 2-8 — The Doppler Effect","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-8.json","count":7,"lessonEn":"The Doppler Effect"},{"id":"physics-2-9","subject":"physics","unit":"2","lesson":"انكسار الضوء والانعكاس الكلي الداخلي","lang":"ar","unitBook":"الدرس 2-9 — Refraction and Total Internal Reflection of Light","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-9.json","count":6,"lessonEn":"Refraction and Total Internal Reflection of Light"},{"id":"physics-2-10","subject":"physics","unit":"2","lesson":"العدسات والصور","lang":"ar","unitBook":"الدرس 2-10 — Lenses and Images","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-10.json","count":6,"lessonEn":"Lenses and Images"},{"id":"physics-2-11","subject":"physics","unit":"2","lesson":"تجربة الشق المزدوج ليونج","lang":"ar","unitBook":"الدرس 2-11 — Young’s Double-Slit Experiment","book":"الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/physics-2-11.json","count":6,"lessonEn":"Young’s Double-Slit Experiment"},{"id":"math-1-1","subject":"math","unit":"1","lesson":"نظرية ذات الحدين ونظرية متعددة الحدود","lang":"ar","unitBook":"الدرس 1-1 — نظرية ذات الحدين ونظرية متعددة الحدود","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-1-1.json","count":7},{"id":"math-1-2","subject":"math","unit":"1","lesson":"قسمة كثيرات الحدود","lang":"ar","unitBook":"الدرس 1-2 — قسمة كثيرات الحدود","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-1-2.json","count":5},{"id":"math-1-3","subject":"math","unit":"1","lesson":"المقادير النسبية","lang":"ar","unitBook":"الدرس 1-3 — المقادير النسبية","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-1-3.json","count":6},{"id":"math-1-4","subject":"math","unit":"1","lesson":"المتطابقات والبراهين","lang":"ar","unitBook":"الدرس 1-4 — المتطابقات والبراهين","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-1-4.json","count":5},{"id":"math-1-5","subject":"math","unit":"1","lesson":"المتباينات","lang":"ar","unitBook":"الدرس 1-5 — المتباينات","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-1-5.json","count":5},{"id":"math-2-1","subject":"math","unit":"2","lesson":"المتتابعات الحسابية","lang":"ar","unitBook":"الدرس 2-1 — المتتابعات الحسابية","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-2-1.json","count":6},{"id":"math-2-2","subject":"math","unit":"2","lesson":"المتتابعات الهندسية","lang":"ar","unitBook":"الدرس 2-2 — المتتابعات الهندسية","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-2-2.json","count":7},{"id":"math-2-3","subject":"math","unit":"2","lesson":"التجميع","lang":"ar","unitBook":"الدرس 2-3 — التجميع","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-2-3.json","count":6},{"id":"math-2-5","subject":"math","unit":"2","lesson":"علاقات التكرار والاستقراء","lang":"ar","unitBook":"الدرس 2-5 — علاقات التكرار والاستقراء","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-2-5.json","count":6},{"id":"math-2-4","subject":"math","unit":"2","lesson":"متتابعات متقدّمة","lang":"ar","unitBook":"الدرس 2-4 — متتابعات متقدّمة","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-2-4.json","count":5},{"id":"math-3-1","subject":"math","unit":"3","lesson":"العدد المركّب","lang":"ar","unitBook":"الدرس 3-1 — العدد المركّب","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-3-1.json","count":6},{"id":"math-3-2","subject":"math","unit":"3","lesson":"المعادلات التربيعية","lang":"ar","unitBook":"الدرس 3-2 — المعادلات التربيعية","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-3-2.json","count":7},{"id":"math-3-3","subject":"math","unit":"3","lesson":"المعادلات ذات الدرجة العليا","lang":"ar","unitBook":"الدرس 3-3 — المعادلات ذات الدرجة العليا","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-3-3.json","count":6},{"id":"math-4-1","subject":"math","unit":"4","lesson":"أسسيات الهندسة الإحدادية","lang":"ar","unitBook":"الدرس 4-1 — أسسيات الهندسة الإحدادية","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-4-1.json","count":6},{"id":"math-4-2","subject":"math","unit":"4","lesson":"المثلثات والمستقيمات","lang":"ar","unitBook":"الدرس 4-2 — المثلثات والمستقيمات","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-4-2.json","count":6},{"id":"math-4-3","subject":"math","unit":"4","lesson":"الدوائر","lang":"ar","unitBook":"الدرس 4-3 — الدوائر","book":"الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/math-4-3.json","count":6},{"id":"arabic-01-l1","subject":"arabic","unit":"01","lesson":"الدرس الأول العلم بين القانون والضمير","lang":"ar","unitBook":"الدرس الأول العلم بين القانون والضمير","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-01-l1.json","count":6},{"id":"arabic-02-l1","subject":"arabic","unit":"02","lesson":"الدرس الثاني الخلق جوهر الفضيلة","lang":"ar","unitBook":"الدرس الثاني الخلق جوهر الفضيلة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-02-l1.json","count":6},{"id":"arabic-03-l1","subject":"arabic","unit":"03","lesson":"الدرس الثالث العلم نور (نص شعري)","lang":"ar","unitBook":"الدرس الثالث العلم نور (نص شعري)","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-03-l1.json","count":6},{"id":"arabic-q1","subject":"arabic","unit":"قواعد","lesson":"الأسماء الخمسة","lang":"ar","unitBook":"الأسماء الخمسة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q1.json","count":6},{"id":"arabic-q2","subject":"arabic","unit":"قواعد","lesson":"تابع الأسماء الخمسة","lang":"ar","unitBook":"تابع الأسماء الخمسة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q2.json","count":6},{"id":"arabic-q3","subject":"arabic","unit":"قواعد","lesson":"تطبيق على الأسماء الخمسة","lang":"ar","unitBook":"تطبيق على الأسماء الخمسة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q3.json","count":6},{"id":"arabic-q4","subject":"arabic","unit":"قواعد","lesson":"الممنوع من الصرف وعلل منعه","lang":"ar","unitBook":"الممنوع من الصرف وعلل منعه","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q4.json","count":6},{"id":"arabic-q5","subject":"arabic","unit":"قواعد","lesson":"تابع الممنوع من الصرف وعلل منعه","lang":"ar","unitBook":"تابع الممنوع من الصرف وعلل منعه","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q5.json","count":6},{"id":"arabic-q6","subject":"arabic","unit":"قواعد","lesson":"تطبيق على الممنوع من الصرف","lang":"ar","unitBook":"تطبيق على الممنوع من الصرف","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q6.json","count":6},{"id":"arabic-q7","subject":"arabic","unit":"قواعد","lesson":"النعت والبدل والفرق بينهما","lang":"ar","unitBook":"النعت والبدل والفرق بينهما","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q7.json","count":6},{"id":"arabic-q8","subject":"arabic","unit":"قواعد","lesson":"العطف","lang":"ar","unitBook":"العطف","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-q8.json","count":6},{"id":"arabic-04-l1","subject":"arabic","unit":"04","lesson":"الدرس الأول التقنية وصناعة الرأي العام","lang":"ar","unitBook":"الدرس الأول التقنية وصناعة الرأي العام","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-04-l1.json","count":6},{"id":"arabic-05-l1","subject":"arabic","unit":"05","lesson":"الدرس الثاني بين الذوق والعقل","lang":"ar","unitBook":"الدرس الثاني بين الذوق والعقل","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-05-l1.json","count":6},{"id":"arabic-06-l1","subject":"arabic","unit":"06","lesson":"الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)","lang":"ar","unitBook":"الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-06-l1.json","count":6},{"id":"arabic-07-l1","subject":"arabic","unit":"07","lesson":"الدرس الأول حقوق الإنسان بين العالمية والخصوصية","lang":"ar","unitBook":"الدرس الأول حقوق الإنسان بين العالمية والخصوصية","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-07-l1.json","count":6},{"id":"arabic-08-l1","subject":"arabic","unit":"08","lesson":"الدرس الثاني الحرية الفكرية","lang":"ar","unitBook":"الدرس الثاني الحرية الفكرية","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-08-l1.json","count":6},{"id":"arabic-09-l1","subject":"arabic","unit":"09","lesson":"الدرس الثالث يا أخي الإنسان (نص شعري)","lang":"ar","unitBook":"الدرس الثالث يا أخي الإنسان (نص شعري)","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-09-l1.json","count":6},{"id":"arabic-s1","subject":"arabic","unit":"مهارات","lesson":"الأساليب الخبرية والإنشائية","lang":"ar","unitBook":"الأساليب الخبرية والإنشائية","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-s1.json","count":6},{"id":"arabic-s2","subject":"arabic","unit":"مهارات","lesson":"الإيجاز والإطناب","lang":"ar","unitBook":"الإيجاز والإطناب","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-s2.json","count":6},{"id":"arabic-s3","subject":"arabic","unit":"مهارات","lesson":"التاء المربوطة والمبسوطة","lang":"ar","unitBook":"التاء المربوطة والمبسوطة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-s3.json","count":6},{"id":"arabic-s4","subject":"arabic","unit":"مهارات","lesson":"الهمزة المتوسطة والمتطرفة","lang":"ar","unitBook":"الهمزة المتوسطة والمتطرفة","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-s4.json","count":6},{"id":"arabic-s5","subject":"arabic","unit":"مهارات","lesson":"همزة الوصل والقطع","lang":"ar","unitBook":"همزة الوصل والقطع","book":"اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)","file":"quizzes/arabic-s5.json","count":6},{"id":"english-1-1","subject":"english","unit":"1.1","lesson":"Social Media and Self-Image","lang":"en","unitBook":"Lesson 1-1 — Social Media and Self-Image","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-1-1.json","count":6},{"id":"english-1-2","subject":"english","unit":"1.2","lesson":"Exploring Modern Lifestyles","lang":"en","unitBook":"Lesson 1-2 — Exploring Modern Lifestyles","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-1-2.json","count":6},{"id":"english-1-3","subject":"english","unit":"1.3","lesson":"Whose Responsibility Is It","lang":"en","unitBook":"Lesson 1-3 — Whose Responsibility Is It","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-1-3.json","count":6},{"id":"english-1-4","subject":"english","unit":"1.4","lesson":"Understanding Mental Health","lang":"en","unitBook":"Lesson 1-4 — Understanding Mental Health","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-1-4.json","count":6},{"id":"english-2-1","subject":"english","unit":"2.1","lesson":"Screen Time and Young People","lang":"en","unitBook":"Lesson 2-1 — Screen Time and Young People","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-2-1.json","count":6},{"id":"english-2-2","subject":"english","unit":"2.2","lesson":"Creative Arts as Leisure Activities","lang":"en","unitBook":"Lesson 2-2 — Creative Arts as Leisure Activities","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-2-2.json","count":6},{"id":"english-2-3","subject":"english","unit":"2.3","lesson":"Sport and Physical Activity as Leisure","lang":"en","unitBook":"Lesson 2-3 — Sport and Physical Activity as Leisure","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-2-3.json","count":6},{"id":"english-2-4","subject":"english","unit":"2.4","lesson":"Not Exactly a Relaxing Day","lang":"en","unitBook":"Lesson 2-4 — Not Exactly a Relaxing Day","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-2-4.json","count":6},{"id":"english-3-1","subject":"english","unit":"3.1","lesson":"Sites of Memory","lang":"en","unitBook":"Lesson 3-1 — Sites of Memory","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-3-1.json","count":14},{"id":"english-3-2","subject":"english","unit":"3.2","lesson":"The Museum as a Storyteller","lang":"en","unitBook":"Lesson 3-2 — The Museum as a Storyteller","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-3-2.json","count":12},{"id":"english-3-3","subject":"english","unit":"3.3","lesson":"The Viral Past","lang":"en","unitBook":"Lesson 3.3 — The Viral Past","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-3-3.json","count":13},{"id":"english-3-4","subject":"english","unit":"3.4","lesson":"Social Media and Historical Events","lang":"en","unitBook":"Lesson 3.4 — Social Media and Historical Events","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-3-4.json","count":14},{"id":"english-4-1","subject":"english","unit":"4.1","lesson":"Food Waste","lang":"en","unitBook":"Lesson 4.1 — Food Waste","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-4-1.json","count":15},{"id":"english-4-2","subject":"english","unit":"4.2","lesson":"Beyond the Brand","lang":"en","unitBook":"Lesson 4.2 — Beyond the Brand","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-4-2.json","count":15},{"id":"english-4-3","subject":"english","unit":"4.3","lesson":"Digital Consumption","lang":"en","unitBook":"Lesson 4.3 — Digital Consumption","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-4-3.json","count":15},{"id":"english-4-4","subject":"english","unit":"4.4","lesson":"Black Friday and Sales Culture","lang":"en","unitBook":"Lesson 4.4 — Black Friday and Sales Culture","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-4-4.json","count":14},{"id":"english-5-1","subject":"english","unit":"5.1","lesson":"The Climate Crisis","lang":"en","unitBook":"Lesson 5.1 — The Climate Crisis","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-5-1.json","count":26},{"id":"english-5-2","subject":"english","unit":"5.2","lesson":"Renewable Energy - Powering a Sustainable Future","lang":"en","unitBook":"Lesson 5.2 — Renewable Energy - Powering a Sustainable Future","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-5-2.json","count":21},{"id":"english-5-3","subject":"english","unit":"5.3","lesson":"Greening Projects in Egypt","lang":"en","unitBook":"Lesson 5.3 — Greening Projects in Egypt","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-5-3.json","count":24},{"id":"english-5-4","subject":"english","unit":"5.4","lesson":"Individual and Collective Actions","lang":"en","unitBook":"Lesson 5.4 — Individual and Collective Actions","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-5-4.json","count":20},{"id":"english-review-a","subject":"english","unit":"","lesson":"مراجعة الوحدة A","lang":"en","unitBook":"Consolidation Review A","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-review-a.json","count":22},{"id":"english-review-b","subject":"english","unit":"","lesson":"مراجعة الوحدة B","lang":"en","unitBook":"Consolidation Review B","book":"English — Grade XI (Egyptian Baccalaureate) — School Book","file":"quizzes/english-review-b.json","count":45},{"id":"german-1","subject":"german","unit":"","lesson":"Sechs Freunde","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-1.json","count":14},{"id":"german-2","subject":"german","unit":"","lesson":"So sind wir","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-2.json","count":14},{"id":"german-3","subject":"german","unit":"","lesson":"Was machen wir heute?","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-3.json","count":17},{"id":"german-4","subject":"german","unit":"","lesson":"Ein Geburtstagsgeschenk","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-4.json","count":14},{"id":"german-5","subject":"german","unit":"","lesson":"Jakob und Julia","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-5.json","count":14},{"id":"german-6","subject":"german","unit":"","lesson":"Jonas","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-6.json","count":12},{"id":"german-7","subject":"german","unit":"","lesson":"Viele Tiere","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-7.json","count":14},{"id":"german-8","subject":"german","unit":"","lesson":"Fünf Tiere auf Probe","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-8.json","count":13},{"id":"german-9","subject":"german","unit":"","lesson":"Wir und unsere Tiere","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-9.json","count":12},{"id":"german-10","subject":"german","unit":"","lesson":"Bald sind Ferien","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-10.json","count":10},{"id":"german-11","subject":"german","unit":"","lesson":"Wir fahren ab","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-11.json","count":11},{"id":"german-12","subject":"german","unit":"","lesson":"Neue Freunde","lang":"de","unitBook":"","book":"Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One","file":"quizzes/german-12.json","count":12},{"id":"french-2","subject":"french","unit":"","lesson":"Les repas de la journée","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-2.json","count":20},{"id":"french-3","subject":"french","unit":"","lesson":"Les aliments et les boissons","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-3.json","count":15},{"id":"french-4","subject":"french","unit":"","lesson":"Au supermarché","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-4.json","count":18},{"id":"french-5","subject":"french","unit":"","lesson":"Au restaurant","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-5.json","count":16},{"id":"french-1","subject":"french","unit":"","lesson":"Les repas et les habitudes alimentaires","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-1.json","count":20},{"id":"french-6","subject":"french","unit":"","lesson":"Le look quotidien","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-6.json","count":29},{"id":"french-7","subject":"french","unit":"","lesson":"Mon temps libre","lang":"fr","unitBook":"","book":"Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)","file":"quizzes/french-7.json","count":30},{"id":"italian-1","subject":"italian","unit":"","lesson":"Dove abiti?","lang":"it","unitBook":"Unità 1 — Lezioni 1–4 + Test Finale","book":"Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)","file":"quizzes/italian-1.json","count":31},{"id":"italian-2","subject":"italian","unit":"","lesson":"Tempo libero","lang":"it","unitBook":"Unità 2 — Lezioni 1–4 + Test Finale","book":"Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno","file":"quizzes/italian-2.json","count":34},{"id":"italian-3","subject":"italian","unit":"","lesson":"Cosa mangiamo?","lang":"it","unitBook":"Unità 3 — Lezioni 1–4 + Test Finale","book":"Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno","file":"quizzes/italian-3.json","count":32},{"id":"programming-1","subject":"programming","unit":"1","lesson":"تطور تكنولوجيا المعلومات والتحول الاجتماعي","lang":"ar","unitBook":"الدرس 1-1 — تطور تكنولوجيا المعلومات والتحول الاجتماعي","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-1.json","count":12},{"id":"programming-2","subject":"programming","unit":"1","lesson":"كيف يعمل الذكاء الاصطناعي","lang":"ar","unitBook":"الدرس 1-2 — كيف يعمل الذكاء الاصطناعي","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-2.json","count":12},{"id":"programming-3","subject":"programming","unit":"1","lesson":"الذكاء الاصطناعي في الحياة اليومية والصناعة","lang":"ar","unitBook":"الدرس 1-3 — الذكاء الاصطناعي في الحياة اليومية والصناعة","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-3.json","count":11},{"id":"programming-4","subject":"programming","unit":"1","lesson":"القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي","lang":"ar","unitBook":"الدرس 1-4 — القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-4.json","count":11},{"id":"programming-5","subject":"programming","unit":"2","lesson":"تقنيات التشفير والمصادقة","lang":"ar","unitBook":"الدرس 2-1 — تقنيات التشفير والمصادقة","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-5.json","count":13},{"id":"programming-6","subject":"programming","unit":"2","lesson":"تصميم أمان الشبكات","lang":"ar","unitBook":"الدرس 2-2 — تصميم أمان الشبكات","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-6.json","count":11},{"id":"programming-7","subject":"programming","unit":"2","lesson":"الاستجابة للحوادث وإدارة المخاطر","lang":"ar","unitBook":"الدرس 2-3 — الاستجابة للحوادث وإدارة المخاطر","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-7.json","count":12},{"id":"programming-8","subject":"programming","unit":"3","lesson":"البنية العامة لتطبيقات الويب","lang":"ar","unitBook":"الدرس 3-1 — البنية العامة لتطبيقات الويب","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-8.json","count":12},{"id":"programming-9","subject":"programming","unit":"3","lesson":"طرق الاتصال في تطبيقات الويب","lang":"ar","unitBook":"الدرس 3-2 — طرق الاتصال في تطبيقات الويب","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-9.json","count":11},{"id":"programming-10","subject":"programming","unit":"3","lesson":"أساسيات تكنولوجيا الواجهة الأمامية","lang":"ar","unitBook":"الدرس 3-3 — أساسيات تكنولوجيا الواجهة الأمامية","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-10.json","count":12},{"id":"programming-11","subject":"programming","unit":"4","lesson":"أنواع الوسائط وخصائصها","lang":"ar","unitBook":"الدرس 4-1 — أنواع الوسائط وخصائصها","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-11.json","count":11},{"id":"programming-12","subject":"programming","unit":"4","lesson":"تصميم المعلومات وتجربة المستخدم للمواقع","lang":"ar","unitBook":"الدرس 4-2 — تصميم المعلومات وتجربة المستخدم للمواقع","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-12.json","count":10},{"id":"programming-13","subject":"programming","unit":"4","lesson":"أساليب تقييم المواقع الإلكترونية","lang":"ar","unitBook":"الدرس 4-3 — أساليب تقييم المواقع الإلكترونية","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-13.json","count":10},{"id":"programming-14","subject":"programming","unit":"4","lesson":"عملية التحسين التكراري للمواقع","lang":"ar","unitBook":"الدرس 4-4 — عملية التحسين التكراري للمواقع","book":"البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول","file":"quizzes/programming-14.json","count":10},{"id":"history-u1-l1","subject":"history","unit":"1","lesson":"بناء الدولة المصرية واستمرارها عبر التاريخ","lang":"ar","unitBook":"الوحدة الأولى — الدرس الأول","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u1-l1.json","count":18,"sections":["ar"]},{"id":"history-u2-l1","subject":"history","unit":"2","lesson":"الدولة المصرية القديمة ومقاومة الاحتلال","lang":"ar","unitBook":"الوحدة الأولى — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u2-l1.json","count":25,"sections":["ar"]},{"id":"history-u3-l1b","subject":"history","unit":"3","lesson":"التحولات الكبرى في مصر (العصر الوسيط)","lang":"ar","unitBook":"الوحدة الأولى — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u3-l1b.json","count":27,"sections":["ar"]},{"id":"history-u4-l1","subject":"history","unit":"4","lesson":"التحولات الكبرى في مصر (العصر الحديث)","lang":"ar","unitBook":"الوحدة الأولى — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u4-l1.json","count":30,"sections":["ar"]},{"id":"history-u5-l1","subject":"history","unit":"5","lesson":"سياسات الاحتلال بمصر في العصر الحديث","lang":"ar","unitBook":"الوحدة الثانية — الدرس الأول","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u5-l1.json","count":30,"sections":["ar"]},{"id":"history-u6-l1","subject":"history","unit":"6","lesson":"صمود الشعب المصري ومقاومة الاحتلال","lang":"ar","unitBook":"الوحدة الثانية — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u6-l1.json","count":31,"sections":["ar"]},{"id":"history-u7-l1","subject":"history","unit":"7","lesson":"ثورة ٢٣ يوليو والتحولات الكبرى في مصر","lang":"ar","unitBook":"الوحدة الثانية — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u7-l1.json","count":30,"sections":["ar"]},{"id":"history-u8-l1","subject":"history","unit":"8","lesson":"الهوية الوطنية في مواجهة الاستعمار الجديد","lang":"ar","unitBook":"الوحدة الثانية — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u8-l1.json","count":28,"sections":["ar"]},{"id":"history-u10-l1","subject":"history","unit":"10","lesson":"حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u10-l1 (4).json","count":37,"sections":["ar"]},{"id":"history-u11-l1","subject":"history","unit":"11","lesson":"مرتكزات الدور المصري إقليميًا ودوليًا","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u11-l1.json","count":35,"sections":["ar"]},{"id":"history-u12-l1","subject":"history","unit":"12","lesson":"دور مصر في دعم حركات التحرر الوطني","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u12-l1.json","count":35,"sections":["ar"]},{"id":"accounting-u1-l1","subject":"accounting","unit":"1","lesson":"لماذا نتعلم المحاسبة؟","lang":"ar","unitBook":"الوحدة الأولى — الدرس الأول","book":"المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/accounting-u1-l1.json","count":40},{"id":"accounting-u2-l1","subject":"accounting","unit":"2","lesson":"قاعدة القيد المزدوج وحسابات دفاتر الأستاذ","lang":"ar","unitBook":"الوحدة الثانية — الدرس الأول","book":"المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/accounting-u2-l1.json","count":37},{"id":"accounting-u3-l1","subject":"accounting","unit":"3","lesson":"دفاتر اليومية المساعدة","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الأول","book":"المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/accounting-u3-l1.json","count":40},{"id":"accounting-u4-l1","subject":"accounting","unit":"4","lesson":"ميزان المراجعة وتصحيح الأخطاء","lang":"ar","unitBook":"الوحدة الرابعة — الدرس الأول","book":"المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/accounting-u4-l1.json","count":35},{"id":"accounting-u5-l1","subject":"accounting","unit":"5","lesson":"القوائم المالية – المنشأة الفردية","lang":"ar","unitBook":"الوحدة الخامسة — الدرس الأول","book":"المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/accounting-u5-l1.json","count":42},{"id":"business-u1-l1","subject":"business","unit":"1","lesson":"مدخل إلى الأعمال وغايتها","lang":"ar","unitBook":"الوحدة الأولى — الدرس الأول","book":"إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/business-u1-l1.json","count":34,"sections":["ar"]},{"id":"business-u2-l1","subject":"business","unit":"2","lesson":"أنواع منظمات الأعمال","lang":"ar","unitBook":"الوحدة الثانية — الدرس الأول","book":"إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/business-u2-l1.json","count":30,"sections":["ar"]},{"id":"business-u3-l1","subject":"business","unit":"3","lesson":"أهداف منظمات الأعمال وأصحاب المصلحة","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الأول","book":"إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/business-u3-l1.json","count":33,"sections":["ar"]},{"id":"business-u4-l1","subject":"business","unit":"4","lesson":"البيئة الداخلية والخارجية","lang":"ar","unitBook":"الوحدة الرابعة — الدرس الأول","book":"إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/business-u4-l1.json","count":30,"sections":["ar"]},{"id":"business-u5-l1","subject":"business","unit":"5","lesson":"الإدارة والقيادة","lang":"ar","unitBook":"الوحدة الخامسة — الدرس الأول","book":"إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/business-u5-l1.json","count":30,"sections":["ar"]},{"id":"psychology-u1-l1","subject":"psychology","unit":"1","lesson":"من الفلسفة إلى المعمل: كيف نشأ علم النفس؟","lang":"ar","unitBook":"الوحدة الأولى — الموضوع الأول","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u1-l1.json","count":24},{"id":"psychology-u1-l2","subject":"psychology","unit":"1","lesson":"أنت لست مجرد رد فعل: سر المثير والاستجابة","lang":"ar","unitBook":"الوحدة الأولى — الموضوع الثاني","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u1-l2.json","count":29},{"id":"psychology-u1-l3","subject":"psychology","unit":"1","lesson":"علم النفس في حياتك: أكثر مما تتخيل","lang":"ar","unitBook":"الوحدة الأولى — الموضوع الثالث","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u1-l3.json","count":33},{"id":"psychology-u1-l4","subject":"psychology","unit":"1","lesson":"كيف يفكر عالم النفس؟","lang":"ar","unitBook":"الوحدة الأولى — الموضوع الرابع","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u1-l4.json","count":37},{"id":"psychology-u2-l1","subject":"psychology","unit":"2","lesson":"كيف يبدأ السلوك؟ (الأسس البيولوجية والمعرفية)","lang":"ar","unitBook":"الوحدة الثانية — الموضوع الأول","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u2-l1.json","count":47},{"id":"psychology-u2-l2","subject":"psychology","unit":"2","lesson":"لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)","lang":"ar","unitBook":"الوحدة الثانية — الموضوع الثاني","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u2-l2.json","count":45},{"id":"psychology-u2-l3","subject":"psychology","unit":"2","lesson":"كيف نتعلم ونحتفظ بالمعلومات؟","lang":"ar","unitBook":"الوحدة الثانية — الموضوع الثالث","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u2-l3.json","count":42},{"id":"psychology-u2-l4","subject":"psychology","unit":"2","lesson":"كيف نفكر ونتخذ قراراتنا؟","lang":"ar","unitBook":"الوحدة الثانية — الموضوع الرابع","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u2-l4.json","count":53},{"id":"psychology-u3-l1","subject":"psychology","unit":"3","lesson":"من الطفولة إلى المراهقة: كيف أتغير؟","lang":"ar","unitBook":"الوحدة الثالثة — الموضوع الأول","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u3-l1.json","count":56},{"id":"psychology-u3-l2","subject":"psychology","unit":"3","lesson":"المراهقة وتكوين الهوية (من أنا؟)","lang":"ar","unitBook":"الوحدة الثالثة — الموضوع الثاني","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u3-l2.json","count":63},{"id":"psychology-u3-l3","subject":"psychology","unit":"3","lesson":"الانفعالات وتنظيمها (كيف أفهم مشاعري؟)","lang":"ar","unitBook":"الوحدة الثالثة — الموضوع الثالث","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u3-l3.json","count":75},{"id":"psychology-u3-l4","subject":"psychology","unit":"3","lesson":"مهارات الحياة والتكيف النفسي","lang":"ar","unitBook":"الوحدة الثالثة — الموضوع الرابع","book":"علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/psychology-u3-l4.json","count":66},{"id":"history-u3-l1-lang","subject":"history","unit":"9","lesson":"حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي","unitBook":"الوحدة الثالثة — الدرس الأول","book":"التاريخ الوطني — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول","file":"quizzes/history-u3-l1.json","count":9,"sections":["lang"]},{"id":"history-u1-l1-lang","subject":"history","unit":"1","lesson":"بناء الدولة المصرية واستمرارها عبر التاريخ","lang":"ar","unitBook":"الوحدة الأولى — الدرس الأول","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u1-l1.json","count":18,"sections":["lang"]},{"id":"history-u2-l1-lang","subject":"history","unit":"2","lesson":"الدولة المصرية القديمة ومقاومة الاحتلال","lang":"ar","unitBook":"الوحدة الأولى — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u2-l1.json","count":25,"sections":["lang"]},{"id":"history-u3-l1b-lang","subject":"history","unit":"3","lesson":"التحولات الكبرى في مصر (العصر الوسيط)","lang":"ar","unitBook":"الوحدة الأولى — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u3-l1b.json","count":27,"sections":["lang"]},{"id":"history-u4-l1-lang","subject":"history","unit":"4","lesson":"التحولات الكبرى في مصر (العصر الحديث)","lang":"ar","unitBook":"الوحدة الأولى — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u4-l1.json","count":30,"sections":["lang"]},{"id":"history-u5-l1-lang","subject":"history","unit":"5","lesson":"سياسات الاحتلال بمصر في العصر الحديث","lang":"ar","unitBook":"الوحدة الثانية — الدرس الأول","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u5-l1.json","count":30,"sections":["lang"]},{"id":"history-u6-l1-lang","subject":"history","unit":"6","lesson":"صمود الشعب المصري ومقاومة الاحتلال","lang":"ar","unitBook":"الوحدة الثانية — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u6-l1.json","count":31,"sections":["lang"]},{"id":"history-u7-l1-lang","subject":"history","unit":"7","lesson":"ثورة ٢٣ يوليو والتحولات الكبرى في مصر","lang":"ar","unitBook":"الوحدة الثانية — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u7-l1.json","count":30,"sections":["lang"]},{"id":"history-u8-l1-lang","subject":"history","unit":"8","lesson":"الهوية الوطنية في مواجهة الاستعمار الجديد","lang":"ar","unitBook":"الوحدة الثانية — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u8-l1.json","count":28,"sections":["lang"]},{"id":"history-u10-l1-lang","subject":"history","unit":"10","lesson":"حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الثاني","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u10-l1 (4).json","count":37,"sections":["lang"]},{"id":"history-u11-l1-lang","subject":"history","unit":"11","lesson":"مرتكزات الدور المصري إقليميًا ودوليًا","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الثالث","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u11-l1.json","count":35,"sections":["lang"]},{"id":"history-u12-l1-lang","subject":"history","unit":"12","lesson":"دور مصر في دعم حركات التحرر الوطني","lang":"ar","unitBook":"الوحدة الثالثة — الدرس الرابع","book":"التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)","file":"quizzes/history-u12-l1.json","count":35,"sections":["lang"]},{"id":"business-l1-en","subject":"business","unit":"1","lesson":"مدخل إلى الأعمال وغايتها","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Business Administration — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/business-l1-en.json","count":3},{"id":"business-l2-en","subject":"business","unit":"2","lesson":"أنواع منظمات الأعمال","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Business Administration — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/business-l2-en.json","count":3},{"id":"business-l3-en","subject":"business","unit":"3","lesson":"أهداف منظمات الأعمال وأصحاب المصلحة","lang":"en","sections":["lang"],"unitBook":"Unit 3","book":"Business Administration — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/business-l3-en.json","count":3},{"id":"business-l4-en","subject":"business","unit":"4","lesson":"البيئة الداخلية والخارجية","lang":"en","sections":["lang"],"unitBook":"Unit 4","book":"Business Administration — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/business-l4-en.json","count":3},{"id":"business-l5-en","subject":"business","unit":"5","lesson":"الإدارة والقيادة","lang":"en","sections":["lang"],"unitBook":"Unit 5","book":"Business Administration — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/business-l5-en.json","count":3},{"id":"chem-l1-changes-of-state-en","subject":"chemistry","unit":"1","lesson":"تغيرات الحالة","lessonEn":"Changes of State","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-changes-of-state-en.json","count":3},{"id":"chem-l1-vapourliquid-equilibr-en","subject":"chemistry","unit":"1","lesson":"اتزان السائل والبخار وضغط البخار","lessonEn":"Vapour‑Liquid Equilibrium and Vapour Pressure","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-vapourliquid-equilibr-en.json","count":1},{"id":"chem-l1-gas-laws-en","subject":"chemistry","unit":"1","lesson":"قوانين الغازات","lessonEn":"Gas Laws","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-gas-laws-en.json","count":2},{"id":"chem-l1-ideal-gas-equation-en","subject":"chemistry","unit":"1","lesson":"معادلة الغاز المثالي","lessonEn":"Ideal Gas Equation","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-ideal-gas-equation-en.json","count":2},{"id":"chem-l1-total-pressure-and-par-en","subject":"chemistry","unit":"1","lesson":"الضغط الكلي والضغط الجزئي","lessonEn":"Total Pressure and Partial Pressure","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-total-pressure-and-par-en.json","count":1},{"id":"chem-l1-ideal-gas-and-real-gas-en","subject":"chemistry","unit":"1","lesson":"الغاز المثالي والغاز الحقيقي","lessonEn":"Ideal Gas and Real Gas","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-ideal-gas-and-real-gas-en.json","count":2},{"id":"chem-l1-properties-of-solution-en","subject":"chemistry","unit":"1","lesson":"خصائص المحاليل","lessonEn":"Properties of Solutions","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-properties-of-solution-en.json","count":2},{"id":"chem-l1-colloids-en","subject":"chemistry","unit":"1","lesson":"الغرويات (محاليل الغرويات)","lessonEn":"Colloids","lang":"en","sections":["lang"],"unitBook":"Unit 1","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l1-colloids-en.json","count":2},{"id":"chem-l2-chemical-reactions-and-en","subject":"chemistry","unit":"2","lesson":"التفاعلات الكيميائية وتغيرات الإنثالبي","lessonEn":"Chemical Reactions and Enthalpy Changes","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-chemical-reactions-and-en.json","count":3},{"id":"chem-l2-electrochemical-cell-1-en","subject":"chemistry","unit":"2","lesson":"الخلية الكهروكيميائية (1) خلية دانيال","lessonEn":"Electrochemical Cell (1) (Daniell Cell)","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-electrochemical-cell-1-en.json","count":2},{"id":"chem-l2-electrochemical-cell-2-en","subject":"chemistry","unit":"2","lesson":"الخلية الكهروكيميائية (2) خلايا متنوعة","lessonEn":"Electrochemical Cell (2) (Various Cells)","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-electrochemical-cell-2-en.json","count":2},{"id":"chem-l2-electrolysis-1-reactio-en","subject":"chemistry","unit":"2","lesson":"التفاعلات عند الأقطاب الكهربائية (1)","lessonEn":"Electrolysis (1) (Reactions at Electrodes)","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-electrolysis-1-reactio-en.json","count":2},{"id":"chem-l2-electrolysis-2-quantit-en","subject":"chemistry","unit":"2","lesson":"التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان","lessonEn":"Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-electrolysis-2-quantit-en.json","count":1},{"id":"chem-l2-rate-of-reaction-en","subject":"chemistry","unit":"2","lesson":"سرعة التفاعل","lessonEn":"Rate of Reaction","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-rate-of-reaction-en.json","count":2},{"id":"chem-l2-factors-affecting-the--en","subject":"chemistry","unit":"2","lesson":"العوامل المؤثرة في سرعة التفاعل","lessonEn":"Factors Affecting the Rate of Reaction","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-factors-affecting-the--en.json","count":2},{"id":"chem-l2-chemical-equilibrium-en","subject":"chemistry","unit":"2","lesson":"الاتزان الكيميائي","lessonEn":"Chemical Equilibrium","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-chemical-equilibrium-en.json","count":1},{"id":"chem-l2-le-chateliers-princip-en","subject":"chemistry","unit":"2","lesson":"مبدأ لوشاتيليه","lessonEn":"Le Chatelier's Principle","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-le-chateliers-princip-en.json","count":1},{"id":"chem-l2-ionisation-equilibrium-en","subject":"chemistry","unit":"2","lesson":"الاتزان الأيوني","lessonEn":"Ionisation Equilibrium","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-ionisation-equilibrium-en.json","count":2},{"id":"chem-l2-salt-and-aqueous-solut-en","subject":"chemistry","unit":"2","lesson":"الأملاح والمحاليل المائية","lessonEn":"Salt and Aqueous Solution","lang":"en","sections":["lang"],"unitBook":"Unit 2","book":"Chemistry — Egyptian Baccalaureate, 2nd Year — Part One","file":"quizzes/chem-l2-salt-and-aqueous-solut-en.json","count":2},{"id":"prog-u1-l1-en","subject":"programming","unit":"1","lesson":"تطور تكنولوجيا المعلومات والتحول الاجتماعي","lang":"en","sections":["lang"],"unitBook":"Unit 1 — Lesson 1-1","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u1-l1-en.json","count":20},{"id":"prog-u1-l2-en","subject":"programming","unit":"1","lesson":"كيف يعمل الذكاء الاصطناعي","lang":"en","sections":["lang"],"unitBook":"Unit 1 — Lesson 1-2","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u1-l2-en.json","count":20},{"id":"prog-u1-l3-en","subject":"programming","unit":"1","lesson":"الذكاء الاصطناعي في الحياة اليومية والصناعة","lang":"en","sections":["lang"],"unitBook":"Unit 1 — Lesson 1-3","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u1-l3-en.json","count":20},{"id":"prog-u1-l4-en","subject":"programming","unit":"1","lesson":"القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي","lang":"en","sections":["lang"],"unitBook":"Unit 1 — Lesson 1-4","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u1-l4-en.json","count":19},{"id":"prog-u2-l5-en","subject":"programming","unit":"2","lesson":"تقنيات التشفير والمصادقة","lang":"en","sections":["lang"],"unitBook":"Unit 2 — Lesson 2-1","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u2-l5-en.json","count":20},{"id":"prog-u2-l6-en","subject":"programming","unit":"2","lesson":"تصميم أمان الشبكات","lang":"en","sections":["lang"],"unitBook":"Unit 2 — Lesson 2-2","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u2-l6-en.json","count":18},{"id":"prog-u2-l7-en","subject":"programming","unit":"2","lesson":"الاستجابة للحوادث وإدارة المخاطر","lang":"en","sections":["lang"],"unitBook":"Unit 2 — Lesson 2-3","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u2-l7-en.json","count":20},{"id":"prog-u3-l8-en","subject":"programming","unit":"3","lesson":"البنية العامة لتطبيقات الويب","lang":"en","sections":["lang"],"unitBook":"Unit 3 — Lesson 3-1","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u3-l8-en.json","count":20},{"id":"prog-u3-l9-en","subject":"programming","unit":"3","lesson":"طرق الاتصال في تطبيقات الويب","lang":"en","sections":["lang"],"unitBook":"Unit 3 — Lesson 3-2","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u3-l9-en.json","count":18},{"id":"prog-u3-l10-en","subject":"programming","unit":"3","lesson":"أساسيات تكنولوجيا الواجهة الأمامية","lang":"en","sections":["lang"],"unitBook":"Unit 3 — Lesson 3-3","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u3-l10-en.json","count":20},{"id":"prog-u4-l11-en","subject":"programming","unit":"4","lesson":"أنواع الوسائط وخصائصها","lang":"en","sections":["lang"],"unitBook":"Unit 4 — Lesson 4-1","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u4-l11-en.json","count":20},{"id":"prog-u4-l12-en","subject":"programming","unit":"4","lesson":"تصميم المعلومات وتجربة المستخدم للمواقع","lang":"en","sections":["lang"],"unitBook":"Unit 4 — Lesson 4-2","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u4-l12-en.json","count":20},{"id":"prog-u4-l13-en","subject":"programming","unit":"4","lesson":"أساليب تقييم المواقع الإلكترونية","lang":"en","sections":["lang"],"unitBook":"Unit 4 — Lesson 4-3","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u4-l13-en.json","count":20},{"id":"prog-u4-l14-en","subject":"programming","unit":"4","lesson":"عملية التحسين التكراري للمواقع","lang":"en","sections":["lang"],"unitBook":"Unit 4 — Lesson 4-4","book":"Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)","file":"quizzes/prog-u4-l14-en.json","count":20},{"id":"prog-u1-l1-ar","subject":"programming","unit":"1","lesson":"تطور تكنولوجيا المعلومات والتحول الاجتماعي","lang":"ar","sections":["ar"],"unitBook":"الوحدة الأولى — الدرس 1","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u1-l1-ar.json","count":18},{"id":"prog-u1-l2-ar","subject":"programming","unit":"1","lesson":"كيف يعمل الذكاء الاصطناعي","lang":"ar","sections":["ar"],"unitBook":"الوحدة الأولى — الدرس 2","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u1-l2-ar.json","count":20},{"id":"prog-u1-l3-ar","subject":"programming","unit":"1","lesson":"الذكاء الاصطناعي في الحياة اليومية والصناعة","lang":"ar","sections":["ar"],"unitBook":"الوحدة الأولى — الدرس 3","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u1-l3-ar.json","count":20},{"id":"prog-u1-l4-ar","subject":"programming","unit":"1","lesson":"القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي","lang":"ar","sections":["ar"],"unitBook":"الوحدة الأولى — الدرس 4","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u1-l4-ar.json","count":18},{"id":"prog-u2-l1-ar","subject":"programming","unit":"2","lesson":"تقنيات التشفير والمصادقة","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثانية — الدرس الأول","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u2-l1-ar.json","count":20},{"id":"prog-u2-l2-ar","subject":"programming","unit":"2","lesson":"تصميم أمان الشبكات","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثانية — الدرس الثاني","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u2-l2-ar.json","count":20},{"id":"prog-u2-l3-ar","subject":"programming","unit":"2","lesson":"الاستجابة للحوادث وإدارة المخاطر","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثانية — الدرس الثالث","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u2-l3-ar.json","count":19},{"id":"prog-u3-l1-ar","subject":"programming","unit":"3","lesson":"البنية العامة لتطبيقات الويب","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثالثة — الدرس الأول","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u3-l1-ar.json","count":20},{"id":"prog-u3-l2-ar","subject":"programming","unit":"3","lesson":"طرق اتصال تطبيقات الويب","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثالثة — الدرس الثاني","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u3-l2-ar.json","count":20},{"id":"prog-u3-l3-ar","subject":"programming","unit":"3","lesson":"أساسيات تكنولوجيا الواجهة الأمامية","lang":"ar","sections":["ar"],"unitBook":"الوحدة الثالثة — الدرس الثالث","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u3-l3-ar.json","count":20},{"id":"prog-u4-l1-ar","subject":"programming","unit":"4","lesson":"أنواع الوسائط وخصائصها","lang":"ar","sections":["ar"],"unitBook":"الوحدة الرابعة — الدرس الأول","book":"البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)","file":"quizzes/prog-u4-l1-ar.json","count":20},{"id": "prog-u4-l2-ar", "subject": "programming", "unit": "4", "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع", "lang": "ar", "sections": ["ar"], "unitBook": "الوحدة الرابعة — الدرس الثاني", "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)", "file": "quizzes/prog-u4-l2-ar.json", "count": 20}]
+[
+ {
+  "id": "history-u3-l1",
+  "subject": "history",
+  "unit": "9",
+  "lesson": "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
+  "unitBook": "الوحدة الثالثة — الدرس الأول",
+  "book": "التاريخ الوطني — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/history-u3-l1.json",
+  "count": 9,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "finance-l1-en",
+  "subject": "finance",
+  "unit": "1",
+  "lesson": "دور النقود",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 1 — Role of Money",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l1-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l1-ar",
+  "subject": "finance",
+  "unit": "1",
+  "lesson": "دور النقود",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الأول — دور النقود",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l1-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l2-en",
+  "subject": "finance",
+  "unit": "2",
+  "lesson": "دور التمويل في المجتمع",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 2 — Role of Finance in Society",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l2-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l2-ar",
+  "subject": "finance",
+  "unit": "2",
+  "lesson": "دور التمويل في المجتمع",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثاني — دور التمويل في المجتمع",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l2-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l3-en",
+  "subject": "finance",
+  "unit": "3",
+  "lesson": "البنية الأساسية للاقتصاد",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 3 — Basic Structure of the Economy",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l3-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l3-ar",
+  "subject": "finance",
+  "unit": "3",
+  "lesson": "البنية الأساسية للاقتصاد",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثالث — البنية الأساسية للاقتصاد",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l3-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l4-en",
+  "subject": "finance",
+  "unit": "4",
+  "lesson": "فهم الزكاة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 4 — Understanding Zakat",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l4-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l4-ar",
+  "subject": "finance",
+  "unit": "4",
+  "lesson": "فهم الزكاة",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الرابع — فهم الزكاة",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l4-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l5-en",
+  "subject": "finance",
+  "unit": "5",
+  "lesson": "ما المنشأة؟",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 5 — What Is a Business?",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l5-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l5-ar",
+  "subject": "finance",
+  "unit": "5",
+  "lesson": "ما المنشأة؟",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الخامس — ما المنشأة؟",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l5-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l6-en",
+  "subject": "finance",
+  "unit": "6",
+  "lesson": "عمليات الأعمال والاقتصاد",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 6 — Business Operations and the Economy",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l6-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l6-ar",
+  "subject": "finance",
+  "unit": "6",
+  "lesson": "عمليات الأعمال والاقتصاد",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس السادس — عمليات الأعمال والاقتصاد",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l6-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l7-en",
+  "subject": "finance",
+  "unit": "7",
+  "lesson": "الدخل والنفقات والسلوك الاقتصادي",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 7 — Income, Expenses, and Economic Behavior",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l7-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l7-ar",
+  "subject": "finance",
+  "unit": "7",
+  "lesson": "الدخل والنفقات والسلوك الاقتصادي",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس السابع — الدخل والنفقات والسلوك الاقتصادي",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l7-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l9-en",
+  "subject": "finance",
+  "unit": "9",
+  "lesson": "الموازنة وتخصيص الموارد",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 9 — Budgeting and Resource Allocation",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l9-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l9-ar",
+  "subject": "finance",
+  "unit": "9",
+  "lesson": "الموازنة وتخصيص الموارد",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس التاسع — الموازنة وتخصيص الموارد",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l9-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l10-en",
+  "subject": "finance",
+  "unit": "10",
+  "lesson": "الادخار والاستقرار والتخطيط للمستقبل",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 10 — Saving, Stability, and Future Planning",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l10-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l10-ar",
+  "subject": "finance",
+  "unit": "10",
+  "lesson": "الادخار والاستقرار والتخطيط للمستقبل",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس العاشر — الادخار والاستقرار والتخطيط للمستقبل",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l10-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l11-en",
+  "subject": "finance",
+  "unit": "11",
+  "lesson": "العقود والشروط والمسؤولية المالية",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 11 — Contracts, Terms, and Financial Responsibility",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l11-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l11-ar",
+  "subject": "finance",
+  "unit": "11",
+  "lesson": "العقود والشروط والمسؤولية المالية",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الحادي عشر — العقود والشروط والمسؤولية المالية",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l11-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l13-en",
+  "subject": "finance",
+  "unit": "13",
+  "lesson": "ما ريادة الأعمال؟",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 13 — What Is Entrepreneurship?",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l13-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l13-ar",
+  "subject": "finance",
+  "unit": "13",
+  "lesson": "ما ريادة الأعمال؟",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثالث عشر — ما ريادة الأعمال؟",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l13-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l14-en",
+  "subject": "finance",
+  "unit": "14",
+  "lesson": "نماذج العمل وهياكل الإيراد",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 14 — Business Models and Revenue Structures",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l14-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l14-ar",
+  "subject": "finance",
+  "unit": "14",
+  "lesson": "نماذج العمل وهياكل الإيراد",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الرابع عشر — نماذج العمل وهياكل الإيراد",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l14-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l15-en",
+  "subject": "finance",
+  "unit": "15",
+  "lesson": "التكاليف والأرباح وإعادة الاستثمار",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 15 — Costs, Profits, and Reinvestment",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l15-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l15-ar",
+  "subject": "finance",
+  "unit": "15",
+  "lesson": "التكاليف والأرباح وإعادة الاستثمار",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الخامس عشر — التكاليف والأرباح وإعادة الاستثمار",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l15-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l17-en",
+  "subject": "finance",
+  "unit": "17",
+  "lesson": "ما الاستثمار؟",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 17 — What Is Investing?",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l17-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l17-ar",
+  "subject": "finance",
+  "unit": "17",
+  "lesson": "ما الاستثمار؟",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس السابع عشر — ما الاستثمار؟",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l17-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l18-en",
+  "subject": "finance",
+  "unit": "18",
+  "lesson": "ما الأسهم؟",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 18 — What Are Stocks?",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l18-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l18-ar",
+  "subject": "finance",
+  "unit": "18",
+  "lesson": "ما الأسهم؟",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثامن عشر — ما الأسهم؟",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l18-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l19-en",
+  "subject": "finance",
+  "unit": "19",
+  "lesson": "التنويع وتقييم الشركة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 19 — Diversification and Company Evaluation",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l19-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l19-ar",
+  "subject": "finance",
+  "unit": "19",
+  "lesson": "التنويع وتقييم الشركة",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس التاسع عشر — التنويع وتقييم الشركة",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l19-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l21-en",
+  "subject": "finance",
+  "unit": "21",
+  "lesson": "شركات الذكاء الاصطناعي ونماذج عملها",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 21 — AI Companies and Business Models",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l21-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l21-ar",
+  "subject": "finance",
+  "unit": "21",
+  "lesson": "شركات الذكاء الاصطناعي ونماذج عملها",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الحادي والعشرون — شركات الذكاء الاصطناعي ونماذج الأعمال",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l21-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l22-en",
+  "subject": "finance",
+  "unit": "22",
+  "lesson": "أثر الذكاء الاصطناعي والوعي به",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 22 — AI Impact and Literacy",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l22-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l22-ar",
+  "subject": "finance",
+  "unit": "22",
+  "lesson": "أثر الذكاء الاصطناعي والوعي به",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثاني والعشرون — أثر الذكاء الاصطناعي والوعي به",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l22-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l8-en",
+  "subject": "finance",
+  "unit": "8",
+  "lesson": "توسّع: ابحث عن شركة تعرفها",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 8 — Expand: Research a Company Around You",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l8-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l8-ar",
+  "subject": "finance",
+  "unit": "8",
+  "lesson": "توسّع: ابحث عن شركة تعرفها",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثامن — توسّع: ابحث عن شركة حولك",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l8-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l12-en",
+  "subject": "finance",
+  "unit": "12",
+  "lesson": "توسّع: جدول بيانات لإدارة المصروف",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 12 — Expand: Use a Spreadsheet to Manage Your Allowance",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l12-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l12-ar",
+  "subject": "finance",
+  "unit": "12",
+  "lesson": "توسّع: جدول بيانات لإدارة المصروف",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس الثاني عشر — توسّع: استخدم جدول بيانات لإدارة مصروفك",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l12-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l16-en",
+  "subject": "finance",
+  "unit": "16",
+  "lesson": "توسّع: أنشئ خطة عمل",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 16 — Expand: Create a Business Plan",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l16-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l16-ar",
+  "subject": "finance",
+  "unit": "16",
+  "lesson": "توسّع: أنشئ خطة عمل",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس السادس عشر — توسّع: اعمل خطة عمل",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l16-ar.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l20-en",
+  "subject": "finance",
+  "unit": "20",
+  "lesson": "توسّع: استثمر في شركتك",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Lesson 20 — Expand: Invest in the Company You Created in 16",
+  "book": "Financial Literacy — Grade XI (Egyptian Baccalaureate) — Part 1",
+  "file": "quizzes/finance-l20-en.json",
+  "count": 5
+ },
+ {
+  "id": "finance-l20-ar",
+  "subject": "finance",
+  "unit": "20",
+  "lesson": "توسّع: استثمر في شركتك",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الدرس العشرون — توسّع: استثمر في الشركة التي أنشأتها في الدرس ١٦",
+  "book": "الثقافة المالية — الصف الثاني بكالوريا — الجزء الأول",
+  "file": "quizzes/finance-l20-ar.json",
+  "count": 5
+ },
+ {
+  "id": "chemistry-1-1",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "تغيرات الحالة",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — تغيرات الحالة (Changes of State)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-1.json",
+  "count": 5,
+  "lessonEn": "Changes of State",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-2",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "اتزان السائل والبخار وضغط البخار",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — الاتزان بين السائل والبخار وضغط البخار (Vapour-Liquid Equilibrium and Vapour Pressure)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-2.json",
+  "count": 5,
+  "lessonEn": "Vapour-Liquid Equilibrium and Vapour Pressure",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-3",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "مخطط الطور",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3 — منحنى الأطوار (Phase Diagram)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-3.json",
+  "count": 5,
+  "lessonEn": "Phase Diagram",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-4",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "قوانين الغازات",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — قوانين الغازات (Gas Laws)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-4.json",
+  "count": 5,
+  "lessonEn": "Gas Laws",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-5",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "معادلة الغاز المثالي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-5 — Ideal Gas Equation",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-5.json",
+  "count": 5,
+  "lessonEn": "Ideal Gas Equation",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-6",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الضغط الكلي والضغط الجزئي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-6 — Total Pressure and Partial Pressure",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-6.json",
+  "count": 5,
+  "lessonEn": "Total Pressure and Partial Pressure",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-7",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الغاز المثالي والغاز الحقيقي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-7 — Ideal Gas and Real Gas",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-7.json",
+  "count": 5,
+  "lessonEn": "Ideal Gas and Real Gas",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-8",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "خصائص المحاليل",
+  "lang": "ar",
+  "unitBook": "الدرس 1-8 — Properties of Solutions",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-8.json",
+  "count": 5,
+  "lessonEn": "Properties of Solutions",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-9",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "ارتفاع درجة الغليان وانخفاض درجة التجمد",
+  "lang": "ar",
+  "unitBook": "الدرس 1-9 — Boiling Point Elevation and Freezing Point Depression",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-9.json",
+  "count": 5,
+  "lessonEn": "Boiling Point Elevation and Freezing Point Depression",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-10",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الضغط الأسموزي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-10 — Osmotic Pressure",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-10.json",
+  "count": 5,
+  "lessonEn": "Osmotic Pressure",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-11",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الغرويات (محاليل الغرويات)",
+  "lang": "ar",
+  "unitBook": "الدرس 1-11 — Colloids",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-11.json",
+  "count": 5,
+  "lessonEn": "Colloids",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-12",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "بنية البلورات الفلزية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-12 — Structure of Metallic Crystals",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-12.json",
+  "count": 5,
+  "lessonEn": "Structure of Metallic Crystals",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-1-13",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "بنية البلورات الأيونية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-13 — Structure of Ionic Crystals",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-1-13.json",
+  "count": 5,
+  "lessonEn": "Structure of Ionic Crystals",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-1",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التفاعلات الكيميائية وتغيرات الإنثالبي",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — Chemical Reactions and Enthalpy Changes",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-1.json",
+  "count": 5,
+  "lessonEn": "Chemical Reactions and Enthalpy Changes",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-2",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "قانون هس",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — Hess’s Law",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-2.json",
+  "count": 5,
+  "lessonEn": "Hess’s Law",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-3",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الخلية الكهروكيميائية (1) خلية دانيال",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — Electrochemical Cell (1) (Daniell Cell)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-3.json",
+  "count": 5,
+  "lessonEn": "Electrochemical Cell (1) (Daniell Cell)",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-4",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الخلية الكهروكيميائية (2) خلايا متنوعة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — Electrochemical Cell (2) (Various Cells)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-4.json",
+  "count": 5,
+  "lessonEn": "Electrochemical Cell (2) (Various Cells)",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-5",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التفاعلات عند الأقطاب الكهربائية (1)",
+  "lang": "ar",
+  "unitBook": "الدرس 2-5 — Electrolysis (1) (Reactions at Electrodes)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-5.json",
+  "count": 5,
+  "lessonEn": "Electrolysis (1) (Reactions at Electrodes)",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-6",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان",
+  "lang": "ar",
+  "unitBook": "الدرس 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-6.json",
+  "count": 5,
+  "lessonEn": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-7",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "سرعة التفاعل",
+  "lang": "ar",
+  "unitBook": "الدرس 2-7 — Rate of Reaction",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-7.json",
+  "count": 5,
+  "lessonEn": "Rate of Reaction",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-8",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "العوامل المؤثرة في سرعة التفاعل",
+  "lang": "ar",
+  "unitBook": "الدرس 2-8 — Factors Affecting the Rate of Reaction",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-8.json",
+  "count": 5,
+  "lessonEn": "Factors Affecting the Rate of Reaction",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-9",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الاتزان الكيميائي",
+  "lang": "ar",
+  "unitBook": "الدرس 2-9 — Chemical Equilibrium",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-9.json",
+  "count": 5,
+  "lessonEn": "Chemical Equilibrium",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-10",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "مبدأ لوشاتيليه",
+  "lang": "ar",
+  "unitBook": "الدرس 2-10 — Le Chatelier’s Principle",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-10.json",
+  "count": 5,
+  "lessonEn": "Le Chatelier’s Principle",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-11",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الاتزان الأيوني",
+  "lang": "ar",
+  "unitBook": "الدرس 2-11 — Ionisation Equilibrium",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-11.json",
+  "count": 5,
+  "lessonEn": "Ionisation Equilibrium",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-12",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الأملاح والمحاليل المائية",
+  "lang": "ar",
+  "unitBook": "الدرس 2-12 — Salt and Aqueous Solution",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-12.json",
+  "count": 5,
+  "lessonEn": "Salt and Aqueous Solution",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "chemistry-2-13",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "حاصل الإذابة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-13 — Solubility Product",
+  "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/chemistry-2-13.json",
+  "count": 5,
+  "lessonEn": "Solubility Product",
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "physics-1-1",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "متجهات السرعة والسرعة النسبية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — Velocity Vectors and Relative Velocity",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-1.json",
+  "count": 5,
+  "lessonEn": "Velocity Vectors and Relative Velocity"
+ },
+ {
+  "id": "physics-1-2",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "حركة المقذوفات الأفقية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — Horizontal Projectile Motion",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-2.json",
+  "count": 5,
+  "lessonEn": "Horizontal Projectile Motion"
+ },
+ {
+  "id": "physics-1-3",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "حركة المقذوفات بزاوية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3 — Projectile Motion at an Angle",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-3.json",
+  "count": 5,
+  "lessonEn": "Projectile Motion at an Angle"
+ },
+ {
+  "id": "physics-1-4",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "عزم القوة",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — Moment of a Force",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-4.json",
+  "count": 5,
+  "lessonEn": "Moment of a Force"
+ },
+ {
+  "id": "physics-1-5",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "اتزان القوى",
+  "lang": "ar",
+  "unitBook": "الدرس 1-5 — Equilibrium of Forces",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-5.json",
+  "count": 5,
+  "lessonEn": "Equilibrium of Forces"
+ },
+ {
+  "id": "physics-1-6",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "القدرة والكفاءة",
+  "lang": "ar",
+  "unitBook": "الدرس 1-6 — Power and Efficiency",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-6.json",
+  "count": 5,
+  "lessonEn": "Power and Efficiency"
+ },
+ {
+  "id": "physics-1-7",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "كمية التحرك والدفع",
+  "lang": "ar",
+  "unitBook": "الدرس 1-7 — Momentum and Impulse",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-7.json",
+  "count": 5,
+  "lessonEn": "Momentum and Impulse"
+ },
+ {
+  "id": "physics-1-8",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "حفظ كمية الحركة",
+  "lang": "ar",
+  "unitBook": "الدرس 1-8 — The Law of Conservation of Momentum",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-8.json",
+  "count": 5,
+  "lessonEn": "The Law of Conservation of Momentum"
+ },
+ {
+  "id": "physics-1-9",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "كمية التحرك والطاقة الميكانيكية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-9 — Momentum and Mechanical Energy",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-9.json",
+  "count": 5,
+  "lessonEn": "Momentum and Mechanical Energy"
+ },
+ {
+  "id": "physics-1-10",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "الحركة الدائرية المنتظمة والقوة المركزية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-10 — Uniform Circular Motion and Centripetal Force",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-10.json",
+  "count": 5,
+  "lessonEn": "Uniform Circular Motion and Centripetal Force"
+ },
+ {
+  "id": "physics-1-11",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "الحركة الدائرية: الأفقية والرأسية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-11 — Circular Motion: Horizontal and Vertical",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-11.json",
+  "count": 5,
+  "lessonEn": "Circular Motion: Horizontal and Vertical"
+ },
+ {
+  "id": "physics-1-12",
+  "subject": "physics",
+  "unit": "1",
+  "lesson": "قوانين كبلر والجاذبية الكونية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-12 — Kepler’s Laws and Universal Gravitation",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-1-12.json",
+  "count": 5,
+  "lessonEn": "Kepler’s Laws and Universal Gravitation"
+ },
+ {
+  "id": "physics-2-1",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "الحركة التوافقية البسيطة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — Simple Harmonic Motion",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-1.json",
+  "count": 5,
+  "lessonEn": "Simple Harmonic Motion"
+ },
+ {
+  "id": "physics-2-2",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "البندول الزنبركي",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — The Mass–Spring Oscillator",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-2.json",
+  "count": 6,
+  "lessonEn": "The Mass–Spring Oscillator"
+ },
+ {
+  "id": "physics-2-3",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "البندول البسيط",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — The Simple Pendulum",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-3.json",
+  "count": 6,
+  "lessonEn": "The Simple Pendulum"
+ },
+ {
+  "id": "physics-2-4",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "الموجات الجيبية",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — Sine Waves",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-4.json",
+  "count": 6,
+  "lessonEn": "Sine Waves"
+ },
+ {
+  "id": "physics-2-5",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "تداخل الموجات والموجات الموقوفة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-5 — Wave Interference and Standing Waves",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-5.json",
+  "count": 6,
+  "lessonEn": "Wave Interference and Standing Waves"
+ },
+ {
+  "id": "physics-2-6",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "انكسار الموجات",
+  "lang": "ar",
+  "unitBook": "الدرس 2-6 — Refraction of Waves",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-6.json",
+  "count": 7,
+  "lessonEn": "Refraction of Waves"
+ },
+ {
+  "id": "physics-2-7",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "تداخل موجات الصوت",
+  "lang": "ar",
+  "unitBook": "الدرس 2-7 — Interference of Sound",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-7.json",
+  "count": 6,
+  "lessonEn": "Interference of Sound"
+ },
+ {
+  "id": "physics-2-8",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "تأثير دوبلر",
+  "lang": "ar",
+  "unitBook": "الدرس 2-8 — The Doppler Effect",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-8.json",
+  "count": 7,
+  "lessonEn": "The Doppler Effect"
+ },
+ {
+  "id": "physics-2-9",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "انكسار الضوء والانعكاس الكلي الداخلي",
+  "lang": "ar",
+  "unitBook": "الدرس 2-9 — Refraction and Total Internal Reflection of Light",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-9.json",
+  "count": 6,
+  "lessonEn": "Refraction and Total Internal Reflection of Light"
+ },
+ {
+  "id": "physics-2-10",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "العدسات والصور",
+  "lang": "ar",
+  "unitBook": "الدرس 2-10 — Lenses and Images",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-10.json",
+  "count": 6,
+  "lessonEn": "Lenses and Images"
+ },
+ {
+  "id": "physics-2-11",
+  "subject": "physics",
+  "unit": "2",
+  "lesson": "تجربة الشق المزدوج ليونج",
+  "lang": "ar",
+  "unitBook": "الدرس 2-11 — Young’s Double-Slit Experiment",
+  "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/physics-2-11.json",
+  "count": 6,
+  "lessonEn": "Young’s Double-Slit Experiment"
+ },
+ {
+  "id": "math-1-1",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "نظرية ذات الحدين ونظرية متعددة الحدود",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — نظرية ذات الحدين ونظرية متعددة الحدود",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-1-1.json",
+  "count": 7
+ },
+ {
+  "id": "math-1-2",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "قسمة كثيرات الحدود",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — قسمة كثيرات الحدود",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-1-2.json",
+  "count": 5
+ },
+ {
+  "id": "math-1-3",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المقادير النسبية",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3 — المقادير النسبية",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-1-3.json",
+  "count": 6
+ },
+ {
+  "id": "math-1-4",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المتطابقات والبراهين",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — المتطابقات والبراهين",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-1-4.json",
+  "count": 5
+ },
+ {
+  "id": "math-1-5",
+  "subject": "math",
+  "unit": "1",
+  "lesson": "المتباينات",
+  "lang": "ar",
+  "unitBook": "الدرس 1-5 — المتباينات",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-1-5.json",
+  "count": 5
+ },
+ {
+  "id": "math-2-1",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "المتتابعات الحسابية",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — المتتابعات الحسابية",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-2-1.json",
+  "count": 6
+ },
+ {
+  "id": "math-2-2",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "المتتابعات الهندسية",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — المتتابعات الهندسية",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-2-2.json",
+  "count": 7
+ },
+ {
+  "id": "math-2-3",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "التجميع",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — التجميع",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-2-3.json",
+  "count": 6
+ },
+ {
+  "id": "math-2-5",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "علاقات التكرار والاستقراء",
+  "lang": "ar",
+  "unitBook": "الدرس 2-5 — علاقات التكرار والاستقراء",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-2-5.json",
+  "count": 6
+ },
+ {
+  "id": "math-2-4",
+  "subject": "math",
+  "unit": "2",
+  "lesson": "متتابعات متقدّمة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-4 — متتابعات متقدّمة",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-2-4.json",
+  "count": 5
+ },
+ {
+  "id": "math-3-1",
+  "subject": "math",
+  "unit": "3",
+  "lesson": "العدد المركّب",
+  "lang": "ar",
+  "unitBook": "الدرس 3-1 — العدد المركّب",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-3-1.json",
+  "count": 6
+ },
+ {
+  "id": "math-3-2",
+  "subject": "math",
+  "unit": "3",
+  "lesson": "المعادلات التربيعية",
+  "lang": "ar",
+  "unitBook": "الدرس 3-2 — المعادلات التربيعية",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-3-2.json",
+  "count": 7
+ },
+ {
+  "id": "math-3-3",
+  "subject": "math",
+  "unit": "3",
+  "lesson": "المعادلات ذات الدرجة العليا",
+  "lang": "ar",
+  "unitBook": "الدرس 3-3 — المعادلات ذات الدرجة العليا",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-3-3.json",
+  "count": 6
+ },
+ {
+  "id": "math-4-1",
+  "subject": "math",
+  "unit": "4",
+  "lesson": "أسسيات الهندسة الإحدادية",
+  "lang": "ar",
+  "unitBook": "الدرس 4-1 — أسسيات الهندسة الإحدادية",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-4-1.json",
+  "count": 6
+ },
+ {
+  "id": "math-4-2",
+  "subject": "math",
+  "unit": "4",
+  "lesson": "المثلثات والمستقيمات",
+  "lang": "ar",
+  "unitBook": "الدرس 4-2 — المثلثات والمستقيمات",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-4-2.json",
+  "count": 6
+ },
+ {
+  "id": "math-4-3",
+  "subject": "math",
+  "unit": "4",
+  "lesson": "الدوائر",
+  "lang": "ar",
+  "unitBook": "الدرس 4-3 — الدوائر",
+  "book": "الرياضيات — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/math-4-3.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-01-l1",
+  "subject": "arabic",
+  "unit": "01",
+  "lesson": "الدرس الأول العلم بين القانون والضمير",
+  "lang": "ar",
+  "unitBook": "الدرس الأول العلم بين القانون والضمير",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-01-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-02-l1",
+  "subject": "arabic",
+  "unit": "02",
+  "lesson": "الدرس الثاني الخلق جوهر الفضيلة",
+  "lang": "ar",
+  "unitBook": "الدرس الثاني الخلق جوهر الفضيلة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-02-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-03-l1",
+  "subject": "arabic",
+  "unit": "03",
+  "lesson": "الدرس الثالث العلم نور (نص شعري)",
+  "lang": "ar",
+  "unitBook": "الدرس الثالث العلم نور (نص شعري)",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-03-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q1",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "الأسماء الخمسة",
+  "lang": "ar",
+  "unitBook": "الأسماء الخمسة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q2",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "تابع الأسماء الخمسة",
+  "lang": "ar",
+  "unitBook": "تابع الأسماء الخمسة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q2.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q3",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "تطبيق على الأسماء الخمسة",
+  "lang": "ar",
+  "unitBook": "تطبيق على الأسماء الخمسة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q3.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q4",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "الممنوع من الصرف وعلل منعه",
+  "lang": "ar",
+  "unitBook": "الممنوع من الصرف وعلل منعه",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q4.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q5",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "تابع الممنوع من الصرف وعلل منعه",
+  "lang": "ar",
+  "unitBook": "تابع الممنوع من الصرف وعلل منعه",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q5.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q6",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "تطبيق على الممنوع من الصرف",
+  "lang": "ar",
+  "unitBook": "تطبيق على الممنوع من الصرف",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q6.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q7",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "النعت والبدل والفرق بينهما",
+  "lang": "ar",
+  "unitBook": "النعت والبدل والفرق بينهما",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q7.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-q8",
+  "subject": "arabic",
+  "unit": "قواعد",
+  "lesson": "العطف",
+  "lang": "ar",
+  "unitBook": "العطف",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-q8.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-04-l1",
+  "subject": "arabic",
+  "unit": "04",
+  "lesson": "الدرس الأول التقنية وصناعة الرأي العام",
+  "lang": "ar",
+  "unitBook": "الدرس الأول التقنية وصناعة الرأي العام",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-04-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-05-l1",
+  "subject": "arabic",
+  "unit": "05",
+  "lesson": "الدرس الثاني بين الذوق والعقل",
+  "lang": "ar",
+  "unitBook": "الدرس الثاني بين الذوق والعقل",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-05-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-06-l1",
+  "subject": "arabic",
+  "unit": "06",
+  "lesson": "الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)",
+  "lang": "ar",
+  "unitBook": "الدرس الثالث أثر الكلمة وحفظ اللسان (نص شعري)",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-06-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-07-l1",
+  "subject": "arabic",
+  "unit": "07",
+  "lesson": "الدرس الأول حقوق الإنسان بين العالمية والخصوصية",
+  "lang": "ar",
+  "unitBook": "الدرس الأول حقوق الإنسان بين العالمية والخصوصية",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-07-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-08-l1",
+  "subject": "arabic",
+  "unit": "08",
+  "lesson": "الدرس الثاني الحرية الفكرية",
+  "lang": "ar",
+  "unitBook": "الدرس الثاني الحرية الفكرية",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-08-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-09-l1",
+  "subject": "arabic",
+  "unit": "09",
+  "lesson": "الدرس الثالث يا أخي الإنسان (نص شعري)",
+  "lang": "ar",
+  "unitBook": "الدرس الثالث يا أخي الإنسان (نص شعري)",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-09-l1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-s1",
+  "subject": "arabic",
+  "unit": "مهارات",
+  "lesson": "الأساليب الخبرية والإنشائية",
+  "lang": "ar",
+  "unitBook": "الأساليب الخبرية والإنشائية",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-s1.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-s2",
+  "subject": "arabic",
+  "unit": "مهارات",
+  "lesson": "الإيجاز والإطناب",
+  "lang": "ar",
+  "unitBook": "الإيجاز والإطناب",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-s2.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-s3",
+  "subject": "arabic",
+  "unit": "مهارات",
+  "lesson": "التاء المربوطة والمبسوطة",
+  "lang": "ar",
+  "unitBook": "التاء المربوطة والمبسوطة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-s3.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-s4",
+  "subject": "arabic",
+  "unit": "مهارات",
+  "lesson": "الهمزة المتوسطة والمتطرفة",
+  "lang": "ar",
+  "unitBook": "الهمزة المتوسطة والمتطرفة",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-s4.json",
+  "count": 6
+ },
+ {
+  "id": "arabic-s5",
+  "subject": "arabic",
+  "unit": "مهارات",
+  "lesson": "همزة الوصل والقطع",
+  "lang": "ar",
+  "unitBook": "همزة الوصل والقطع",
+  "book": "اللغة العربية — الصف الثاني الثانوي — البكالوريا المصرية (كتاب المدرسة)",
+  "file": "quizzes/arabic-s5.json",
+  "count": 6
+ },
+ {
+  "id": "english-1-1",
+  "subject": "english",
+  "unit": "1.1",
+  "lesson": "Social Media and Self-Image",
+  "lang": "en",
+  "unitBook": "Lesson 1-1 — Social Media and Self-Image",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-1-1.json",
+  "count": 6
+ },
+ {
+  "id": "english-1-2",
+  "subject": "english",
+  "unit": "1.2",
+  "lesson": "Exploring Modern Lifestyles",
+  "lang": "en",
+  "unitBook": "Lesson 1-2 — Exploring Modern Lifestyles",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-1-2.json",
+  "count": 6
+ },
+ {
+  "id": "english-1-3",
+  "subject": "english",
+  "unit": "1.3",
+  "lesson": "Whose Responsibility Is It",
+  "lang": "en",
+  "unitBook": "Lesson 1-3 — Whose Responsibility Is It",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-1-3.json",
+  "count": 6
+ },
+ {
+  "id": "english-1-4",
+  "subject": "english",
+  "unit": "1.4",
+  "lesson": "Understanding Mental Health",
+  "lang": "en",
+  "unitBook": "Lesson 1-4 — Understanding Mental Health",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-1-4.json",
+  "count": 6
+ },
+ {
+  "id": "english-2-1",
+  "subject": "english",
+  "unit": "2.1",
+  "lesson": "Screen Time and Young People",
+  "lang": "en",
+  "unitBook": "Lesson 2-1 — Screen Time and Young People",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-2-1.json",
+  "count": 6
+ },
+ {
+  "id": "english-2-2",
+  "subject": "english",
+  "unit": "2.2",
+  "lesson": "Creative Arts as Leisure Activities",
+  "lang": "en",
+  "unitBook": "Lesson 2-2 — Creative Arts as Leisure Activities",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-2-2.json",
+  "count": 6
+ },
+ {
+  "id": "english-2-3",
+  "subject": "english",
+  "unit": "2.3",
+  "lesson": "Sport and Physical Activity as Leisure",
+  "lang": "en",
+  "unitBook": "Lesson 2-3 — Sport and Physical Activity as Leisure",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-2-3.json",
+  "count": 6
+ },
+ {
+  "id": "english-2-4",
+  "subject": "english",
+  "unit": "2.4",
+  "lesson": "Not Exactly a Relaxing Day",
+  "lang": "en",
+  "unitBook": "Lesson 2-4 — Not Exactly a Relaxing Day",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-2-4.json",
+  "count": 6
+ },
+ {
+  "id": "english-3-1",
+  "subject": "english",
+  "unit": "3.1",
+  "lesson": "Sites of Memory",
+  "lang": "en",
+  "unitBook": "Lesson 3-1 — Sites of Memory",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-3-1.json",
+  "count": 14
+ },
+ {
+  "id": "english-3-2",
+  "subject": "english",
+  "unit": "3.2",
+  "lesson": "The Museum as a Storyteller",
+  "lang": "en",
+  "unitBook": "Lesson 3-2 — The Museum as a Storyteller",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-3-2.json",
+  "count": 12
+ },
+ {
+  "id": "english-3-3",
+  "subject": "english",
+  "unit": "3.3",
+  "lesson": "The Viral Past",
+  "lang": "en",
+  "unitBook": "Lesson 3.3 — The Viral Past",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-3-3.json",
+  "count": 13
+ },
+ {
+  "id": "english-3-4",
+  "subject": "english",
+  "unit": "3.4",
+  "lesson": "Social Media and Historical Events",
+  "lang": "en",
+  "unitBook": "Lesson 3.4 — Social Media and Historical Events",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-3-4.json",
+  "count": 14
+ },
+ {
+  "id": "english-4-1",
+  "subject": "english",
+  "unit": "4.1",
+  "lesson": "Food Waste",
+  "lang": "en",
+  "unitBook": "Lesson 4.1 — Food Waste",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-4-1.json",
+  "count": 15
+ },
+ {
+  "id": "english-4-2",
+  "subject": "english",
+  "unit": "4.2",
+  "lesson": "Beyond the Brand",
+  "lang": "en",
+  "unitBook": "Lesson 4.2 — Beyond the Brand",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-4-2.json",
+  "count": 15
+ },
+ {
+  "id": "english-4-3",
+  "subject": "english",
+  "unit": "4.3",
+  "lesson": "Digital Consumption",
+  "lang": "en",
+  "unitBook": "Lesson 4.3 — Digital Consumption",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-4-3.json",
+  "count": 15
+ },
+ {
+  "id": "english-4-4",
+  "subject": "english",
+  "unit": "4.4",
+  "lesson": "Black Friday and Sales Culture",
+  "lang": "en",
+  "unitBook": "Lesson 4.4 — Black Friday and Sales Culture",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-4-4.json",
+  "count": 14
+ },
+ {
+  "id": "english-5-1",
+  "subject": "english",
+  "unit": "5.1",
+  "lesson": "The Climate Crisis",
+  "lang": "en",
+  "unitBook": "Lesson 5.1 — The Climate Crisis",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-5-1.json",
+  "count": 26
+ },
+ {
+  "id": "english-5-2",
+  "subject": "english",
+  "unit": "5.2",
+  "lesson": "Renewable Energy - Powering a Sustainable Future",
+  "lang": "en",
+  "unitBook": "Lesson 5.2 — Renewable Energy - Powering a Sustainable Future",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-5-2.json",
+  "count": 21
+ },
+ {
+  "id": "english-5-3",
+  "subject": "english",
+  "unit": "5.3",
+  "lesson": "Greening Projects in Egypt",
+  "lang": "en",
+  "unitBook": "Lesson 5.3 — Greening Projects in Egypt",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-5-3.json",
+  "count": 24
+ },
+ {
+  "id": "english-5-4",
+  "subject": "english",
+  "unit": "5.4",
+  "lesson": "Individual and Collective Actions",
+  "lang": "en",
+  "unitBook": "Lesson 5.4 — Individual and Collective Actions",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-5-4.json",
+  "count": 20
+ },
+ {
+  "id": "english-review-a",
+  "subject": "english",
+  "unit": "",
+  "lesson": "مراجعة الوحدة A",
+  "lang": "en",
+  "unitBook": "Consolidation Review A",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-review-a.json",
+  "count": 22
+ },
+ {
+  "id": "english-review-b",
+  "subject": "english",
+  "unit": "",
+  "lesson": "مراجعة الوحدة B",
+  "lang": "en",
+  "unitBook": "Consolidation Review B",
+  "book": "English — Grade XI (Egyptian Baccalaureate) — School Book",
+  "file": "quizzes/english-review-b.json",
+  "count": 45
+ },
+ {
+  "id": "german-1",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Sechs Freunde",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-1.json",
+  "count": 14
+ },
+ {
+  "id": "german-2",
+  "subject": "german",
+  "unit": "",
+  "lesson": "So sind wir",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-2.json",
+  "count": 14
+ },
+ {
+  "id": "german-3",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Was machen wir heute?",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-3.json",
+  "count": 17
+ },
+ {
+  "id": "german-4",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Ein Geburtstagsgeschenk",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-4.json",
+  "count": 14
+ },
+ {
+  "id": "german-5",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Jakob und Julia",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-5.json",
+  "count": 14
+ },
+ {
+  "id": "german-6",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Jonas",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-6.json",
+  "count": 12
+ },
+ {
+  "id": "german-7",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Viele Tiere",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-7.json",
+  "count": 14
+ },
+ {
+  "id": "german-8",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Fünf Tiere auf Probe",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-8.json",
+  "count": 13
+ },
+ {
+  "id": "german-9",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Wir und unsere Tiere",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-9.json",
+  "count": 12
+ },
+ {
+  "id": "german-10",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Bald sind Ferien",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-10.json",
+  "count": 10
+ },
+ {
+  "id": "german-11",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Wir fahren ab",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-11.json",
+  "count": 11
+ },
+ {
+  "id": "german-12",
+  "subject": "german",
+  "unit": "",
+  "lesson": "Neue Freunde",
+  "lang": "de",
+  "unitBook": "",
+  "book": "Deutsch — Dabei! A1.2 (Hueber) — Egyptian Baccalaureate, Part One",
+  "file": "quizzes/german-12.json",
+  "count": 12
+ },
+ {
+  "id": "french-2",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les repas de la journée",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-2.json",
+  "count": 20
+ },
+ {
+  "id": "french-3",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les aliments et les boissons",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-3.json",
+  "count": 15
+ },
+ {
+  "id": "french-4",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Au supermarché",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-4.json",
+  "count": 18
+ },
+ {
+  "id": "french-5",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Au restaurant",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-5.json",
+  "count": 16
+ },
+ {
+  "id": "french-1",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Les repas et les habitudes alimentaires",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-1.json",
+  "count": 20
+ },
+ {
+  "id": "french-6",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Le look quotidien",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-6.json",
+  "count": 29
+ },
+ {
+  "id": "french-7",
+  "subject": "french",
+  "unit": "",
+  "lesson": "Mon temps libre",
+  "lang": "fr",
+  "unitBook": "",
+  "book": "Français — Baccalaureate égyptien, 2e année — Manuel (Unité 1)",
+  "file": "quizzes/french-7.json",
+  "count": 30
+ },
+ {
+  "id": "italian-1",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Dove abiti?",
+  "lang": "it",
+  "unitBook": "Unità 1 — Lezioni 1–4 + Test Finale",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno (Unità 1)",
+  "file": "quizzes/italian-1.json",
+  "count": 31
+ },
+ {
+  "id": "italian-2",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Tempo libero",
+  "lang": "it",
+  "unitBook": "Unità 2 — Lezioni 1–4 + Test Finale",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
+  "file": "quizzes/italian-2.json",
+  "count": 34
+ },
+ {
+  "id": "italian-3",
+  "subject": "italian",
+  "unit": "",
+  "lesson": "Cosa mangiamo?",
+  "lang": "it",
+  "unitBook": "Unità 3 — Lezioni 1–4 + Test Finale",
+  "book": "Italiano — Lingua e cultura italiana per il Baccalaureato Egiziano, 2° anno",
+  "file": "quizzes/italian-3.json",
+  "count": 32
+ },
+ {
+  "id": "programming-1",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-1 — تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-1.json",
+  "count": 12
+ },
+ {
+  "id": "programming-2",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "كيف يعمل الذكاء الاصطناعي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-2 — كيف يعمل الذكاء الاصطناعي",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-2.json",
+  "count": 12
+ },
+ {
+  "id": "programming-3",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "lang": "ar",
+  "unitBook": "الدرس 1-3 — الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-3.json",
+  "count": 11
+ },
+ {
+  "id": "programming-4",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "lang": "ar",
+  "unitBook": "الدرس 1-4 — القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-4.json",
+  "count": 11
+ },
+ {
+  "id": "programming-5",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تقنيات التشفير والمصادقة",
+  "lang": "ar",
+  "unitBook": "الدرس 2-1 — تقنيات التشفير والمصادقة",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-5.json",
+  "count": 13
+ },
+ {
+  "id": "programming-6",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تصميم أمان الشبكات",
+  "lang": "ar",
+  "unitBook": "الدرس 2-2 — تصميم أمان الشبكات",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-6.json",
+  "count": 11
+ },
+ {
+  "id": "programming-7",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+  "lang": "ar",
+  "unitBook": "الدرس 2-3 — الاستجابة للحوادث وإدارة المخاطر",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-7.json",
+  "count": 12
+ },
+ {
+  "id": "programming-8",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "البنية العامة لتطبيقات الويب",
+  "lang": "ar",
+  "unitBook": "الدرس 3-1 — البنية العامة لتطبيقات الويب",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-8.json",
+  "count": 12
+ },
+ {
+  "id": "programming-9",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "طرق الاتصال في تطبيقات الويب",
+  "lang": "ar",
+  "unitBook": "الدرس 3-2 — طرق الاتصال في تطبيقات الويب",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-9.json",
+  "count": 11
+ },
+ {
+  "id": "programming-10",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+  "lang": "ar",
+  "unitBook": "الدرس 3-3 — أساسيات تكنولوجيا الواجهة الأمامية",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-10.json",
+  "count": 12
+ },
+ {
+  "id": "programming-11",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أنواع الوسائط وخصائصها",
+  "lang": "ar",
+  "unitBook": "الدرس 4-1 — أنواع الوسائط وخصائصها",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-11.json",
+  "count": 11
+ },
+ {
+  "id": "programming-12",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+  "lang": "ar",
+  "unitBook": "الدرس 4-2 — تصميم المعلومات وتجربة المستخدم للمواقع",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-12.json",
+  "count": 10
+ },
+ {
+  "id": "programming-13",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أساليب تقييم المواقع الإلكترونية",
+  "lang": "ar",
+  "unitBook": "الدرس 4-3 — أساليب تقييم المواقع الإلكترونية",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-13.json",
+  "count": 10
+ },
+ {
+  "id": "programming-14",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "عملية التحسين التكراري للمواقع",
+  "lang": "ar",
+  "unitBook": "الدرس 4-4 — عملية التحسين التكراري للمواقع",
+  "book": "البرمجة والذكاء الاصطناعي — البكالوريا المصرية، الصف الثاني — الجزء الأول",
+  "file": "quizzes/programming-14.json",
+  "count": 10
+ },
+ {
+  "id": "history-u1-l1",
+  "subject": "history",
+  "unit": "1",
+  "lesson": "بناء الدولة المصرية واستمرارها عبر التاريخ",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الأول",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u1-l1.json",
+  "count": 18,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u2-l1",
+  "subject": "history",
+  "unit": "2",
+  "lesson": "الدولة المصرية القديمة ومقاومة الاحتلال",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u2-l1.json",
+  "count": 25,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u3-l1b",
+  "subject": "history",
+  "unit": "3",
+  "lesson": "التحولات الكبرى في مصر (العصر الوسيط)",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u3-l1b.json",
+  "count": 27,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u4-l1",
+  "subject": "history",
+  "unit": "4",
+  "lesson": "التحولات الكبرى في مصر (العصر الحديث)",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u4-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u5-l1",
+  "subject": "history",
+  "unit": "5",
+  "lesson": "سياسات الاحتلال بمصر في العصر الحديث",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الأول",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u5-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u6-l1",
+  "subject": "history",
+  "unit": "6",
+  "lesson": "صمود الشعب المصري ومقاومة الاحتلال",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u6-l1.json",
+  "count": 31,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u7-l1",
+  "subject": "history",
+  "unit": "7",
+  "lesson": "ثورة ٢٣ يوليو والتحولات الكبرى في مصر",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u7-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u8-l1",
+  "subject": "history",
+  "unit": "8",
+  "lesson": "الهوية الوطنية في مواجهة الاستعمار الجديد",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u8-l1.json",
+  "count": 28,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u10-l1",
+  "subject": "history",
+  "unit": "10",
+  "lesson": "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u10-l1 (4).json",
+  "count": 37,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u11-l1",
+  "subject": "history",
+  "unit": "11",
+  "lesson": "مرتكزات الدور المصري إقليميًا ودوليًا",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u11-l1.json",
+  "count": 35,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "history-u12-l1",
+  "subject": "history",
+  "unit": "12",
+  "lesson": "دور مصر في دعم حركات التحرر الوطني",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u12-l1.json",
+  "count": 35,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "accounting-u1-l1",
+  "subject": "accounting",
+  "unit": "1",
+  "lesson": "لماذا نتعلم المحاسبة؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الأول",
+  "book": "المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/accounting-u1-l1.json",
+  "count": 40
+ },
+ {
+  "id": "accounting-u2-l1",
+  "subject": "accounting",
+  "unit": "2",
+  "lesson": "قاعدة القيد المزدوج وحسابات دفاتر الأستاذ",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الأول",
+  "book": "المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/accounting-u2-l1.json",
+  "count": 37
+ },
+ {
+  "id": "accounting-u3-l1",
+  "subject": "accounting",
+  "unit": "3",
+  "lesson": "دفاتر اليومية المساعدة",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الأول",
+  "book": "المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/accounting-u3-l1.json",
+  "count": 40
+ },
+ {
+  "id": "accounting-u4-l1",
+  "subject": "accounting",
+  "unit": "4",
+  "lesson": "ميزان المراجعة وتصحيح الأخطاء",
+  "lang": "ar",
+  "unitBook": "الوحدة الرابعة — الدرس الأول",
+  "book": "المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/accounting-u4-l1.json",
+  "count": 35
+ },
+ {
+  "id": "accounting-u5-l1",
+  "subject": "accounting",
+  "unit": "5",
+  "lesson": "القوائم المالية – المنشأة الفردية",
+  "lang": "ar",
+  "unitBook": "الوحدة الخامسة — الدرس الأول",
+  "book": "المحاسبة — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/accounting-u5-l1.json",
+  "count": 42
+ },
+ {
+  "id": "business-u1-l1",
+  "subject": "business",
+  "unit": "1",
+  "lesson": "مدخل إلى الأعمال وغايتها",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الأول",
+  "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/business-u1-l1.json",
+  "count": 34,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "business-u2-l1",
+  "subject": "business",
+  "unit": "2",
+  "lesson": "أنواع منظمات الأعمال",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الأول",
+  "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/business-u2-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "business-u3-l1",
+  "subject": "business",
+  "unit": "3",
+  "lesson": "أهداف منظمات الأعمال وأصحاب المصلحة",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الأول",
+  "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/business-u3-l1.json",
+  "count": 33,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "business-u4-l1",
+  "subject": "business",
+  "unit": "4",
+  "lesson": "البيئة الداخلية والخارجية",
+  "lang": "ar",
+  "unitBook": "الوحدة الرابعة — الدرس الأول",
+  "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/business-u4-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "business-u5-l1",
+  "subject": "business",
+  "unit": "5",
+  "lesson": "الإدارة والقيادة",
+  "lang": "ar",
+  "unitBook": "الوحدة الخامسة — الدرس الأول",
+  "book": "إدارة الأعمال — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/business-u5-l1.json",
+  "count": 30,
+  "sections": [
+   "ar"
+  ]
+ },
+ {
+  "id": "psychology-u1-l1",
+  "subject": "psychology",
+  "unit": "1",
+  "lesson": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الموضوع الأول",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u1-l1.json",
+  "count": 24
+ },
+ {
+  "id": "psychology-u1-l2",
+  "subject": "psychology",
+  "unit": "1",
+  "lesson": "أنت لست مجرد رد فعل: سر المثير والاستجابة",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الموضوع الثاني",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u1-l2.json",
+  "count": 29
+ },
+ {
+  "id": "psychology-u1-l3",
+  "subject": "psychology",
+  "unit": "1",
+  "lesson": "علم النفس في حياتك: أكثر مما تتخيل",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الموضوع الثالث",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u1-l3.json",
+  "count": 33
+ },
+ {
+  "id": "psychology-u1-l4",
+  "subject": "psychology",
+  "unit": "1",
+  "lesson": "كيف يفكر عالم النفس؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الموضوع الرابع",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u1-l4.json",
+  "count": 37
+ },
+ {
+  "id": "psychology-u2-l1",
+  "subject": "psychology",
+  "unit": "2",
+  "lesson": "كيف يبدأ السلوك؟ (الأسس البيولوجية والمعرفية)",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الموضوع الأول",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u2-l1.json",
+  "count": 47
+ },
+ {
+  "id": "psychology-u2-l2",
+  "subject": "psychology",
+  "unit": "2",
+  "lesson": "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الموضوع الثاني",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u2-l2.json",
+  "count": 45
+ },
+ {
+  "id": "psychology-u2-l3",
+  "subject": "psychology",
+  "unit": "2",
+  "lesson": "كيف نتعلم ونحتفظ بالمعلومات؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الموضوع الثالث",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u2-l3.json",
+  "count": 42
+ },
+ {
+  "id": "psychology-u2-l4",
+  "subject": "psychology",
+  "unit": "2",
+  "lesson": "كيف نفكر ونتخذ قراراتنا؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الموضوع الرابع",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u2-l4.json",
+  "count": 53
+ },
+ {
+  "id": "psychology-u3-l1",
+  "subject": "psychology",
+  "unit": "3",
+  "lesson": "من الطفولة إلى المراهقة: كيف أتغير؟",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الموضوع الأول",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u3-l1.json",
+  "count": 56
+ },
+ {
+  "id": "psychology-u3-l2",
+  "subject": "psychology",
+  "unit": "3",
+  "lesson": "المراهقة وتكوين الهوية (من أنا؟)",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الموضوع الثاني",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u3-l2.json",
+  "count": 63
+ },
+ {
+  "id": "psychology-u3-l3",
+  "subject": "psychology",
+  "unit": "3",
+  "lesson": "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الموضوع الثالث",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u3-l3.json",
+  "count": 75
+ },
+ {
+  "id": "psychology-u3-l4",
+  "subject": "psychology",
+  "unit": "3",
+  "lesson": "مهارات الحياة والتكيف النفسي",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الموضوع الرابع",
+  "book": "علم النفس — مرحلة البكالوريا، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/psychology-u3-l4.json",
+  "count": 66
+ },
+ {
+  "id": "history-u3-l1-lang",
+  "subject": "history",
+  "unit": "9",
+  "lesson": "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
+  "unitBook": "الوحدة الثالثة — الدرس الأول",
+  "book": "التاريخ الوطني — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
+  "file": "quizzes/history-u3-l1.json",
+  "count": 9,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u1-l1-lang",
+  "subject": "history",
+  "unit": "1",
+  "lesson": "بناء الدولة المصرية واستمرارها عبر التاريخ",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الأول",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u1-l1.json",
+  "count": 18,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u2-l1-lang",
+  "subject": "history",
+  "unit": "2",
+  "lesson": "الدولة المصرية القديمة ومقاومة الاحتلال",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u2-l1.json",
+  "count": 25,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u3-l1b-lang",
+  "subject": "history",
+  "unit": "3",
+  "lesson": "التحولات الكبرى في مصر (العصر الوسيط)",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u3-l1b.json",
+  "count": 27,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u4-l1-lang",
+  "subject": "history",
+  "unit": "4",
+  "lesson": "التحولات الكبرى في مصر (العصر الحديث)",
+  "lang": "ar",
+  "unitBook": "الوحدة الأولى — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u4-l1.json",
+  "count": 30,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u5-l1-lang",
+  "subject": "history",
+  "unit": "5",
+  "lesson": "سياسات الاحتلال بمصر في العصر الحديث",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الأول",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u5-l1.json",
+  "count": 30,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u6-l1-lang",
+  "subject": "history",
+  "unit": "6",
+  "lesson": "صمود الشعب المصري ومقاومة الاحتلال",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u6-l1.json",
+  "count": 31,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u7-l1-lang",
+  "subject": "history",
+  "unit": "7",
+  "lesson": "ثورة ٢٣ يوليو والتحولات الكبرى في مصر",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u7-l1.json",
+  "count": 30,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u8-l1-lang",
+  "subject": "history",
+  "unit": "8",
+  "lesson": "الهوية الوطنية في مواجهة الاستعمار الجديد",
+  "lang": "ar",
+  "unitBook": "الوحدة الثانية — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u8-l1.json",
+  "count": 28,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u10-l1-lang",
+  "subject": "history",
+  "unit": "10",
+  "lesson": "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الثاني",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u10-l1 (4).json",
+  "count": 37,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u11-l1-lang",
+  "subject": "history",
+  "unit": "11",
+  "lesson": "مرتكزات الدور المصري إقليميًا ودوليًا",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الثالث",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u11-l1.json",
+  "count": 35,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "history-u12-l1-lang",
+  "subject": "history",
+  "unit": "12",
+  "lesson": "دور مصر في دعم حركات التحرر الوطني",
+  "lang": "ar",
+  "unitBook": "الوحدة الثالثة — الدرس الرابع",
+  "book": "التاريخ الوطني — البكالوريا المصرية، الصف الثاني — الجزء الأول (وزارة التربية والتعليم)",
+  "file": "quizzes/history-u12-l1.json",
+  "count": 35,
+  "sections": [
+   "lang"
+  ]
+ },
+ {
+  "id": "business-l1-en",
+  "subject": "business",
+  "unit": "1",
+  "lesson": "مدخل إلى الأعمال وغايتها",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l1-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l2-en",
+  "subject": "business",
+  "unit": "2",
+  "lesson": "أنواع منظمات الأعمال",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l2-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l3-en",
+  "subject": "business",
+  "unit": "3",
+  "lesson": "أهداف منظمات الأعمال وأصحاب المصلحة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 3",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l3-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l4-en",
+  "subject": "business",
+  "unit": "4",
+  "lesson": "البيئة الداخلية والخارجية",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l4-en.json",
+  "count": 3
+ },
+ {
+  "id": "business-l5-en",
+  "subject": "business",
+  "unit": "5",
+  "lesson": "الإدارة والقيادة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 5",
+  "book": "Business Administration — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/business-l5-en.json",
+  "count": 3
+ },
+ {
+  "id": "chem-l1-changes-of-state-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "تغيرات الحالة",
+  "lessonEn": "Changes of State",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-changes-of-state-en.json",
+  "count": 3
+ },
+ {
+  "id": "chem-l1-vapourliquid-equilibr-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "اتزان السائل والبخار وضغط البخار",
+  "lessonEn": "Vapour‑Liquid Equilibrium and Vapour Pressure",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-vapourliquid-equilibr-en.json",
+  "count": 1
+ },
+ {
+  "id": "chem-l1-gas-laws-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "قوانين الغازات",
+  "lessonEn": "Gas Laws",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-gas-laws-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l1-ideal-gas-equation-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "معادلة الغاز المثالي",
+  "lessonEn": "Ideal Gas Equation",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-ideal-gas-equation-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l1-total-pressure-and-par-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الضغط الكلي والضغط الجزئي",
+  "lessonEn": "Total Pressure and Partial Pressure",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-total-pressure-and-par-en.json",
+  "count": 1
+ },
+ {
+  "id": "chem-l1-ideal-gas-and-real-gas-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الغاز المثالي والغاز الحقيقي",
+  "lessonEn": "Ideal Gas and Real Gas",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-ideal-gas-and-real-gas-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l1-properties-of-solution-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "خصائص المحاليل",
+  "lessonEn": "Properties of Solutions",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-properties-of-solution-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l1-colloids-en",
+  "subject": "chemistry",
+  "unit": "1",
+  "lesson": "الغرويات (محاليل الغرويات)",
+  "lessonEn": "Colloids",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l1-colloids-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-chemical-reactions-and-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التفاعلات الكيميائية وتغيرات الإنثالبي",
+  "lessonEn": "Chemical Reactions and Enthalpy Changes",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-chemical-reactions-and-en.json",
+  "count": 3
+ },
+ {
+  "id": "chem-l2-electrochemical-cell-1-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الخلية الكهروكيميائية (1) خلية دانيال",
+  "lessonEn": "Electrochemical Cell (1) (Daniell Cell)",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-electrochemical-cell-1-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-electrochemical-cell-2-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الخلية الكهروكيميائية (2) خلايا متنوعة",
+  "lessonEn": "Electrochemical Cell (2) (Various Cells)",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-electrochemical-cell-2-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-electrolysis-1-reactio-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التفاعلات عند الأقطاب الكهربائية (1)",
+  "lessonEn": "Electrolysis (1) (Reactions at Electrodes)",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-electrolysis-1-reactio-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-electrolysis-2-quantit-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "التحليل الكهربائي (2) كمية الكهرباء، خليتان تحليليتان",
+  "lessonEn": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-electrolysis-2-quantit-en.json",
+  "count": 1
+ },
+ {
+  "id": "chem-l2-rate-of-reaction-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "سرعة التفاعل",
+  "lessonEn": "Rate of Reaction",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-rate-of-reaction-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-factors-affecting-the--en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "العوامل المؤثرة في سرعة التفاعل",
+  "lessonEn": "Factors Affecting the Rate of Reaction",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-factors-affecting-the--en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-chemical-equilibrium-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الاتزان الكيميائي",
+  "lessonEn": "Chemical Equilibrium",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-chemical-equilibrium-en.json",
+  "count": 1
+ },
+ {
+  "id": "chem-l2-le-chateliers-princip-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "مبدأ لوشاتيليه",
+  "lessonEn": "Le Chatelier's Principle",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-le-chateliers-princip-en.json",
+  "count": 1
+ },
+ {
+  "id": "chem-l2-ionisation-equilibrium-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الاتزان الأيوني",
+  "lessonEn": "Ionisation Equilibrium",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-ionisation-equilibrium-en.json",
+  "count": 2
+ },
+ {
+  "id": "chem-l2-salt-and-aqueous-solut-en",
+  "subject": "chemistry",
+  "unit": "2",
+  "lesson": "الأملاح والمحاليل المائية",
+  "lessonEn": "Salt and Aqueous Solution",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2",
+  "book": "Chemistry — Egyptian Baccalaureate, 2nd Year — Part One",
+  "file": "quizzes/chem-l2-salt-and-aqueous-solut-en.json",
+  "count": 2
+ },
+ {
+  "id": "prog-u1-l1-en",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1 — Lesson 1-1",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u1-l1-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l2-en",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "كيف يعمل الذكاء الاصطناعي",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1 — Lesson 1-2",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u1-l2-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l3-en",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1 — Lesson 1-3",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u1-l3-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l4-en",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 1 — Lesson 1-4",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u1-l4-en.json",
+  "count": 19
+ },
+ {
+  "id": "prog-u2-l5-en",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تقنيات التشفير والمصادقة",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2 — Lesson 2-1",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u2-l5-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u2-l6-en",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تصميم أمان الشبكات",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2 — Lesson 2-2",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u2-l6-en.json",
+  "count": 18
+ },
+ {
+  "id": "prog-u2-l7-en",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 2 — Lesson 2-3",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u2-l7-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u3-l8-en",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "البنية العامة لتطبيقات الويب",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 3 — Lesson 3-1",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u3-l8-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u3-l9-en",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "طرق الاتصال في تطبيقات الويب",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 3 — Lesson 3-2",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u3-l9-en.json",
+  "count": 18
+ },
+ {
+  "id": "prog-u3-l10-en",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 3 — Lesson 3-3",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u3-l10-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l11-en",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أنواع الوسائط وخصائصها",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4 — Lesson 4-1",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u4-l11-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l12-en",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4 — Lesson 4-2",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u4-l12-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l13-en",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أساليب تقييم المواقع الإلكترونية",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4 — Lesson 4-3",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u4-l13-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l14-en",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "عملية التحسين التكراري للمواقع",
+  "lang": "en",
+  "sections": [
+   "lang"
+  ],
+  "unitBook": "Unit 4 — Lesson 4-4",
+  "book": "Programming — Egyptian Baccalaureate, 2nd Year — Assessment Book (Weekly Assessments)",
+  "file": "quizzes/prog-u4-l14-en.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l1-ar",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الأولى — الدرس 1",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u1-l1-ar.json",
+  "count": 18
+ },
+ {
+  "id": "prog-u1-l2-ar",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "كيف يعمل الذكاء الاصطناعي",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الأولى — الدرس 2",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u1-l2-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l3-ar",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الأولى — الدرس 3",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u1-l3-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u1-l4-ar",
+  "subject": "programming",
+  "unit": "1",
+  "lesson": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الأولى — الدرس 4",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u1-l4-ar.json",
+  "count": 18
+ },
+ {
+  "id": "prog-u2-l1-ar",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تقنيات التشفير والمصادقة",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثانية — الدرس الأول",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u2-l1-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u2-l2-ar",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "تصميم أمان الشبكات",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثانية — الدرس الثاني",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u2-l2-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u2-l3-ar",
+  "subject": "programming",
+  "unit": "2",
+  "lesson": "الاستجابة للحوادث وإدارة المخاطر",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثانية — الدرس الثالث",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u2-l3-ar.json",
+  "count": 19
+ },
+ {
+  "id": "prog-u3-l1-ar",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "البنية العامة لتطبيقات الويب",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثالثة — الدرس الأول",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u3-l1-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u3-l2-ar",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "طرق الاتصال في تطبيقات الويب",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثالثة — الدرس الثاني",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u3-l2-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u3-l3-ar",
+  "subject": "programming",
+  "unit": "3",
+  "lesson": "أساسيات تكنولوجيا الواجهة الأمامية",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الثالثة — الدرس الثالث",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u3-l3-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l1-ar",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أنواع الوسائط وخصائصها",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الرابعة — الدرس الأول",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u4-l1-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l2-ar",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "تصميم المعلومات وتجربة المستخدم للمواقع",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الرابعة — الدرس الثاني",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u4-l2-ar.json",
+  "count": 20
+ },
+ {
+  "id": "prog-u4-l3-ar",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "أساليب تقييم المواقع الإلكترونية",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الرابعة — الدرس الثالث",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u4-l3-ar.json",
+  "count": 14
+ },
+ {
+  "id": "prog-u4-l4-ar",
+  "subject": "programming",
+  "unit": "4",
+  "lesson": "عملية التحسين التكراري للمواقع",
+  "lang": "ar",
+  "sections": [
+   "ar"
+  ],
+  "unitBook": "الوحدة الرابعة — الدرس الرابع",
+  "book": "البرمجة — الصف الثاني الثانوي — كتاب التقييمات (التقييمات الأسبوعية)",
+  "file": "quizzes/prog-u4-l4-ar.json",
+  "count": 20
+ }
+]
