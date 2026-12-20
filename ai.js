@@ -919,6 +919,14 @@
     var h = document.querySelector('header.topbar') || document.querySelector('.topbar');
     document.body.style.paddingTop = on && h ? Math.round(h.getBoundingClientRect().height) + 'px' : '';
   }
+  /* شريط التابات السفلي ما يتحركش مع الكيبورد: لو المتصفح صغّر نافذة التخطيط،
+     بننزّله بنفس المقدار فيفضل في نفس مكانه على الشاشة (مش بيطلع فوق الكيبورد). */
+  function pinTabBar() {
+    var tb = document.querySelector('.tabbar');
+    if (!tb) return;
+    var shrink = Math.max(0, Math.round((window.__raiBaseH || window.innerHeight) - window.innerHeight));
+    tb.style.transform = shrink > 60 ? 'translateY(' + shrink + 'px)' : '';
+  }
   function tabBarHeight() {
     var t = document.querySelector('.tabbar');
     if (!t) return 0;
@@ -928,6 +936,7 @@
   function applyKeyboard() {
     if (!pageHost) return;
     syncHeaderPin();
+    pinTabBar();
     var kb = kbHeight();
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
     /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
@@ -940,6 +949,7 @@
   if (pageHost) {
     input.addEventListener('focus', function () {
       kbBase = window.innerHeight;
+      if (!window.__raiBaseH || kbHeight() < 40) window.__raiBaseH = window.innerHeight;
       setTimeout(applyKeyboard, 120);
       setTimeout(applyKeyboard, 380);
     });
