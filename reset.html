@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0b0b0d">
+<title>تعيين كلمة السر — رفيق البكالوريا</title>
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<script src="./supabase-config.js?v=1"></script>
+<style>
+  body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:18px;background:var(--bg,#0b0b0d);color:var(--fg,#f5f2e8)}
+  .card{width:100%;max-width:420px;background:var(--card,#141416);border:1px solid var(--line,#2a2a2e);border-radius:18px;padding:20px}
+  .brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .brand img{width:38px;height:38px;border-radius:10px}
+  .brand b{font-size:16px}
+  .brand small{display:block;color:var(--muted,#a9a49a);font-size:11.5px}
+  h1{font-size:17px;margin:6px 0 4px}
+  p.rule{font-size:12.5px;color:var(--muted,#a9a49a);line-height:1.8;margin:0 0 14px}
+  input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid var(--line,#2a2a2e);background:var(--bg,#0b0b0d);color:inherit;font:inherit;direction:ltr;text-align:left}
+  button{width:100%;margin-top:12px;padding:12px 14px;border-radius:12px;border:0;background:var(--gold,#d4af37);color:#111;font:inherit;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.6}
+  .msg{margin-top:12px;font-size:13px;line-height:1.7;min-height:20px}
+  .ok{color:#7bd88f}
+  .bad{color:#ff8b8b}
+  a.go{display:block;text-align:center;margin-top:14px;color:var(--gold,#d4af37);font-size:13px}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <img src="./icons/icon-192.png" alt="">
+      <div><b>رفيق البكالوريا</b><small>منصة البكالوريا</small></div>
+    </div>
+
+    <div id="bad" class="hide">
+      <h1>اللينك مش صالح</h1>
+      <p class="rule">اللينك ده استُخدم قبل كده أو انتهت صلاحيته (الصلاحية ساعة واحدة). اطلب لينك جديد من صفحة الدخول.</p>
+      <a class="go" href="./app.html">الرجوع للمنصة</a>
+    </div>
+
+    <div id="form" class="hide">
+      <h1>حدد كلمة السر</h1>
+      <p class="rule" id="who">اكتب كلمة سر جديدة لحسابك، وبعدها تدخل بيها من صفحة المنصة.</p>
+      <input id="pw" type="password" autocomplete="new-password" placeholder="كلمة السر الجديدة" minlength="6">
+      <input id="pw2" type="password" autocomplete="new-password" placeholder="اكتبها تاني" style="margin-top:10px">
+      <button id="save" type="button">حفظ كلمة السر</button>
+      <div class="msg" id="msg"></div>
+      <a class="go hide" id="go" href="./app.html">ادخل المنصة</a>
+    </div>
+  </div>
+
+<script>
+(function () {
+  var CFG = window.RAFIQ_SUPABASE_CONFIG || {};
+  var params = new URLSearchParams((location.hash || '').replace(/^#/, ''));
+  var access = params.get('access_token') || '';
+  var refresh = params.get('refresh_token') || '';
+  var err = params.get('error_description') || params.get('error') || '';
+  var form = document.getElementById('form');
+  var bad = document.getElementById('bad');
+  var msg = document.getElementById('msg');
+  var go = document.getElementById('go');
+
+  function show(el) { el.classList.remove('hide'); }
+  function say(t, cls) { msg.textContent = t; msg.className = 'msg ' + (cls || ''); }
+
+  if (err || !access) { show(bad); if (err) { document.querySelector('#bad .rule').textContent = 'حصلت مشكلة في اللينك: ' + err; } return; }
+  show(form);
+
+  /* اسم صاحب الحساب، عشان يتأكد إنه بيعمل كلمة سر لحسابه */
+  fetch(CFG.url + '/auth/v1/user', { headers: { apikey: CFG.anonKey, Authorization: 'Bearer ' + access } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (u) { if (u && u.email) { document.getElementById('who').textContent = 'حسابك: ' + u.email + ' — اكتب كلمة سر جديدة، وبعدها تدخل بيها من صفحة المنصة.'; } })
+    .catch(function () {});
+
+  document.getElementById('save').addEventListener('click', function () {
+    var a = document.getElementById('pw').value || '';
+    var b = document.getElementById('pw2').value || '';
+    if (a.length < 6) { say('كلمة السر لازم ٦ حروف أو أكتر.', 'bad'); return; }
+    if (a !== b) { say('الكلمتين مش زي بعض.', 'bad'); return; }
+    var btn = this;
+    btn.disabled = true;
+    say('بنحفظ…');
+    fetch(CFG.url + '/auth/v1/user', {
+      method: 'PUT',
+      headers: { apikey: CFG.anonKey, Authorization: 'Bearer ' + access, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: a })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
+    }).then(function (res) {
+      btn.disabled = false;
+      if (!res.ok) { say('ماحصلش: ' + ((res.j && (res.j.msg || res.j.message)) || 'حاول تاني بلينك جديد.'), 'bad'); return; }
+      say('تم ✓ — كلمة السر اتحددت. تقدر تدخل بيها دلوقتي.', 'ok');
+      show(go);
+      try { history.replaceState(null, '', location.pathname); } catch (e) {}
+    }).catch(function () { btn.disabled = false; say('مشكلة في الاتصال، حاول تاني.', 'bad'); });
+  });
+})();
+</script>
+</body>
+</html>
