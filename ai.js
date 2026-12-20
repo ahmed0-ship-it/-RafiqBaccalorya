@@ -186,6 +186,23 @@
     input.value = '';
     autoGrow();
 
+    /* سؤال الشهادة: رد ثابت من عندنا — الخدمة لسه بترد إنها على واتساب وده اتغير */
+    if (/شهاد/.test(text)) {
+      state.busy = true;
+      sendBtn.disabled = true;
+      typing(true);
+      setTimeout(function () {
+        typing(false);
+        var cm = { role: 'assistant', text: 'الشهادة بتتطلع من صفحة الشهادة على المنصة على طول — ادخل قسم الشهادة، اختار المادة، واضغط استخراج' };
+        state.msgs.push(cm);
+        save();
+        bubble(cm);
+        state.busy = false;
+        sendBtn.disabled = false;
+      }, 450);
+      return;
+    }
+
     state.busy = true;
     sendBtn.disabled = true;
     typing(true);
