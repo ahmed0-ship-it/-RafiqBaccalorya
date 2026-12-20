@@ -6396,9 +6396,11 @@ function awApi() {
     },
     currentUser() { return current; },
     hasPassword() { return !!(current && current.hasPassword); },
-    setPassword(pass) {
+    setPassword(pass, oldPass) {
       if (!current) return Promise.reject({ code: "auth/requires-recent-login" });
-      return account.updatePassword({ password: pass }).then(function (u) { current = mapUser(u); return true; });
+      const payload = { password: pass };
+      if (oldPass) payload.oldPassword = oldPass;
+      return account.updatePassword(payload).then(function (u) { current = mapUser(u); return true; });
     },
     /* الدخول بجوجل: Appwrite بيعمل redirect للصفحة نفسها وبعدها الجلسة بتبقى موجودة */
     signInGoogle() {
@@ -6802,7 +6804,7 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
 function authFormHTML() {
   return '<div class="gsi">' +
       '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
-      '<p class="gsi-note">لو حسابك بجوجل، دوس الدخول بحساب جوجل أو حدد كلمة سر من حسابي.</p>' + '<div class="tabs" style="margin:14px auto 12px"><button type="button" data-tab="in" class="' + (S.tab === "up" ? "" : "active") + '">دخول</button><button type="button" data-tab="up" class="' + (S.tab === "up" ? "active" : "") + '">حساب جديد</button></div>' + '<form class="form-grid single" id="gate-form" autocomplete="on">' + (S.tab === "up" ? '<label class="field"><span>اسمك</span><input id="au-name" type="text" maxlength="40" autocomplete="name" placeholder="اسمك على المنصة"></label>' : "") + '<label class="field"><span>الإيميل</span><input id="au-email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></label>' + '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="' + (S.tab === "up" ? "new-password" : "current-password") + '" placeholder="٦ حروف على الأقل"></label>' + '<button class="btn btn-gold" type="submit">' + (S.tab === "up" ? "اعمل حساب" : "دخول") + '</button></form>' +
+      '<p class="gsi-note">لو حسابك بجوجل، دوس الدخول بحساب جوجل أو حدد كلمة سر من حسابي.</p>' + '<div class="tabs" style="margin:14px auto 12px"><button type="button" data-tab="in" class="' + (S.tab === "up" ? "" : "active") + '">دخول</button><button type="button" data-tab="up" class="' + (S.tab === "up" ? "active" : "") + '">حساب جديد</button></div>' + '<form class="form-grid single" id="gate-form" autocomplete="on">' + (S.tab === "up" ? '<label class="field"><span>اسمك</span><input id="au-name" type="text" maxlength="40" autocomplete="name" placeholder="اسمك على المنصة"></label>' : "") + '<label class="field"><span>الإيميل</span><input id="au-email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></label>' + '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="' + (S.tab === "up" ? "new-password" : "current-password") + '" placeholder="٨ حروف على الأقل"></label>' + '<button class="btn btn-gold" type="submit">' + (S.tab === "up" ? "اعمل حساب" : "دخول") + '</button></form>' +
     '</div>' + msgBox();
 }
 
@@ -6921,6 +6923,7 @@ function renderAccount() {
     return;
   }
   const initial = (S.user.name || "؟").trim().charAt(0);
+  const hasPw = !!(api.hasPassword && api.hasPassword());
   box.innerHTML =
     '<div class="account-box">' +
       '<div class="avatar" style="width:46px;height:46px;border-radius:14px;font-size:17px">' + esc(initial) + '</div>' +
@@ -6936,7 +6939,7 @@ function renderAccount() {
     '<p class="rule">نقاطك بتتحفظ على حسابك، والموقع على الجهاز شغال زي ما هو.</p>' +
     '<div style="display:flex;gap:8px;align-items:center;margin:10px 0">' +
       '<input id="rn-name" type="text" maxlength="40" value="' + esc(S.user.name || "") + '" placeholder="اسمك على المنصة" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' +
-      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0"><input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (api.hasPassword && api.hasPassword() ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (api.hasPassword && api.hasPassword() ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (api.hasPassword && api.hasPassword() ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
+      '<button type="button" class="btn btn-ghost" id="rn-save">حفظ الاسم</button>' + '<div style="display:flex;gap:8px;align-items:center;margin:10px 0;flex-wrap:wrap">' + (hasPw ? '<input id="rn-pass-old" type="password" dir="ltr" autocomplete="current-password" placeholder="كلمة السر الحالية" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit">' : '') + '<input id="rn-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="' + (hasPw ? 'كلمة سر جديدة' : 'حدد كلمة سر للمنصة') + '" style="flex:1;min-width:140px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit"><button type="button" class="btn btn-ghost" id="rn-pass-save">' + (hasPw ? 'تغيير كلمة السر' : 'حدد كلمة سر للمنصة') + '</button></div>' + '<p class="rule small">' + (hasPw ? 'عندك كلمة سر للمنصة — تقدر تدخل بيها من غير جوجل، والدخول بجوجل شغال زي ما هو.' : 'حسابك بجوجل: حدد كلمة سر هنا، وبعدها تدخل بالإيميل وكلمة السر من غير جوجل. الدخول بجوجل هيفضل شغال.') + '</p>' +
     '</div>' + msgBox();
   var rnBtn = box.querySelector('#rn-save'); var saBtn = box.querySelector('#show-all-toggle'); if (saBtn) saBtn.addEventListener("click", function () { S.showAll = !S.showAll; save(); location.reload(); });
   if (rnBtn) rnBtn.addEventListener('click', function () {
@@ -6948,6 +6951,25 @@ function renderAccount() {
     if (api.setPublic) api.setPublic(S.user.uid, { name: nm }).catch(function () {});
     if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe(nm);
     renderAccount();
+  });
+  var pwBtn = box.querySelector('#rn-pass-save');
+  if (pwBtn) pwBtn.addEventListener('click', function () {
+    var newInp = box.querySelector('#rn-pass');
+    var oldInp = box.querySelector('#rn-pass-old');
+    var pw = ((newInp && newInp.value) || '');
+    var oldPw = ((oldInp && oldInp.value) || '');
+    S.err = ''; S.ok = '';
+    if (pw.length < 8) { S.err = 'كلمة السر لازم ٨ حروف على الأقل.'; renderAccount(); return; }
+    if (hasPw && !oldPw) { S.err = 'اكتب كلمة السر الحالية الأول.'; renderAccount(); return; }
+    pwBtn.disabled = true;
+    pwBtn.textContent = 'بنحفظ…';
+    api.setPassword(pw, oldPw).then(function () {
+      S.ok = hasPw ? 'تم تغيير كلمة السر ✓' : 'تم تحديد كلمة السر ✓ — تقدر تدخل بيها من الآن، وجوجل شغال زي ما هو.';
+      renderAccount();
+    }).catch(function (e) {
+      S.err = authMsg(e);
+      renderAccount();
+    });
   });
 }
 
@@ -7098,7 +7120,7 @@ function doAuth(f) {
   S.err = ""; S.ok = "";
   if (!email || !pass) { S.err = "اكتب الإيميل وكلمة السر."; refreshAuth(); return; }
   if (S.tab === "up" && !name) { S.err = "اكتب اسمك."; refreshAuth(); return; }
-  if (pass.length < 6) { S.err = "كلمة السر لازم ٦ حروف على الأقل."; refreshAuth(); return; }
+  if (pass.length < 8) { S.err = "كلمة السر لازم ٨ حروف على الأقل."; refreshAuth(); return; }
   setBusy(true);
   const p = S.tab === "up" ? api.signUp(name, email, pass) : api.signIn(email, pass);
   p.then(() => { S.ok = S.tab === "up" ? "اتعمل حسابك ✓" : "أهلاً بيك ✓"; setBusy(false); renderAll(); })
@@ -8981,7 +9003,7 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
-<script src="ai.js?v=3" defer></script>
+<script src="ai.js?v=4" defer></script>
 
 </body>
 </html>

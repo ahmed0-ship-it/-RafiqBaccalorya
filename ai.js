@@ -1,11 +1,42 @@
 /* رفيق AI — ويدجت شات داخل منصة رفيق البكالوريا
    ملف مستقل: بيتحمّل بسطر <script src="ai.js" defer></script> قبل </body>.
-   بيكلم خدمة /chat على Railway (رابطها في AI_API تحت). */
+   بيكلم Appwrite Function اسمها rafiq-ai (المفتاح محفوظ في متغيرات الدالة، مش في الصفحة). */
 (function () {
   if (window.RAFIQ_AI_READY) return;
   window.RAFIQ_AI_READY = true;
 
-  var AI_API = window.RAFIQ_AI_API || 'https://bountiful-alignment-production-2c043559.up.railway.app/chat';
+  var AI_API = window.RAFIQ_AI_API || 'https://fra.cloud.appwrite.io/v1/functions/rafiq-ai/executions';
+  var AI_FN = /\/functions\/[^\/]+\/executions/.test(AI_API);
+  var AW_PROJECT = (window.RAFIQ_APPWRITE_CONFIG && window.RAFIQ_APPWRITE_CONFIG.projectId) || '6b26e63900092135eea6';
+
+  /* لو الرابط دالة Appwrite: بنغلّف الطلب جوه body وبنطلب تنفيذ متزامن.
+     لو رابط خدمة عادية: بنبعت الرسائل على طول. */
+  function askAI(messages) {
+    var payload = { messages: messages };
+    if (!AI_FN) {
+      return fetch(AI_API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
+      });
+    }
+    return fetch(AI_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Appwrite-Project': AW_PROJECT },
+      body: JSON.stringify({ body: JSON.stringify(payload), async: false, method: 'POST', path: '/' })
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) {
+        var inner = {};
+        if (j && typeof j.responseBody === 'string' && j.responseBody) {
+          try { inner = JSON.parse(j.responseBody); } catch (e) { inner = { reply: j.responseBody }; }
+        }
+        var code = (j && j.responseStatusCode) || 0;
+        return { ok: r.ok && code < 400 && !!inner.reply, j: inner };
+      });
+    });
+  }
   var STORE = 'rafiq.ai.v1';
   var MAX_KEEP = 40;
 
@@ -209,13 +240,7 @@
 
     var history = state.msgs.slice(-10).map(function (m) { return { role: m.role, text: m.text }; });
 
-    fetch(AI_API, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ message: text, history: history.map(function (m) { return { role: m.role, content: m.text }; }) })
-    }).then(function (r) {
-      return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; });
-    }).then(function (out) {
+    askAI(history).then(function (out) {
       typing(false);
       var j = out.j || {};
       var reply = j.reply || (out.ok ? 'معلش، مجاش رد. جرب تاني.' : 'المساعد مش متاح دلوقتي. جرب تاني بعد شوية.');
