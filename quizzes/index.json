@@ -637,7 +637,7 @@
   "unitBook": "الدرس 1-1 — تغيرات الحالة (Changes of State)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-1.json",
-  "count": 5,
+  "count": 11,
   "lessonEn": "Changes of State",
   "sections": [
    "ar"
@@ -652,7 +652,7 @@
   "unitBook": "الدرس 1-2 — الاتزان بين السائل والبخار وضغط البخار (Vapour-Liquid Equilibrium and Vapour Pressure)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-2.json",
-  "count": 5,
+  "count": 10,
   "lessonEn": "Vapour-Liquid Equilibrium and Vapour Pressure",
   "sections": [
    "ar"
@@ -667,7 +667,7 @@
   "unitBook": "الدرس 1-3 — منحنى الأطوار (Phase Diagram)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-3.json",
-  "count": 5,
+  "count": 13,
   "lessonEn": "Phase Diagram",
   "sections": [
    "ar"
@@ -682,7 +682,7 @@
   "unitBook": "الدرس 1-4 — قوانين الغازات (Gas Laws)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-4.json",
-  "count": 5,
+  "count": 13,
   "lessonEn": "Gas Laws",
   "sections": [
    "ar"
@@ -697,7 +697,7 @@
   "unitBook": "الدرس 1-5 — Ideal Gas Equation",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-5.json",
-  "count": 5,
+  "count": 10,
   "lessonEn": "Ideal Gas Equation",
   "sections": [
    "ar"
@@ -712,7 +712,7 @@
   "unitBook": "الدرس 1-6 — Total Pressure and Partial Pressure",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-6.json",
-  "count": 5,
+  "count": 10,
   "lessonEn": "Total Pressure and Partial Pressure",
   "sections": [
    "ar"
@@ -727,7 +727,7 @@
   "unitBook": "الدرس 1-7 — Ideal Gas and Real Gas",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-7.json",
-  "count": 5,
+  "count": 12,
   "lessonEn": "Ideal Gas and Real Gas",
   "sections": [
    "ar"
@@ -742,7 +742,7 @@
   "unitBook": "الدرس 1-8 — Properties of Solutions",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-8.json",
-  "count": 5,
+  "count": 13,
   "lessonEn": "Properties of Solutions",
   "sections": [
    "ar"
@@ -757,7 +757,7 @@
   "unitBook": "الدرس 1-9 — Boiling Point Elevation and Freezing Point Depression",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-9.json",
-  "count": 5,
+  "count": 8,
   "lessonEn": "Boiling Point Elevation and Freezing Point Depression",
   "sections": [
    "ar"
@@ -772,7 +772,7 @@
   "unitBook": "الدرس 1-10 — Osmotic Pressure",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-10.json",
-  "count": 5,
+  "count": 7,
   "lessonEn": "Osmotic Pressure",
   "sections": [
    "ar"
@@ -802,7 +802,7 @@
   "unitBook": "الدرس 1-12 — Structure of Metallic Crystals",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-12.json",
-  "count": 5,
+  "count": 10,
   "lessonEn": "Structure of Metallic Crystals",
   "sections": [
    "ar"
@@ -817,7 +817,7 @@
   "unitBook": "الدرس 1-13 — Structure of Ionic Crystals",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-1-13.json",
-  "count": 5,
+  "count": 9,
   "lessonEn": "Structure of Ionic Crystals",
   "sections": [
    "ar"
@@ -832,7 +832,7 @@
   "unitBook": "الدرس 2-1 — Chemical Reactions and Enthalpy Changes",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-1.json",
-  "count": 5,
+  "count": 7,
   "lessonEn": "Chemical Reactions and Enthalpy Changes",
   "sections": [
    "ar"
@@ -847,7 +847,7 @@
   "unitBook": "الدرس 2-2 — Hess’s Law",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-2.json",
-  "count": 5,
+  "count": 11,
   "lessonEn": "Hess’s Law",
   "sections": [
    "ar"
@@ -862,7 +862,7 @@
   "unitBook": "الدرس 2-3 — Electrochemical Cell (1) (Daniell Cell)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-3.json",
-  "count": 5,
+  "count": 7,
   "lessonEn": "Electrochemical Cell (1) (Daniell Cell)",
   "sections": [
    "ar"
@@ -892,7 +892,7 @@
   "unitBook": "الدرس 2-5 — Electrolysis (1) (Reactions at Electrodes)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-5.json",
-  "count": 5,
+  "count": 7,
   "lessonEn": "Electrolysis (1) (Reactions at Electrodes)",
   "sections": [
    "ar"
@@ -907,7 +907,7 @@
   "unitBook": "الدرس 2-6 — Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-6.json",
-  "count": 5,
+  "count": 19,
   "lessonEn": "Electrolysis (2) (Quantity of Electricity, Two Electrolytic Cells)",
   "sections": [
    "ar"
@@ -922,7 +922,7 @@
   "unitBook": "الدرس 2-7 — Rate of Reaction",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-7.json",
-  "count": 5,
+  "count": 11,
   "lessonEn": "Rate of Reaction",
   "sections": [
    "ar"
@@ -937,7 +937,7 @@
   "unitBook": "الدرس 2-8 — Factors Affecting the Rate of Reaction",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-8.json",
-  "count": 5,
+  "count": 12,
   "lessonEn": "Factors Affecting the Rate of Reaction",
   "sections": [
    "ar"
@@ -952,7 +952,7 @@
   "unitBook": "الدرس 2-9 — Chemical Equilibrium",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-9.json",
-  "count": 5,
+  "count": 15,
   "lessonEn": "Chemical Equilibrium",
   "sections": [
    "ar"
@@ -967,7 +967,7 @@
   "unitBook": "الدرس 2-10 — Le Chatelier’s Principle",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-10.json",
-  "count": 5,
+  "count": 15,
   "lessonEn": "Le Chatelier’s Principle",
   "sections": [
    "ar"
@@ -982,7 +982,7 @@
   "unitBook": "الدرس 2-11 — Ionisation Equilibrium",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-11.json",
-  "count": 5,
+  "count": 15,
   "lessonEn": "Ionisation Equilibrium",
   "sections": [
    "ar"
@@ -997,7 +997,7 @@
   "unitBook": "الدرس 2-12 — Salt and Aqueous Solution",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-12.json",
-  "count": 5,
+  "count": 15,
   "lessonEn": "Salt and Aqueous Solution",
   "sections": [
    "ar"
@@ -1012,7 +1012,7 @@
   "unitBook": "الدرس 2-13 — Solubility Product",
   "book": "الكيمياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/chemistry-2-13.json",
-  "count": 5,
+  "count": 15,
   "lessonEn": "Solubility Product",
   "sections": [
    "ar"
