@@ -14,7 +14,7 @@
   /* لو الرابط دالة Appwrite: بنغلّف الطلب جوه body وبنطلب تنفيذ متزامن.
      لو رابط خدمة عادية: بنبعت الرسائل على طول. */
   function askAI(messages) {
-    var payload = { messages: messages, model: (modelSel && modelSel.value) || 'fast' };
+    var payload = { messages: messages, model: curModel || 'fast' };
     if (!AI_FN) {
       return fetch(AI_API, {
         method: 'POST',
@@ -103,8 +103,31 @@
     '.rai-ic.on{background:linear-gradient(180deg,var(--gold-light),var(--gold));color:#171307;border-color:transparent}' +
     '.rai-ic.rec{background:#c0392b;color:#fff;border-color:transparent;animation:rai-pulse 1.15s ease-out infinite}' +
     '@keyframes rai-pulse{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.55)}50%{box-shadow:0 0 0 9px rgba(192,57,43,0)}}' +
-    '.rai-modelbar{display:flex;align-items:center;gap:8px;justify-content:flex-end;padding:6px 12px 0;font-size:12px;opacity:.85}' +
-    '.rai-model{border:1px solid var(--line);border-radius:9px;background:var(--card);color:inherit;padding:4px 8px;font:inherit;font-size:12px;max-width:100%}' +
+    '.rai-modelbar{position:relative;display:flex;align-items:center;gap:8px;justify-content:flex-start;padding:6px 12px 0;font-size:12px}' +
+    '.rai-mbtn{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;border:1px solid var(--line);border-radius:12px;' +
+    'background:var(--card);color:inherit;font:inherit;padding:6px 10px;cursor:pointer;text-align:start}' +
+    '.rai-mbtn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}' +
+    '.rai-mbtn .rai-mlogo{width:26px;height:26px;flex:0 0 26px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(212,175,55,.12)}' +
+    '.rai-mbtn .rai-mlogo svg{width:18px;height:18px;display:block}' +
+    '.rai-mtxt{display:flex;flex-direction:column;line-height:1.35;min-width:0;flex:1}' +
+    '.rai-mtxt b{font-size:13px;font-weight:800;color:var(--text)}' +
+    '.rai-mtxt small{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
+    '.rai-mcaret{font-size:11px;color:var(--muted);transition:transform .15s}' +
+    '.rai-mbtn[aria-expanded="true"] .rai-mcaret{transform:rotate(180deg)}' +
+    '.rai-mlist{position:absolute;inset-inline:12px;bottom:calc(100% + 6px);z-index:80;background:var(--bg-2);' +
+    'border:1px solid var(--line);border-radius:14px;box-shadow:0 22px 50px -20px rgba(0,0,0,.85);padding:6px;' +
+    'max-height:min(58vh,300px);overflow:auto;direction:rtl;text-align:right}' +
+    '.rai-mlist[hidden]{display:none}' +
+    '.rai-mopt{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;border:0;border-radius:10px;' +
+    'background:transparent;color:inherit;font:inherit;padding:6px 8px;cursor:pointer;text-align:start}' +
+    '.rai-mopt:hover{background:rgba(255,255,255,.05)}' +
+    '.rai-mopt[aria-selected="true"]{background:rgba(212,175,55,.14);box-shadow:inset 0 0 0 1px rgba(212,175,55,.45)}' +
+    '.rai-mopt .rai-mlogo{width:26px;height:26px;flex:0 0 26px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(212,175,55,.12)}' +
+    '.rai-mopt .rai-mlogo svg{width:18px;height:18px;display:block}' +
+    '.rai-mopt .rai-mtxt b{font-size:12.5px;font-weight:700}' +
+    '.rai-mopt .rai-mtxt small{font-size:11px;color:var(--muted)}' +
+    '.rai-mcheck{width:18px;flex:0 0 18px;color:var(--gold);font-size:14px;font-weight:900;text-align:center;opacity:0}' +
+    '.rai-mopt[aria-selected="true"] .rai-mcheck{opacity:1}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
     '.rai-plan h4{margin:0;padding:10px 12px;font-size:13.5px;color:var(--gold-light);border-bottom:1px solid var(--line-soft)}' +
     '.rai-plan table{width:100%;border-collapse:collapse;font-size:12.5px}' +
@@ -168,13 +191,14 @@
     '<button class="rai-x" type="button" aria-label="قفل">×</button></div></div>' +
     '<div class="rai-body" id="rai-body"></div>' +
     '<div class="rai-chips" id="rai-chips"></div>' +
-    '<div class="rai-modelbar"><label for="rai-model">الموديل</label>' +
-    '<select id="rai-model" class="rai-model">' +
-      '<option value="fast">سريع — Gemini 3.5 Flash Lite</option>' +
-      '<option value="smart">أدق — Gemini 3 Flash</option>' +
-      '<option value="newest">أحدث — Gemini 3.8 Flash (تجريبي)</option>' +
-      '<option value="groq">Groq — gpt-oss-120b</option>' +
-    '</select></div>' +
+    '<div class="rai-modelbar" id="rai-modelbar">' +
+      '<button type="button" class="rai-mbtn" id="rai-mbtn" aria-haspopup="listbox" aria-expanded="false" aria-label="اختار الموديل">' +
+        '<span class="rai-mlogo" id="rai-mlogo"></span>' +
+        '<span class="rai-mtxt"><b id="rai-mlabel">سريع</b><small id="rai-mreal">Gemini 3.5 Flash Lite</small></span>' +
+        '<span class="rai-mcaret">▲</span>' +
+      '</button>' +
+      '<div class="rai-mlist" id="rai-mlist" role="listbox" aria-label="الموديلات" hidden></div>' +
+    '</div>' +
     '<div class="rai-foot"><button class="rai-ic" id="rai-mic" type="button" aria-label="اتكلم بالصوت" title="اتكلم بالصوت">' + ICON_MIC + '</button>' +
     '<textarea class="rai-in" id="rai-in" rows="1" placeholder="اكتب سؤالك…"></textarea>' +
     '<button class="rai-send" id="rai-send" type="button">ابعت</button></div>';
@@ -196,17 +220,89 @@
   var input = panel.querySelector('#rai-in');
   var sendBtn = panel.querySelector('#rai-send');
   var chips = panel.querySelector('#rai-chips');
-  var modelSel = panel.querySelector('#rai-model');
+  var modelBtn = panel.querySelector('#rai-mbtn');
+  var modelList = panel.querySelector('#rai-mlist');
+  var modelLogo = panel.querySelector('#rai-mlogo');
+  var modelLabel = panel.querySelector('#rai-mlabel');
+  var modelReal = panel.querySelector('#rai-mreal');
   var micBtn = panel.querySelector('#rai-mic');
   var ttsBtn = panel.querySelector('#rai-tts');
   var MODEL_KEY = 'rafiq.ai.model';
-  try {
-    var savedModel = localStorage.getItem(MODEL_KEY);
-    if (savedModel === 'fast' || savedModel === 'smart' || savedModel === 'newest' || savedModel === 'groq') modelSel.value = savedModel;
-  } catch (e) {}
-  modelSel.addEventListener('change', function () {
-    try { localStorage.setItem(MODEL_KEY, modelSel.value); } catch (e) {}
+  var curModel = 'fast';
+  /* شعارات inline عشان تشتغل أوفلاين */
+  var LOGO_GEMINI = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+    '<defs><linearGradient id="rai-gem" x1="0" y1="0" x2="1" y2="1">' +
+    '<stop offset="0" stop-color="#8ab4f8"/><stop offset=".5" stop-color="#c58af9"/><stop offset="1" stop-color="#f6aea9"/>' +
+    '</linearGradient></defs>' +
+    '<path fill="url(#rai-gem)" d="M12 2.2c.5 3.9 2.4 6.6 6.3 8.1-3.9 1.5-5.8 4.2-6.3 8.1-.5-3.9-2.4-6.6-6.3-8.1 3.9-1.5 5.8-4.2 6.3-8.1Z"/>' +
+    '<path fill="url(#rai-gem)" opacity=".65" d="M18.6 15.4c.25 1.95 1.2 3.3 3.15 4.05-1.95.75-2.9 2.1-3.15 4.05-.25-1.95-1.2-3.3-3.15-4.05 1.95-.75 2.9-2.1 3.15-4.05Z" transform="translate(-1.6 -3.2) scale(.85)"/></svg>';
+  var LOGO_GROQ = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+    '<path fill="#f55036" d="M13.6 2 4.9 13.4h5.2L9.3 22l8.9-11.7h-5.3L13.6 2Z"/></svg>';
+  var MODELS = [
+    { v: 'fast', label: 'سريع', real: 'Gemini 3.5 Flash Lite', brand: 'gemini' },
+    { v: 'smart', label: 'أدق', real: 'Gemini 3 Flash', brand: 'gemini' },
+    { v: 'newest', label: 'أحدث', real: 'Gemini 3.8 Flash (تجريبي)', brand: 'gemini' },
+    { v: 'groq', label: 'Groq', real: 'gpt-oss-120b', brand: 'groq' }
+  ];
+  function modelById(v) {
+    for (var i = 0; i < MODELS.length; i++) if (MODELS[i].v === v) return MODELS[i];
+    return MODELS[0];
+  }
+  function modelLogoHTML(brand) { return brand === 'groq' ? LOGO_GROQ : LOGO_GEMINI; }
+  MODELS.forEach(function (m) {
+    var opt = document.createElement('button');
+    opt.type = 'button';
+    opt.className = 'rai-mopt';
+    opt.setAttribute('role', 'option');
+    opt.setAttribute('data-v', m.v);
+    opt.innerHTML = '<span class="rai-mlogo">' + modelLogoHTML(m.brand) + '</span>' +
+      '<span class="rai-mtxt"><b>' + m.label + '</b><small>' + m.real + '</small></span>' +
+      '<span class="rai-mcheck">✓</span>';
+    opt.addEventListener('click', function (ev) {
+      ev.stopPropagation();
+      setModel(m.v);
+      closeModelList();
+    });
+    modelList.appendChild(opt);
   });
+  function setModel(v, silent) {
+    var m = modelById(v);
+    curModel = m.v;
+    modelLogo.innerHTML = modelLogoHTML(m.brand);
+    modelLabel.textContent = m.label;
+    modelReal.textContent = m.real;
+    Array.prototype.forEach.call(modelList.children, function (el) {
+      el.setAttribute('aria-selected', el.getAttribute('data-v') === m.v ? 'true' : 'false');
+    });
+    if (!silent) { try { localStorage.setItem(MODEL_KEY, m.v); } catch (e) {} }
+  }
+  function openModelList() {
+    modelList.hidden = false;
+    modelBtn.setAttribute('aria-expanded', 'true');
+    var sel = modelList.querySelector('[aria-selected="true"]');
+    if (sel && sel.scrollIntoView) sel.scrollIntoView({ block: 'nearest' });
+  }
+  function closeModelList() {
+    modelList.hidden = true;
+    modelBtn.setAttribute('aria-expanded', 'false');
+  }
+  modelBtn.addEventListener('click', function (ev) {
+    ev.stopPropagation();
+    if (modelList.hidden) openModelList(); else closeModelList();
+  });
+  document.addEventListener('click', function (ev) {
+    if (modelList.hidden) return;
+    if (panel.contains(ev.target)) return;
+    closeModelList();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !modelList.hidden) closeModelList();
+  });
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem(MODEL_KEY); } catch (e) {}
+    setModel(saved || 'fast', true);
+  })();
 
   /* ================= مخططات SVG ================= */
   function cv(n, fb) {
