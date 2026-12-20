@@ -230,8 +230,12 @@
   if (pageHost) {
     pageHost.appendChild(panel);
     panel.classList.add('rai-page');
-    btn.href = '#assistant';
-    btn.removeAttribute('type');
+    btn.setAttribute('role', 'link');
+    btn.setAttribute('tabindex', '0');
+    btn.addEventListener('click', function () { location.hash = '#assistant'; });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); location.hash = '#assistant'; }
+    });
   } else {
     document.body.appendChild(panel);
   }
