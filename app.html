@@ -3699,10 +3699,15 @@ window.__CONTENT__ = {
   function bookqPick(list) {
     if (!list || !list.length) return null;
     var want = bookqSection();
+    /* الأولوية للصف اللي ليه sections مطابقة لقسم الطالب، وبعدها الصفوف
+       القديمة اللي مفيهاش sections (زي programming-1..14)، وأخيرًا أول صف. */
     for (var i = 0; i < list.length; i++) {
       var sec = list[i].sections;
-      if (!sec || !sec.length) return list[i];
-      if (sec.indexOf(want) !== -1) return list[i];
+      if (sec && sec.length && sec.indexOf(want) !== -1) return list[i];
+    }
+    for (var j = 0; j < list.length; j++) {
+      var sec2 = list[j].sections;
+      if (!sec2 || !sec2.length) return list[j];
     }
     return list[0];
   }
