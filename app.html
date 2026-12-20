@@ -8993,7 +8993,7 @@ if ("serviceWorker" in navigator) {
     "#view-certificate .request-card,#view-certificate .note,#pf-cert{display:none!important}" +
     "#rb3{display:grid;gap:12px;max-width:680px;margin:0 auto}" +
     "#rb3 label{display:grid;gap:6px;font-weight:600}" +
-    "#rb3 select{padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.45);background:#141414;color:#f5f5f5;font:inherit}" +
+    "#rb3 select,#rb3 input[type=text]{padding:10px 12px;border-radius:10px;border:1px solid rgba(212,175,55,.45);background:#141414;color:#f5f5f5;font:inherit;width:100%}" +
     "#rb3 .rb3-name{padding:10px 12px;border-radius:10px;border:1px dashed rgba(212,175,55,.55);color:#e8c86a;font-weight:700}" +
     "#rb3 canvas{width:100%;height:auto;border-radius:14px;border:1px solid rgba(212,175,55,.35);display:block;background:#0a0a0a}" +
     "#rb3 .rb3-row{display:grid;gap:10px;grid-template-columns:1fr 1fr}" +
@@ -9011,7 +9011,7 @@ if ("serviceWorker" in navigator) {
   });
 
   var head = v.querySelector(".page-head p");
-  if (head) head.textContent = "استخرج شهادتك بنفسك: اسمك من حسابك، اختار المادة، والشهادة تطلع لك على طول وتنزّلها صورة PNG.";
+  if (head) head.textContent = "اكتب اسمك زي ما تحب يطلع على الشهادة، اختار المادة، والشهادة تطلع لك على طول وتنزّلها صورة PNG.";
 
   var SUBS = [
     ["arabic", "اللغة العربية"], ["english", "English"], ["history", "التاريخ"],
@@ -9022,10 +9022,6 @@ if ("serviceWorker" in navigator) {
   ];
   var AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
 
-  function myName() {
-    try { if (window.RAFIQ && window.RAFIQ.myName) return String(window.RAFIQ.myName() || "").trim(); } catch (e) {}
-    return "";
-  }
   function todayAr() {
     var d = new Date();
     return d.getDate() + " " + AR_MONTHS[d.getMonth()] + " " + d.getFullYear();
@@ -9034,7 +9030,7 @@ if ("serviceWorker" in navigator) {
   var wrap = document.createElement("div");
   wrap.id = "rb3";
   wrap.innerHTML =
-    '<label>الاسم على الشهادة<div class="rb3-name" id="rb3-name">—</div></label>' +
+    '<label>الاسم على الشهادة<input id="rb3-name" type="text" maxlength="60" autocomplete="off" placeholder="اكتب اسمك زي ما تحب يطلع على الشهادة" /></label>' +
     '<div class="rb3-row">' +
       '<label>المادة<select id="rb3-subj">' + SUBS.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + "</option>"; }).join("") + "</select></label>" +
       '<label>التاريخ<div class="rb3-name" id="rb3-date">' + todayAr() + "</div></label>" +
@@ -9052,13 +9048,9 @@ if ("serviceWorker" in navigator) {
   var againBtn = document.getElementById("rb3-again");
   var note = document.getElementById("rb3-note");
 
-  function paintName() {
-    var n = myName();
-    nameEl.textContent = n || "—";
-    if (!n) nameEl.textContent = "سجّل دخولك الأول عشان اسمك يطلع على الشهادة";
-  }
-  paintName();
-  setInterval(paintName, 2000);
+  function nameOk() { return String(nameEl.value || "").trim().length >= 2; }
+  goBtn.disabled = true;
+  nameEl.addEventListener("input", function () { goBtn.disabled = !nameOk(); });
 
   function logoImage() {
     return new Promise(function (res) {
@@ -9210,9 +9202,11 @@ if ("serviceWorker" in navigator) {
   var busy = false;
   function make() {
     if (busy) return;
-    var name = myName();
-    if (!name) {
-      nameEl.textContent = "سجّل دخولك الأول عشان اسمك يطلع على الشهادة";
+    var name = String(nameEl.value || "").trim();
+    if (name.length < 2) {
+      nameEl.focus();
+      nameEl.placeholder = "اكتب اسمك الأول (حرفين على الأقل)";
+      goBtn.disabled = true;
       return;
     }
     var label = subjEl.options[subjEl.selectedIndex].text;
