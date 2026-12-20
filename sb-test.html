@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>اختبار Supabase</title>
+<style>body{font-family:monospace;background:#111;color:#eee;padding:16px;direction:ltr;text-align:left}
+pre{white-space:pre-wrap;font-size:13px}.ok{color:#7bd88f}.bad{color:#ff7b72}</style></head>
+<body><h3>Supabase adapter test</h3><pre id="out">running…</pre>
+<script src="supabase-config.js?v=1"></script>
+<script type="module">
+import { Client, Account, TablesDB, Teams, Query, ID } from "./supabase-adapter.js?v=1";
+const out = document.getElementById("out");
+const log = [];
+const add = (k, v) => { log.push(k + ": " + (typeof v === "string" ? v : JSON.stringify(v))); out.textContent = log.join("\n"); };
+const PW = (new URLSearchParams(location.hash.slice(1))).get("pw") || "";
+const client = new Client();
+const account = new Account(client);
+const db = new TablesDB(client);
+const teams = new Teams(client);
+const CFG = window.RAFIQ_SUPABASE_CONFIG;
+const T = CFG.tables;
+(async () => {
+  try {
+    const res = await db.listRows({ tableId: T.content, queries: [Query.limit(2)] });
+    add("content.anon", { rows: res.rows.length, first: res.rows[0] && res.rows[0].title });
+  } catch (e) { add("content.anon FAIL", e); }
+  try {
+    const tot = await db.listRows({ tableId: T.content, queries: [Query.limit(1)], total: true });
+    add("content.total", tot.total);
+  } catch (e) { add("content.total FAIL", e); }
+  try {
+    if (!PW) throw { code: "skip", message: "no pw in hash" };
+    await account.createEmailPasswordSession({ email: "bdlrahmanwalid10@gmail.com", password: PW });
+    const me = await account.get();
+    add("login", { id: me.$id, email: me.email, name: me.name });
+    const u = await db.getRow({ tableId: T.users, rowId: me.$id });
+    add("users row", { name: u.name, points: u.points, teamCode: u.teamCode, weekKey: u.weekKey });
+    const p = await db.getRow({ tableId: T.publicProfiles, rowId: me.$id });
+    add("profile row", { name: p.name, points: p.points, track: p.track });
+    const tm = await teams.list();
+    add("isAdmin", tm.teams.map(t => t.$id));
+    const rem = await db.listRows({ tableId: T.reminders, queries: [Query.equal("userId", me.$id), Query.limit(5)] });
+    add("reminders", rem.rows.length);
+    const board = await db.listRows({ tableId: T.publicProfiles, queries: [Query.limit(50)] });
+    add("board", board.rows.map(r => r.name + ":" + r.points));
+    const w = await db.updateRow({ tableId: T.users, rowId: me.$id, data: { minutes: (u.minutes || 0) } });
+    add("write ok", { minutes: w.minutes });
+    add("DONE", "all steps above ran");
+  } catch (e) { add("AUTH FAIL", e && (e.message || e.code) ? { code: e.code, msg: e.message } : String(e)); }
+})();
+</script></body></html>
