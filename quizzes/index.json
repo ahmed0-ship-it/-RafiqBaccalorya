@@ -1099,7 +1099,7 @@
   "unitBook": "الدرس 1-7 — Momentum and Impulse",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-7.json",
-  "count": 15,
+  "count": 25,
   "lessonEn": "Momentum and Impulse"
  },
  {
@@ -1111,7 +1111,7 @@
   "unitBook": "الدرس 1-8 — The Law of Conservation of Momentum",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-8.json",
-  "count": 12,
+  "count": 15,
   "lessonEn": "The Law of Conservation of Momentum"
  },
  {
@@ -1123,7 +1123,7 @@
   "unitBook": "الدرس 1-9 — Momentum and Mechanical Energy",
   "book": "الفيزياء — الصف الثاني الثانوي (البكالوريا المصرية) — الجزء الأول",
   "file": "quizzes/physics-1-9.json",
-  "count": 6,
+  "count": 11,
   "lessonEn": "Momentum and Mechanical Energy"
  },
  {
