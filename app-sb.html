@@ -1656,6 +1656,13 @@ button.tch-badge{cursor:pointer}
   </section>
 
   <!-- ============ لوحة التحكم ============ -->
+  <section class="view" id="view-assistant" data-view="assistant" hidden>
+    <div class="page-head">
+      <h1>مساعد رفيق</h1>
+      <p>اسأل في أي مادة، أو قول محاضراتك وأنا أبنيلك خطة المتراكم.</p>
+    </div>
+  </section>
+
   <section class="view" id="view-admin" data-view="admin" hidden>
     <div class="page-head">
       <h1>لوحة التحكم</h1>
@@ -1865,7 +1872,7 @@ window.__CONTENT__ = {
 
   var CONTENT = window.__CONTENT__ || {};
   var LS = "rafiq.bacalorya.v1";
-  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "assess", "team", "leaderboard", "lectures", "lecture", "summaries", "projects", "questions", "mistakes", "certificate", "profile", "admin"];
+  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "assess", "team", "leaderboard", "lectures", "lecture", "summaries", "projects", "questions", "mistakes", "certificate", "profile", "assistant", "admin"];
   var SESSION_GOAL = 25 * 60; // 25 دقيقة
   var PASS_POINTS = 50;
 
@@ -9383,7 +9390,7 @@ if ("serviceWorker" in navigator) {
 <script>/* المساعد على Supabase Edge Function (Gemini أساسي + Groq بديل) */
   window.RAFIQ_AI_API = 'https://ypjibycpnsskbmgdjfka.supabase.co/functions/v1/rafiq-ai';
 </script>
-<script src="ai.js?v=19" defer></script>
+<script src="ai.js?v=20" defer></script>
 <script type="module" src="reminders-sb.js?v=1"></script>
 
 </body>

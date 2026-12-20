@@ -126,6 +126,18 @@
     '.rai-mopt .rai-mtxt small{font-size:11px;color:var(--muted)}' +
     '.rai-mcheck{width:18px;flex:0 0 18px;color:var(--gold);font-size:14px;font-weight:900;text-align:center;opacity:0}' +
     '.rai-mopt[aria-selected="true"] .rai-mcheck{opacity:1}' +
+    /* ===== وضع الصفحة الكاملة ===== */
+    '#rafiq-ai.rai-page{position:static;inset:auto;width:100%;max-width:900px;margin:0 auto;height:auto;' +
+    'max-height:none;border:0;border-radius:0;background:transparent;box-shadow:none;display:flex}' +
+    '#rafiq-ai.rai-page .rai-head{position:static;border-bottom:1px solid var(--line-soft);padding-inline:4px}' +
+    '#rafiq-ai.rai-page .rai-body{overflow:visible;flex:none;min-height:45vh;padding-inline:4px}' +
+    '#rafiq-ai.rai-page .rai-chips{padding-inline:4px}' +
+    '#rafiq-ai.rai-page .rai-modelbar{padding-inline:4px}' +
+    '#rafiq-ai.rai-page .rai-foot{position:sticky;bottom:0;z-index:6;background:var(--bg);' +
+    'border-top:1px solid var(--line-soft);padding-bottom:10px}' +
+    '#rafiq-ai.rai-page .rai-x{display:none}' +
+    '@media (max-width:859px){#rafiq-ai.rai-page .rai-foot{bottom:calc(64px + env(safe-area-inset-bottom))}}' +
+    '@media (min-width:860px){#rafiq-ai.rai-page{margin-top:8px}}' +
     '.rai-plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:8px;background:var(--bg)}' +
     '.rai-plan h4{margin:0;padding:10px 12px;font-size:13.5px;color:var(--gold-light);border-bottom:1px solid var(--line-soft)}' +
     '.rai-plan table{width:100%;border-collapse:collapse;font-size:12.5px}' +
@@ -190,6 +202,7 @@
   if (bellWrap && bellWrap.parentNode) bellWrap.parentNode.insertBefore(btn, bellWrap);
   else if (topbar) topbar.appendChild(btn);
   else btn.hidden = true;   /* صفحة من غير هيدر: مفيش زرار عائم */
+  var pageHost = document.getElementById('view-assistant');
 
   var panel = document.createElement('section');
   panel.id = 'rafiq-ai';
@@ -212,7 +225,14 @@
     '<div class="rai-foot"><button class="rai-ic" id="rai-mic" type="button" aria-label="اتكلم بالصوت" title="اتكلم بالصوت">' + ICON_MIC + '</button>' +
     '<textarea class="rai-in" id="rai-in" rows="1" placeholder="اكتب سؤالك…"></textarea>' +
     '<button class="rai-send" id="rai-send" type="button">ابعت</button></div>';
-  document.body.appendChild(panel);
+  if (pageHost) {
+    pageHost.appendChild(panel);
+    panel.classList.add('rai-page');
+    btn.href = '#assistant';
+    btn.removeAttribute('type');
+  } else {
+    document.body.appendChild(panel);
+  }
 
   var printBox = document.createElement('div');
   printBox.id = 'rafiq-ai-print';
@@ -817,8 +837,14 @@
     if (listening && rec) { try { rec.stop(); } catch (e) {} }
   }
 
-  btn.addEventListener('click', function () { state.open ? closePanel() : openPanel(); });
-  panel.querySelector('.rai-x').addEventListener('click', closePanel);
+  if (!pageHost) {
+    btn.addEventListener('click', function () { state.open ? closePanel() : openPanel(); });
+    panel.querySelector('.rai-x').addEventListener('click', closePanel);
+  } else {
+    /* في وضع الصفحة: الأيقونة بتنقل على #assistant، والبانل ظاهر دايمًا */
+    state.open = true;
+    panel.classList.add('on');
+  }
   sendBtn.addEventListener('click', function () { send(input.value); });
   input.addEventListener('input', autoGrow);
   input.addEventListener('keydown', function (e) {
