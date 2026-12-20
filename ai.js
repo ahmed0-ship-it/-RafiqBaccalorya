@@ -911,12 +911,18 @@
   /* عمود الشات بياخد المسافة من فوقه لحد آخر الجزء الظاهر من الشاشة،
      ولما الكيبورد يفتح بنقصّ الارتفاع بمقداره — فالخانة تفضل ملزوقة فوقه بالظبط.
      (شغال في المتصفح وفي WebView بتاع الأندرويد، ومن غير fixed لأن أي transform في الأب بيكسره) */
+  function tabBarHeight() {
+    var t = document.querySelector('.tabbar');
+    if (!t) return 0;
+    var r = t.getBoundingClientRect();
+    return r.height > 4 ? Math.round(r.height) : 0;
+  }
   function applyKeyboard() {
     if (!pageHost) return;
     var kb = kbHeight();
     var top = Math.round(panel.getBoundingClientRect().top + (window.scrollY || 0));
-    /* الكيبورد مقفول: نسيب مساحة شريط التابات (موبايل) — مفتوح: مساحة صغيرة فوق الكيبورد */
-    var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? 80 : 14);
+    /* الكيبورد مقفول: الخانة تلزق في شريط التابات بالظبط (من غير أي فراغ) — مفتوح: 6px فوق الكيبورد */
+    var inset = kb > 40 ? 6 : (window.innerWidth < 860 ? tabBarHeight() : 14);
     var avail = Math.max(240, window.innerHeight - kb - top - inset);
     panel.style.height = avail + 'px';
     panel.style.maxHeight = avail + 'px';
