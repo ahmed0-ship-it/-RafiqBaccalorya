@@ -6517,6 +6517,7 @@ function authMsg(err) {
   if (c === "rafiq/no-email") return "حساب جوجل ده مش فيه إيميل — جرّب حساب تاني.";
   if (c === "rafiq/no-config") return "إعدادات Appwrite لسه مش متظبطة — املا ملف appwrite-config.js بقيم مشروعك.";
   if (type === "user_already_exists" || /already exists/i.test(msg)) return "الإيميل ده متسجل قبل كده — جرّب تسجيل الدخول.";
+  if (type === "email_not_confirmed" || /email not confirmed|not confirmed/i.test(msg)) return "الإيميل لسه مش متأكد — افتح لينك التأكيد اللي بعتناه على إيميلك الأول، وبعدها ادخل.";
   if (type === "user_password_mismatch" || /old password/i.test(msg)) return "كلمة السر الحالية غلط.";
   if (type === "user_password_length" || type === "user_password_recently_used" || /password.*(least|length)/i.test(msg)) return "كلمة السر قصيرة — لازم ٨ حروف على الأقل.";
   if (type === "user_invalid_credentials" || type === "user_unauthorized") return "الإيميل أو كلمة السر غلط.";
@@ -6741,6 +6742,12 @@ function awApi() {
     signIn(email, pass) {
       return account.createEmailPasswordSession({ email: email, password: pass }).then(afterSession);
     },
+    signUp(opts) {
+      return account.signUp(opts).then(function (res) {
+        if (!res || res.needsConfirm) return res;
+        return afterSession().then(function () { return res; });
+      });
+    },
     currentUser() { return current; },
     hasPassword() { return !!(current && current.hasPassword); },
     setPassword(pass, oldPass) {
@@ -6903,6 +6910,7 @@ function mockApi() {
   return {
     onChange(f) { cb = f; fire(); },
     signIn(email) { M.user = M.user || { uid: "u-demo", name: "طالب تجريبي", email: email }; fire(); return Promise.resolve(M.user); },
+    signUp(opts) { return Promise.resolve({ needsConfirm: false }); },
     signInGoogle() { return Promise.resolve(null); },
     redirectResult() { return Promise.resolve(null); },
     claimEmail() { return Promise.resolve(true); },
@@ -7147,6 +7155,7 @@ const GOOGLE_G = '<svg viewBox="0 0 48 48" aria-hidden="true">' +
   '<path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
 
 function authFormHTML() {
+  if (S.authMode === "signup") return signupFormHTML();
   return '<div class="gsi">' +
       '<button type="button" class="btn-gsi" id="gsi-btn">' + GOOGLE_G + '<span>الدخول بحساب جوجل</span></button>' +
       '<p class="gsi-note">لو حسابك بجوجل، دوس «الدخول بحساب جوجل».</p>' +
@@ -7154,8 +7163,21 @@ function authFormHTML() {
       '<form class="form-grid single" id="gate-form" autocomplete="on">' +
         '<label class="field"><span>اسم المستخدم (الإيميل)</span><input id="au-email" type="email" dir="ltr" autocomplete="username" placeholder="you@example.com"></label>' +
         '<label class="field"><span>كلمة السر</span><input id="au-pass" type="password" dir="ltr" autocomplete="current-password" placeholder="٨ حروف على الأقل"></label>' +
-        '<button class="btn btn-gold" type="submit">الدخول باستخدام الهاتف</button>' +
+        '<button class="btn btn-gold" type="submit" data-label="الدخول باستخدام الهاتف">الدخول باستخدام الهاتف</button>' +
       '</form>' +
+      '<p class="gsi-note" style="margin-top:14px">مفيش حساب؟ <button type="button" data-authmode="signup" style="background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">اعمل حساب جديد</button></p>' +
+    '</div>' + msgBox();
+}
+
+function signupFormHTML() {
+  return '<div class="gsi">' +
+      '<form class="form-grid single" id="gate-signup" autocomplete="on">' +
+        '<label class="field"><span>الإيميل</span><input id="su-email" type="email" dir="ltr" autocomplete="email" placeholder="you@example.com"></label>' +
+        '<label class="field"><span>كلمة السر</span><input id="su-pass" type="password" dir="ltr" autocomplete="new-password" placeholder="٨ حروف على الأقل"></label>' +
+        '<label class="field"><span>كلمة السر تاني</span><input id="su-pass2" type="password" dir="ltr" autocomplete="new-password" placeholder="اكتبها تاني"></label>' +
+        '<button class="btn btn-gold" type="submit" data-label="اعمل الحساب">اعمل الحساب</button>' +
+      '</form>' +
+      '<p class="gsi-note" style="margin-top:14px">عندك حساب؟ <button type="button" data-authmode="signin" style="background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">ادخل من هنا</button></p>' +
     '</div>' + msgBox();
 }
 
@@ -7474,8 +7496,8 @@ function setBusy(b) {
     const lab = gsi.querySelector("span");
     if (lab) lab.textContent = b ? "بنجهّز الدخول…" : "الدخول بحساب جوجل";
   }
-  const btn = document.querySelector("#gate-form button[type=submit], #auth-form button[type=submit]");
-  if (btn) { btn.disabled = b; btn.textContent = b ? "لحظة…" : "الدخول باستخدام الهاتف"; }
+  const btn = document.querySelector("#gate-form button[type=submit], #gate-signup button[type=submit], #auth-form button[type=submit]");
+  if (btn) { btn.disabled = b; btn.textContent = b ? "لحظة…" : (btn.getAttribute("data-label") || "الدخول باستخدام الهاتف"); }
 }
 
 function doAuth(f) {
@@ -7490,6 +7512,30 @@ function doAuth(f) {
   api.signIn(email, pass)
     .then(() => { S.ok = "أهلاً بيك ✓"; setBusy(false); renderAll(); })
     .catch((err) => { S.err = authMsg(err); setBusy(false); refreshAuth(); });
+}
+
+function doSignup(f) {
+  const email = ((f.querySelector("#su-email").value) || "").trim();
+  const pass = (f.querySelector("#su-pass").value) || "";
+  const pass2 = (f.querySelector("#su-pass2").value) || "";
+  S.err = ""; S.ok = "";
+  if (!email || !pass) { S.err = "اكتب الإيميل وكلمة السر."; refreshAuth(); return; }
+  if (pass.length < 8) { S.err = "كلمة السر لازم ٨ حروف على الأقل."; refreshAuth(); return; }
+  if (pass !== pass2) { S.err = "كلمة السر مش متطابقة."; refreshAuth(); return; }
+  setBusy(true);
+  api.signUp({ email: email, password: pass })
+    .then(function (res) {
+      setBusy(false);
+      if (res && res.needsConfirm) {
+        S.authMode = "signin";
+        S.ok = "اتعمل الحساب ✓ بعتنالك لينك تأكيد على إيميلك — افتحه وبعدها ادخل.";
+        refreshAuth();
+        return;
+      }
+      S.ok = "اتعمل الحساب ✓";
+      renderAll();
+    })
+    .catch(function (err) { setBusy(false); S.err = authMsg(err); refreshAuth(); });
 }
 
 /* لو جوجل مش بيفتح (متصفح جوه تطبيق أو WebView): بديل واضح بدل زرار ميت */
@@ -7566,9 +7612,10 @@ function copyText(text) {
 }
 
 document.addEventListener("click", function (e) {
-  const t = e.target && e.target.closest ? e.target.closest("#gsi-btn,[data-ausdel],#aus-retry,[data-tab],[data-copy],#au-out,#team-leave,[data-section],[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],[data-asec],[data-aspec],#stats-retry") : null;
+  const t = e.target && e.target.closest ? e.target.closest("#gsi-btn,[data-ausdel],#aus-retry,[data-tab],[data-copy],#au-out,#team-leave,[data-section],[data-track],[data-spec],#setup-save,#setup-cancel,#change-track,#board-retry,[data-atype],[data-aedit],[data-adel],#af-cancel,[data-atrack],[data-asec],[data-aspec],#stats-retry,[data-authmode]") : null;
   if (!t) return;
   if (t.id === "gsi-btn") { doGoogle(); return; }
+  if (t.hasAttribute("data-authmode")) { S.authMode = t.getAttribute("data-authmode"); S.err = ""; S.ok = ""; refreshAuth(); return; }
   if (t.hasAttribute("data-ausdel")) {
     ausDelete(t.getAttribute("data-ausdel"), t.getAttribute("data-ausmail"), t.getAttribute("data-ausname"));
     return;
@@ -7688,6 +7735,7 @@ document.addEventListener("submit", function (e) {
   const f = e.target;
   if (!f || !f.id) return;
   if (f.id === "auth-form" || f.id === "gate-form") { e.preventDefault(); doAuth(f); }
+  else if (f.id === "gate-signup") { e.preventDefault(); doSignup(f); }
   else if (f.id === "team-create") { e.preventDefault(); doCreate(f); }
   else if (f.id === "team-join") { e.preventDefault(); doJoin(f); }
   else if (f.id === "admin-form") { e.preventDefault(); saveAdminForm(f); }
@@ -9391,7 +9439,7 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 <script>/* المساعد على Supabase Edge Function (Gemini أساسي + Groq بديل) */
-  window.RAFIQ_AI_API = 'https://ypjibycpnsskbmgdjfka.supabase.co/functions/v1/rafiq-ai';
+  window.RAFIQ_AI_API = 'https://skhnhdlhmhfhsctgmsgg.supabase.co/functions/v1/rafiq-ai';
 </script>
 <script src="ai.js?v=57" defer></script>
 <script type="module" src="reminders-sb.js?v=1"></script>

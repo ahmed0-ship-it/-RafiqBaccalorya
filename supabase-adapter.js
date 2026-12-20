@@ -148,6 +148,28 @@ class Account {
     return { $id: (j.user && j.user.id) || "", userId: (j.user && j.user.id) || "" };
   }
 
+  /* إنشاء حساب جديد بإيميل وكلمة سر */
+  async signUp(opts) {
+    const o = opts || {};
+    const r = await fetch(BASE + "/auth/v1/signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: KEY },
+      body: JSON.stringify({ email: o.email, password: o.password, data: o.data || {} })
+    });
+    const j = await r.json().catch(function () { return {}; });
+    if (!r.ok) throw errOf(r.status, j, "signup failed");
+    if (j && j.access_token) {
+      writeSession({
+        access_token: j.access_token,
+        refresh_token: j.refresh_token,
+        expires_at: Date.now() + ((j.expires_in || 3600) * 1000),
+        user: j.user || null
+      });
+      return { $id: (j.user && j.user.id) || "", needsConfirm: false };
+    }
+    return { $id: (j && (j.id || (j.user && j.user.id))) || "", needsConfirm: true };
+  }
+
   /* الدخول بجوجل: بنروح لصفحة Supabase authorize وهي ترجّع لنا الجلسة في الـhash */
   createOAuth2Session(opts) {
     var o = opts || {};
