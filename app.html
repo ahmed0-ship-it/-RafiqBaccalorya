@@ -6138,7 +6138,9 @@ window.__CONTENT__ = {
     if (CARD.i >= list.length) CARD.i = 0;
     var c = list[CARD.i];
     var subs = [], seen = {};
-    all.forEach(function (x) { if (!seen[x.subject]) { seen[x.subject] = 1; subs.push(x.subject); } });
+    all.forEach(function (x) { 
+               if (!subjAllowed(x.subject || "")) return;
+               if (!seen[x.subject]) { seen[x.subject] = 1; subs.push(x.subject); } });
     var h = '<div class="chips" style="margin-bottom:14px">' +
       '<button type="button" class="chip' + (CARD.subj === "all" ? " active" : "") + '" data-card-subj="all">الكل</button>' +
       subs.map(function (s) {
