@@ -3094,6 +3094,8 @@ window.__CONTENT__ = {
     setMe: function (n) { ME_NAME = String(n || ""); },
     myName: function () { return ME_NAME; },
     setTrack: setTrackCache,
+    subjAllowed: function (id) { return subjAllowed(id); },
+    subjectsList: function () { return subjectsList(); },
     toast: toast,
     icon: svg,
     esc: esc
@@ -6465,7 +6467,7 @@ const CONTENT = window.__CONTENT__ || {};
 function tracksMap() { return (window.TRACKS && window.TRACKS.tracks) || {}; }
 /* أقسام المنصة: عربي ولا لغات */
 const SECTIONS = [{ id: "ar", name: "عربي" }, { id: "lang", name: "لغات" }];
-/* مواد اللغات: طالب قسم «لغات» بيشوفها مهما كان مساره */
+/* مواد اللغات: طالب قسم «لغات» بيشوف لغة تخصصه بس (اللي اختارها من «حسابي») */
 const LANG_SUBJECTS = ["french", "german", "italian"];
 function sectionName(k) {
   for (let i = 0; i < SECTIONS.length; i++) if (SECTIONS[i].id === k) return SECTIONS[i].name;
@@ -6476,8 +6478,8 @@ function commonList() { return (window.TRACKS && window.TRACKS.common) || []; }
 /* المواد الأساسية + المواد المشتركة (الثقافة المالية) + مادة التخصص، من غير تكرار */
 function studentSubjects(spec) {
   const out = [];
-  const sec = secNorm(S && S.section);
-  basicsList().concat(commonList()).concat(spec ? [spec] : []).concat(sec === "lang" ? LANG_SUBJECTS : []).forEach(function (id) {
+  /* اللغات بتيجي من تخصص الطالب نفسه — مفيش إضافة تلقائية لكل لغات القسم */
+  basicsList().concat(commonList()).concat(spec ? [spec] : []).forEach(function (id) {
     if (id && out.indexOf(id) === -1) out.push(id);
   });
   return out;
@@ -7079,7 +7081,7 @@ function handleUser(u) {
     renderAll();
     syncRoute();
     refreshContent(true);
-    if (hasTracks() && !S.track) showSetup(false);
+    if (hasTracks() && (!S.track || !S.spec)) showSetup(false);
     return syncNow(true);
   }).catch((e) => {
     if (e && e.code === "rafiq/email-taken") {
@@ -7305,7 +7307,7 @@ function renderAccount() {
       '<button type="button" class="btn btn-ghost" id="au-out">' + icon("logout") + ' خروج</button>' +
     '</div>' +
     (hasTracks() && (S.track || effTrack())
-      ? '<p class="rule">قسمك: <b>' + esc(sectionName(secNorm((effTrack() && effTrack().section) || S.section)) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec)) + '</b>' +
+      ? '<p class="rule">قسمك: <b>' + esc(sectionName(secNorm((effTrack() && effTrack().section) || S.section)) || "مش محدد") + '</b> · مسارك: <b>' + esc(trackName(effTrack() ? effTrack().track : S.track)) + '</b> · التخصص: <b>' + esc(subjectLabel(effTrack() ? effTrack().spec : S.spec) || "مش محدد") + '</b>' +
         ' <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">تغيير</button></p>'
       : (hasTracks() ? '<p class="rule">لسه مختارتش قسمك ومسارك. <button type="button" class="btn btn-ghost" id="change-track" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">اختار قسمك ومسارك</button></p>' : "")) +
     (S.isAdmin ? '<p class="rule"><a class="btn btn-gold" href="#admin" style="margin-top:6px">لوحة التحكم</a> <button type="button" class="btn btn-ghost" id="show-all-toggle" style="margin-inline-start:8px;padding:9px 14px;font-size:12.5px">' + (S.showAll ? "رجّع فلترة مساري" : "عرض كل المواد") + '</button></p>' : "") +
@@ -10253,6 +10255,8 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     cards().forEach(function (c) {
       var s = String(c.subject || ""), les = String(c.kind || "");
       if (!s || !les) return;
+      /* كل طالب بيشوف كروت مواده بس — يعني لغة تخصصه لوحده */
+      if (window.RAFIQ && window.RAFIQ.subjAllowed && !window.RAFIQ.subjAllowed(s)) return;
       g[s] = g[s] || {};
       g[s][les] = g[s][les] || [];
       g[s][les].push(c);
