@@ -1,0 +1,244 @@
+{
+ "id": "french-u2-l1",
+ "subject": "french",
+ "unit": "2",
+ "lesson": "Au magasin de vêtements",
+ "lang": "fr",
+ "unitBook": "Unité 2 — 2.1",
+ "title": "اختبر نفسك — Au magasin de vêtements",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 27–30",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Pourquoi Samir va-t-il au magasin ?",
+   "options": [
+    "Pour acheter un pantalon noir",
+    "Pour acheter une tenue de fête",
+    "Pour acheter une veste bleue",
+    "Pour acheter des chaussures"
+   ],
+   "answer": 1,
+   "explain": "« Il cherche une tenue pour une fête. »",
+   "ar": "سامر رايح المحل عشان يجهّز لبس لحفلة.",
+   "src": "Période 1 — Activité 1, p. 27"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "De quelle couleur est la chemise de Samir ?",
+   "options": [
+    "Bleue",
+    "Rouge",
+    "Blanche",
+    "Noire"
+   ],
+   "answer": 2,
+   "explain": "« Il regarde une chemise blanche… Finalement, Samir choisit la chemise blanche. »",
+   "ar": "القميص اللي اختاره أبيض.",
+   "src": "Période 1 — Activité 1, p. 27"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Que préfère sa sœur ?",
+   "options": [
+    "Une chemise blanche",
+    "Une veste bleue",
+    "Un pantalon noir",
+    "Une robe rouge"
+   ],
+   "answer": 1,
+   "explain": "« Sa sœur préfère une veste bleue. »",
+   "ar": "أخته بتفضّل جاكيت أزرق.",
+   "src": "Période 1 — Activité 1, p. 27"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous cherchez une chemise. Choisissez la bonne question :",
+   "options": [
+    "Quel chemise cherchez-vous ?",
+    "Quelle chemise cherchez-vous ?",
+    "Quels chemise cherchez-vous ?",
+    "Quelles chemise cherchez-vous ?"
+   ],
+   "answer": 1,
+   "explain": "« chemise » est féminin singulier → « Quelle ».",
+   "ar": "chemise مؤنث مفرد، فبنستخدم Quelle.",
+   "src": "Période 2 — Activité 1, p. 28"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous cherchez des pantalons. Choisissez la bonne question :",
+   "options": [
+    "Quel pantalons cherchez-vous ?",
+    "Quelle pantalons cherchez-vous ?",
+    "Quels pantalons cherchez-vous ?",
+    "Quelles pantalons cherchez-vous ?"
+   ],
+   "answer": 2,
+   "explain": "« pantalons » est masculin pluriel → « Quels ».",
+   "ar": "pantalons مذكر جمع، فبنستخدم Quels.",
+   "src": "Période 2 — Activité 1, p. 28"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous cherchez une robe. Choisissez la bonne question :",
+   "options": [
+    "Quel robe préférez-vous ?",
+    "Quelle robe préférez-vous ?",
+    "Quels robe préférez-vous ?",
+    "Quelles robe préférez-vous ?"
+   ],
+   "answer": 1,
+   "explain": "« robe » est féminin singulier → « Quelle ».",
+   "ar": "robe مؤنث مفرد، فبنستخدم Quelle.",
+   "src": "Période 2 — Activité 1, p. 28"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous cherchez des chaussures. Choisissez la bonne question :",
+   "options": [
+    "Quel chaussures voulez-vous ?",
+    "Quelle chaussures voulez-vous ?",
+    "Quels chaussures voulez-vous ?",
+    "Quelles chaussures voulez-vous ?"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » est féminin pluriel → « Quelles ».",
+   "ar": "chaussures مؤنث جمع، فبنستخدم Quelles.",
+   "src": "Période 2 — Activité 1, p. 28"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": ".................... robe préférez-vous ? (Groupe A)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« robe » : féminin singulier → Quelle.",
+   "ar": "robe مؤنث مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 29"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "fr",
+   "q": ".................... pantalons aimez-vous ? (Groupe A)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 2,
+   "explain": "« pantalons » : masculin pluriel → Quels.",
+   "ar": "pantalons مذكر جمع.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 29"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "fr",
+   "q": ".................... chemise choisissez-vous ? (Groupe B)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« chemise » : féminin singulier → Quelle.",
+   "ar": "chemise مؤنث مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 29"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Hazem porte une chemise .................... . (Groupe B)",
+   "options": [
+    "blanc",
+    "blanche",
+    "blancs",
+    "blanches"
+   ],
+   "answer": 1,
+   "explain": "L'adjectif s'accorde avec « chemise » (féminin singulier) → blanche.",
+   "ar": "الصفة بتطابق chemise المؤنث المفرد.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 30"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "fr",
+   "q": ".................... chaussures préférez-vous ? (Groupe C)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » : féminin pluriel → Quelles.",
+   "ar": "chaussures مؤنث جمع.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 30"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous choisissez des chaussures .................... . (Groupe C)",
+   "options": [
+    "noir",
+    "noire",
+    "noirs",
+    "noires"
+   ],
+   "answer": 3,
+   "explain": "L'adjectif s'accorde avec « chaussures » (féminin pluriel) → noires.",
+   "ar": "الصفة بتطابق chaussures المؤنث الجمع.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 30"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Vous préparez votre tenue pour une occasion. Complétez : Pour une fête — Vêtement : … / Couleur : … ; Pour l'école — Vêtement : … / Couleur : … ; Pour une sortie — Vêtement : … / Couleur : … Puis présentez une tenue en une phrase.",
+   "a": "Exemple : Pour une fête : une robe — noire. Pour l'école : un pantalon — bleu. Pour une sortie : un jean — noir. Pour la fête, je porte une robe noire."
+  },
+  {
+   "q": "Vous préparez une tenue pour une sortie avec votre famille. Vous avez une chemise blanche, un pantalon noir, une veste bleue et des chaussures noires. Quelle tenue choisissez-vous ? Pourquoi ?",
+   "a": "Exemple : Je choisis la chemise blanche, le pantalon noir et les chaussures noires. Parce que cette tenue est simple et élégante pour une sortie en famille."
+  },
+  {
+   "q": "Groupe A — Vous allez à une fête. Écrivez deux phrases pour décrire votre tenue.",
+   "a": "Exemple : Pour la fête, je porte une chemise blanche et un pantalon noir. J'ajoute une ceinture noire et des chaussures élégantes."
+  },
+  {
+   "q": "Groupe B — Vous sortez avec votre famille. Écrivez deux phrases pour décrire votre tenue.",
+   "a": "Exemple : Je sors avec ma famille en jean bleu et en tee-shirt blanc. Je mets aussi des baskets confortables."
+  },
+  {
+   "q": "Groupe C — Vous allez au magasin. Écrivez deux phrases pour dire ce que vous achetez.",
+   "a": "Exemple : Au magasin, j'achète une veste bleue et une chemise blanche. J'achète aussi un pantalon noir pour l'école."
+  }
+ ]
+}
