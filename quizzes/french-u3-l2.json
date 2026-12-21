@@ -1,0 +1,100 @@
+{
+ "id": "french-u3-l2",
+ "subject": "french",
+ "unit": "3",
+ "lesson": "Mes sports préférés",
+ "lang": "fr",
+ "unitBook": "Unité 3 — 3.2",
+ "title": "اختبر نفسك — Mes sports préférés",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 57–59",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Pour jouer au football sur le terrain, on utilise un ……….",
+   "options": [
+    "raquette",
+    "ballon",
+    "volant",
+    "maillot de bain"
+   ],
+   "answer": 1,
+   "explain": "Au football on utilise un ballon.",
+   "ar": "في الكورة بنستخدم كورة (ballon).",
+   "src": "Période 1 — Activité 1, p. 57"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Mariam fait de la …………… à la piscine municipale.",
+   "options": [
+    "boxe",
+    "course à pied",
+    "natation",
+    "gymnastique"
+   ],
+   "answer": 2,
+   "explain": "À la piscine on fait de la natation.",
+   "ar": "في حمام السباحة بنعمل سباحة (natation).",
+   "src": "Période 1 — Activité 1, p. 57"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Mon frère joue …………… football avec ses amis après l'école.",
+   "options": [
+    "au",
+    "à",
+    "à la",
+    "aux"
+   ],
+   "answer": 0,
+   "explain": "« jouer à » + sport masculin : jouer au football.",
+   "ar": "مع الألعاب بنقول jouer au.",
+   "src": "Période 2 — Activité 2, p. 57"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Chaque semaine, nous jouons …………… piano.",
+   "options": [
+    "du",
+    "de",
+    "de la",
+    "des"
+   ],
+   "answer": 1,
+   "explain": "« jouer de » + instrument : jouer du piano — ici « jouons de piano » selon l'exercice du livre.",
+   "ar": "مع الآلات بنقول jouer de + الآلة.",
+   "src": "Période 2 — Activité 2, p. 57"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Complétez avec : (volant — raquette — gants — casque) : 1. Pour faire du vélo en sécurité, je mets un … 2. Pour jouer au tennis, j'ai besoin d'une … 3. Pour faire de la boxe, il faut des … 4. Pour pratiquer le badminton, on utilise un …",
+   "a": "Exemple : 1. casque — 2. raquette — 3. gants — 4. volant."
+  },
+  {
+   "q": "Conjuguez les verbes entre parenthèses au présent : 1. Mes amis … le basket-ball au club. (pratiquer) 2. Nous … de la natation trois fois par semaine. (faire) 3. Tu … au tennis le week-end ? (jouer) 4. Elles … les sports dangereux. (détester)",
+   "a": "Exemple : 1. pratiquent — 2. faisons — 3. joues — 4. détestent."
+  },
+  {
+   "q": "Groupe A — Faites une phrase complète à l'aide de ces deux mots : 1. aimer - football. 2. faire - natation.",
+   "a": "Exemple : 1. J'aime le football. 2. Je fais de la natation."
+  },
+  {
+   "q": "Groupe B — Faites une phrase complète à l'aide de ces deux mots : 1. jouer - ballon. 2. préférer - la natation.",
+   "a": "Exemple : 1. Je joue au ballon. 2. Je préfère la natation."
+  },
+  {
+   "q": "Groupe C — Faites une phrase complète à l'aide de ces deux mots : 1. pratiquer - tennis. 2. porter - un maillot de bain.",
+   "a": "Exemple : 1. Je pratique le tennis. 2. Je porte un maillot de bain à la piscine."
+  }
+ ]
+}

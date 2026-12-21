@@ -1,0 +1,244 @@
+{
+ "id": "french-u2-l3",
+ "subject": "french",
+ "unit": "2",
+ "lesson": "Les vêtements et les saisons",
+ "lang": "fr",
+ "unitBook": "Unité 2 — 2.3",
+ "title": "اختبر نفسك — Les vêtements et les saisons",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 35–39",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Comment Mariam choisit-elle ses vêtements ?",
+   "options": [
+    "Selon la saison",
+    "Selon la couleur",
+    "Selon le prix",
+    "Selon la mode"
+   ],
+   "answer": 0,
+   "explain": "« Mariam aime choisir ses vêtements selon la saison. »",
+   "ar": "مريم بتختار هدومها حسب الفصل.",
+   "src": "Période 1 — Activité 1, p. 35"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Que porte-t-elle en hiver ?",
+   "options": [
+    "Une robe et des sandales",
+    "Un pull et des bottes",
+    "Une veste et des baskets",
+    "Un tee-shirt et un short"
+   ],
+   "answer": 1,
+   "explain": "« En hiver, elle porte un manteau en laine, un pull chaud et des bottes. »",
+   "ar": "في الشتا بتلبس بالطو صوف وبلوفر وبوت.",
+   "src": "Période 1 — Activité 1, p. 35"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "De quelle matière est la robe de Mariam en été ?",
+   "options": [
+    "En laine",
+    "En cuir",
+    "En coton",
+    "En jean"
+   ],
+   "answer": 2,
+   "explain": "« En été, elle met une robe en coton et des sandales. »",
+   "ar": "فستان الصيف بتاعها قطن.",
+   "src": "Période 1 — Activité 1, p. 35"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ vêtement préférez-vous ?",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 0,
+   "explain": "« vêtement » : masculin singulier → Quel.",
+   "ar": "vêtement مذكر مفرد.",
+   "src": "Période 2 — Activité 2, p. 36"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ matière préférez-vous pour un pull ?",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« matière » : féminin singulier → Quelle.",
+   "ar": "matière مؤنث مفرد.",
+   "src": "Période 2 — Activité 2, p. 36"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ tenue portez-vous en hiver ?",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« tenue » : féminin singulier → Quelle.",
+   "ar": "tenue مؤنث مفرد.",
+   "src": "Période 2 — Activité 2, p. 36"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ chaussures choisissez-vous pour l'été ?",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » : féminin pluriel → Quelles.",
+   "ar": "chaussures مؤنث جمع.",
+   "src": "Période 2 — Activité 2, p. 36"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ accessoires préférez-vous en hiver ? (Groupe A)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 2,
+   "explain": "« accessoires » : masculin pluriel → Quels.",
+   "ar": "accessoires مذكر جمع.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 38"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Mariam porte une robe ............................ coton. (Groupe A)",
+   "options": [
+    "en",
+    "au",
+    "aux",
+    "à la"
+   ],
+   "answer": 0,
+   "explain": "Matière : « en » + nom de matière → en coton.",
+   "ar": "للمادة بنستخدم en + اسم المادة.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 38"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ chaussures préférez-vous pour l'été ? (Groupe B)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » : féminin pluriel → Quelles.",
+   "ar": "chaussures مؤنث جمع.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 38"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Sara porte une blouse en coton ............................ printemps. (Groupe B)",
+   "options": [
+    "en",
+    "au",
+    "aux",
+    "à la"
+   ],
+   "answer": 1,
+   "explain": "Saison : « au » + printemps → au printemps.",
+   "ar": "مع الفصول بنقول au printemps.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 38"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ style préférez-vous pour l'été ? (Groupe C)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 0,
+   "explain": "« style » : masculin singulier → Quel.",
+   "ar": "style مذكر مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 39"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Khaled porte un pantalon en coton ............................ été. (Groupe C)",
+   "options": [
+    "en",
+    "au",
+    "aux",
+    "à la"
+   ],
+   "answer": 0,
+   "explain": "Saison : l'expression fixe est « en été ».",
+   "ar": "مع الصيف بنقول en été.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 39"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Classez les vêtements selon les saisons : (un manteau – des sandales – un pull – une robe – des bottes – une veste légère) — En hiver / Au printemps / En été / En automne.",
+   "a": "Exemple : En hiver : un manteau, un pull, des bottes. Au printemps : une veste légère. En été : des sandales, une robe. En automne : un pull, un pantalon."
+  },
+  {
+   "q": "Vous préparez une tenue pour une journée d'hiver. Vous avez un manteau en laine, un tee-shirt, des sandales et des bottes. Choisissez deux vêtements adaptés et justifiez votre choix par le temps qu'il fait.",
+   "a": "Exemple : Je choisis le manteau en laine et les bottes. Parce qu'en hiver il fait froid et il pleut."
+  },
+  {
+   "q": "Groupe A — Décrivez votre tenue préférée d'hiver en 2 phrases.",
+   "a": "Exemple : En hiver, je porte un manteau chaud et un pull en laine. Je mets aussi des bottes et une écharpe."
+  },
+  {
+   "q": "Groupe B — Décrivez votre tenue préférée d'été en 2 phrases.",
+   "a": "Exemple : En été, je porte une robe en coton et des sandales. Je mets aussi un chapeau et des lunettes de soleil."
+  },
+  {
+   "q": "Groupe C — Décrivez votre tenue préférée de printemps en 2 phrases.",
+   "a": "Exemple : Au printemps, je porte une veste légère et un jean. Je mets des baskets et un tee-shirt."
+  }
+ ]
+}

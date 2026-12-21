@@ -1,0 +1,260 @@
+{
+ "id": "french-u2-l4",
+ "subject": "french",
+ "unit": "2",
+ "lesson": "Les vêtements et la fête",
+ "lang": "fr",
+ "unitBook": "Unité 2 — 2.4",
+ "title": "اختبر نفسك — Les vêtements et la fête",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 40–43",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Pourquoi Tarek va-t-il au supermarché ?",
+   "options": [
+    "Pour aller à l'école",
+    "Pour préparer une fête",
+    "Pour faire du sport",
+    "Pour voyager en train"
+   ],
+   "answer": 1,
+   "explain": "« Samedi, Tarek prépare une petite fête avec sa famille. Il achète du pain, des fruits et du jus au supermarché. »",
+   "ar": "طارق رايح السوبر ماركت عشان يجهّز حفلة صغيرة.",
+   "src": "Période 1 — Activité 1, p. 40"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Que porte Tarek pour la fête ?",
+   "options": [
+    "Un manteau et des bottes",
+    "Une chemise et des chaussures",
+    "Un pull et un pantalon",
+    "Un short et des sandales"
+   ],
+   "answer": 1,
+   "explain": "« il choisit une chemise légère et des chaussures confortables. »",
+   "ar": "اختار قميص خفيف وجزم مريحة.",
+   "src": "Période 1 — Activité 1, p. 40"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "À quelle saison la fête a-t-elle lieu ?",
+   "options": [
+    "En hiver",
+    "En été",
+    "Au printemps",
+    "En automne"
+   ],
+   "answer": 2,
+   "explain": "« Comme la fête a lieu au printemps… »",
+   "ar": "الحفلة في الربيع.",
+   "src": "Période 1 — Activité 1, p. 40"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Quels accessoires choisit-il ?",
+   "options": [
+    "Une montre et une ceinture",
+    "Une casquette et un sac",
+    "Des lunettes et un chapeau",
+    "Une écharpe et des gants"
+   ],
+   "answer": 0,
+   "explain": "« Il ajoute une belle montre et une ceinture. »",
+   "ar": "زوّد ساعة حلوة وحزام.",
+   "src": "Période 1 — Activité 1, p. 40"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous préparez une fête. Vous achetez ............................ jus et des fruits.",
+   "options": [
+    "des",
+    "de la",
+    "de",
+    "du"
+   ],
+   "answer": 3,
+   "explain": "« jus » : masculin singulier → du jus.",
+   "ar": "jus مذكر مفرد، فبنقول du jus.",
+   "src": "Période 2 — Activité 2, p. 41"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ robe choisissez-vous pour la fête ?",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« robe » : féminin singulier → Quelle.",
+   "ar": "robe مؤنث مفرد.",
+   "src": "Période 2 — Activité 2, p. 41"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Sara porte une veste bleue et des chaussures .............................",
+   "options": [
+    "noir",
+    "noire",
+    "noirs",
+    "noires"
+   ],
+   "answer": 3,
+   "explain": "L'adjectif s'accorde avec « chaussures » (féminin pluriel) → noires.",
+   "ar": "الصفة بتطابق chaussures المؤنث الجمع.",
+   "src": "Période 2 — Activité 2, p. 41"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous invitez un ami à votre fête. Que dites-vous ?",
+   "options": [
+    "« Je viens à ta fête. »",
+    "« Je t'invite à ma fête. »",
+    "« Je ne peux pas venir. »",
+    "« Merci pour l'invitation. »"
+   ],
+   "answer": 1,
+   "explain": "Inviter quelqu'un : « Je t'invite à ma fête. »",
+   "ar": "لما تعزم حد بتقول Je t'invite.",
+   "src": "Période 2 — Activité 2, p. 41"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous préparez une fête. Vous achetez ............................ tarte. (Groupe A)",
+   "options": [
+    "du",
+    "de la",
+    "de l'",
+    "des"
+   ],
+   "answer": 2,
+   "explain": "« tarte » commence par une voyelle → de l' tarte.",
+   "ar": "tarte مؤنث بيبدأ بمتحرك، فبنقول de l'.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 42"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ boissons choisissez-vous pour votre fête ? (Groupe A)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 3,
+   "explain": "« boissons » : féminin pluriel → Quelles.",
+   "ar": "boissons مؤنث جمع.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 42"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Sara porte une robe ............................ et des chaussures blanches. (Groupe B)",
+   "options": [
+    "bleu",
+    "bleue",
+    "bleus",
+    "bleues"
+   ],
+   "answer": 1,
+   "explain": "L'adjectif s'accorde avec « robe » (féminin singulier) → bleue.",
+   "ar": "الصفة بتطابق robe المؤنث المفرد.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 42"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ saisons préférez-vous ? (Groupe B)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 3,
+   "explain": "« saisons » : féminin pluriel → Quelles.",
+   "ar": "saisons مؤنث جمع.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 42"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Vous préparez la fête. Vous achetez ............................ nouveaux vêtements. (Groupe C)",
+   "options": [
+    "du",
+    "de la",
+    "de",
+    "des"
+   ],
+   "answer": 3,
+   "explain": "« vêtements » : pluriel → des nouveaux vêtements.",
+   "ar": "vêtements جمع، فبنقول des.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 43"
+  },
+  {
+   "n": 14,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ couleur préférez-vous ? (Groupe C)",
+   "options": [
+    "Quel",
+    "Quelle",
+    "Quels",
+    "Quelles"
+   ],
+   "answer": 1,
+   "explain": "« couleur » : féminin singulier → Quelle.",
+   "ar": "couleur مؤنث مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 43"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Classez les éléments de la fête selon leur catégorie : (du pain – des fruits – du jus – une chemise – un collier – une montre – des chaussures) — Vêtements / Accessoires / Aliments et boissons.",
+   "a": "Exemple : Vêtements : une chemise, des chaussures. Accessoires : un collier, une montre. Aliments et boissons : du pain, des fruits, du jus."
+  },
+  {
+   "q": "C'est le printemps. Vous allez à une fête. Tenue 1 : une robe légère et des chaussures confortables. Tenue 2 : un manteau chaud et des bottes. Quelle tenue choisissez-vous ? Pourquoi ? (Boîte à mots : printemps / fête / chaud / beau)",
+   "a": "Exemple : Je choisis la tenue 1 parce que c'est le printemps, il fait beau et nous allons à une fête."
+  },
+  {
+   "q": "Groupe A — Vous organisez une fête au printemps. Écrivez trois phrases : dites ce que vous préparez, ce que vous portez et ce que vous proposez à vos invités.",
+   "a": "Exemple : Je prépare une fête au printemps avec ma famille. Je porte une chemise légère et des chaussures confortables. Je propose des fruits et du jus à mes invités."
+  },
+  {
+   "q": "Groupe B — Vous invitez vos amis à une fête. Écrivez trois phrases : dites la saison, votre tenue et un aliment ou une boisson que vous proposez.",
+   "a": "Exemple : J'invite mes amis à une fête au printemps. Je porte une robe bleue et des chaussures blanches. Je propose du gâteau et du jus."
+  },
+  {
+   "q": "Groupe C — Vous préparez une fête avec votre famille. Écrivez trois phrases : dites ce que vous allez acheter, ce que vous allez porter et ce que vous allez proposer à vos invités.",
+   "a": "Exemple : Je vais acheter du pain, des fruits et du jus. Je vais porter une chemise blanche et un pantalon noir. Je vais proposer des sandwichs et du thé à mes invités."
+  }
+ ]
+}

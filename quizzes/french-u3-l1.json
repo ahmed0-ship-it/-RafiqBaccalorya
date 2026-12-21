@@ -1,0 +1,164 @@
+{
+ "id": "french-u3-l1",
+ "subject": "french",
+ "unit": "3",
+ "lesson": "Mes loisirs préférés",
+ "lang": "fr",
+ "unitBook": "Unité 3 — 3.1",
+ "title": "اختبر نفسك — Mes loisirs préférés",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 54–56",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Le soir, toute la famille regarde un ……… à la télévision.",
+   "options": [
+    "journal",
+    "film",
+    "livre",
+    "dessin"
+   ],
+   "answer": 1,
+   "explain": "On regarde un film à la télévision.",
+   "ar": "بالليل الأسرة بتتفرج على فيلم في التليفزيون.",
+   "src": "Période 1 — Activité 1, p. 54"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "En été, je préfère…………. avec ma famille.",
+   "options": [
+    "voyager",
+    "acheter",
+    "étudier",
+    "réparer"
+   ],
+   "answer": 0,
+   "explain": "En été, on voyage avec la famille.",
+   "ar": "في الصيف بنسافر مع الأسرة.",
+   "src": "Période 1 — Activité 1, p. 54"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Ma sœur et moi, nous ………. du vélo tous les soirs.",
+   "options": [
+    "faites",
+    "font",
+    "faisons",
+    "fais"
+   ],
+   "answer": 2,
+   "explain": "« nous » → faisons (faire).",
+   "ar": "مع nous بنقول faisons.",
+   "src": "Période 2 — Activité 2, p. 54"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Le petit garçon …………………..aux jeux vidéo.",
+   "options": [
+    "joues",
+    "joue",
+    "jouons",
+    "jouent"
+   ],
+   "answer": 1,
+   "explain": "« Le petit garçon » (il) → joue.",
+   "ar": "الفاعل مفرد غائب، فبنقول joue.",
+   "src": "Période 2 — Activité 2, p. 54"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Je ne regarde……… la télévision, je préfère lire un livre de voyages.",
+   "options": [
+    "toujours",
+    "jamais",
+    "souvent",
+    "parfois"
+   ],
+   "answer": 1,
+   "explain": "La négation « ne … jamais » = never.",
+   "ar": "ne … jamais معناها عمرى ما.",
+   "src": "Période 2 — Activité 2, p. 54"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Groupe A — Ton ami te demande : « Qu'est-ce que tu fais pendant ton temps libre ? » Qu'est-ce que vous répondez ?",
+   "options": [
+    "Je fais mes devoirs dans la classe.",
+    "J'écoute de la musique dans ma chambre.",
+    "Je prends mon petit-déjeuner à 7 heures.",
+    "Je vais à l'école tôt le matin."
+   ],
+   "answer": 1,
+   "explain": "La question porte sur les loisirs → « J'écoute de la musique dans ma chambre. »",
+   "ar": "السؤال عن وقت الفراغ، فالإجابة عن هواية.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 56"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Groupe B — Vous demandez à votre ami ses loisirs préférés. Qu'est-ce que vous dites ?",
+   "options": [
+    "Quelles activités aimes-tu pratiquer ?",
+    "Où passes-tu vos vacances d'été ?",
+    "À quelle heure vas-tu à l'école ?",
+    "Pourquoi aimes-tu le dessin ?"
+   ],
+   "answer": 0,
+   "explain": "Pour demander les loisirs : « Quelles activités aimes-tu pratiquer ? »",
+   "ar": "عشان تسأل عن الهوايات: Quelles activités aimes-tu pratiquer ?",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 56"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Groupe C — Un ami vous demande quelle activité sportive vous pratiquez le week-end. Qu'est-ce que vous répondez ?",
+   "options": [
+    "Je fais mon devoir.",
+    "Je joue au tennis.",
+    "Je vais à l'école.",
+    "Je range ma chambre."
+   ],
+   "answer": 1,
+   "explain": "Une activité sportive → « Je joue au tennis. »",
+   "ar": "نشاط رياضي، فالإجابة: بلعب تنس.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 56"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Complétez avec : (surfer — écouter — jouer — lire) : 1. J'aime … de la musique dans ma chambre. 2. Le week-end, nous aimons … au football. 3. Noura préfère … sur Internet. 4. Ma sœur adore … des romans policiers.",
+   "a": "Exemple : 1. écouter — 2. jouer — 3. surfer — 4. lire."
+  },
+  {
+   "q": "Conjuguez les verbes entre parenthèses au présent : 1. Ma famille … à la plage pendant l'été. (aller) 2. Noura et Sama … des photos pendant les vacances. (prendre) 3. Jean … faire du vélo. (préférer) 4. Nous … surfer sur Internet. (aimer)",
+   "a": "Exemple : 1. va — 2. prennent — 3. préfère — 4. aimons."
+  },
+  {
+   "q": "Groupe A — Faites une phrase complète à l'aide de ces deux mots : 1. aimer - football. 2. faire - natation.",
+   "a": "Exemple : 1. J'aime le football. 2. Je fais de la natation."
+  },
+  {
+   "q": "Groupe B — Faites une phrase complète à l'aide de ces deux mots : 1. jouer - ballon. 2. préférer - la natation.",
+   "a": "Exemple : 1. Je joue au ballon avec mes amis. 2. Je préfère la natation."
+  },
+  {
+   "q": "Groupe C — Faites une phrase complète à l'aide de ces deux mots : 1. pratiquer - tennis. 2. porter - un maillot de bain.",
+   "a": "Exemple : 1. Je pratique le tennis le week-end. 2. Je porte un maillot de bain à la piscine."
+  }
+ ]
+}

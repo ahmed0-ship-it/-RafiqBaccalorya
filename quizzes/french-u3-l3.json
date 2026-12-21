@@ -1,0 +1,176 @@
+{
+ "id": "french-u3-l3",
+ "subject": "french",
+ "unit": "3",
+ "lesson": "Les vacances et les voyages",
+ "lang": "fr",
+ "unitBook": "Unité 3 — 3.3",
+ "title": "اختبر نفسك — Les vacances et les voyages",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 60–62",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Rami voyage à Alexandrie en ....................",
+   "options": [
+    "bus",
+    "train",
+    "voiture",
+    "avion"
+   ],
+   "answer": 1,
+   "explain": "« Ils prennent le train parce qu'il est rapide et confortable. »",
+   "ar": "رامي سافر بالإسكندرية بالقطر.",
+   "src": "Période 1 — Activité 1, p. 60"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Pendant les vacances, la famille va à la plage pour ....................",
+   "options": [
+    "lire",
+    "courir",
+    "nager",
+    "escalader"
+   ],
+   "answer": 2,
+   "explain": "« Il va avec sa famille à la plage pour nager. »",
+   "ar": "راحوا الشاطئ عشان يعوموا.",
+   "src": "Période 1 — Activité 1, p. 60"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Le soir, Rami va au cinéma pour ....................",
+   "options": [
+    "voyager en train",
+    "surfer sur Internet",
+    "manger un sandwich",
+    "regarder un film"
+   ],
+   "answer": 3,
+   "explain": "« Rami va au cinéma avec son frère pour regarder un film. »",
+   "ar": "راح السينما عشان يتفرج على فيلم.",
+   "src": "Période 1 — Activité 1, p. 60"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Je viens .................. prendre le bus pour aller au centre-ville.",
+   "options": [
+    "de",
+    "de la",
+    "du",
+    "des"
+   ],
+   "answer": 2,
+   "explain": "« venir de » + le bus → du bus (de + le = du).",
+   "ar": "de + le = du، فبنقول du bus.",
+   "src": "Période 2 — Activité 2, p. 61"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Nous allons .................. piscine pour nager.",
+   "options": [
+    "au",
+    "à",
+    "aux",
+    "à la"
+   ],
+   "answer": 3,
+   "explain": "« aller à » + la piscine → à la piscine.",
+   "ar": "piscine مؤنث، فبنقول à la piscine.",
+   "src": "Période 2 — Activité 2, p. 61"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Mon frère .................. d'acheter un billet d'avion.",
+   "options": [
+    "viens",
+    "vient",
+    "venons",
+    "viennent"
+   ],
+   "answer": 1,
+   "explain": "« Mon frère » (il) → vient.",
+   "ar": "الفاعل مفرد غائب، فبنقول vient.",
+   "src": "Période 2 — Activité 2, p. 61"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Rami aime conduire. Pour aller à la campagne, il prend .................",
+   "options": [
+    "le bateau",
+    "la voiture",
+    "l'avion",
+    "le métro"
+   ],
+   "answer": 1,
+   "explain": "« Rami aime conduire » → il prend la voiture.",
+   "ar": "بما إنه بيحب يسوق، فبياخد العربية.",
+   "src": "Période 2 — Activité 2 (à domicile), p. 61"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Elles viennent de .................... au parc d'attractions.",
+   "options": [
+    "s'amuser",
+    "s'amuse",
+    "s'amusent",
+    "s'amusez"
+   ],
+   "answer": 0,
+   "explain": "Après « venir de », le verbe reste à l'infinitif → s'amuser.",
+   "ar": "بعد venir de بنستخدم المصدر (l'infinitif).",
+   "src": "Période 2 — Activité 2 (à domicile), p. 61"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Pour lire des livres, je vais à ...................",
+   "options": [
+    "la plage",
+    "la bibliothèque",
+    "la gare",
+    "la piscine"
+   ],
+   "answer": 1,
+   "explain": "Pour lire des livres on va à la bibliothèque.",
+   "ar": "عشان تقرا كتب بتروح المكتبة.",
+   "src": "Période 2 — Activité 2 (à domicile), p. 61"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Complétez avec : (train – campagne – avion – musée) : 1. Pour visiter les monuments, nous allons au … 2. Mon oncle habite dans un petit village calme à la … 3. Pour voyager très loin et rapidement, je prends l'… 4. Je préfère prendre le … pour aller à Louxor.",
+   "a": "Exemple : 1. musée — 2. campagne — 3. avion — 4. train."
+  },
+  {
+   "q": "Groupe A — Écrivez 3 phrases pour présenter vos activités préférées pendant les vacances.",
+   "a": "Exemple : Pendant les vacances, je voyage avec ma famille. Nous allons à la plage pour nager. Le soir, je lis un livre ou je regarde un film."
+  },
+  {
+   "q": "Groupe B — Vous voyagez pendant les vacances avec votre famille. Écrivez 3 phrases pour décrire votre destination, votre moyen de transport et votre activité.",
+   "a": "Exemple : Pendant les vacances, nous allons à Alexandrie. Nous prenons le train parce qu'il est rapide. Là-bas, nous allons à la plage pour nager."
+  },
+  {
+   "q": "Groupe C — Vous allez au centre commercial le week-end. Écrivez 3 phrases pour indiquer où vous allez et pourquoi.",
+   "a": "Exemple : Le week-end, je vais au centre commercial avec mes amis. J'achète des vêtements et des livres. Ensuite, nous mangeons au restaurant."
+  }
+ ]
+}

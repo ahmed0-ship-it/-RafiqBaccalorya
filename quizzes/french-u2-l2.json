@@ -1,0 +1,244 @@
+{
+ "id": "french-u2-l2",
+ "subject": "french",
+ "unit": "2",
+ "lesson": "Mon style préféré",
+ "lang": "fr",
+ "unitBook": "Unité 2 — 2.2",
+ "title": "اختبر نفسك — Mon style préféré",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 31–34",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Comment est le style de Nadia pour aller au lycée ?",
+   "options": [
+    "Élégant et classique",
+    "Simple et pratique",
+    "Chic et moderne",
+    "Original et coloré"
+   ],
+   "answer": 1,
+   "explain": "« Nadia aime avoir un style simple et pratique. »",
+   "ar": "نادية بتحب الستايل البسيط والعملي.",
+   "src": "Période 1 — Activité 1, p. 31"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Quel accessoire porte-t-elle pour aller au lycée ?",
+   "options": [
+    "Une montre",
+    "Un chapeau",
+    "Une cravate",
+    "Une ceinture"
+   ],
+   "answer": 0,
+   "explain": "« Elle met aussi une montre et prend un petit sac. »",
+   "ar": "لبست ساعة وشايلة شنطة صغيرة.",
+   "src": "Période 1 — Activité 1, p. 31"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Que préfère-t-elle le week-end ?",
+   "options": [
+    "Un jean et un petit sac",
+    "Une robe et un collier",
+    "Un tee-shirt et des baskets",
+    "Un pantalon et un chapeau"
+   ],
+   "answer": 1,
+   "explain": "« Le week-end, elle préfère une tenue plus élégante avec une robe, une ceinture, un chapeau et un collier. »",
+   "ar": "في الويك إند بتفضّل لبس أنيق: فستان وعقد.",
+   "src": "Période 1 — Activité 1, p. 31"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ pantalon est très confortable.",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 0,
+   "explain": "« pantalon » : masculin singulier commençant par une consonne → Ce.",
+   "ar": "pantalon مذكر مفرد بيبدأ بحرف ساكن، فبنستخدم Ce.",
+   "src": "Période 2 — Activité 1, p. 32"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ accessoire est élégant.",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 1,
+   "explain": "« accessoire » : masculin singulier commençant par une voyelle → Cet.",
+   "ar": "accessoire مذكر مفرد بيبدأ بحرف متحرك، فبنستخدم Cet.",
+   "src": "Période 2 — Activité 1, p. 32"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ robe est à la mode.",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 2,
+   "explain": "« robe » : féminin singulier → Cette.",
+   "ar": "robe مؤنث مفرد، فبنستخدم Cette.",
+   "src": "Période 2 — Activité 1, p. 32"
+  },
+  {
+   "n": 7,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ chaussures sont pratiques.",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » : féminin pluriel → Ces.",
+   "ar": "chaussures جمع، فبنستخدم Ces.",
+   "src": "Période 2 — Activité 1, p. 32"
+  },
+  {
+   "n": 8,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ pantalon préférez-vous ? (Groupe A)",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 0,
+   "explain": "« pantalon » : masculin singulier → Ce.",
+   "ar": "pantalon مذكر مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 33"
+  },
+  {
+   "n": 9,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Choisissez-vous ............................ accessoire ? (Groupe A)",
+   "options": [
+    "ce",
+    "cet",
+    "cette",
+    "ces"
+   ],
+   "answer": 1,
+   "explain": "« accessoire » : masculin singulier + voyelle → cet.",
+   "ar": "accessoire مذكر مفرد بمتحرك.",
+   "src": "Évaluation hebdomadaire — Groupe A, p. 33"
+  },
+  {
+   "n": 10,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "............................ robe aimez-vous ? (Groupe B)",
+   "options": [
+    "Ce",
+    "Cet",
+    "Cette",
+    "Ces"
+   ],
+   "answer": 2,
+   "explain": "« robe » : féminin singulier → Cette.",
+   "ar": "robe مؤنث مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 33"
+  },
+  {
+   "n": 11,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Portez-vous ............................ chaussures ? (Groupe B)",
+   "options": [
+    "ce",
+    "cet",
+    "cette",
+    "ces"
+   ],
+   "answer": 3,
+   "explain": "« chaussures » : pluriel → ces.",
+   "ar": "chaussures جمع.",
+   "src": "Évaluation hebdomadaire — Groupe B, p. 33"
+  },
+  {
+   "n": 12,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Préférez-vous ............................ sac ? (Groupe C)",
+   "options": [
+    "ce",
+    "cet",
+    "cette",
+    "ces"
+   ],
+   "answer": 0,
+   "explain": "« sac » : masculin singulier + consonne → ce.",
+   "ar": "sac مذكر مفرد.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 34"
+  },
+  {
+   "n": 13,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Aimez-vous ............................ accessoires ? (Groupe C)",
+   "options": [
+    "ce",
+    "cet",
+    "cette",
+    "ces"
+   ],
+   "answer": 3,
+   "explain": "« accessoires » : masculin pluriel → ces.",
+   "ar": "accessoires جمع.",
+   "src": "Évaluation hebdomadaire — Groupe C, p. 34"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Classez les accessoires dans le tableau : (une montre – une casquette – un collier – des lunettes – un sac à main – une ceinture) — Pour la tête / Pour le poignet / Pour compléter la tenue.",
+   "a": "Exemple : Pour la tête : une casquette, des lunettes. Pour le poignet : une montre. Pour compléter la tenue : un collier, un sac à main, une ceinture."
+  },
+  {
+   "q": "Vous préparez une tenue pour une sortie en famille au club. Tenue A : un jean bleu, un tee-shirt blanc et des baskets. Tenue B : une robe élégante, un collier et des chaussures à talons. Quelle tenue choisissez-vous ? Pourquoi ?",
+   "a": "Exemple : Je choisis la tenue A. Parce qu'elle est simple et pratique pour une sortie au club avec ma famille."
+  },
+  {
+   "q": "Groupe A — Vous décrivez en 2 phrases votre style préféré à la maison à votre ami français.",
+   "a": "Exemple : À la maison, je porte un pantalon confortable et un tee-shirt. Je mets aussi des chaussettes et un pull en hiver."
+  },
+  {
+   "q": "Groupe B — Vous décrivez en 2 phrases votre tenue sportive préférée à vos camarades.",
+   "a": "Exemple : Pour le sport, je porte un short et un tee-shirt. Je mets des baskets et une casquette."
+  },
+  {
+   "q": "Groupe C — Vous décrivez en 2 phrases votre style préféré pour une fête.",
+   "a": "Exemple : Pour une fête, je porte une chemise blanche et un pantalon noir. J'ajoute une ceinture et des chaussures élégantes."
+  }
+ ]
+}

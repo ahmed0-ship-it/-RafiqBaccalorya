@@ -1,0 +1,132 @@
+{
+ "id": "french-u3-l4",
+ "subject": "french",
+ "unit": "3",
+ "lesson": "Ma routine quotidienne",
+ "lang": "fr",
+ "unitBook": "Unité 3 — 3.4",
+ "title": "اختبر نفسك — Ma routine quotidienne",
+ "book": "Français — Livre des activités et des évaluations, 2e année du Baccalauréat (ministère) — Partie 1",
+ "pages": "p. 63–65",
+ "exercises": "Tâches de classe, tâches à domicile et évaluation hebdomadaire",
+ "items": [
+  {
+   "n": 1,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Salma va à l'école ....................",
+   "options": [
+    "à pied",
+    "en bus",
+    "en voiture",
+    "en métro"
+   ],
+   "answer": 1,
+   "explain": "« elle va à l'école en bus. »",
+   "ar": "سلمى بتروح المدرسة بالأتوبيس.",
+   "src": "Période 1 — Activité 1, p. 63"
+  },
+  {
+   "n": 2,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "À la maison, Salma ....................",
+   "options": [
+    "fait du sport",
+    "aide sa famille",
+    "fait les boutiques",
+    "va au cinéma"
+   ],
+   "answer": 1,
+   "explain": "« L'après-midi, elle aide sa mère dans les tâches ménagères. »",
+   "ar": "بعد الضهر بتساعد مامتها في شغل البيت.",
+   "src": "Période 1 — Activité 1, p. 63"
+  },
+  {
+   "n": 3,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Salma se réveille à ....................",
+   "options": [
+    "6 h 30",
+    "7 h 00",
+    "8 h 30",
+    "9 h 00"
+   ],
+   "answer": 0,
+   "explain": "« Chaque jour, Salma se réveille à six heures et demie. »",
+   "ar": "بتصحى ٦ ونص.",
+   "src": "Période 1 — Activité 1, p. 63"
+  },
+  {
+   "n": 4,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Ma sœur .................... la chambre chaque matin.",
+   "options": [
+    "ranger",
+    "range",
+    "ranges",
+    "rangeons"
+   ],
+   "answer": 1,
+   "explain": "« Ma sœur » (elle) → range.",
+   "ar": "الفاعل مفرد غائب، فبنقول range.",
+   "src": "Période 2 — Activité 2, p. 64"
+  },
+  {
+   "n": 5,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "Nous .................... à sept heures du matin.",
+   "options": [
+    "me lève",
+    "te lèves",
+    "nous levons",
+    "se lèvent"
+   ],
+   "answer": 2,
+   "explain": "Verbe pronominal avec « nous » → nous nous levons (forme donnée : nous levons).",
+   "ar": "مع nous بنقول nous levons.",
+   "src": "Période 2 — Activité 2, p. 64"
+  },
+  {
+   "n": 6,
+   "type": "mcq",
+   "lang": "fr",
+   "q": "À 15h, je rentre à la maison pour .................... .",
+   "options": [
+    "me reposer",
+    "te reposer",
+    "se reposer",
+    "nous reposer"
+   ],
+   "answer": 0,
+   "explain": "Avec « je », le pronom réfléchi est « me » → me reposer.",
+   "ar": "مع je بنستخدم me.",
+   "src": "Période 2 — Activité 2, p. 64"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Complétez avec : (aspirateur – vaisselle – devoirs – lit) : 1. Après le repas, je fais la … dans la cuisine. 2. Après l'école, je fais mes … dans ma chambre. 3. Pour nettoyer le tapis, je passe l'… 4. Avant d'aller à l'école, je range mon …",
+   "a": "Exemple : 1. vaisselle — 2. devoirs — 3. aspirateur — 4. lit."
+  },
+  {
+   "q": "Complétez les phrases suivantes : 1. Chaque matin, Noha … tôt à six heures et demie pour aller à l'école. 2. Après le dîner, Sama et sa mère … la vaisselle. 3. À la fin de la journée, elle … à vingt-deux heures. 4. Avant de se coucher, elle … les dents.",
+   "a": "Exemple : 1. se réveille — 2. font — 3. se couche — 4. se lave."
+  },
+  {
+   "q": "Groupe A — Écrivez 3 phrases pour décrire votre routine quotidienne du matin au soir.",
+   "a": "Exemple : Le matin, je me réveille à six heures et demie. Je prends mon petit-déjeuner puis je vais à l'école. Le soir, je fais mes devoirs et je me couche à dix heures."
+  },
+  {
+   "q": "Groupe B — Écrivez 3 phrases pour décrire les tâches ménagères que vous faites à la maison.",
+   "a": "Exemple : À la maison, je range ma chambre. J'aide ma mère et je fais la vaisselle. Je passe aussi l'aspirateur le week-end."
+  },
+  {
+   "q": "Groupe C — Écrivez 3 phrases pour décrire la routine quotidienne de votre sœur.",
+   "a": "Exemple : Ma sœur se réveille à sept heures. Elle prend son petit-déjeuner et elle va à l'école en bus. Le soir, elle fait ses devoirs et elle se couche tôt."
+  }
+ ]
+}
