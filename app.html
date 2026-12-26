@@ -9626,7 +9626,7 @@ if ("serviceWorker" in navigator) {
     var box = document.getElementById("courses-list");
     if (!box || box.dataset.done) return;
     box.dataset.done = "1";
-    box.innerHTML = '<section class="block" style="margin-bottom:16px"><div class="block-head"><h2>كورس أمن سيبراني</h2></div><p style="margin:4px 0"><a href="https://youtube.com/playlist?list=PLMBlr5HzDbUc" target="_blank" rel="noopener" style="font-weight:700">شوف الكورس على قناة صاحب الكورس على يوتيوب</a></p></section>' + COURSES.map(function (c, i) {
+    box.innerHTML = '<section class="block" style="margin-bottom:16px"><div class="block-head"><h2>كورس أمن سيبراني</h2></div><p style="margin:4px 0"><a href="https://youtube.com/@learn-simply-2024" target="_blank" rel="noopener" style="font-weight:700">قناة صاحب الكورس على يوتيوب: Learn Simply</a></p></section>' + COURSES.map(function (c, i) {
       return '<section class="block" style="margin-bottom:16px">' +
         '<div class="block-head"><h2>' + esc(c.title) + '</h2></div>' +
         '<p style="font-weight:700;margin:4px 0 6px">' + esc(c.lesson || "") + '</p>' +
