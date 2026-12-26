@@ -1328,6 +1328,7 @@ button.tch-badge{cursor:pointer}
     <a href="#exams" data-route="exams">الامتحانات</a>    <a href="#assess" data-route="assess">التقييمات</a>
     <a href="#team" data-route="team">الفريق</a>
     <a href="#lectures" data-route="lectures">المحاضرات</a>
+    <a href="#courses" data-route="courses">كورسات</a>
     <a href="#summaries" data-route="summaries">الملخصات</a>
     <a href="#projects" data-route="projects">المشروعات</a>
     <a href="#questions" data-route="questions">الأسئلة</a>
@@ -1551,6 +1552,15 @@ button.tch-badge{cursor:pointer}
 
 
 
+  <!-- ============ كورسات ============ -->
+  <section class="view" id="view-courses" data-view="courses" hidden>
+    <div class="page-head">
+      <h1>كورسات</h1>
+      <p>كورسات فيديو لكل الطلاب، كل المسارات وكل الأقسام.</p>
+    </div>
+    <div id="courses-list"></div>
+  </section>
+
   <!-- ============ الملخصات ============ -->
   <section class="view" id="view-summaries" data-view="summaries" hidden>
     <div class="page-head">
@@ -1757,6 +1767,7 @@ button.tch-badge{cursor:pointer}
   <a href="#study" data-route="study"><span data-icon="timer"></span><small>المذاكرة</small></a>
   <a href="#exams" data-route="exams"><span data-icon="exam"></span><small>الامتحانات</small></a>  <a href="#assess" data-route="assess"><span data-icon="exam"></span><small>التقييمات</small></a>
   <a href="#certificate" data-route="certificate"><span data-icon="certificate"></span><small>الشهادة</small></a>
+  <a href="#courses" data-route="courses"><span data-icon="lectures"></span><small>كورسات</small></a>
   <a href="#summaries" data-route="summaries"><span data-icon="files"></span><small>الملخصات</small></a>
   <a href="#projects" data-route="projects"><span data-icon="files"></span><small>المشروعات</small></a>
   <a href="#profile" data-route="profile"><span data-icon="profile"></span><small>حسابي</small></a>
@@ -1875,7 +1886,7 @@ window.__CONTENT__ = {
 
   var CONTENT = window.__CONTENT__ || {};
   var LS = "rafiq.bacalorya.v1";
-  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "assess", "team", "leaderboard", "lectures", "lecture", "summaries", "projects", "questions", "mistakes", "certificate", "profile", "assistant", "admin"];
+  var ROUTES = ["home", "plan", "teachers", "cards", "study", "exams", "assess", "team", "leaderboard", "lectures", "lecture", "courses", "summaries", "projects", "questions", "mistakes", "certificate", "profile", "assistant", "admin"];
   var SESSION_GOAL = 25 * 60; // 25 دقيقة
   var PASS_POINTS = 50;
 
@@ -9466,6 +9477,70 @@ if ("serviceWorker" in navigator) {
     u.searchParams.set("r", String(Date.now()));
     location.replace(u.toString());
   });
+})();
+</script>
+
+<script>
+/* RB-COURSES-V1 — قسم الكورسات: لإضافة فيديو جديد زوّد عنصر في COURSES
+   وحط ملفات البيانات بتاعته في مجلد courses/ بنفس dataKey. */
+(function () {
+  var COURSES = [
+    {
+      id: "cyber-security",
+      title: "كورس أمن سيبراني",
+      lesson: "الوحدة الأولى: كورس الأمن السيبراني (سيسكو) - الوحدة الأولى: مقدمة فى الأمن السسيبراني | ملخص شامل",
+      desc: "شغّل الفيديو واتفرج من جوه المنصة.",
+      duration: "٧:٢٣ دقيقة",
+      dataFiles: ["courses/cyber-security-data-1.js","courses/cyber-security-data-2.js","courses/cyber-security-data-3.js","courses/cyber-security-data-4.js","courses/cyber-security-data-5.js","courses/cyber-security-data-6.js"],
+      dataKey: "cyber-security"
+    }
+  ];
+  function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function render() {
+    var box = document.getElementById("courses-list");
+    if (!box || box.dataset.done) return;
+    box.dataset.done = "1";
+    box.innerHTML = COURSES.map(function (c, i) {
+      return '<section class="block" style="margin-bottom:16px">' +
+        '<div class="block-head"><h2>' + esc(c.title) + '</h2></div>' +
+        '<p style="font-weight:700;margin:4px 0 6px">' + esc(c.lesson || "") + '</p>' +
+        '<p style="color:var(--muted);margin:4px 0 12px">' + esc(c.desc) + ' <span>(' + esc(c.duration) + ')</span></p>' +
+        '<video id="course-video-' + i + '" controls playsinline preload="metadata" style="width:100%;max-width:860px;border-radius:14px;background:#000;display:block"></video>' +
+        '<p style="margin-top:12px"><button type="button" class="btn btn-gold" data-course-load="' + i + '">تشغيل الفيديو</button></p>' +
+        '</section>';
+    }).join("");
+    box.querySelectorAll("[data-course-load]").forEach(function (btn) {
+      btn.addEventListener("click", function () { load(COURSES[+btn.getAttribute("data-course-load")], +btn.getAttribute("data-course-load"), btn); });
+    });
+  }
+  function load(course, i, btn) {
+    var video = document.getElementById("course-video-" + i);
+    if (!video || video.dataset.loaded) { if (video) video.play(); return; }
+    btn.disabled = true; btn.textContent = "بيتحمّل…";
+    var files = course.dataFiles.slice();
+    (function next() {
+      if (!files.length) {
+        try {
+          var b64 = ((window.RB_COURSE_PARTS || {})[course.dataKey] || []).join("");
+          var bin = atob(b64), bytes = new Uint8Array(bin.length);
+          for (var j = 0; j < bin.length; j++) bytes[j] = bin.charCodeAt(j);
+          video.src = URL.createObjectURL(new Blob([bytes], { type: "video/mp4" }));
+          video.dataset.loaded = "1";
+          btn.textContent = "تشغيل الفيديو"; btn.disabled = false;
+          video.play();
+        } catch (e) { btn.textContent = "حصلت مشكلة، جرّب تاني"; btn.disabled = false; }
+        return;
+      }
+      var sc = document.createElement("script");
+      sc.src = files.shift();
+      sc.onload = next;
+      sc.onerror = function () { btn.textContent = "حصلت مشكلة، جرّب تاني"; btn.disabled = false; };
+      document.head.appendChild(sc);
+    })();
+  }
+  function tick() { if ((location.hash || "").indexOf("#courses") === 0) render(); }
+  window.addEventListener("hashchange", tick);
+  setInterval(tick, 1500); tick();
 })();
 </script>
 </body>
