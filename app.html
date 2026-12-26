@@ -10464,12 +10464,12 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   function getMe() {
     if (meLoaded) return Promise.resolve(me);
     var s = session();
-    if (!BASE || !s || !s.access_token) { meLoaded = true; me = null; return Promise.resolve(null); }
+    if (!BASE || !s || !s.access_token) { return Promise.resolve(null); }
     return api("/auth/v1/user").then(function (u) {
       var md = (u && u.user_metadata) || {};
       me = { uid: u.id, email: u.email || "", name: md.full_name || md.name || "" };
       meLoaded = true; return me;
-    }).catch(function () { meLoaded = true; me = null; return null; });
+    }).catch(function () { return null; });
   }
   function fmtDate(ts) {
     var n = Number(ts);
@@ -10625,10 +10625,10 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   function checkAdmin() {
     if (adminChecked) return Promise.resolve(isAdmin);
     return getMe().then(function (u) {
-      if (!u) { adminChecked = true; isAdmin = false; return false; }
+      if (!u) { return false; }
       return api("/rest/v1/admins?select=user_id&user_id=eq." + encodeURIComponent(u.uid) + "&limit=1")
         .then(function (rows) { adminChecked = true; isAdmin = Array.isArray(rows) && rows.length > 0; return isAdmin; })
-        .catch(function () { adminChecked = true; isAdmin = false; return false; });
+        .catch(function () { return false; });
     });
   }
   function buildAdmin() {
@@ -10641,7 +10641,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
       sec.innerHTML = '<div class="rb4-mine-head"><h2>طلبات الشهادات</h2>' +
         '<button type="button" class="btn btn-ghost" id="rb4-admin-refresh">حدّث</button></div>' +
         '<div id="rb4-admin-list"><p class="rb4-dim">بنحمّل الطلبات…</p></div>';
-      root.parentNode.insertBefore(sec, root.nextSibling);
+      root.parentNode.insertBefore(sec, root);
       document.getElementById("rb4-admin-refresh").addEventListener("click", loadAdmin);
       loadAdmin();
     });
