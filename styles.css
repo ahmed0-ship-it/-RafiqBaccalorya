@@ -378,3 +378,24 @@ a[href="#lecture"]{display:none !important}
 #view-lectures,
 #view-lecture{display:none !important}
 #admin-root button[data-atype="lecture"]{display:none !important}
+
+/* ---------- رحلة الطالب: ٤ مراحل قبل شبكة الأقسام ---------- */
+.rb-journey{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+@media (min-width:700px){ .rb-journey{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:1000px){ .rb-journey{grid-template-columns:repeat(4,1fr);gap:14px} }
+.rb-stage{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line-soft);border-radius:var(--radius);
+  background:
+    radial-gradient(320px 180px at 88% -30%, var(--g10), transparent 72%),
+    linear-gradient(168deg,var(--card-a),var(--card-b));
+  box-shadow:0 1px 0 rgba(255,255,255,.03) inset;
+  padding:18px 18px 20px;
+}
+.rb-stage-num{
+  display:grid;place-items:center;width:30px;height:30px;margin-bottom:12px;
+  border-radius:999px;border:1px solid var(--g34);background:var(--gold-faint);
+  color:var(--gold-text);font-size:14px;font-weight:800;line-height:1;
+}
+.rb-stage h3{font-size:17px;margin-bottom:8px}
+.rb-stage p{font-size:13.5px;color:var(--muted);line-height:1.75}

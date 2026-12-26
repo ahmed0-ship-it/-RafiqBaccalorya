@@ -1634,16 +1634,16 @@ button.tch-badge{cursor:pointer}
     <div class="request-card">
       <span class="request-icon" data-icon="whatsapp"></span>
       <h2>اطلب شهادتك</h2>
-      <p>عشان محدش يعمل شهادة لنفسه، الشهادة مش بتتولد من الموقع. دوس على الزرار وهيتفتح واتساب برسالة طلب جاهزة — ابعت الرسالة وهنراجع طلبك ونبعتلك الشهادة لو استحقيتها.</p>
-      <a class="btn btn-gold btn-block" id="cert-request" href="#" target="_blank" rel="noopener"><span data-icon="whatsapp"></span> اطلب شهادة على واتساب</a>
+      <p>ابعت طلب الشهادة من حسابك هنا، وإدارة المنصة هتراجعه في لوحة التحكم وتقبل أو ترفض. لو اتقبل، هتقدر تنزّل شهادتك من الصفحة دي.</p>
+      <a class="btn btn-gold btn-block" id="cert-request" href="#certificate"><span data-icon="certificate"></span> اطلب شهادة من حسابك</a>
       <ol class="steps">
-        <li>دوس على الزرار — واتساب هيفتح برسالة الطلب جاهزة.</li>
-        <li>ابعت الرسالة، وزوّد اسمك والمادة اللي عايز شهادة عنها.</li>
-        <li>هنراجع طلبك ونرد عليك بالشهادة على نفس المحادثة.</li>
+        <li>اكتب اسمك واختار المادة وابعت الطلب.</li>
+        <li>الطلب يوصل لإدارة المنصة في لوحة التحكم للمراجعة.</li>
+        <li>لو اتقبل، نزّل شهادتك من هنا على طول.</li>
       </ol>
     </div>
 
-    <p class="note">الشهادة بتراجع يدوي، ومفيش أي حاجة بتتحفظ من طلبك على الموقع.</p>
+    <p class="note">طلبك بيتحفظ في حسابك، وتقدر تشوف حالته هنا في أي وقت.</p>
   </section>
 
   <!-- ============ الفريق ============ -->
@@ -1716,7 +1716,7 @@ button.tch-badge{cursor:pointer}
     <div class="block">
       <div class="block-head"><h2>شهادة تقدير</h2></div>
       <p class="rule">الشهادة بتتصدر من إدارة المنصة بعد مراجعة طلبك.</p>
-      <p style="margin-top:12px"><a class="btn btn-gold" id="pf-cert" href="#" target="_blank" rel="noopener"><span data-icon="whatsapp"></span> اطلب شهادة</a></p>
+      <p style="margin-top:12px"><a class="btn btn-gold" id="pf-cert" href="#certificate"><span data-icon="certificate"></span> اطلب شهادة</a></p>
     </div>
 
     <div class="block">
@@ -1855,7 +1855,7 @@ window.__CONTENT__ = {
     "كيف تضيف سؤال مراجعة": "ضيف في questions: {\"id\":\"q1\",\"subject\":\"english\",\"q\":\"نص السؤال\",\"options\":[\"أ\",\"ب\",\"ج\",\"د\"],\"answer\":1,\"explain\":\"ليه الإجابة دي صح\"} — answer رقم الإجابة الصح والعدّ يبدأ من 0.",
     "كيف تضيف امتحان": "ضيف في exams: {\"id\":\"ex1\",\"subject\":\"history\",\"title\":\"امتحان الوحدة الثالثة\",\"duration\":10,\"pass\":60,\"questions\":[ ... نفس شكل الأسئلة ... ]}",
     "المواد": "أي سؤال أو امتحان بيربط بالمادة عن طريق subject = id المادة من قائمة subjects.",
-    "كيف تطلب شهادة": "الشهادة مش بتتولد من الموقع. الطالب بيدوس «اطلب شهادة» فيتبعتله طلب على واتساب رقم الإدارة، والإدارة تراجع وتصدر الشهادة. الرقم بيتغير من سطر CERT_WHATSAPP جوه الملف.",
+    "كيف تطلب شهادة": "الطالب بيبعت طلب الشهادة من صفحة «شهادة تقدير» في حسابه، والطلب يوصل لإدارة المنصة في لوحة التحكم. الإدارة تقبل أو ترفض، ولو اتقبل الطالب ينزّل شهادته من نفس الصفحة.",
     "كيف تضيف محاضرة": "ضيف في lectures: {\"id\":\"lec1\",\"title\":\"اسم الدرس\",\"subject\":\"chemistry\",\"desc\":\"سطر وصف\",\"file\":\"رابط ملف الـPDF\",\"date\":\"2026-12-17\"} — لو file فاضي هيظهر زرار «الملف هيتضاف قريب».",
     "كيف تضيف ملف أو ملخص": "ضيف في files: {\"id\":\"f1\",\"title\":\"اسم الملف\",\"subject\":\"arabic\",\"type\":\"ملخص\",\"desc\":\"سطر وصف\",\"file\":\"رابط الملف\",\"date\":\"2026-12-17\"}"
   }
@@ -2595,7 +2595,7 @@ window.__CONTENT__ = {
         '<div class="result-actions">' +
           (passed ? '<a class="btn btn-gold" href="' +
             esc(certRequestURL("نجحت في " + r.exam.title + " بنتيجة " + score + "%، وعايز أطلب شهادة تقدير.")) +
-'" target="_blank" rel="noopener" style="display:none">' + svg("certificate") + " اطلب شهادة</a>" : "") +
+'" style="display:none">' + svg("certificate") + " اطلب شهادة</a>" : "") +
           '<button type="button" class="btn btn-ghost" id="ex-again">حل تاني</button>' +
           '<button type="button" class="btn btn-ghost" id="ex-back">كل الامتحانات</button>' +
         "</div>" +
@@ -2887,21 +2887,15 @@ window.__CONTENT__ = {
     rebuild();
   }
 
-  /* ---------- certificate request (بيتبعت على واتساب) ---------- */
+  /* ---------- طلب الشهادة: من جوه المنصة، وبيتراجع في لوحة التحكم ---------- */
   function certRequestURL(extra) {
-    var msg = "السلام عليكم،\nأنا من منصة رفيق البكالوريا وعايز أطلب شهادة تقدير.";
-    if (extra) msg += "\n" + extra;
-    if (location.protocol === "http:" || location.protocol === "https:") {
-      msg += "\nرابط المنصة: " + location.href.split("#")[0];
-    }
-    var enc = "?text=" + encodeURIComponent(msg);
-    return CERT_WHATSAPP ? "https://wa.me/" + CERT_WHATSAPP + enc : "https://wa.me/" + enc;
+    return "#certificate";
   }
 
   function setupCertificateRequest() {
     ["cert-request", "pf-cert"].forEach(function (id) {
       var el = document.getElementById(id);
-      if (el) el.setAttribute("href", certRequestURL(""));
+      if (el) { el.setAttribute("href", "#certificate"); el.removeAttribute("target"); }
     });
   }
 
@@ -10421,4 +10415,312 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   setInterval(tick, 1500);
   setTimeout(tick, 1500);
 })();
+</script>
+<script>
+/* RB-CERT-V4 — طلبات الشهادات: الطالب يطلب، والإدارة تقبل أو ترفض من لوحة التحكم */
+(function () {
+  if (window.__RB_CERT_V4) return;
+  window.__RB_CERT_V4 = true;
+
+  var CFG = window.RAFIQ_SUPABASE_CONFIG || {};
+  var BASE = String(CFG.url || "").replace(/\/+$/, "");
+  var KEY = CFG.anonKey || "";
+  var SUBS = ["اللغة العربية", "اللغة الإنجليزية", "التاريخ", "الثقافة المالية", "البرمجة",
+    "الكيمياء", "الفيزياء", "الرياضيات", "المحاسبة", "إدارة الأعمال", "علم النفس",
+    "اللغة الفرنسية", "اللغة الألمانية", "اللغة الإيطالية"];
+  var me = null, meLoaded = false, mine = [], mineLoaded = false, adminChecked = false, isAdmin = false;
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function session() {
+    try { return JSON.parse(localStorage.getItem("rafiq.sb.session") || "null"); } catch (e) { return null; }
+  }
+  function headers(extra) {
+    var s = session(), h = { apikey: KEY, "Content-Type": "application/json" };
+    if (s && s.access_token) h.Authorization = "Bearer " + s.access_token;
+    if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
+    return h;
+  }
+  function api(path, opts) {
+    opts = opts || {};
+    opts.headers = headers(opts.headers);
+    return fetch(BASE + path, opts).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (j) {
+        if (!r.ok) {
+          var e = new Error((j && (j.message || j.error_description || j.error)) || ("HTTP " + r.status));
+          e.status = r.status; e.body = j; throw e;
+        }
+        return j;
+      });
+    });
+  }
+  function tableMissing(e) {
+    var m = String((e && e.message) || "") + " " + JSON.stringify((e && e.body) || {});
+    return /cert_requests|PGRST205|does not exist|schema cache/i.test(m);
+  }
+  function getMe() {
+    if (meLoaded) return Promise.resolve(me);
+    var s = session();
+    if (!BASE || !s || !s.access_token) { meLoaded = true; me = null; return Promise.resolve(null); }
+    return api("/auth/v1/user").then(function (u) {
+      var md = (u && u.user_metadata) || {};
+      me = { uid: u.id, email: u.email || "", name: md.full_name || md.name || "" };
+      meLoaded = true; return me;
+    }).catch(function () { meLoaded = true; me = null; return null; });
+  }
+  function fmtDate(ts) {
+    var n = Number(ts);
+    if (!n) return "";
+    try { return new Date(n).toLocaleDateString("ar-EG", { day: "numeric", month: "long", year: "numeric" }); }
+    catch (e) { return ""; }
+  }
+  function statusLabel(st) {
+    return st === "approved" ? "مقبولة ✓" : st === "rejected" ? "مرفوضة" : "قيد المراجعة";
+  }
+
+  /* ---------- تنزيل الشهادة بعد القبول ---------- */
+  function downloadCert(req) {
+    var W = 1600, H = 1130, cv = document.createElement("canvas");
+    cv.width = W; cv.height = H;
+    var x = cv.getContext("2d");
+    x.fillStyle = "#0b0b0c"; x.fillRect(0, 0, W, H);
+    x.strokeStyle = "#c9a227"; x.lineWidth = 6; x.strokeRect(48, 48, W - 96, H - 96);
+    x.lineWidth = 2; x.strokeRect(74, 74, W - 148, H - 148);
+    x.textAlign = "center"; x.direction = "rtl";
+    x.fillStyle = "#c9a227"; x.font = "700 34px Cairo, Tajawal, sans-serif";
+    x.fillText("منصة رفيق البكالوريا", W / 2, 210);
+    x.fillStyle = "#f3d27a"; x.font = "800 76px Cairo, Tajawal, sans-serif";
+    x.fillText("شهادة تقدير", W / 2, 330);
+    x.fillStyle = "#efe9dc"; x.font = "400 36px Cairo, Tajawal, sans-serif";
+    x.fillText("تشهد منصة رفيق البكالوريا بأن", W / 2, 450);
+    x.fillStyle = "#ffffff"; x.font = "800 64px Cairo, Tajawal, sans-serif";
+    x.fillText(String(req.name || ""), W / 2, 560);
+    x.strokeStyle = "rgba(201,162,39,.55)"; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(W / 2 - 320, 600); x.lineTo(W / 2 + 320, 600); x.stroke();
+    x.fillStyle = "#efe9dc"; x.font = "400 36px Cairo, Tajawal, sans-serif";
+    x.fillText("قد أتمّ دراسة مادة " + String(req.subject || "") + " باجتهاد ومثابرة،", W / 2, 700);
+    x.fillText("وأظهر التزامًا واضحًا في المذاكرة والمراجعة.", W / 2, 765);
+    x.fillText("نتمنى له دوام التوفيق والنجاح في خطواته القادمة.", W / 2, 850);
+    x.fillStyle = "#c9c2b4"; x.font = "400 28px Cairo, Tajawal, sans-serif";
+    x.fillText(fmtDate(req.decided_at || req.created_at), W / 2, 970);
+    x.font = "400 24px Cairo, Tajawal, sans-serif";
+    x.fillText("رقم الطلب: " + String(req.id || "").slice(0, 13), W / 2, 1020);
+    var a = document.createElement("a");
+    a.download = "شهادة-رفيق-البكالوريا-" + String(req.subject || "شهادة").replace(/[\\/:*?"<>|]+/g, "") + ".png";
+    a.href = cv.toDataURL("image/png");
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  /* ---------- واجهة الطالب ---------- */
+  function buildStudent() {
+    var v = document.getElementById("view-certificate");
+    if (!v || document.getElementById("rb4-cert")) return;
+    ["rb-cert-form", "rb-cert-card", "rb-c-print-wrap"].forEach(function (id) {
+      var el = document.getElementById(id); if (el) el.remove();
+    });
+    var old3 = document.getElementById("rb3-go");
+    if (old3) { var wrap3 = old3.closest(".rule") || old3.parentNode; if (wrap3) wrap3.remove(); }
+    v.querySelectorAll(".request-card, .note").forEach(function (el) { el.remove(); });
+    var head = v.querySelector(".page-head p");
+    if (head) head.textContent = "ابعت طلب الشهادة من حسابك، وإدارة المنصة هتراجعه وتقبل أو ترفض. لو اتقبل، هتقدر تنزّل شهادتك من هنا على طول.";
+    var box = document.createElement("div");
+    box.id = "rb4-cert"; box.className = "rule";
+    box.innerHTML =
+      '<form id="rb4-form">' +
+      '<label>اسمك على الشهادة<input id="rb4-name" type="text" maxlength="60" autocomplete="off" placeholder="اكتب اسمك زي ما تحب يطلع في الشهادة"></label>' +
+      '<label>المادة<select id="rb4-subj">' + SUBS.map(function (s) { return '<option value="' + esc(s) + '">' + esc(s) + "</option>"; }).join("") + "</select></label>" +
+      '<label>ملحوظة للإدارة (اختياري)<textarea id="rb4-note" maxlength="300" rows="2" placeholder="مثال: نجحت في امتحان المادة بنتيجة ٩٠٪"></textarea></label>' +
+      '<button type="submit" class="btn btn-gold btn-block" id="rb4-send">ابعت طلب الشهادة</button>' +
+      '<p id="rb4-msg" class="rb4-msg" hidden></p></form>' +
+      '<div class="rb4-mine-head"><h2>طلباتي</h2><button type="button" class="btn btn-ghost" id="rb4-refresh">حدّث</button></div>' +
+      '<div id="rb4-mine"><p class="rb4-dim">بنحمّل طلباتك…</p></div>';
+    v.appendChild(box);
+    document.getElementById("rb4-form").addEventListener("submit", submitRequest);
+    document.getElementById("rb4-refresh").addEventListener("click", function () { loadMine(true); });
+    getMe().then(function (u) {
+      var nameEl = document.getElementById("rb4-name");
+      if (u && nameEl && !nameEl.value) nameEl.value = u.name || "";
+      loadMine(false);
+    });
+  }
+  function msg(text, isErr) {
+    var el = document.getElementById("rb4-msg");
+    if (!el) return;
+    el.hidden = !text; el.textContent = text || "";
+    el.className = "rb4-msg" + (isErr ? " err" : " ok");
+  }
+  function loadMine(force) {
+    if (mineLoaded && !force) { renderMine(); return Promise.resolve(mine); }
+    return getMe().then(function (u) {
+      var root = document.getElementById("rb4-mine");
+      if (!u) {
+        if (root) root.innerHTML = '<p class="rb4-dim">سجّل دخولك الأول عشان تبعت طلب شهادة وتشوف حالته.</p>';
+        return [];
+      }
+      return api("/rest/v1/cert_requests?select=*&uid=eq." + encodeURIComponent(u.uid) + "&order=created_at.desc&limit=50")
+        .then(function (rows) { mine = Array.isArray(rows) ? rows : []; mineLoaded = true; renderMine(); return mine; })
+        .catch(function (e) {
+          if (root) root.innerHTML = '<p class="rb4-dim">' + (tableMissing(e)
+            ? "نظام طلبات الشهادات لسه مش مفعّل على المنصة. جرّب تاني بعد شوية."
+            : "مش قادرين نحمّل طلباتك دلوقتي — اتأكد من النت وجرّب تاني.") + "</p>";
+          return [];
+        });
+    });
+  }
+  function renderMine() {
+    var root = document.getElementById("rb4-mine");
+    if (!root) return;
+    if (!mine.length) { root.innerHTML = '<p class="rb4-dim">لسه مبعتش أي طلب شهادة.</p>'; return; }
+    root.innerHTML = mine.map(function (r) {
+      return '<article class="rb4-card"><div class="rb4-card-top"><strong>' + esc(r.subject) + '</strong>' +
+        '<span class="rb4-status ' + esc(r.status) + '">' + statusLabel(r.status) + "</span></div>" +
+        '<p class="rb4-dim">' + esc(r.name) + " · " + esc(fmtDate(r.created_at)) + "</p>" +
+        (r.decision_note ? '<p>ملحوظة الإدارة: ' + esc(r.decision_note) + "</p>" : "") +
+        (r.status === "approved"
+          ? '<button type="button" class="btn btn-gold" data-rb4-download="' + esc(r.id) + '">نزّل الشهادة PNG</button>' : "") +
+        "</article>";
+    }).join("");
+    root.querySelectorAll("[data-rb4-download]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var req = mine.filter(function (r) { return String(r.id) === b.getAttribute("data-rb4-download"); })[0];
+        if (req) downloadCert(req);
+      });
+    });
+  }
+  function submitRequest(e) {
+    e.preventDefault();
+    var name = String(document.getElementById("rb4-name").value || "").trim();
+    var subject = document.getElementById("rb4-subj").value;
+    var note = String(document.getElementById("rb4-note").value || "").trim();
+    if (name.length < 2) { msg("اكتب اسمك زي ما تحب يطلع على الشهادة.", true); return; }
+    var btn = document.getElementById("rb4-send");
+    btn.disabled = true; msg("", false);
+    getMe().then(function (u) {
+      if (!u) throw new Error("سجّل دخولك الأول عشان تبعت طلب الشهادة.");
+      return loadMine(true).then(function (rows) {
+        var dup = rows.some(function (r) { return r.status === "pending" && r.subject === subject; });
+        if (dup) throw new Error("عندك طلب قيد المراجعة لنفس المادة بالفعل — استنى قرار الإدارة.");
+        var id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+          : "cert-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+        return api("/rest/v1/cert_requests", {
+          method: "POST", headers: { Prefer: "return=representation" },
+          body: JSON.stringify({ id: id, uid: u.uid, name: name, email: u.email, subject: subject,
+            note: note, status: "pending", created_at: Date.now() })
+        });
+      });
+    }).then(function () {
+      msg("اتبعت طلبك للإدارة ✓ هتشوف القرار هنا أول ما يتراجع.", false);
+      document.getElementById("rb4-note").value = "";
+      return loadMine(true);
+    }).catch(function (err) {
+      msg(tableMissing(err) ? "نظام طلبات الشهادات لسه مش مفعّل على المنصة. جرّب تاني بعد شوية."
+        : (err.message || "مش قادرين نبعت الطلب — جرّب تاني."), true);
+    }).then(function () { btn.disabled = false; });
+  }
+
+  /* ---------- واجهة الأدمن ---------- */
+  function checkAdmin() {
+    if (adminChecked) return Promise.resolve(isAdmin);
+    return getMe().then(function (u) {
+      if (!u) { adminChecked = true; isAdmin = false; return false; }
+      return api("/rest/v1/admins?select=user_id&user_id=eq." + encodeURIComponent(u.uid) + "&limit=1")
+        .then(function (rows) { adminChecked = true; isAdmin = Array.isArray(rows) && rows.length > 0; return isAdmin; })
+        .catch(function () { adminChecked = true; isAdmin = false; return false; });
+    });
+  }
+  function buildAdmin() {
+    var root = document.getElementById("admin-root");
+    if (!root || document.getElementById("rb4-admin")) return;
+    checkAdmin().then(function (ok) {
+      if (!ok || document.getElementById("rb4-admin")) return;
+      var sec = document.createElement("section");
+      sec.id = "rb4-admin"; sec.className = "rule";
+      sec.innerHTML = '<div class="rb4-mine-head"><h2>طلبات الشهادات</h2>' +
+        '<button type="button" class="btn btn-ghost" id="rb4-admin-refresh">حدّث</button></div>' +
+        '<div id="rb4-admin-list"><p class="rb4-dim">بنحمّل الطلبات…</p></div>';
+      root.parentNode.insertBefore(sec, root.nextSibling);
+      document.getElementById("rb4-admin-refresh").addEventListener("click", loadAdmin);
+      loadAdmin();
+    });
+  }
+  function loadAdmin() {
+    var root = document.getElementById("rb4-admin-list");
+    if (!root) return;
+    root.innerHTML = '<p class="rb4-dim">بنحمّل الطلبات…</p>';
+    api("/rest/v1/cert_requests?select=*&order=created_at.desc&limit=200").then(function (rows) {
+      rows = Array.isArray(rows) ? rows : [];
+      rows.sort(function (a, b) {
+        var pa = a.status === "pending" ? 0 : 1, pb = b.status === "pending" ? 0 : 1;
+        return pa - pb || Number(b.created_at || 0) - Number(a.created_at || 0);
+      });
+      if (!rows.length) { root.innerHTML = '<p class="rb4-dim">مفيش طلبات شهادات لسه.</p>'; return; }
+      root.innerHTML = rows.map(function (r) {
+        return '<article class="rb4-card"><div class="rb4-card-top"><strong>' + esc(r.name) + " — " + esc(r.subject) + '</strong>' +
+          '<span class="rb4-status ' + esc(r.status) + '">' + statusLabel(r.status) + "</span></div>" +
+          '<p class="rb4-dim">' + esc(r.email) + " · " + esc(fmtDate(r.created_at)) + "</p>" +
+          (r.note ? "<p>" + esc(r.note) + "</p>" : "") +
+          (r.decision_note ? '<p class="rb4-dim">ملحوظة القرار: ' + esc(r.decision_note) + "</p>" : "") +
+          (r.status === "pending"
+            ? '<input type="text" maxlength="300" placeholder="ملحوظة للطالب (اختياري)" data-rb4-note="' + esc(r.id) + '">' +
+              '<div class="rb4-actions"><button type="button" class="btn btn-gold" data-rb4-decide="approved" data-rb4-id="' + esc(r.id) + '">اقبل</button>' +
+              '<button type="button" class="btn btn-ghost" data-rb4-decide="rejected" data-rb4-id="' + esc(r.id) + '">ارفض</button></div>'
+            : "") + "</article>";
+      }).join("");
+      root.querySelectorAll("[data-rb4-decide]").forEach(function (b) {
+        b.addEventListener("click", function () { decide(b); });
+      });
+    }).catch(function (e) {
+      root.innerHTML = '<p class="rb4-dim">' + (tableMissing(e)
+        ? "جدول طلبات الشهادات لسه مش موجود — شغّل ملف supabase-cert-requests.sql في Supabase الأول."
+        : "مش قادرين نحمّل الطلبات دلوقتي — جرّب تاني.") + "</p>";
+    });
+  }
+  function decide(btn) {
+    var id = btn.getAttribute("data-rb4-id"), status = btn.getAttribute("data-rb4-decide");
+    var noteEl = document.querySelector('[data-rb4-note="' + CSS.escape(id) + '"]');
+    btn.disabled = true;
+    api("/rest/v1/cert_requests?id=eq." + encodeURIComponent(id), {
+      method: "PATCH", headers: { Prefer: "return=representation" },
+      body: JSON.stringify({ status: status, decided_at: Date.now(),
+        decision_note: noteEl ? String(noteEl.value || "").trim() : "" })
+    }).then(loadAdmin).catch(function () {
+      btn.disabled = false;
+      window.alert("مش قادرين نحفظ القرار — جرّب تاني.");
+    });
+  }
+
+  /* ---------- تشغيل ---------- */
+  var style = document.createElement("style");
+  style.textContent =
+    "#rb4-cert{max-width:640px;margin:0 auto;text-align:right}" +
+    "#rb4-form{display:grid;gap:10px;margin-bottom:22px}" +
+    "#rb4-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted,#aaa)}" +
+    "#rb4-form input,#rb4-form select,#rb4-form textarea,#rb4-admin input{padding:10px 12px;border-radius:10px;border:1px solid var(--line,#444);background:var(--card,transparent);color:inherit;font-family:inherit;font-size:14px;width:100%}" +
+    ".rb4-msg{font-size:13.5px;margin:0}.rb4-msg.ok{color:#7bd88a}.rb4-msg.err{color:#ff9a9a}" +
+    ".rb4-mine-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px}" +
+    ".rb4-card{border:1px solid var(--line,#444);border-radius:14px;padding:14px;margin:0 0 10px;display:grid;gap:8px}" +
+    ".rb4-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}" +
+    ".rb4-status{font-size:12px;font-weight:700;border:1px solid var(--line,#444);border-radius:999px;padding:2px 10px}" +
+    ".rb4-status.approved{color:#7bd88a}.rb4-status.rejected{color:#ff9a9a}.rb4-status.pending{color:#e9c46a}" +
+    ".rb4-dim{color:var(--muted,#aaa);font-size:13px;margin:0}.rb4-actions{display:flex;gap:8px;flex-wrap:wrap}" +
+    "#pf-cert{display:inline-block!important}";
+  document.head.appendChild(style);
+
+  ["cert-request", "pf-cert"].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) { el.setAttribute("href", "#certificate"); el.removeAttribute("target"); }
+  });
+
+  function tick() {
+    if (location.hash.indexOf("#certificate") === 0) buildStudent();
+    if (location.hash.indexOf("#admin") === 0) buildAdmin();
+  }
+  window.addEventListener("hashchange", function () { setTimeout(tick, 300); });
+  setInterval(tick, 2000);
+  tick();
+})();
+
 </script>
