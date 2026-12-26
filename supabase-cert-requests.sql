@@ -49,7 +49,7 @@ create policy "cert_requests_select_own_or_admin"
   to authenticated
   using (
     uid = auth.uid()
-    or exists (select 1 from public.admins a where a.user_id = auth.uid())
+    or exists (select 1 from public.admins a where a.user_id = auth.uid()::text)
   );
 
 -- الأدمن بس هو اللي يغيّر الحالة (قبول / رفض)
@@ -58,8 +58,8 @@ create policy "cert_requests_update_admin"
   on public.cert_requests
   for update
   to authenticated
-  using (exists (select 1 from public.admins a where a.user_id = auth.uid()))
-  with check (exists (select 1 from public.admins a where a.user_id = auth.uid()));
+  using (exists (select 1 from public.admins a where a.user_id = auth.uid()::text))
+  with check (exists (select 1 from public.admins a where a.user_id = auth.uid()::text));
 
 -- الطالب يقدر يمسح طلبه وهو لسه قيد المراجعة، والأدمن يقدر يمسح أي طلب
 drop policy if exists "cert_requests_delete_own_pending_or_admin" on public.cert_requests;
@@ -69,7 +69,7 @@ create policy "cert_requests_delete_own_pending_or_admin"
   to authenticated
   using (
     (uid = auth.uid() and status = 'pending')
-    or exists (select 1 from public.admins a where a.user_id = auth.uid())
+    or exists (select 1 from public.admins a where a.user_id = auth.uid()::text)
   );
 
 -- صلاحيات الجدول للمستخدمين المسجلين (الحماية الفعلية من الـ policies اللي فوق)
