@@ -10925,3 +10925,199 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 })();
 
 </script>
+<script>/* RB-SHARE-V1 — مشاركة إنجاز الأسبوع اختياريًا: الطالب نفسه يضغط «شارك إنجازك» فتتولد صورة باسمه ونقاطه وترتيبه (لو متاح) واسم المنصة ورابطها، وتتشارك عبر Web Share API أو تنزل صورة + نص واتساب جاهز. مفيش نشر تلقائي ولا بيانات طلاب تانيين. */
+(function () {
+  "use strict";
+  var SITE = "https://ahmed0-ship-it.github.io/-RafiqBaccalorya/";
+  var SITE_TXT = "ahmed0-ship-it.github.io/-RafiqBaccalorya";
+
+  var style = document.createElement("style");
+  style.textContent =
+    ".rb-share-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}" +
+    ".rb-share-note{font-size:12.5px;color:var(--muted,#aaa);margin:8px 0 0}" +
+    "#rb-share-board{margin:0 0 14px;text-align:center}" +
+    "#rb-share-board .rb-share-note{margin-top:6px}";
+  document.head.appendChild(style);
+
+  function myData() {
+    var name = "";
+    try { if (window.RAFIQ && window.RAFIQ.myName) name = String(window.RAFIQ.myName() || "").trim(); } catch (e) {}
+    if (!name) {
+      var who = document.querySelector("#account-box .who b");
+      var t = who ? String(who.textContent || "").trim() : "";
+      if (t && t !== "انت مش مسجل") name = t;
+    }
+    var g = { points: 0, minutes: 0, sessions: 0 };
+    try { if (window.RAFIQ && window.RAFIQ.get) g = window.RAFIQ.get() || g; } catch (e) {}
+    var week = 0;
+    try { if (window.RAFIQ && window.RAFIQ.getWeekDone) week = window.RAFIQ.getWeekDone() || 0; } catch (e) {}
+    var rank = 0;
+    var meRow = document.querySelector("#board-root .lb-row.me .lb-rank");
+    if (meRow) rank = parseInt(meRow.textContent, 10) || 0;
+    return {
+      name: name,
+      points: Math.max(0, parseInt(g.points, 10) || 0),
+      minutes: Math.max(0, parseInt(g.minutes, 10) || 0),
+      sessions: Math.max(0, parseInt(g.sessions, 10) || 0),
+      week: Math.max(0, parseInt(week, 10) || 0),
+      rank: rank,
+      level: Math.floor(Math.max(0, parseInt(g.points, 10) || 0) / 100) + 1
+    };
+  }
+
+  function shareText(d) {
+    var lines = ["🏆 إنجازي الأسبوع ده على منصة رفيق البكالوريا"];
+    if (d.name) lines.push("أنا " + d.name + (d.rank ? " — ترتيبي رقم " + d.rank + " على المنصة" : ""));
+    lines.push("⭐ " + d.points + " نقطة · المستوى " + d.level);
+    if (d.week) lines.push("📚 خلصت " + d.week + " درس الأسبوع ده");
+    if (d.minutes) lines.push("⏱️ " + d.minutes + " دقيقة مذاكرة");
+    lines.push("منصة مجانية لطلاب البكالوريا — سجّل من هنا: " + SITE);
+    return lines.join("\n");
+  }
+
+  function makeCard(d) {
+    var c = document.createElement("canvas");
+    c.width = 1080; c.height = 1080;
+    var x = c.getContext("2d");
+    var g = x.createLinearGradient(0, 0, 1080, 1080);
+    g.addColorStop(0, "#17171a"); g.addColorStop(1, "#0a0a0b");
+    x.fillStyle = g; x.fillRect(0, 0, 1080, 1080);
+    x.strokeStyle = "#c9a227"; x.lineWidth = 6;
+    x.strokeRect(40, 40, 1000, 1000);
+    x.strokeStyle = "rgba(201,162,39,.35)"; x.lineWidth = 2;
+    x.strokeRect(58, 58, 964, 964);
+    x.textAlign = "center";
+    x.fillStyle = "#f0d98c";
+    x.font = "bold 58px Tajawal, Cairo, sans-serif";
+    x.fillText("رفيق البكالوريا", 540, 175);
+    x.fillStyle = "#f5f1e6";
+    x.font = "bold 42px Tajawal, Cairo, sans-serif";
+    x.fillText("🏆 إنجاز الأسبوع", 540, 250);
+    var y = 350;
+    if (d.name) {
+      x.fillStyle = "#ffffff";
+      x.font = "bold 52px Tajawal, Cairo, sans-serif";
+      var nm = d.name.length > 26 ? d.name.slice(0, 26) + "…" : d.name;
+      x.fillText(nm, 540, y); y += 78;
+    }
+    if (d.rank) {
+      x.fillStyle = "#f0d98c";
+      x.font = "bold 44px Tajawal, Cairo, sans-serif";
+      x.fillText("ترتيبي رقم " + d.rank + " على المنصة", 540, y); y += 66;
+    }
+    x.fillStyle = "#f0d98c";
+    x.font = "bold 150px Tajawal, Cairo, sans-serif";
+    x.fillText(String(d.points), 540, y + 120);
+    x.fillStyle = "#a9a39a";
+    x.font = "36px Tajawal, Cairo, sans-serif";
+    x.fillText("نقطة · المستوى " + d.level, 540, y + 185);
+    y = y + 270;
+    x.fillStyle = "#f5f1e6";
+    x.font = "bold 42px Tajawal, Cairo, sans-serif";
+    var bits = [];
+    if (d.week) bits.push(d.week + " درس الأسبوع ده");
+    if (d.minutes) bits.push(d.minutes + " دقيقة مذاكرة");
+    if (bits.length) x.fillText(bits.join("  ·  "), 540, y);
+    x.fillStyle = "#a9a39a";
+    x.font = "32px Tajawal, Cairo, sans-serif";
+    x.fillText(new Date().toLocaleDateString("ar-EG"), 540, 905);
+    x.fillStyle = "#f0d98c";
+    x.font = "bold 34px Tajawal, Cairo, sans-serif";
+    x.fillText("سجّل مجانًا: " + SITE_TXT, 540, 965);
+    return c;
+  }
+
+  function toast(msg) {
+    try { if (window.RAFIQ && window.RAFIQ.toast) { window.RAFIQ.toast(msg); return; } } catch (e) {}
+  }
+
+  function download(blob) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "rafiq-achievement.png";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  }
+
+  function share(btn) {
+    if (btn.disabled) return;
+    btn.disabled = true;
+    var old = btn.textContent;
+    btn.textContent = "بنجهز بطاقتك…";
+    var done = function () { btn.disabled = false; btn.textContent = old; };
+    var d = myData();
+    var text = shareText(d);
+    var canvas;
+    try { canvas = makeCard(d); } catch (e) { done(); toast("حصلت مشكلة، جرّب تاني"); return; }
+    /* لو مشاركة الملفات مش متاحة، نفتح نافذة واتساب من دلوقتي عشان المتصفح ميحجبهاش */
+    var canFile = false;
+    try {
+      canFile = !!(navigator.canShare && window.File &&
+        navigator.canShare({ files: [new File(["x"], "x.png", { type: "image/png" })] }));
+    } catch (e) { canFile = false; }
+    var waWin = null;
+    if (!canFile) { try { waWin = window.open("", "_blank"); } catch (e) {} }
+    var fallback = function (blob) {
+      if (blob) download(blob);
+      var url = "https://wa.me/?text=" + encodeURIComponent(text);
+      if (waWin && !waWin.closed) waWin.location.href = url;
+      else window.open(url, "_blank");
+      toast("نزلت صورة إنجازك — ارفقها في رسالة الواتساب");
+      done();
+    };
+    if (!canvas.toBlob) { fallback(null); return; }
+    canvas.toBlob(function (blob) {
+      if (!blob) { fallback(null); return; }
+      if (canFile) {
+        var file = new File([blob], "rafiq-achievement.png", { type: "image/png" });
+        navigator.share({ files: [file], title: "إنجازي على رفيق البكالوريا", text: text, url: SITE })
+          .then(function () { toast("اتشاركت بطاقة إنجازك 🎉"); done(); })
+          .catch(function (err) {
+            if (err && err.name === "AbortError") { done(); return; }
+            fallback(blob);
+          });
+      } else {
+        fallback(blob);
+      }
+    }, "image/png");
+  }
+
+  function makeBtn(id) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "btn btn-gold";
+    b.id = id;
+    b.textContent = "شارك إنجازك";
+    b.addEventListener("click", function () { share(b); });
+    return b;
+  }
+
+  /* زرار جنب «نزّل صورة الإنجاز» في حسابي */
+  var ach = document.getElementById("ach-btn");
+  if (ach && !document.getElementById("rb-share-btn")) {
+    var row = document.createElement("div");
+    row.className = "rb-share-row";
+    ach.parentNode.insertBefore(row, ach);
+    row.appendChild(ach);
+    row.appendChild(makeBtn("rb-share-btn"));
+    var note = document.createElement("p");
+    note.className = "rb-share-note";
+    note.textContent = "المشاركة اختيارية تمامًا وبضغطة منك بس — البطاقة فيها اسمك ونقاطك ورابط المنصة، ومفيش أي اسم بيتنشر لوحده.";
+    row.parentNode.insertBefore(note, row.nextSibling);
+  }
+
+  /* زرار في صفحة المتصدرين */
+  var board = document.getElementById("board-root");
+  if (board && !document.getElementById("rb-share-board")) {
+    var wrap = document.createElement("div");
+    wrap.id = "rb-share-board";
+    wrap.appendChild(makeBtn("rb-share-board-btn"));
+    var bnote = document.createElement("p");
+    bnote.className = "rb-share-note";
+    bnote.textContent = "شارك بطاقة إنجازك على واتساب لو حابب — اختيارك انت بس.";
+    wrap.appendChild(bnote);
+    board.parentNode.insertBefore(wrap, board);
+  }
+})();
+</script>
