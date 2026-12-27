@@ -11243,7 +11243,6 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     { k: ["شكرا", "تمام كده", "اتحلت", "تمام شكرا"],
       a: "العفو، بالتوفيق في المذاكرة 💪 لو احتجت أي حاجة تانية أنا موجود هنا." }
   ];
-  var STILL = ["لسه", "ما اتحلتش", "ماتحلتش", "مش شغال", "مش نافع", "نفس المشكله", "جربت", "برضه", "لسا", "مفيش فايده", "مش راضي"];
   function answer(q) {
     var n = " " + norm(q) + " ";
     var best = null, bestScore = 0;
@@ -11254,9 +11253,12 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     });
     return bestScore > 0 ? best : null;
   }
+  var STILL_STRONG = ["ما اتحلتش", "ماتحلتش", "مش شغال", "مش شغاله", "مش بتشتغل", "ما اشتغلش", "ماشتغلش", "مش نافع", "منفعش", "ما نفعش", "نفس المشكله", "لسه موجوده", "لسه المشكله", "لسه مش", "جربت الحل", "جربت و", "عملت كده و", "مفيش فايده", "مش راضي"];
+  var STILL_WEAK = ["لسه", "لسا", "برضه", "جربت"];
   function stillBroken(q) {
     var n = norm(q);
-    return STILL.some(function (w) { return n.indexOf(norm(w)) !== -1; });
+    if (STILL_STRONG.some(function (w) { return n.indexOf(norm(w)) !== -1; })) return true;
+    return !!lastQuestion && STILL_WEAK.some(function (w) { return n.indexOf(norm(w)) !== -1; });
   }
 
   /* ---------- واجهة الدعم ---------- */
@@ -11346,31 +11348,26 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     });
     escBox.scrollIntoView({ block: "nearest" });
   }
-  function offerEscalate() {
-    var d = addMsg("لو المشكلة لسه موجودة، دوس الزرار ده وأنا هبعتها للإدارة بنفسي وهيتابعوها من لوحة التحكم.", "bot");
-    var b = document.createElement("button");
-    b.type = "button"; b.textContent = "ابعت المشكلة للإدارة";
-    b.style.cssText = "display:block;margin-top:8px;border:0;border-radius:10px;padding:9px 14px;background:#c9a227;color:#141414;font-family:inherit;font-weight:800;cursor:pointer";
-    b.addEventListener("click", function () { showEscalate(lastQuestion); });
-    d.appendChild(b);
-    msgs.scrollTop = msgs.scrollHeight;
+  function hideEscalate() {
+    panel.querySelector("#rb-sup-esc").hidden = true;
   }
   function ask(q) {
     q = String(q || "").trim();
     if (!q) return;
     addMsg(q, "me");
-    if (stillBroken(q) && lastQuestion) {
+    if (stillBroken(q)) {
       addMsg("تمام، هبعت المشكلة للإدارة دلوقتي عشان يتابعوها بنفسهم.", "bot");
-      showEscalate(lastQuestion + " — " + q);
+      showEscalate(lastQuestion && lastQuestion !== q ? lastQuestion + " — " + q : q);
+      lastQuestion = q;
       return;
     }
     lastQuestion = q;
     var hit = answer(q);
     if (hit) {
+      hideEscalate();
       addMsg(hit.a, "bot", hit.link);
-      offerEscalate();
     } else {
-      addMsg("مش متأكد من إجابة السؤال ده، ومش عايز أقولك معلومة غلط. ابعت المشكلة للإدارة من الزرار اللي تحت وهيردوا عليك، أو جرّب تسألني بصيغة تانية.", "bot");
+      addMsg("مش متأكد من إجابة السؤال ده، ومش عايز أقولك معلومة غلط. ابعت المشكلة للإدارة من الشاشة اللي تحت وهيردوا عليك، أو جرّب تسألني بصيغة تانية.", "bot");
       showEscalate(q);
     }
   }
