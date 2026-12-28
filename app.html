@@ -6443,7 +6443,7 @@ window.RAFIQ_APPWRITE_CONFIG = (function(){var c=window.RAFIQ_SUPABASE_CONFIG||{
 /* ===== رفيق البكالوريا — الحسابات والفرق (Appwrite) ===== */
 window.__RAFIQ_MODULE_LOADED = true;
 import { Client, Account, TablesDB, Teams, ID, Query, Permission, Role }
-  from "./supabase-adapter.js?v=3";
+  from "./supabase-adapter.js?v=4";
 
 /* إعدادات مشروع Appwrite بتاع المستخدم.
    القيم الافتراضية هنا، وتقدر تحطها في appwrite-config.js لو حبيت تفصلها عن الكود. */
@@ -6827,16 +6827,28 @@ function awApi() {
         });
       });
     },
-    /* حذف حساب: الصف، البروفايل العام، وبعدهم قيد الإيميل (الترتيب مقصود) */
+    /* حذف حساب: البروفايل العام الأول (الليدر بورد)، وبعده الصف وعضوية الفريق وقيد الإيميل.
+       ممنوع ابتلاع الأخطاء: RLS ممكن يمنع الحذف بصمت، فبنتحقق بعد الحذف إن الصفوف اختفت فعلًا */
     deleteUserAccount(uid, mail) {
       const key = emailKeyOf(mail);
-      return db.deleteRow({ databaseId: DB, tableId: T_USERS, rowId: uid }).catch(function () {})
-        .then(function () { return db.deleteRow({ databaseId: DB, tableId: T_PUB, rowId: uid }).catch(function () {}); })
+      const del = function (t, id) { return db.deleteRow({ databaseId: DB, tableId: t, rowId: id }); };
+      return del(T_PUB, uid)
+        .then(function () { return del(T_USERS, uid); })
+        .then(function () { return del(T_TM, uid).catch(function () {}); })
         .then(function () {
           if (!key) return null;
           return emailRowId(key).then(function (rid) {
-            return db.deleteRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid }).catch(function () {});
+            return del(T_EMAILS, rid).catch(function () {});
           });
+        })
+        .then(function () {
+          return Promise.all([readRow(T_PUB, uid), readRow(T_USERS, uid)]);
+        })
+        .then(function (rows) {
+          if (rows[0] || rows[1]) {
+            throw { code: "rafiq/delete-blocked", message: "الحذف اتمنع من صلاحيات قاعدة البيانات (RLS) — الحساب لسه موجود" };
+          }
+          return true;
         });
     },
     signOutNow() {
@@ -8467,6 +8479,10 @@ function ausDelete(uid, mail, name) {
   api.deleteUserAccount(uid, mail).then(function () {
     S.ausers = (S.ausers || []).filter(function (u) { return u.uid !== uid; });
     S.stats = null;
+    /* نضّف الليدر بورد وكاشه عشان المحذوف ميظهرش لحد ما الكاش يخلص */
+    if (Array.isArray(S.board)) S.board = S.board.filter(function (u) { return u.uid !== uid; });
+    try { localStorage.removeItem(RC_BOARD); } catch (e) {}
+    if (typeof renderBoard === "function") renderBoard();
     toast("اتحذف الحساب ✓");
     renderAdminUsers();
   }).catch(function (e) {

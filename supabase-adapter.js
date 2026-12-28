@@ -339,12 +339,15 @@ class TablesDB {
     const t = this._table(opts);
     const id = (opts || {}).rowId;
     const h = await this._auth();
+    /* return=representation: عشان نعرف اتحذف صف فعلًا ولا RLS منع الحذف بصمت
+       (PostgREST بيرجّع نجاح حتى لو صفر صفوف اتحذفت) */
+    h.Prefer = "return=representation";
     const r = await fetch(BASE + "/rest/v1/" + t + "?id=eq." + encodeURIComponent(id), { method: "DELETE", headers: h });
+    const j = await r.json().catch(function () { return null; });
     if (!r.ok) {
-      const j = await r.json().catch(function () { return null; });
       throw errOf(r.status, Array.isArray(j) ? j[0] : j, "delete failed");
     }
-    return true;
+    return Array.isArray(j) ? j.map(rowOut) : [];
   }
 }
 
