@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.rafiq.baccalorya",
+    "sha256_cert_fingerprints": ["8D:6C:E2:F5:1A:5F:09:1F:1D:64:E8:CB:AA:73:86:AB:7F:22:E7:15:42:D3:F3:24:13:EF:D8:BB:8C:70:C0:D9"]
+  }
+}]
