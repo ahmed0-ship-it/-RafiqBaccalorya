@@ -8416,8 +8416,20 @@ function renderAdminUsers() {
 function loadAdminUsers() {
   S.ausers = null; S.ausErr = "";
   renderAdminUsers();
-  return api.listUsers(1000).then(function (list) {
-    S.ausers = (list || []).slice().sort(function (a, b) { return (b.createdAt || 0) - (a.createdAt || 0); });
+  /* الليدر بورد بيقرا public_profiles (مفتوح للمسجلين) واللوحة كانت بتقرا users بس
+     (RLS بيخلي كل طالب يشوف صفه هو بس) — بندمج الجدولين عشان كل اللي سجل يظهر */
+  return Promise.all([
+    api.listUsers(1000),
+    api.listPublic(1000).catch(function () { return []; })
+  ]).then(function (res) {
+    const byUid = {};
+    (res[1] || []).forEach(function (p) { if (p && p.uid) byUid[p.uid] = Object.assign({}, p); });
+    (res[0] || []).forEach(function (u) {
+      if (!u || !u.uid) return;
+      byUid[u.uid] = Object.assign({}, byUid[u.uid] || {}, u);
+    });
+    S.ausers = Object.keys(byUid).map(function (k) { return byUid[k]; })
+      .sort(function (a, b) { return (b.createdAt || b.updatedAt || 0) - (a.createdAt || a.updatedAt || 0); });
     renderAdminUsers();
   }).catch(function () {
     S.ausErr = "مش قادر أجيب الحسابات — اتأكد إن حسابك أدمن وصلاحيات القراءة مظبوطة.";
