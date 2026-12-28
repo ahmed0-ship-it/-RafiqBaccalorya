@@ -3171,8 +3171,18 @@ window.__CONTENT__ = {
   /* ---------- عارض الـPDF جوه المنصة ---------- */
   var PDFV = { url: "", title: "", doc: null, pages: 0, libTried: false, mode: "" };
 
-  function cloudDownload(url) {
+  /* روابط قديمة على GitHub Pages باسم المستخدم القديم (ahmed0-ship-it) بقت 404
+     بعد تغيير الاسم والنقل لـ Cloudflare — بنحوّلها لنفس الملف على الرابط الجديد */
+  function fixLegacyUrl(url) {
     var u = String(url || "");
+    var m = u.match(/^https?:\/\/ahmed0-ship-it\.github\.io\/-RafiqBaccalorya\/(.*)$/i) ||
+            u.match(/^https?:\/\/rafiqbaccalorya2027\.github\.io\/-RafiqBaccalorya\/(.*)$/i);
+    if (m) return "https://rafiq-baccalorya.pages.dev/" + m[1];
+    return u;
+  }
+
+  function cloudDownload(url) {
+    var u = fixLegacyUrl(url);
     if (u.indexOf("res.cloudinary.com") !== -1 && u.indexOf("/upload/") !== -1 && u.indexOf("fl_attachment") === -1) {
       return u.replace("/upload/", "/upload/fl_attachment/");
     }
@@ -3215,6 +3225,7 @@ window.__CONTENT__ = {
   }
 
   function openPdf(url, title) {
+    url = fixLegacyUrl(url);
     if (!url) return;
     var m = document.getElementById("pdf-modal");
     if (!m) return;
