@@ -1837,7 +1837,7 @@ MIT License, Copyright (c) Subaashbala (Subaash)
     <div class="pdf-body" id="pdf-body"></div>
     <div class="pdf-foot">
       <span class="pdf-pages" id="pdf-pages"></span>
-      <a class="rb-btn-dl" id="pdf-dl" href="#" target="_blank" rel="noopener">تحميل الملف</a>
+      <a class="rb-btn-dl" id="pdf-dl" href="#" download>تحميل الملف</a>
     </div>
   </div>
 </div>
@@ -2798,13 +2798,13 @@ window.__CONTENT__ = {
     if (item.video) {
       actions = '<div class="card-actions">' +
           '<button type="button" class="btn btn-gold" data-video-open="' + esc(item.id || "") + '">' + svg("play") + " شوف الفيديو</button>" +
-          (hasFile ? '<a class="rb-btn-dl" href="' + esc(item.file) + '" target="_blank" rel="noopener">' + svg("download") + " ملف الـPDF</a>" : "") +
+          (hasFile ? '<a class="rb-btn-dl" href="' + esc(dlUrl(item.file)) + '" download>' + svg("download") + " ملف الـPDF</a>" : "") +
         "</div>";
     } else {
       actions = hasFile
         ? '<div class="card-actions">' +
             '<button type="button" class="btn btn-gold" data-pdf="' + esc(item.file) + '" data-pdf-title="' + esc(item.title || "") + '">' + svg("play") + " افتح الملف</button>" +
-            '<a class="rb-btn-dl" href="' + esc(dlUrl(item.file)) + '" target="_blank" rel="noopener">' + svg("download") + " تحميل</a>" +
+            '<a class="rb-btn-dl" href="' + esc(dlUrl(item.file)) + '" download>' + svg("download") + " تحميل</a>" +
           "</div>"
         : '<div class="card-actions"><span class="tag soft">الملف هيتضاف قريب</span></div>';
     }
@@ -10370,8 +10370,8 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     "</div>" +
     '<button type="button" class="btn btn-gold btn-block" id="rb3-go">استخرج الشهادة</button>' +
     '<canvas id="rb3-canvas" width="1400" height="990" hidden></canvas>' +
-    '<button type="button" class="rb-btn-dl" id="rb3-again" hidden>نزّل الشهادة تاني</button>' +
-    '<p class="note" id="rb3-note" hidden>لو التنزيل مفتحش، دوس مطوّل على الصورة واختار «حفظ الصورة».</p>';
+    '<button type="button" class="rb-btn-dl" id="rb3-again" hidden>نزّل الشهادة</button>' +
+    '<p class="note" id="rb3-note" hidden>دوس «نزّل الشهادة» عشان تنزّلها على جهازك، وافتحها من عندك وقت ما تحب.</p>';
   v.appendChild(wrap);
 
   var nameEl = document.getElementById("rb3-name");
@@ -10552,7 +10552,6 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
       cv.hidden = false;
       againBtn.hidden = false;
       note.hidden = false;
-      download(label);
       goBtn.disabled = false;
       goBtn.textContent = "استخرج شهادة تانية";
       busy = false;
@@ -11204,11 +11203,10 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     var waWin = null;
     if (!canFile) { try { waWin = window.open("", "_blank"); } catch (e) {} }
     var fallback = function (blob) {
-      if (blob) download(blob);
       var url = "https://wa.me/?text=" + encodeURIComponent(text);
       if (waWin && !waWin.closed) waWin.location.href = url;
       else window.open(url, "_blank");
-      toast("نزلت صورة إنجازك — ارفقها في رسالة الواتساب");
+      toast("لو عايز الصورة، دوس «نزّل صورة الإنجاز» وارفقها بنفسك");
       done();
     };
     if (!canvas.toBlob) { fallback(null); return; }
@@ -11264,5 +11262,51 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     wrap.appendChild(bnote);
     board.parentNode.insertBefore(wrap, board);
   }
+})();
+</script>
+
+<script>/* RB-DL-NOOPEN-V1 — التحميل بضغطة الطالب بس: الملف ينزّل على الجهاز
+   من غير ما يفتح لوحده ولا الطالب يسيب المنصة، وهو يفتحه من عنده وقت ما يحب */
+(function () {
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a.rb-btn-dl[href]") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    if (!href || href === "#" || href.indexOf("javascript:") === 0) return;
+    e.preventDefault();
+    if (a.dataset.rbDlBusy) return;
+    var url = href;
+    var dm = url.match(/drive\.google\.com\/file\/d\/([^/?#]+)/) || url.match(/drive\.google\.com\/open\?id=([^&]+)/);
+    if (dm) url = "https://drive.google.com/uc?export=download&id=" + dm[1];
+    var name = "";
+    try {
+      name = decodeURIComponent(new URL(url, location.href).pathname.split("/").pop() || "");
+    } catch (err) {}
+    if (!name || name.indexOf(".") === -1) name = (name || "rafiq-file") + ".pdf";
+    a.dataset.rbDlBusy = "1";
+    a.style.opacity = ".6";
+    var done = function () { delete a.dataset.rbDlBusy; a.style.opacity = ""; };
+    var save = function (blobUrl) {
+      var t = document.createElement("a");
+      t.href = blobUrl;
+      t.download = name;
+      document.body.appendChild(t);
+      t.click();
+      t.remove();
+    };
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error("dl");
+      return r.blob();
+    }).then(function (blob) {
+      var blobUrl = URL.createObjectURL(blob);
+      save(blobUrl);
+      setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 4000);
+      done();
+    }).catch(function () {
+      /* لو الجلب المباشر فشل، رابط تنزيل عادي من غير فتح صفحة جديدة */
+      save(url);
+      done();
+    });
+  });
 })();
 </script>
