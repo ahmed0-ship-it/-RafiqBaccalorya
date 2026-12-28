@@ -1267,6 +1267,27 @@ MIT License, Copyright (c) Subaashbala (Subaash)
 @keyframes rbHideAndSeek{0%{transform:translateY(4rem)}100%{transform:translateY(0rem)}}
 </style>
 <noscript><style>#rb-page-loader{display:none}</style></noscript>
+<style>
+/* From Uiverse.io by btongheng - https://uiverse.io/btongheng/blue-bobcat-63
+   MIT License, Copyright (c) btongheng (btongheng) */
+.rb-btn-dl{
+  --c1:#644dff; --c2:#4836bb; --c3:#654dff63;
+  cursor:pointer; width:fit-content; min-width:min(184px,100%); max-width:100%;
+  height:48px; padding:0 26px; margin-bottom:8px; box-sizing:border-box;
+  display:inline-flex; align-items:center; justify-content:center; gap:1rem;
+  font-family:inherit; font-size:1.05em; font-weight:800; letter-spacing:0;
+  color:#fff !important; background:var(--c1) !important;
+  border:2px solid var(--c2) !important; border-radius:.75rem;
+  box-shadow:0 8px 0 var(--c2); transform:skew(-10deg);
+  transition:all .1s ease; filter:drop-shadow(0 15px 20px var(--c3));
+  text-decoration:none;
+}
+.rb-btn-dl[hidden]{display:none}
+.rb-btn-dl:active{
+  letter-spacing:0; transform:skew(-10deg) translateY(8px);
+  box-shadow:0 0 0 var(--c3);
+}
+</style>
 </head>
 <body class="locked">
 <!-- لودر فتح الصفحة -->
@@ -1791,7 +1812,7 @@ MIT License, Copyright (c) Subaashbala (Subaash)
     <div class="block">
       <div class="block-head"><h2>صورة إنجاز الأسبوع</h2></div>
       <p class="rule">صورة جاهزة فيها دروسك ودقايقك ونقاطك الأسبوع ده — تقدر تنزّلها وتشاركها.</p>
-      <p style="margin-top:12px"><button type="button" class="btn btn-gold" id="ach-btn">نزّل صورة الإنجاز</button></p>
+      <p style="margin-top:12px"><button type="button" class="rb-btn-dl" id="ach-btn">نزّل صورة الإنجاز</button></p>
     </div>
 
     <div class="block">
@@ -1816,7 +1837,7 @@ MIT License, Copyright (c) Subaashbala (Subaash)
     <div class="pdf-body" id="pdf-body"></div>
     <div class="pdf-foot">
       <span class="pdf-pages" id="pdf-pages"></span>
-      <a class="btn btn-gold" id="pdf-dl" href="#" target="_blank" rel="noopener">تحميل الملف</a>
+      <a class="rb-btn-dl" id="pdf-dl" href="#" target="_blank" rel="noopener">تحميل الملف</a>
     </div>
   </div>
 </div>
@@ -2777,13 +2798,13 @@ window.__CONTENT__ = {
     if (item.video) {
       actions = '<div class="card-actions">' +
           '<button type="button" class="btn btn-gold" data-video-open="' + esc(item.id || "") + '">' + svg("play") + " شوف الفيديو</button>" +
-          (hasFile ? '<a class="btn btn-ghost" href="' + esc(item.file) + '" target="_blank" rel="noopener">' + svg("download") + " ملف الـPDF</a>" : "") +
+          (hasFile ? '<a class="rb-btn-dl" href="' + esc(item.file) + '" target="_blank" rel="noopener">' + svg("download") + " ملف الـPDF</a>" : "") +
         "</div>";
     } else {
       actions = hasFile
         ? '<div class="card-actions">' +
             '<button type="button" class="btn btn-gold" data-pdf="' + esc(item.file) + '" data-pdf-title="' + esc(item.title || "") + '">' + svg("play") + " افتح الملف</button>" +
-            '<a class="btn btn-ghost" href="' + esc(dlUrl(item.file)) + '" target="_blank" rel="noopener">' + svg("download") + " تحميل</a>" +
+            '<a class="rb-btn-dl" href="' + esc(dlUrl(item.file)) + '" target="_blank" rel="noopener">' + svg("download") + " تحميل</a>" +
           "</div>"
         : '<div class="card-actions"><span class="tag soft">الملف هيتضاف قريب</span></div>';
     }
@@ -9830,7 +9851,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 })();
 </script>
 <style>/* RB-CERT-V2 */ #view-certificate .request-card,#view-certificate .note,#pf-cert{display:none!important} #rb-cert-form{display:grid;gap:10px;max-width:420px;margin:0 auto 16px;text-align:right} #rb-cert-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)} #rb-cert-form input,#rb-cert-form select{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;font-size:14px} #rb-cert-card{display:none;margin:18px auto;width:100%;max-width:640px;min-height:440px;background:#0b0b0c;color:#f5f1e6;border:2px solid var(--gold);border-radius:14px;padding:28px;text-align:center;position:relative;box-shadow:0 18px 40px -24px #000} #rb-cert-card.on{display:block} #rb-cert-card .c-logo{width:64px;height:64px;margin:0 auto 6px;display:block} #rb-cert-card .c-brand{font-size:13px;color:var(--gold);letter-spacing:1px} #rb-cert-card h2{font-size:25px;margin:10px 0 6px;color:var(--gold-light)} #rb-cert-card .c-line{font-size:14px;line-height:2;margin:6px 0;color:#efe9dc} #rb-cert-card .c-name{font-size:23px;font-weight:800;color:#fff;margin:10px 0;border-bottom:1px solid var(--g45);display:inline-block;padding:0 18px 6px} #rb-cert-card .c-meta{font-size:13px;color:#c9c2b4;margin-top:10px} #rb-cert-card .c-seal{position:absolute;inset-inline-start:26px;bottom:22px;width:74px;height:74px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;color:var(--gold);line-height:1.5;text-align:center;padding:6px} #rb-cert-card .c-date{position:absolute;inset-inline-end:26px;bottom:26px;font-size:12px;color:#c9c2b4} @media print{body *{visibility:hidden!important}#rb-cert-card,#rb-cert-card *{visibility:visible!important}#rb-cert-card{position:fixed;inset:0;margin:auto;box-shadow:none;border-radius:0;max-width:none;width:100%;height:100%;min-height:0;padding:48px}}</style>
-<script>/* RB-CERT-V2 */(function(){var v=document.getElementById("view-certificate");if(!v)return;var rc0=v.querySelector(".request-card");if(rc0)rc0.remove();if(document.getElementById("rb-cert-form"))return;var head=v.querySelector(".page-head p");if(head)head.textContent="اكتب اسمك واختار اليوم والمادة، والشهادة تطلع لك على طول — تقدر تطبعها أو تنزّلها PDF.";var SUBS=[["arabic","اللغة العربية"],["english","English"],["history","التاريخ"],["finance","الثقافة المالية"],["programming","البرمجة"],["chemistry","الكيمياء"],["physics","الفيزياء"],["math","الرياضيات"],["accounting","المحاسبة"],["business","إدارة الأعمال"],["psychology","علم النفس"],["french","الفرنساوي"],["german","الألماني"],["italian","الإيطالي"]];var wrap=document.createElement("div");wrap.className="rule";wrap.style.cssText="max-width:640px;margin:0 auto";var opts=SUBS.map(function(s){return '<option value="'+s[1]+'">'+s[1]+"</option>";}).join("");var today=new Date().toISOString().slice(0,10);wrap.innerHTML='<div id="rb-cert-form"><label>اسمك على الشهادة<input id="rb-c-name" type="text" maxlength="40" placeholder="اكتب اسمك زي ما تحب يطلع في الشهادة"></label><label>اليوم<input id="rb-c-date" type="date" value="'+today+'"></label><label>المادة<select id="rb-c-subj">'+opts+'</select></label><button type="button" class="btn btn-gold" id="rb-c-go">اطلع الشهادة</button></div><div id="rb-cert-card"><svg class="c-logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logoMark" xlink:href="#logoMark"></use></svg><div class="c-brand">منصة رفيق البكالوريا</div><h2>شهادة تقدير</h2><div class="c-line">تشهد منصة رفيق البكالوريا بأن</div><div class="c-name" id="rb-c-out-name">—</div><div class="c-line">قد أتمّ دراسة مادة <b id="rb-c-out-subj">—</b> باجتهاد ومثابرة، وأظهر التزامًا واضحًا في المذاكرة والمراجعة.</div><div class="c-line">نتمنى له دوام التوفيق والنجاح في خطواته القادمة.</div><div class="c-meta">شهادة صادرة من منصة رفيق البكالوريا</div><div class="c-seal">ختم<br>المنصة</div><div class="c-date" id="rb-c-out-date">—</div></div><p style="text-align:center;margin-top:12px" id="rb-c-print-wrap" hidden><button type="button" class="btn btn-gold" id="rb-c-print">اطبع أو نزّل PDF</button></p>';v.appendChild(wrap);var AR=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];function fmt(d){var p=String(d||"").split("-");if(p.length!==3)return d||"";return parseInt(p[2],10)+" "+AR[parseInt(p[1],10)-1]+" "+p[0];}document.getElementById("rb-c-go").addEventListener("click",function(){var nm=(document.getElementById("rb-c-name").value||"").trim();var dt=document.getElementById("rb-c-date").value;var sj=document.getElementById("rb-c-subj").value;if(nm.length<2){document.getElementById("rb-c-name").focus();return;}document.getElementById("rb-c-out-name").textContent=nm;document.getElementById("rb-c-out-subj").textContent=sj;document.getElementById("rb-c-out-date").textContent=fmt(dt);document.getElementById("rb-cert-card").classList.add("on");document.getElementById("rb-c-print-wrap").hidden=false;document.getElementById("rb-cert-card").scrollIntoView({behavior:"smooth",block:"center"});});document.getElementById("rb-c-print").addEventListener("click",function(){window.print();});})();</script>
+<script>/* RB-CERT-V2 */(function(){var v=document.getElementById("view-certificate");if(!v)return;var rc0=v.querySelector(".request-card");if(rc0)rc0.remove();if(document.getElementById("rb-cert-form"))return;var head=v.querySelector(".page-head p");if(head)head.textContent="اكتب اسمك واختار اليوم والمادة، والشهادة تطلع لك على طول — تقدر تطبعها أو تنزّلها PDF.";var SUBS=[["arabic","اللغة العربية"],["english","English"],["history","التاريخ"],["finance","الثقافة المالية"],["programming","البرمجة"],["chemistry","الكيمياء"],["physics","الفيزياء"],["math","الرياضيات"],["accounting","المحاسبة"],["business","إدارة الأعمال"],["psychology","علم النفس"],["french","الفرنساوي"],["german","الألماني"],["italian","الإيطالي"]];var wrap=document.createElement("div");wrap.className="rule";wrap.style.cssText="max-width:640px;margin:0 auto";var opts=SUBS.map(function(s){return '<option value="'+s[1]+'">'+s[1]+"</option>";}).join("");var today=new Date().toISOString().slice(0,10);wrap.innerHTML='<div id="rb-cert-form"><label>اسمك على الشهادة<input id="rb-c-name" type="text" maxlength="40" placeholder="اكتب اسمك زي ما تحب يطلع في الشهادة"></label><label>اليوم<input id="rb-c-date" type="date" value="'+today+'"></label><label>المادة<select id="rb-c-subj">'+opts+'</select></label><button type="button" class="btn btn-gold" id="rb-c-go">اطلع الشهادة</button></div><div id="rb-cert-card"><svg class="c-logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logoMark" xlink:href="#logoMark"></use></svg><div class="c-brand">منصة رفيق البكالوريا</div><h2>شهادة تقدير</h2><div class="c-line">تشهد منصة رفيق البكالوريا بأن</div><div class="c-name" id="rb-c-out-name">—</div><div class="c-line">قد أتمّ دراسة مادة <b id="rb-c-out-subj">—</b> باجتهاد ومثابرة، وأظهر التزامًا واضحًا في المذاكرة والمراجعة.</div><div class="c-line">نتمنى له دوام التوفيق والنجاح في خطواته القادمة.</div><div class="c-meta">شهادة صادرة من منصة رفيق البكالوريا</div><div class="c-seal">ختم<br>المنصة</div><div class="c-date" id="rb-c-out-date">—</div></div><p style="text-align:center;margin-top:12px" id="rb-c-print-wrap" hidden><button type="button" class="rb-btn-dl" id="rb-c-print">اطبع أو نزّل PDF</button></p>';v.appendChild(wrap);var AR=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];function fmt(d){var p=String(d||"").split("-");if(p.length!==3)return d||"";return parseInt(p[2],10)+" "+AR[parseInt(p[1],10)-1]+" "+p[0];}document.getElementById("rb-c-go").addEventListener("click",function(){var nm=(document.getElementById("rb-c-name").value||"").trim();var dt=document.getElementById("rb-c-date").value;var sj=document.getElementById("rb-c-subj").value;if(nm.length<2){document.getElementById("rb-c-name").focus();return;}document.getElementById("rb-c-out-name").textContent=nm;document.getElementById("rb-c-out-subj").textContent=sj;document.getElementById("rb-c-out-date").textContent=fmt(dt);document.getElementById("rb-cert-card").classList.add("on");document.getElementById("rb-c-print-wrap").hidden=false;document.getElementById("rb-cert-card").scrollIntoView({behavior:"smooth",block:"center"});});document.getElementById("rb-c-print").addEventListener("click",function(){window.print();});})();</script>
 <style>/* RB-BP-V1 */ #view-plan #plan-root{display:none!important} #rb-bp{display:block} .rb-bp-step{border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 14px;background:rgba(255,255,255,.02)} .rb-bp-step h2{font-size:15px;margin:0 0 6px} .rb-bp-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .rb-bp-row input,.rb-bp-row select,#rb-bp-days input[type=number]{padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;min-width:0} #rb-bp-subj{flex:1 1 180px} #rb-bp-lect{flex:2 1 260px} .rb-bp-chip{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-top:8px} .rb-bp-chip b{font-weight:600} .rb-bp-x{border:1px solid var(--line);background:transparent;color:inherit;border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;font-size:12px} #rb-bp-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:10px} .rb-bp-day{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:13px} .rb-bp-day span{flex:1} .rb-bp-day input[type=number]{width:56px;text-align:center} .rb-bp-actions{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px} .rb-bp-sum{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13.5px} .rb-bp-sum b{color:#E9C46A} .rb-bp-table{width:100%;border-collapse:collapse;font-size:13.5px} .rb-bp-table th,.rb-bp-table td{border:1px solid var(--line);padding:9px 10px;text-align:right;vertical-align:top} .rb-bp-table th{background:rgba(233,196,106,.10);font-weight:600} .rb-bp-table td.rb-bp-h{color:#E9C46A;font-weight:600;white-space:nowrap} .rb-bp-lect{display:block;line-height:1.9} .rb-bp-lect i{font-style:normal;color:#E9C46A} .rb-bp-note{font-size:12.5px;color:var(--muted);margin-top:8px} .rb-bp-warn{border:1px solid #E9C46A;border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px} @media print{body.rb-bp-printing{background:#fff!important} body.rb-bp-printing .nav,body.rb-bp-printing .topbar,body.rb-bp-printing footer,body.rb-bp-printing .page-head p,body.rb-bp-printing .rb-bp-step,body.rb-bp-printing .rb-bp-actions,body.rb-bp-printing .rb-bp-note{display:none!important} body.rb-bp-printing #view-plan[hidden]{display:block!important} body.rb-bp-printing .page-head h1,body.rb-bp-printing .rb-bp-sum{color:#000!important} body.rb-bp-printing .rb-bp-table th{background:#f2e3b6!important;color:#000!important} body.rb-bp-printing .rb-bp-table th,body.rb-bp-printing .rb-bp-table td{border:1px solid #999!important;color:#000!important} body.rb-bp-printing .rb-bp-table td.rb-bp-h,body.rb-bp-printing .rb-bp-lect i{color:#8a6d1f!important} body.rb-bp-printing .rb-bp-sum{border-color:#999!important}}</style>
 <script>/* RB-BP-V1 */
 (function () {
@@ -10033,7 +10054,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   box.appendChild(step2);
 
   var acts = el('div', 'rb-bp-actions');
-  var printB = el('button', 'btn btn-gold', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp-print';
+  var printB = el('button', 'rb-btn-dl', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp-print';
   var shiftB = el('button', 'btn btn-ghost', 'قدّم الأيام'); shiftB.type = 'button'; shiftB.id = 'rb-bp-shift';
   var clearB = el('button', 'btn btn-ghost', 'امسح الخطة'); clearB.type = 'button'; clearB.id = 'rb-bp-clear';
   acts.appendChild(printB); acts.appendChild(shiftB); acts.appendChild(clearB);
@@ -10262,7 +10283,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   box.appendChild(step2);
 
   var acts = el('div', 'rb-bp-actions');
-  var printB = el('button', 'btn btn-gold', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp2-print';
+  var printB = el('button', 'rb-btn-dl', 'نزّل PDF'); printB.type = 'button'; printB.id = 'rb-bp2-print';
   var shiftB = el('button', 'btn btn-ghost', 'قدّم الأيام'); shiftB.type = 'button'; shiftB.id = 'rb-bp2-shift';
   var clearB = el('button', 'btn btn-ghost', 'امسح الخطة'); clearB.type = 'button'; clearB.id = 'rb-bp2-clear';
   acts.appendChild(printB); acts.appendChild(shiftB); acts.appendChild(clearB);
@@ -10349,7 +10370,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     "</div>" +
     '<button type="button" class="btn btn-gold btn-block" id="rb3-go">استخرج الشهادة</button>' +
     '<canvas id="rb3-canvas" width="1400" height="990" hidden></canvas>' +
-    '<button type="button" class="btn btn-ghost btn-block" id="rb3-again" hidden>نزّل الشهادة تاني</button>' +
+    '<button type="button" class="rb-btn-dl" id="rb3-again" hidden>نزّل الشهادة تاني</button>' +
     '<p class="note" id="rb3-note" hidden>لو التنزيل مفتحش، دوس مطوّل على الصورة واختار «حفظ الصورة».</p>';
   v.appendChild(wrap);
 
@@ -10905,7 +10926,7 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
         '<p class="rb4-dim">' + esc(r.name) + " · " + esc(fmtDate(r.created_at)) + "</p>" +
         (r.decision_note ? '<p>ملحوظة الإدارة: ' + esc(r.decision_note) + "</p>" : "") +
         (r.status === "approved"
-          ? '<button type="button" class="btn btn-gold" data-rb4-download="' + esc(r.id) + '">نزّل الشهادة PNG</button>' : "") +
+          ? '<button type="button" class="rb-btn-dl" data-rb4-download="' + esc(r.id) + '">نزّل الشهادة PNG</button>' : "") +
         "</article>";
     }).join("");
     root.querySelectorAll("[data-rb4-download]").forEach(function (b) {
