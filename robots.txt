@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rafiq-baccalorya.pages.dev/sitemap.xml
