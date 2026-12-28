@@ -8360,6 +8360,16 @@ function ausDate(ts) {
 
 function ausMailOf(u) { return String((u && (u.email || u.emailKey)) || ""); }
 
+/* المسار والتخصص والقسم محفوظين في users.prefs (JSON) وفي public_profiles.track،
+   ومفيش عمود track مضمون في users — فبنقراهم من prefs كمان */
+function prefsOf(u) {
+  let p = u && u.prefs;
+  if (typeof p === "string") { try { p = JSON.parse(p); } catch (e) { p = null; } }
+  return (p && typeof p === "object") ? p : {};
+}
+function trackOf(u) { return (u && (u.track || prefsOf(u).track)) || ""; }
+function specOf(u) { return (u && (u.spec || prefsOf(u).spec)) || ""; }
+
 function ausFiltered() {
   const q = String(S.auq || "").trim().toLowerCase();
   const list = S.ausers || [];
@@ -8378,7 +8388,8 @@ function ausRowsHTML() {
   }
   return rows.map(function (u) {
     const mail = ausMailOf(u);
-    const tr = u.track ? trackName(u.track) : "";
+    const tk = trackOf(u);
+    const tr = tk ? trackName(tk) : "";
     return '<div class="aus-row">' +
         '<div class="aus-who"><b>' + esc(u.name || "طالب") + '</b>' +
           '<span class="aus-mail" dir="ltr">' + esc(mail || "—") + '</span>' +
@@ -8426,7 +8437,14 @@ function loadAdminUsers() {
     (res[1] || []).forEach(function (p) { if (p && p.uid) byUid[p.uid] = Object.assign({}, p); });
     (res[0] || []).forEach(function (u) {
       if (!u || !u.uid) return;
-      byUid[u.uid] = Object.assign({}, byUid[u.uid] || {}, u);
+      const pub = byUid[u.uid] || {};
+      const merged = Object.assign({}, pub, u);
+      /* صف users ممكن يرجّع track فاضية فتمسح مسار public_profiles في الدمج،
+         والمسار الحقيقي في prefs — بنرجّعه من أي مصدر موجود */
+      merged.track = trackOf(u) || pub.track || null;
+      merged.spec = specOf(u) || pub.spec || null;
+      merged.section = u.section || prefsOf(u).section || pub.section || null;
+      byUid[u.uid] = merged;
     });
     S.ausers = Object.keys(byUid).map(function (k) { return byUid[k]; })
       .sort(function (a, b) { return (b.createdAt || b.updatedAt || 0) - (a.createdAt || a.updatedAt || 0); });
@@ -8547,8 +8565,16 @@ function loadStats() {
   renderStats();
   const usersP = api.listUsers(500);
   const teamsP = api.countTeams ? api.countTeams() : Promise.resolve(0);
-  return Promise.all([usersP, teamsP]).then(function (res) {
+  const publicP = api.listPublic(1000).catch(function () { return []; });
+  return Promise.all([usersP, teamsP, publicP]).then(function (res) {
     const users = res[0] || [], teams = res[1] || 0;
+    /* المسار في prefs أو public_profiles، مش عمود مباشر في users */
+    const pubTrack = {};
+    (res[2] || []).forEach(function (p) { if (p && p.uid && p.track) pubTrack[p.uid] = p.track; });
+    users.forEach(function (u) {
+      u.track = trackOf(u) || pubTrack[u.uid] || null;
+      u.spec = specOf(u) || null;
+    });
     const now = Date.now(), day = 86400000;
     const byTrack = {}, bySpec = {};
     let minutes = 0, sessions = 0, points = 0, tracked = 0, specd = 0;
