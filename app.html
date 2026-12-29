@@ -1869,6 +1869,18 @@ MIT License, Copyright (c) Subaashbala (Subaash)
       <p style="margin-top:12px"><button type="button" class="rb-btn-dl" id="ach-btn">نزّل صورة الإنجاز</button></p>
     </div>
 
+
+    <div class="block" id="rb-bg-block">
+      <div class="block-head"><h2>الخلفية</h2></div>
+      <p class="rule">اختار خلفية جاهزة أو صورة من تليفونك، وهتفضل محفوظة لما ترجع.</p>
+      <div id="rb-bg-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:10px;margin-top:12px"></div>
+      <p style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+        <label class="btn btn-gold" for="rb-bg-file" style="cursor:pointer">اختار صورة من تليفونك</label>
+        <input type="file" id="rb-bg-file" accept="image/*" hidden>
+        <button type="button" class="btn btn-ghost" id="rb-bg-reset">الخلفية الافتراضية</button>
+      </p>
+    </div>
+
     <div class="block">
       <div class="block-head"><h2>إعادة الضبط</h2></div>
       <p class="rule">لو عايز تبدأ من الأول: امسح النقاط والوقت من الجهاز.</p>
@@ -10042,6 +10054,71 @@ if ("serviceWorker" in navigator) {
   function tick() { if ((location.hash || "").indexOf("#courses") === 0) render(); }
   window.addEventListener("hashchange", tick);
   setInterval(tick, 1500); tick();
+})();
+</script>
+
+<script>
+/* RB-BG-V1: خلفيات المنصة — جاهزة أو صورة من التليفون، محفوظة في localStorage */
+(function(){
+  var KEY="rafiq.bg.v1";
+  var presets=[
+    {name:"ذهبي", css:"linear-gradient(160deg,#2a2110,#0a0a0b 60%)"},
+    {name:"ليلي", css:"linear-gradient(160deg,#0b1026,#05060d 65%)"},
+    {name:"أخضر", css:"linear-gradient(160deg,#0d2b1d,#06120c 65%)"},
+    {name:"بنفسجي", css:"linear-gradient(160deg,#2a1038,#0d0616 65%)"},
+    {name:"أزرق", css:"linear-gradient(160deg,#0a2a3d,#05141d 65%)"},
+    {name:"وردي", css:"linear-gradient(160deg,#38101f,#16060d 65%)"},
+    {name:"برتقالي", css:"linear-gradient(160deg,#3a1c08,#170b03 65%)"},
+    {name:"فاتح", css:"linear-gradient(160deg,#f7f3e8,#e9dfc8 65%)"}
+  ];
+  function apply(val){
+    if(!val){ document.body.style.background=""; return; }
+    if(val.indexOf("data:image")===0){
+      document.body.style.background="url("+val+") center/cover fixed no-repeat";
+    } else {
+      document.body.style.background=val+" fixed";
+    }
+  }
+  function save(val){
+    try{ if(val) localStorage.setItem(KEY,val); else localStorage.removeItem(KEY); }catch(e){}
+    apply(val);
+    mark(val);
+  }
+  function mark(val){
+    var grid=document.getElementById("rb-bg-grid"); if(!grid) return;
+    Array.prototype.forEach.call(grid.children,function(el){
+      el.style.outline=(el.dataset.val===val)?"3px solid var(--gold)":"none";
+    });
+  }
+  function init(){
+    var grid=document.getElementById("rb-bg-grid"); if(!grid) return;
+    presets.forEach(function(p){
+      var b=document.createElement("button");
+      b.type="button"; b.title=p.name; b.dataset.val=p.css;
+      b.style.cssText="height:64px;border-radius:14px;border:1px solid var(--line);cursor:pointer;background:"+p.css;
+      b.addEventListener("click",function(){ save(p.css); });
+      grid.appendChild(b);
+    });
+    var file=document.getElementById("rb-bg-file");
+    if(file) file.addEventListener("change",function(){
+      var f=file.files&&file.files[0]; if(!f) return;
+      var img=new Image(), url=URL.createObjectURL(f);
+      img.onload=function(){
+        var max=1280, w=img.width, h=img.height;
+        if(w>max||h>max){ var r=Math.min(max/w,max/h); w=Math.round(w*r); h=Math.round(h*r); }
+        var c=document.createElement("canvas"); c.width=w; c.height=h;
+        c.getContext("2d").drawImage(img,0,0,w,h);
+        URL.revokeObjectURL(url);
+        save(c.toDataURL("image/jpeg",0.82));
+      };
+      img.src=url;
+    });
+    var reset=document.getElementById("rb-bg-reset");
+    if(reset) reset.addEventListener("click",function(){ save(null); });
+    var cur=null; try{ cur=localStorage.getItem(KEY); }catch(e){}
+    apply(cur); mark(cur);
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init); else init();
 })();
 </script>
 </body>
