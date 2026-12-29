@@ -6655,6 +6655,7 @@ const NO_REDIRECT_ENV = !!window.RafiqApp ||
   navigator.standalone === true;
 /* رسالة الإيميل المكرر — نصها ثابت */
 const EMAIL_TAKEN_MSG = "الإيميل ده مربوط بحساب تاني على المنصة — ادخل بحسابك، أو كلّم الأدمن لو الحساب التاني مش بتاعك.";
+const ACCOUNT_DELETED_MSG = "حسابك اتحذف من المنصة، فمش هينفع تدخل بيه تاني. لو عايز ترجع، اعمل حساب جديد بإيميل تاني أو كلّم الأدمن.";
 /* مفتاح الإيميل: حروف صغيرة من غير مسافات — ده معرّف مستند القيد */
 function emailKeyOf(email) { return String(email || "").trim().toLowerCase(); }
 
@@ -7001,6 +7002,14 @@ function awApi() {
       const uid = u.uid;
       return emailRowId(key).then(function (rid) {
         return readRow(T_EMAILS, rid).then(function (row) {
+          /* علامة حذف: الأدمن حذف الحساب ده قبل كده — ممنوع يرجع بالريفريش أو بدخول جديد */
+          if (row && typeof row.uid === "string" && row.uid.indexOf("deleted:") === 0) {
+            if (row.uid === "deleted:" + uid) throw { code: "rafiq/account-deleted" };
+            /* حساب جديد بنفس الإيميل بعد حذف القديم: ننقل قيد الإيميل للحساب الجديد */
+            return db.updateRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid, data: { uid: uid, email: key } })
+              .then(function () { return true; })
+              .catch(function () { throw { code: "rafiq/email-taken" }; });
+          }
           if (!row || row.uid === uid) {
             if (row) return true;
             return db.createRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid, data: { uid: uid, email: key, createdAt: Date.now() } })
@@ -7015,7 +7024,7 @@ function awApi() {
           }
           throw { code: "rafiq/email-taken" };
         }).catch(function (e) {
-          if (e && e.code === "rafiq/email-taken") throw e;
+          if (e && (e.code === "rafiq/email-taken" || e.code === "rafiq/account-deleted")) throw e;
           return true;   /* مش قادرين نقرا القيد — منوقفش الدخول */
         });
       });
@@ -7023,26 +7032,41 @@ function awApi() {
     /* حذف حساب: البروفايل العام الأول (الليدر بورد)، وبعده الصف وعضوية الفريق وقيد الإيميل.
        ممنوع ابتلاع الأخطاء: RLS ممكن يمنع الحذف بصمت، فبنتحقق بعد الحذف إن الصفوف اختفت فعلًا */
     deleteUserAccount(uid, mail) {
-      const key = emailKeyOf(mail);
       const del = function (t, id) { return db.deleteRow({ databaseId: DB, tableId: t, rowId: id }); };
-      return del(T_PUB, uid)
-        .then(function () { return del(T_USERS, uid); })
-        .then(function () { return del(T_TM, uid).catch(function () {}); })
-        .then(function () {
-          if (!key) return null;
-          return emailRowId(key).then(function (rid) {
-            return del(T_EMAILS, rid).catch(function () {});
+      /* نجيب الإيميل من صف الطالب نفسه لو مش جاي معانا، عشان علامة الحذف تتكتب صح */
+      return readRow(T_USERS, uid).catch(function () { return null; }).then(function (urow) {
+        const key = emailKeyOf(mail) || emailKeyOf(urow && urow.email);
+        return del(T_PUB, uid)
+          .then(function () { return del(T_USERS, uid); })
+          .then(function () { return del(T_TM, uid).catch(function () {}); })
+          .then(function () {
+            return Promise.all([readRow(T_PUB, uid), readRow(T_USERS, uid)]);
+          })
+          .then(function (rows) {
+            if (rows[0] || rows[1]) {
+              throw { code: "rafiq/delete-blocked", message: "الحذف اتمنع من صلاحيات قاعدة البيانات (RLS) — الحساب لسه موجود" };
+            }
+            /* علامة حذف بدل مسح قيد الإيميل: جلسة الدخول على السيرفر بتفضل عايشة،
+               فمن غير العلامة دي أول ريفريش بيعمل سجل جديد ويرجّع الحساب.
+               العلامة بتخلي claimEmail يرفض نفس الحساب ويخرّجه فورًا. */
+            if (!key) return false;
+            return emailRowId(key).then(function (rid) {
+              const tomb = { uid: "deleted:" + uid, email: key };
+              return db.updateRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid, data: tomb })
+                .catch(function (e) {
+                  if (e && e.code === 404) {
+                    return db.createRow({ databaseId: DB, tableId: T_EMAILS, rowId: rid,
+                      data: Object.assign({ createdAt: Date.now() }, tomb) });
+                  }
+                  throw e;
+                })
+                .then(function () { return true; });
+            });
           });
-        })
-        .then(function () {
-          return Promise.all([readRow(T_PUB, uid), readRow(T_USERS, uid)]);
-        })
-        .then(function (rows) {
-          if (rows[0] || rows[1]) {
-            throw { code: "rafiq/delete-blocked", message: "الحذف اتمنع من صلاحيات قاعدة البيانات (RLS) — الحساب لسه موجود" };
-          }
-          return true;
-        });
+      });
+    },
+    userRowExists(uid) {
+      return readRow(T_USERS, uid).then(function (r) { return !!r; });
     },
     signOutNow() {
       return account.deleteSession({ sessionId: "current" }).catch(function () {}).then(function () {
@@ -7132,8 +7156,9 @@ function mockApi() {
     deleteUserAccount(uid) {
       delete M.users[uid];
       if (M.public) delete M.public[uid];
-      return Promise.resolve();
+      return Promise.resolve(true);
     },
+    userRowExists(uid) { return Promise.resolve(!!M.users[uid]); },
     signOutNow() { M.user = null; fire(); return Promise.resolve(); },
     getUser(uid) { return Promise.resolve(M.users[uid] || null); },
     setUser(uid, data) { M.users[uid] = Object.assign({}, M.users[uid] || {}, data); return Promise.resolve(); },
@@ -7213,7 +7238,32 @@ function memberEntry() {
   };
 }
 
+/* الحساب اتحذف والجلسة لسه عايشة: نعلّم الجهاز، نخرج فورًا، ومنعملش سجل جديد */
+function handleDeletedSession() {
+  const uid = S.user && S.user.uid;
+  if (uid) { try { localStorage.setItem("rafiq.deleted." + uid, "1"); } catch (e) {} }
+  S.docEstablished = false;
+  S.ok = "";
+  S.err = ACCOUNT_DELETED_MSG;
+  api.signOutNow().catch(function () {});
+  setGate(true);
+  renderGate();
+}
+
 function syncNow(silent) {
+  if (!S.user || S.busy) return Promise.resolve();
+  /* سجل كان موجود واختفى = الحساب اتحذف من لوحة التحكم والتاب ده لسه مفتوح.
+     من غير الفحص ده الحفظ اللي جاي بيعيد إنشاء السجل ويرجّع الحساب. */
+  if (S.docEstablished && api.userRowExists) {
+    return api.userRowExists(S.user.uid).then(function (exists) {
+      if (!exists) { handleDeletedSession(); return null; }
+      return syncNowInner(silent);
+    }).catch(function () { return syncNowInner(silent); });
+  }
+  return syncNowInner(silent);
+}
+
+function syncNowInner(silent) {
   if (!S.user || S.busy) return Promise.resolve();
   const L = local(), wk = weekKey();
   const base = S.doc && S.doc.weekKey === wk ? (S.doc.weekBase || 0) : L.points;
@@ -7244,7 +7294,7 @@ function syncNow(silent) {
 /* ---------- auth ---------- */
 function handleUser(u) {
   if (!u) {
-    S.user = null; S.doc = null; S.team = null; S.teamCode = null;
+    S.user = null; S.doc = null; S.docEstablished = false; S.team = null; S.teamCode = null;
     S.track = null; S.spec = null; S.section = null; S.setup = null; S.editing = false;
     if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe("");
     S.isAdmin = false; S.adminItems = []; S.adminEditId = null;
@@ -7260,14 +7310,20 @@ function handleUser(u) {
   api.getUser(u.uid).then((d) => {
     const L = local();
     if (!d) {
+      /* الجهاز ده شاف حذف الحساب ده قبل كده — منعملش سجل جديد حتى لو قراءة القيد فشلت */
+      try {
+        if (localStorage.getItem("rafiq.deleted." + u.uid)) throw { code: "rafiq/account-deleted" };
+      } catch (e) { if (e && e.code === "rafiq/account-deleted") throw e; }
       /* أول دخول: نكسب قيد الإيميل الأول، وبعدها نكتب البروفايل */
       return api.claimEmail(u).then(function () {
         S.track = null; S.spec = null; S.isAdmin = false;
         S.doc = { points: L.points, minutes: L.minutes, sessions: L.sessions, weekKey: weekKey(), weekBase: L.points, teamCode: null };
-        return api.setUser(u.uid, Object.assign({ name: S.user.name, email: S.user.email, emailKey: emailKeyOf(u.email), createdAt: Date.now() }, S.doc));
+        return api.setUser(u.uid, Object.assign({ name: S.user.name, email: S.user.email, emailKey: emailKeyOf(u.email), createdAt: Date.now() }, S.doc))
+          .then(function () { S.docEstablished = true; });
       });
     }
     S.doc = d;
+    S.docEstablished = true;
     if (window.RAFIQ_AI && window.RAFIQ_AI.setChatReset) window.RAFIQ_AI.setChatReset(d.chatResetAt || 0);
 
     if (d.name) S.user.name = d.name;
@@ -7296,6 +7352,10 @@ function handleUser(u) {
     if (hasTracks() && (!S.track || !S.spec)) showSetup(false);
     return syncNow(true);
   }).catch((e) => {
+    if (e && e.code === "rafiq/account-deleted") {
+      handleDeletedSession();
+      return;
+    }
     if (e && e.code === "rafiq/email-taken") {
       S.ok = "";
       S.err = EMAIL_TAKEN_MSG;
@@ -8730,19 +8790,21 @@ function ausDelete(uid, mail, name) {
   if (!S.isAdmin || !uid) return;
   if (S.user && uid === S.user.uid) { toast("مش هتقدر تحذف حسابك انت."); return; }
   const ok = window.confirm("هتحذف حساب " + (name || "الطالب") + "؟\n\n" +
-    "هيتشال: بياناته ونقاطه وبروفايله العام وقيد الإيميل. مفيش رجوع.\n" +
-    "ملاحظة: حساب الدخول نفسه على السيرفر بيفضل موجود (مش بنقدر نمسحه من المتصفح)، فلو دخل تاني هيبدأ من الأول.");
+    "هيتشال: بياناته ونقاطه وبروفايله العام. مفيش رجوع.\n" +
+    "ملاحظة: حساب الدخول نفسه على السيرفر بيفضل موجود (مش بنقدر نمسحه من المتصفح)، بس المنصة هتمنعه يرجع لو عمل ريفريش أو دخل تاني بنفس الحساب.");
   if (!ok) return;
   const btn = document.querySelector('[data-ausdel="' + uid + '"]');
   if (btn) { btn.disabled = true; btn.textContent = "بيتحذف…"; }
-  api.deleteUserAccount(uid, mail).then(function () {
+  api.deleteUserAccount(uid, mail).then(function (tombstoned) {
     S.ausers = (S.ausers || []).filter(function (u) { return u.uid !== uid; });
     S.stats = null;
     /* نضّف الليدر بورد وكاشه عشان المحذوف ميظهرش لحد ما الكاش يخلص */
     if (Array.isArray(S.board)) S.board = S.board.filter(function (u) { return u.uid !== uid; });
     try { localStorage.removeItem(RC_BOARD); } catch (e) {}
     if (typeof renderBoard === "function") renderBoard();
-    toast("اتحذف الحساب ✓");
+    toast(tombstoned === false
+      ? "اتحذف الحساب ✓ بس معرفناش نثبّت منع الرجوع (مفيش إيميل مربوط بالحساب) — لو دخل تاني هيظهر من الأول"
+      : "اتحذف الحساب ✓ ومش هيرجع بالريفريش");
     renderAdminUsers();
   }).catch(function (e) {
     if (btn) { btn.disabled = false; btn.textContent = "حذف"; }
