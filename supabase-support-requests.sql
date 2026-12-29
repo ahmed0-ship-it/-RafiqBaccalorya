@@ -80,3 +80,42 @@ create policy "support_requests_delete_own_pending_or_admin"
 -- صلاحيات الجدول (الحماية الفعلية من الـ policies اللي فوق)
 grant insert on public.support_requests to anon;
 grant select, insert, update, delete on public.support_requests to authenticated;
+
+-- ============================================================
+-- محادثات الدعم: كل رسالة طالب/دعم بتتحفظ، والأدمن يشوف المحادثات
+-- كلها في لوحة التحكم قسم «محادثات الدعم».
+-- ============================================================
+create table if not exists public.support_chats (
+  id          text primary key,
+  chat_id     text not null,
+  uid         uuid references auth.users (id) on delete set null,
+  name        text,
+  email       text,
+  role        text not null check (role in ('user', 'assistant')),
+  message     text not null,
+  page        text,
+  created_at  bigint not null
+);
+create index if not exists support_chats_chat_idx
+  on public.support_chats (chat_id, created_at);
+create index if not exists support_chats_created_idx
+  on public.support_chats (created_at desc);
+alter table public.support_chats enable row level security;
+drop policy if exists "support_chats_insert_guest" on public.support_chats;
+create policy "support_chats_insert_guest"
+  on public.support_chats for insert to anon
+  with check (uid is null);
+drop policy if exists "support_chats_insert_own" on public.support_chats;
+create policy "support_chats_insert_own"
+  on public.support_chats for insert to authenticated
+  with check (uid = auth.uid());
+drop policy if exists "support_chats_select_admin" on public.support_chats;
+create policy "support_chats_select_admin"
+  on public.support_chats for select to authenticated
+  using (exists (select 1 from public.admins a where a.user_id = auth.uid()::text));
+drop policy if exists "support_chats_delete_admin" on public.support_chats;
+create policy "support_chats_delete_admin"
+  on public.support_chats for delete to authenticated
+  using (exists (select 1 from public.admins a where a.user_id = auth.uid()::text));
+grant insert on public.support_chats to anon;
+grant select, insert, delete on public.support_chats to authenticated;
