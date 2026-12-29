@@ -894,6 +894,7 @@ button.row{background:transparent;border:0;font:inherit;color:inherit;text-align
 .rb-signin-agreement button{color:#0099ff;font-size:13px;font-weight:600;background:none;border:0;
   padding:0;cursor:pointer;font-family:inherit}
 .rb-signin-agreement button:hover{text-decoration:underline}
+.rb-signin-confirm-note{margin:4px 0 0;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.9}
 @media (max-width:480px){.rb-signin-container{padding:22px 20px;border-radius:32px}}
 /* ===== تبويب المستخدمين في لوحة التحكم ===== */
 .aus-tools{display:flex;gap:10px;align-items:center;margin-bottom:12px}
@@ -7415,6 +7416,7 @@ function signupFormHTML() {
         '<input id="su-email" type="email" dir="ltr" class="rb-signin-input" autocomplete="email" placeholder="البريد الإلكتروني">' +
         rbSigninPass("su-pass", "new-password", "كلمة السر — ٨ حروف على الأقل") +
         rbSigninPass("su-pass2", "new-password", "كلمة السر تاني") +
+        '<p class="rb-signin-confirm-note">بعد ما تعمل الحساب هنبعتلك لينك تأكيد على إيميلك — افتح إيميلك واضغط اللينك عشان حسابك يشتغل.</p>' +
         '<button class="rb-signin-login-button" type="submit" data-label="اعمل الحساب">اعمل الحساب</button>' +
       '</form>' +
       rbSigninSocial() +
@@ -7774,7 +7776,7 @@ function doSignup(f) {
       setBusy(false);
       if (res && res.needsConfirm) {
         S.authMode = "signin";
-        S.ok = "اتعمل الحساب ✓ بعتنالك لينك تأكيد على إيميلك — افتحه وبعدها ادخل.";
+        S.ok = "اتعمل الحساب ✓ بعتنالك لينك تأكيد على إيميلك — افتح إيميلك واضغط اللينك، وبعدها ادخل. لو ما لقيتش الرسالة بص في الرسائل غير المرغوبة (Spam).";
         refreshAuth();
         return;
       }
