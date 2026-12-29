@@ -1,0 +1,9 @@
+# رفيق البكالوريا — إعدادات Cloudflare Pages
+# الملف ده مصدر الحقيقة لإعدادات المشروع على Cloudflare.
+name = "rafiq-baccalorya"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-29"
+
+# Workers AI لدعم الطلاب (functions/api/support.js)
+[ai]
+binding = "AI"

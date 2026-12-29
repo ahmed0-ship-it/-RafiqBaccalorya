@@ -11617,3 +11617,285 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
   });
 })();
 </script>
+
+<script>
+/* RB-SUPPORT-CF-V1 — دعم الطلاب: AI على Cloudflare بيرد الأول،
+   وشاشة إرسال المشكلة للإدارة بتظهر بس لو الـ AI ما عرفش يحلها.
+   الطلبات بتتوصل للوحة التحكم قسم «طلبات الدعم». مفيش رقم تليفون بيظهر. */
+(function () {
+  if (window.__RB_SUPPORT_CF) return;
+  window.__RB_SUPPORT_CF = true;
+
+  var CFG = window.RAFIQ_SUPABASE_CONFIG || {};
+  var BASE = String(CFG.url || "").replace(/\/+$/, "");
+  var KEY = CFG.anonKey || "";
+  var history = [], lastProblem = "", sending = false;
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>\"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function session() {
+    try { return JSON.parse(localStorage.getItem("rafiq.sb.session") || "null"); } catch (e) { return null; }
+  }
+  function sbHeaders(extra) {
+    var s = session(), h = { apikey: KEY, "Content-Type": "application/json" };
+    if (s && s.access_token) h.Authorization = "Bearer " + s.access_token;
+    if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
+    return h;
+  }
+  function sbApi(path, opts) {
+    opts = opts || {}; opts.headers = sbHeaders(opts.headers);
+    return fetch(BASE + path, opts).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (j) {
+        if (!r.ok) {
+          var e = new Error((j && (j.message || j.error_description || j.error)) || ("HTTP " + r.status));
+          e.status = r.status; e.body = j; throw e;
+        }
+        return j;
+      });
+    });
+  }
+  function tableMissing(e) {
+    var m = String((e && e.message) || "") + " " + JSON.stringify((e && e.body) || {});
+    return /support_requests|PGRST205|does not exist|schema cache/i.test(m);
+  }
+  function getMe() {
+    var s = session();
+    if (!BASE || !s || !s.access_token) return Promise.resolve(null);
+    return sbApi("/auth/v1/user").then(function (u) {
+      var md = (u && u.user_metadata) || {};
+      return { uid: u.id, email: u.email || "", name: md.full_name || md.name || "" };
+    }).catch(function () { return null; });
+  }
+  function fmtDate(ts) {
+    var n = Number(ts); if (!n) return "";
+    try { return new Date(n).toLocaleDateString("ar-EG", { day: "numeric", month: "long", year: "numeric" }); }
+    catch (e) { return ""; }
+  }
+
+  var style = document.createElement("style");
+  style.textContent =
+    "#rb-sup-btn{position:fixed;bottom:92px;inset-inline-start:14px;z-index:90;border:1px solid var(--line,#555);background:var(--surface,#141416);color:inherit;border-radius:999px;padding:10px 16px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 10px 30px -12px rgba(0,0,0,.7)}" +
+    "#rb-sup-panel{position:fixed;bottom:150px;inset-inline-start:14px;z-index:91;width:min(380px,calc(100vw - 28px));max-height:min(70vh,560px);display:flex;flex-direction:column;background:var(--surface,#141416);border:1px solid var(--line,#555);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -20px rgba(0,0,0,.8)}" +
+    "#rb-sup-panel[hidden]{display:none}" +
+    ".rb-sup-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line,#444)}" +
+    ".rb-sup-head b{font-size:15px}.rb-sup-head button{background:none;border:0;color:inherit;font-size:18px;cursor:pointer}" +
+    "#rb-sup-msgs{flex:1;overflow-y:auto;padding:12px;display:grid;gap:8px;align-content:start}" +
+    ".rb-sup-msg{max-width:88%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.7;white-space:pre-wrap;word-break:break-word}" +
+    ".rb-sup-msg.me{justify-self:start;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.45)}" +
+    ".rb-sup-msg.ai{justify-self:end;background:rgba(127,127,127,.14);border:1px solid var(--line,#444)}" +
+    "#rb-sup-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line,#444)}" +
+    "#rb-sup-input{flex:1;padding:10px 12px;border-radius:10px;border:1px solid var(--line,#444);background:transparent;color:inherit;font-family:inherit;font-size:14px}" +
+    "#rb-sup-esc{padding:12px;border-top:1px solid var(--line,#444);display:grid;gap:8px}" +
+    "#rb-sup-esc[hidden]{display:none}" +
+    "#rb-sup-esc p{margin:0;font-size:13.5px}" +
+    "#rb-sup-esc input,#rb-sup-esc textarea{padding:9px 11px;border-radius:10px;border:1px solid var(--line,#444);background:transparent;color:inherit;font-family:inherit;font-size:14px;width:100%}" +
+    ".rb-sup-note{font-size:13px;margin:0}.rb-sup-note.ok{color:#7bd88a}.rb-sup-note.err{color:#ff9a9a}" +
+    ".rb-sup-card{border:1px solid var(--line,#444);border-radius:14px;padding:14px;margin:0 0 10px;display:grid;gap:8px}" +
+    ".rb-sup-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}" +
+    ".rb-sup-status{font-size:12px;font-weight:700;border:1px solid var(--line,#444);border-radius:999px;padding:2px 10px}" +
+    ".rb-sup-status.pending{color:#e9c46a}.rb-sup-status.resolved{color:#7bd88a}" +
+    ".rb-sup-dim{color:var(--muted,#aaa);font-size:13px;margin:0}.rb-sup-actions{display:flex;gap:8px;flex-wrap:wrap}";
+  document.head.appendChild(style);
+
+  var btn = document.createElement("button");
+  btn.type = "button"; btn.id = "rb-sup-btn"; btn.textContent = "محتاج مساعدة؟";
+  document.body.appendChild(btn);
+
+  var panel = document.createElement("div");
+  panel.id = "rb-sup-panel"; panel.hidden = true;
+  panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "دعم رفيق البكالوريا");
+  panel.innerHTML =
+    '<div class="rb-sup-head"><b>دعم رفيق البكالوريا</b>' +
+    '<button type="button" id="rb-sup-close" aria-label="اقفل">×</button></div>' +
+    '<div id="rb-sup-msgs"></div>' +
+    '<div id="rb-sup-esc" hidden>' +
+    '<p>المشكلة دي محتاجة إدارة المنصة. ابعتها وهتوصلهم في لوحة التحكم.</p>' +
+    '<input id="rb-sup-name" type="text" maxlength="60" placeholder="اسمك">' +
+    '<input id="rb-sup-contact" type="text" maxlength="80" placeholder="إيميلك أو وسيلة تواصل (اختياري)">' +
+    '<textarea id="rb-sup-text" maxlength="1500" rows="3" placeholder="اكتب مشكلتك"></textarea>' +
+    '<button type="button" class="btn btn-gold" id="rb-sup-send-esc">ابعت للإدارة</button>' +
+    '<p class="rb-sup-note" id="rb-sup-esc-msg" hidden></p></div>' +
+    '<form id="rb-sup-form">' +
+    '<input id="rb-sup-input" type="text" maxlength="1500" placeholder="اكتب مشكلتك هنا…" autocomplete="off">' +
+    '<button type="submit" class="btn btn-gold" id="rb-sup-send">ابعت</button></form>';
+  document.body.appendChild(panel);
+
+  var msgs = panel.querySelector("#rb-sup-msgs");
+  function addMsg(text, who) {
+    var d = document.createElement("div");
+    d.className = "rb-sup-msg " + who; d.textContent = text;
+    msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight;
+    return d;
+  }
+  addMsg("أهلًا بيك في رفيق البكالوريا 🎓 اكتب مشكلتك وأنا أساعدك، ولو ما عرفتش أحلها هوصلها لإدارة المنصة.", "ai");
+
+  btn.addEventListener("click", function () {
+    panel.hidden = !panel.hidden;
+    if (!panel.hidden) panel.querySelector("#rb-sup-input").focus();
+  });
+  panel.querySelector("#rb-sup-close").addEventListener("click", function () { panel.hidden = true; });
+
+  function showEscalation() {
+    var escBox = panel.querySelector("#rb-sup-esc");
+    if (!escBox.hidden) return;
+    escBox.hidden = false;
+    var textEl = panel.querySelector("#rb-sup-text");
+    if (!textEl.value) textEl.value = lastProblem;
+    getMe().then(function (u) {
+      if (!u) return;
+      var nameEl = panel.querySelector("#rb-sup-name");
+      var contactEl = panel.querySelector("#rb-sup-contact");
+      if (!nameEl.value) nameEl.value = u.name || "";
+      if (!contactEl.value) contactEl.value = u.email || "";
+    });
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  panel.querySelector("#rb-sup-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (sending) return;
+    var input = panel.querySelector("#rb-sup-input");
+    var text = String(input.value || "").trim();
+    if (text.length < 2) return;
+    sending = true;
+    input.value = "";
+    lastProblem = text;
+    addMsg(text, "me");
+    var wait = addMsg("بفكر…", "ai");
+    fetch("/api/support", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ message: text, history: history })
+    }).then(function (r) { return r.json(); }).then(function (j) {
+      var reply = (j && j.reply) || "معلش، ما قدرتش أرد دلوقتي.";
+      wait.textContent = reply;
+      history.push({ role: "user", content: text });
+      history.push({ role: "assistant", content: reply });
+      if (j && j.escalate) showEscalation();
+    }).catch(function () {
+      wait.textContent = "مش قادر أوصل لمساعد الدعم دلوقتي. ابعت مشكلتك للإدارة من الشاشة اللي هتظهر لك.";
+      showEscalation();
+    }).then(function () { sending = false; msgs.scrollTop = msgs.scrollHeight; });
+  });
+
+  panel.querySelector("#rb-sup-send-esc").addEventListener("click", function () {
+    var name = String(panel.querySelector("#rb-sup-name").value || "").trim();
+    var contact = String(panel.querySelector("#rb-sup-contact").value || "").trim();
+    var text = String(panel.querySelector("#rb-sup-text").value || "").trim();
+    var note = panel.querySelector("#rb-sup-esc-msg");
+    function showNote(t, err) {
+      note.hidden = !t; note.textContent = t || "";
+      note.className = "rb-sup-note " + (err ? "err" : "ok");
+    }
+    if (name.length < 2) { showNote("اكتب اسمك الأول.", true); return; }
+    if (text.length < 5) { showNote("اكتب مشكلتك بوضوح.", true); return; }
+    var sendBtn = panel.querySelector("#rb-sup-send-esc");
+    sendBtn.disabled = true; showNote("", false);
+    getMe().then(function (u) {
+      var id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+        : "sup-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
+      return sbApi("/rest/v1/support_requests", {
+        method: "POST", headers: { Prefer: "return=minimal" },
+        body: JSON.stringify({
+          id: id, uid: u ? u.uid : null, name: name,
+          email: u ? u.email : "", contact: contact, message: text,
+          page: location.hash || "", status: "pending", created_at: Date.now()
+        })
+      });
+    }).then(function () {
+      showNote("وصلت مشكلتك للإدارة ✓ هيشوفوها في لوحة التحكم ويردوا عليك.", false);
+      addMsg("بعتّ مشكلتك لإدارة المنصة ✓", "ai");
+      panel.querySelector("#rb-sup-esc").hidden = true;
+    }).catch(function (err) {
+      showNote(tableMissing(err)
+        ? "نظام طلبات الدعم لسه بيجهّز على المنصة. جرّب تاني بعد شوية."
+        : "مش قادرين نبعت المشكلة دلوقتي — اتأكد من النت وجرّب تاني.", true);
+    }).then(function () { sendBtn.disabled = false; });
+  });
+
+  /* ---------- لوحة التحكم: طلبات الدعم ---------- */
+  var adminChecked = false, isAdmin = false;
+  function checkAdmin() {
+    if (adminChecked) return Promise.resolve(isAdmin);
+    return getMe().then(function (u) {
+      if (!u) return false;
+      return sbApi("/rest/v1/admins?select=user_id&user_id=eq." + encodeURIComponent(u.uid) + "&limit=1")
+        .then(function (rows) { adminChecked = true; isAdmin = Array.isArray(rows) && rows.length > 0; return isAdmin; })
+        .catch(function () { return false; });
+    });
+  }
+  function buildAdmin() {
+    var root = document.getElementById("admin-root");
+    if (!root || document.getElementById("rb-sup-admin")) return;
+    checkAdmin().then(function (ok) {
+      if (!ok || document.getElementById("rb-sup-admin")) return;
+      var sec = document.createElement("section");
+      sec.id = "rb-sup-admin"; sec.className = "rule";
+      sec.innerHTML = '<div class="rb4-mine-head"><h2>طلبات الدعم</h2>' +
+        '<button type="button" class="btn btn-ghost" id="rb-sup-admin-refresh">حدّث</button></div>' +
+        '<div id="rb-sup-admin-list"><p class="rb-sup-dim">بنحمّل الطلبات…</p></div>';
+      root.parentNode.insertBefore(sec, root);
+      document.getElementById("rb-sup-admin-refresh").addEventListener("click", loadAdmin);
+      loadAdmin();
+    });
+  }
+  function loadAdmin() {
+    var root = document.getElementById("rb-sup-admin-list");
+    if (!root) return;
+    root.innerHTML = '<p class="rb-sup-dim">بنحمّل الطلبات…</p>';
+    sbApi("/rest/v1/support_requests?select=*&order=created_at.desc&limit=200").then(function (rows) {
+      rows = Array.isArray(rows) ? rows : [];
+      rows.sort(function (a, b) {
+        var pa = a.status === "pending" ? 0 : 1, pb = b.status === "pending" ? 0 : 1;
+        return pa - pb || Number(b.created_at || 0) - Number(a.created_at || 0);
+      });
+      if (!rows.length) { root.innerHTML = '<p class="rb-sup-dim">مفيش طلبات دعم لسه.</p>'; return; }
+      root.innerHTML = rows.map(function (r) {
+        return '<article class="rb-sup-card"><div class="rb-sup-card-top"><strong>' + esc(r.name) + "</strong>" +
+          '<span class="rb-sup-status ' + esc(r.status) + '">' +
+          (r.status === "resolved" ? "اتحلت ✓" : "قيد المتابعة") + "</span></div>" +
+          '<p class="rb-sup-dim">' + esc(r.contact || r.email || "") + " · " + esc(fmtDate(r.created_at)) +
+          (r.page ? " · " + esc(r.page) : "") + "</p>" +
+          "<p>" + esc(r.message) + "</p>" +
+          '<div class="rb-sup-actions">' +
+          (r.status === "pending"
+            ? '<button type="button" class="btn btn-gold" data-rb-sup-resolve="' + esc(r.id) + '">علّمها اتحلت</button>'
+            : '<button type="button" class="btn btn-ghost" data-rb-sup-reopen="' + esc(r.id) + '">رجّعها قيد المتابعة</button>') +
+          '<button type="button" class="btn btn-ghost" data-rb-sup-del="' + esc(r.id) + '">احذف</button></div></article>';
+      }).join("");
+      root.querySelectorAll("[data-rb-sup-resolve]").forEach(function (b) {
+        b.addEventListener("click", function () { setStatus(b.getAttribute("data-rb-sup-resolve"), "resolved"); });
+      });
+      root.querySelectorAll("[data-rb-sup-reopen]").forEach(function (b) {
+        b.addEventListener("click", function () { setStatus(b.getAttribute("data-rb-sup-reopen"), "pending"); });
+      });
+      root.querySelectorAll("[data-rb-sup-del]").forEach(function (b) {
+        b.addEventListener("click", function () { delReq(b.getAttribute("data-rb-sup-del")); });
+      });
+    }).catch(function (e) {
+      root.innerHTML = '<p class="rb-sup-dim">' + (tableMissing(e)
+        ? "جدول طلبات الدعم لسه مش موجود — شغّل ملف supabase-support-requests.sql في Supabase الأول."
+        : "مش قادرين نحمّل الطلبات دلوقتي — جرّب تاني.") + "</p>";
+    });
+  }
+  function setStatus(id, status) {
+    sbApi("/rest/v1/support_requests?id=eq." + encodeURIComponent(id), {
+      method: "PATCH", headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({ status: status, resolved_at: status === "resolved" ? Date.now() : null })
+    }).then(loadAdmin).catch(function () { window.alert("مش قادرين نحفظ — جرّب تاني."); });
+  }
+  function delReq(id) {
+    if (!window.confirm("تحذف طلب الدعم ده؟")) return;
+    sbApi("/rest/v1/support_requests?id=eq." + encodeURIComponent(id), { method: "DELETE" })
+      .then(loadAdmin).catch(function () { window.alert("مش قادرين نحذف — جرّب تاني."); });
+  }
+
+  function tick() { if (location.hash.indexOf("#admin") === 0) buildAdmin(); }
+  window.addEventListener("hashchange", function () { setTimeout(tick, 300); });
+  setInterval(tick, 2000);
+  tick();
+})();
+</script>
