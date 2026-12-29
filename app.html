@@ -10058,18 +10058,19 @@ if ("serviceWorker" in navigator) {
 </script>
 
 <script>
-/* RB-BG-V1: خلفيات المنصة — جاهزة أو صورة من التليفون، محفوظة في localStorage */
+/* RB-BG-V2: صور طبيعية — خلفيات المنصة — جاهزة أو صورة من التليفون، محفوظة في localStorage */
 (function(){
   var KEY="rafiq.bg.v1";
+  /* صور طبيعية من Unsplash (رخصة حرة) */
   var presets=[
-    {name:"ذهبي", css:"linear-gradient(160deg,#2a2110,#0a0a0b 60%)"},
-    {name:"ليلي", css:"linear-gradient(160deg,#0b1026,#05060d 65%)"},
-    {name:"أخضر", css:"linear-gradient(160deg,#0d2b1d,#06120c 65%)"},
-    {name:"بنفسجي", css:"linear-gradient(160deg,#2a1038,#0d0616 65%)"},
-    {name:"أزرق", css:"linear-gradient(160deg,#0a2a3d,#05141d 65%)"},
-    {name:"وردي", css:"linear-gradient(160deg,#38101f,#16060d 65%)"},
-    {name:"برتقالي", css:"linear-gradient(160deg,#3a1c08,#170b03 65%)"},
-    {name:"فاتح", css:"linear-gradient(160deg,#f7f3e8,#e9dfc8 65%)"}
+    {name:"جبال", thumb:"https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"بحر", thumb:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"غابة", thumb:"https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"سماء ليلية", thumb:"https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"صحراء", thumb:"https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"بحيرة", thumb:"https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"شلال", thumb:"https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"},
+    {name:"وادي أخضر", thumb:"https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=70&w=400&auto=format&fit=crop", css:"linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat"}
   ];
   function apply(val){
     if(!val){ document.body.style.background=""; return; }
@@ -10095,7 +10096,7 @@ if ("serviceWorker" in navigator) {
     presets.forEach(function(p){
       var b=document.createElement("button");
       b.type="button"; b.title=p.name; b.dataset.val=p.css;
-      b.style.cssText="height:64px;border-radius:14px;border:1px solid var(--line);cursor:pointer;background:"+p.css;
+      b.style.cssText="height:64px;border-radius:14px;border:1px solid var(--line);cursor:pointer;background:url('"+(p.thumb||"")+"') center/cover no-repeat";
       b.addEventListener("click",function(){ save(p.css); });
       grid.appendChild(b);
     });
