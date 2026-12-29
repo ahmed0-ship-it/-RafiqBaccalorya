@@ -1,4 +1,4 @@
-// RB-SUPPORT-CF-V2 — دعم طلاب رفيق البكالوريا على Cloudflare Pages Functions (Workers)
+// RB-SUPPORT-CF-V3 — دعم طلاب رفيق البكالوريا على Cloudflare Pages Functions (Workers)
 // الطالب يبعت مشكلته، Workers AI يرد بالعامية المصرية، ولو المشكلة محتاجة
 // تدخل الإدارة (حساب/بيانات/عطل ما يتحلش بخطوات) بنرجّع escalate=true
 // وساعتها بس الواجهة بتظهر شاشة إرسال المشكلة للإدارة.
@@ -127,18 +127,43 @@ export async function onRequestPost(context) {
         max_tokens: 500,
         temperature: 0.3
       });
-      const raw = String((out && (out.response || out.result || out.text)) || "").trim();
-      let reply = raw, escalate = false;
-      const m = raw.match(/\{[\s\S]*\}/);
-      if (m) {
-        try {
-          const parsed = JSON.parse(m[0]);
-          if (parsed && typeof parsed.reply === "string" && parsed.reply.trim()) {
-            reply = parsed.reply.trim();
-            escalate = parsed.escalate === true;
-          }
-        } catch (e) { /* نستخدم النص الخام */ }
+      // Workers AI ممكن يرجّع response كـ object جاهز {reply, escalate}
+      // مش نص — String(object) كانت بتطلع "[object Object]" للطالب.
+      let reply = "", escalate = false;
+      const cand = out && (out.response != null ? out.response
+        : (out.result != null ? out.result : out.text));
+      function takeObject(o) {
+        if (!o || typeof o !== "object") return false;
+        if (typeof o.reply === "string" && o.reply.trim()) {
+          reply = o.reply.trim();
+          escalate = o.escalate === true;
+          return true;
+        }
+        const inner = o.response != null ? o.response
+          : (o.result != null ? o.result
+          : (o.text != null ? o.text
+          : (o.message && o.message.content != null ? o.message.content : o.content)));
+        if (typeof inner === "string" && inner.trim()) { reply = inner.trim(); return true; }
+        if (inner && typeof inner === "object") return takeObject(inner);
+        return false;
       }
+      if (typeof cand === "string") {
+        const raw = cand.trim();
+        reply = raw;
+        const m = raw.match(/\{[\s\S]*\}/);
+        if (m) {
+          try {
+            const parsed = JSON.parse(m[0]);
+            if (parsed && typeof parsed.reply === "string" && parsed.reply.trim()) {
+              reply = parsed.reply.trim();
+              escalate = parsed.escalate === true;
+            }
+          } catch (e) { /* نستخدم النص الخام */ }
+        }
+      } else if (cand && typeof cand === "object") {
+        if (!takeObject(cand)) reply = "";
+      }
+      if (reply === "[object Object]") reply = "";
       if (reply) {
         return json({ reply: reply.slice(0, 2000), escalate: escalate, ai: true });
       }
@@ -161,7 +186,7 @@ export async function onRequestGet(context) {
   return json({
     ok: true,
     service: "rafiq-support",
-    version: "RB-SUPPORT-CF-V2",
+    version: "RB-SUPPORT-CF-V3",
     aiBound: !!(context && context.env && context.env.AI)
   });
 }
