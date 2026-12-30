@@ -6828,7 +6828,7 @@ function awApi() {
     });
   }
   /* كتابة بدمج (زي setDoc merge:true): بتحدّث الموجود وتعمل الصف لو مش موجود */
-  function writeRow(t, id, data, perms) {
+  function writeRow(t, id, data, perms, updateOnly) {
     const s = split(t, data);
     const extraKeys = Object.keys(s.extra);
     const send = function (baseExtra) {
@@ -6837,6 +6837,10 @@ function awApi() {
       const opts = { databaseId: DB, tableId: t, rowId: id, data: payload };
       if (perms) opts.permissions = perms;
       return db.updateRow(opts).catch(function (e) {
+        if (e && e.code === 404 && updateOnly) {
+          /* الصف كان موجود واختفى (الحساب اتحذف) — ممنوع نعيد إنشاءه بالحفظ */
+          throw { code: "rafiq/row-gone", message: "الصف اتحذف" };
+        }
         if (e && e.code === 404) {
           const createOpts = { databaseId: DB, tableId: t, rowId: id, data: payload };
           if (perms) createOpts.permissions = perms;
@@ -6867,7 +6871,7 @@ function awApi() {
       } else plain[k] = patch[k];
     });
     const bases = Object.keys(dotted);
-    if (!bases.length) return writeRow(t, id, plain);
+    if (!bases.length) return writeRow(t, id, plain, null, true);
     return readRow(t, id).then(function (row) {
       const cur = decode(t, row) || {};
       bases.forEach(function (b) {
@@ -6875,7 +6879,7 @@ function awApi() {
         Object.keys(dotted[b]).forEach(function (k2) { m[k2] = dotted[b][k2]; });
         plain[b] = m;
       });
-      return writeRow(t, id, plain);
+      return writeRow(t, id, plain, null, true);
     });
   }
   /* قراءة كل الصفوف على صفحات (حد الصفحة ١٠٠) */
@@ -7052,10 +7056,25 @@ function awApi() {
           .then(function () { return del(T_USERS, uid); })
           .then(function () { return del(T_TM, uid).catch(function () {}); })
           .then(function () {
-            return Promise.all([readRow(T_PUB, uid), readRow(T_USERS, uid)]);
+            /* التحقق من مصدر الليدر بورد نفسه (listRows على public_profiles)
+               مش قراءة صف واحد بس، عشان أي صف عام لسه ظاهر يتلقط */
+            const verify = function () {
+              return Promise.all([
+                db.listRows({ databaseId: DB, tableId: T_PUB, queries: [Query.equal("id", uid), Query.limit(5)] })
+                  .then(function (r) { return (r.rows || []).length; }).catch(function () { return -1; }),
+                readRow(T_USERS, uid)
+              ]);
+            };
+            return verify().then(function (rows) {
+              if (rows[0] > 0) {
+                /* لسه ظاهر في الليدر بورد: محاولة حذف تانية وبعدها تحقق أخير */
+                return del(T_PUB, uid).catch(function () {}).then(verify);
+              }
+              return rows;
+            });
           })
           .then(function (rows) {
-            if (rows[0] || rows[1]) {
+            if (rows[0] !== 0 || rows[1]) {
               throw { code: "rafiq/delete-blocked", message: "الحذف اتمنع من صلاحيات قاعدة البيانات (RLS) — الحساب لسه موجود" };
             }
             /* علامة حذف بدل مسح قيد الإيميل: جلسة الدخول على السيرفر بتفضل عايشة،
@@ -7093,8 +7112,8 @@ function awApi() {
         return isAdminMember().then(function (a) { if (a) d.role = "admin"; return d; });
       });
     },
-    setUser(uid, data) { return writeRow(T_USERS, uid, data, userPerms(uid)); },
-    setPublic(uid, data) { return writeRow(T_PUB, uid, data, pubPerms(uid)); },
+    setUser(uid, data, updateOnly) { return writeRow(T_USERS, uid, data, userPerms(uid), !!updateOnly); },
+    setPublic(uid, data, updateOnly) { return writeRow(T_PUB, uid, data, pubPerms(uid), !!updateOnly); },
     listPublic(max) {
       const cap = max || 50;
       return pageAll(T_PUB, cap).then(function (rows) {
@@ -7293,14 +7312,17 @@ function syncNowInner(silent) {
   if (tchNow && Object.keys(tchNow).length) data.teachers = tchNow;
   S.doc = Object.assign({}, S.doc || {}, data);
   const jobs = [];
-  jobs.push(api.setUser(S.user.uid, data).then(function () {
+  jobs.push(api.setUser(S.user.uid, data, !!S.docEstablished).then(function () {
     if (!api.setPublic) return null;
     return api.setPublic(S.user.uid, {
       name: S.user.name || "", points: L.points, track: S.track || null, updatedAt: Date.now()
-    }).catch(function () {});
+    }, !!S.docEstablished).catch(function (e) {
+      if (e && e.code === "rafiq/row-gone") throw e;
+    });
   }));
   if (S.teamCode) jobs.push(api.setMember(S.teamCode, S.user.uid, memberEntry()));
-  return Promise.all(jobs).then(() => { if (!silent) toast("اتحفظت نقاطك على حسابك"); }).catch(() => {});
+  return Promise.all(jobs).then(() => { if (!silent) toast("اتحفظت نقاطك على حسابك"); })
+    .catch((e) => { if (e && e.code === "rafiq/row-gone") handleDeletedSession(); });
 }
 
 /* ---------- auth ---------- */
@@ -7636,7 +7658,7 @@ function renderAccount() {
     if (!nm) return;
     S.user.name = nm;
     api.patchUser(S.user.uid, { name: nm }).catch(function () {});
-    if (api.setPublic) api.setPublic(S.user.uid, { name: nm }).catch(function () {});
+    if (api.setPublic) api.setPublic(S.user.uid, { name: nm }, true).catch(function () {});
     if (window.RAFIQ && window.RAFIQ.setMe) window.RAFIQ.setMe(nm);
     renderAccount();
   });
@@ -8813,7 +8835,10 @@ function ausDelete(uid, mail, name) {
     /* نضّف الليدر بورد وكاشه عشان المحذوف ميظهرش لحد ما الكاش يخلص */
     if (Array.isArray(S.board)) S.board = S.board.filter(function (u) { return u.uid !== uid; });
     try { localStorage.removeItem(RC_BOARD); } catch (e) {}
-    if (typeof renderBoard === "function") renderBoard();
+    /* هات الليدر بورد واللوحة من السيرفر دلوقتي (مش كاش ولا فلترة محلية)
+       عشان المحذوف ميظهرش في أي واحدة فيهم */
+    if (typeof loadBoard === "function") loadBoard(true);
+    loadAdminUsers();
     toast(tombstoned === false
       ? "اتحذف الحساب ✓ بس معرفناش نثبّت منع الرجوع (مفيش إيميل مربوط بالحساب) — لو دخل تاني هيظهر من الأول"
       : "اتحذف الحساب ✓ ومش هيرجع بالريفريش");
