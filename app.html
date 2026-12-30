@@ -11162,35 +11162,84 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
 
   /* ---------- تنزيل الشهادة بعد القبول ---------- */
   function downloadCert(req) {
-    var W = 1600, H = 1130, cv = document.createElement("canvas");
+    /* RB-CERT-DESIGN-V5 — نفس تصميم الشهادة اللي اختاره Ahmed: سوداء بإطار ذهبي مزدوج ولوجو وختم */
+    var W = 1600, H = 1131, cv = document.createElement("canvas");
     cv.width = W; cv.height = H;
     var x = cv.getContext("2d");
-    x.fillStyle = "#0b0b0c"; x.fillRect(0, 0, W, H);
-    x.strokeStyle = "#c9a227"; x.lineWidth = 6; x.strokeRect(48, 48, W - 96, H - 96);
-    x.lineWidth = 2; x.strokeRect(74, 74, W - 148, H - 148);
-    x.textAlign = "center"; x.direction = "rtl";
-    x.fillStyle = "#c9a227"; x.font = "700 34px Cairo, Tajawal, sans-serif";
-    x.fillText("منصة رفيق البكالوريا", W / 2, 210);
-    x.fillStyle = "#f3d27a"; x.font = "800 76px Cairo, Tajawal, sans-serif";
-    x.fillText("شهادة تقدير", W / 2, 330);
-    x.fillStyle = "#efe9dc"; x.font = "400 36px Cairo, Tajawal, sans-serif";
-    x.fillText("تشهد منصة رفيق البكالوريا بأن", W / 2, 450);
-    x.fillStyle = "#ffffff"; x.font = "800 64px Cairo, Tajawal, sans-serif";
-    x.fillText(String(req.name || ""), W / 2, 560);
-    x.strokeStyle = "rgba(201,162,39,.55)"; x.lineWidth = 2;
-    x.beginPath(); x.moveTo(W / 2 - 320, 600); x.lineTo(W / 2 + 320, 600); x.stroke();
-    x.fillStyle = "#efe9dc"; x.font = "400 36px Cairo, Tajawal, sans-serif";
-    x.fillText("قد أتمّ دراسة مادة " + String(req.subject || "") + " باجتهاد ومثابرة،", W / 2, 700);
-    x.fillText("وأظهر التزامًا واضحًا في المذاكرة والمراجعة.", W / 2, 765);
-    x.fillText("نتمنى له دوام التوفيق والنجاح في خطواته القادمة.", W / 2, 850);
-    x.fillStyle = "#c9c2b4"; x.font = "400 28px Cairo, Tajawal, sans-serif";
-    x.fillText(fmtDate(req.decided_at || req.created_at), W / 2, 970);
-    x.font = "400 24px Cairo, Tajawal, sans-serif";
-    x.fillText("رقم الطلب: " + String(req.id || "").slice(0, 13), W / 2, 1020);
-    var a = document.createElement("a");
-    a.download = "شهادة-رفيق-البكالوريا-" + String(req.subject || "شهادة").replace(/[\\/:*?"<>|]+/g, "") + ".png";
-    a.href = cv.toDataURL("image/png");
-    document.body.appendChild(a); a.click(); a.remove();
+    var GOLD = "#d4af37", GOLD2 = "#f0d27a", FAM = '"Tajawal","Cairo",sans-serif';
+    function finish() {
+      var a = document.createElement("a");
+      a.download = "شهادة-رفيق-البكالوريا-" + String(req.subject || "شهادة").replace(/[\\/:*?"<>|]+/g, "") + ".png";
+      a.href = cv.toDataURL("image/png");
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    function draw(img) {
+      var g = x.createRadialGradient(W / 2, H * 0.42, 80, W / 2, H * 0.42, W * 0.72);
+      g.addColorStop(0, "#211d0c"); g.addColorStop(0.55, "#100e06"); g.addColorStop(1, "#050505");
+      x.fillStyle = g; x.fillRect(0, 0, W, H);
+      x.strokeStyle = GOLD; x.lineWidth = 7; x.strokeRect(36, 36, W - 72, H - 72);
+      x.strokeStyle = "rgba(212,175,55,.65)"; x.lineWidth = 2; x.strokeRect(58, 58, W - 116, H - 116);
+      [[36, 36], [W - 36, 36], [36, H - 36], [W - 36, H - 36]].forEach(function (pt) {
+        x.save(); x.translate(pt[0], pt[1]); x.rotate(Math.PI / 4);
+        x.fillStyle = GOLD; x.fillRect(-13, -13, 26, 26); x.restore();
+      });
+      x.textAlign = "center"; x.direction = "rtl"; x.textBaseline = "alphabetic";
+      if (img) {
+        var s = 150, lx = W / 2 - s / 2, ly = 92, r = 30;
+        x.save();
+        x.beginPath();
+        x.moveTo(lx + r, ly); x.lineTo(lx + s - r, ly); x.quadraticCurveTo(lx + s, ly, lx + s, ly + r);
+        x.lineTo(lx + s, ly + s - r); x.quadraticCurveTo(lx + s, ly + s, lx + s - r, ly + s);
+        x.lineTo(lx + r, ly + s); x.quadraticCurveTo(lx, ly + s, lx, ly + s - r);
+        x.lineTo(lx, ly + r); x.quadraticCurveTo(lx, ly, lx + r, ly); x.closePath();
+        x.clip(); x.drawImage(img, lx, ly, s, s); x.restore();
+        x.strokeStyle = "rgba(212,175,55,.8)"; x.lineWidth = 2;
+        x.beginPath();
+        x.moveTo(lx + r, ly); x.lineTo(lx + s - r, ly); x.quadraticCurveTo(lx + s, ly, lx + s, ly + r);
+        x.lineTo(lx + s, ly + s - r); x.quadraticCurveTo(lx + s, ly + s, lx + s - r, ly + s);
+        x.lineTo(lx + r, ly + s); x.quadraticCurveTo(lx, ly + s, lx, ly + s - r);
+        x.lineTo(lx, ly + r); x.quadraticCurveTo(lx, ly, lx + r, ly); x.closePath(); x.stroke();
+      }
+      x.fillStyle = GOLD2; x.font = "700 32px " + FAM;
+      x.fillText("منصة رفيق البكالوريا", W / 2, 305);
+      x.fillStyle = GOLD; x.font = "800 86px " + FAM;
+      x.fillText("شهادة تقدير", W / 2, 408);
+      x.strokeStyle = "rgba(212,175,55,.8)"; x.lineWidth = 3;
+      x.beginPath(); x.moveTo(W / 2 - 180, 440); x.lineTo(W / 2 + 180, 440); x.stroke();
+      x.fillStyle = "#f2f2f2"; x.font = "500 36px " + FAM;
+      x.fillText("تشهد منصة رفيق البكالوريا بأن", W / 2, 512);
+      var name = String(req.name || "");
+      var fs = 84; x.font = "800 " + fs + "px " + FAM;
+      while (x.measureText(name).width > W - 360 && fs > 36) { fs -= 4; x.font = "800 " + fs + "px " + FAM; }
+      x.fillStyle = "#ffffff"; x.fillText(name, W / 2, 618);
+      var nw = Math.min(Math.max(x.measureText(name).width + 160, 520), W - 300);
+      x.strokeStyle = "rgba(212,175,55,.85)"; x.lineWidth = 3;
+      x.beginPath(); x.moveTo(W / 2 - nw / 2, 648); x.lineTo(W / 2 + nw / 2, 648); x.stroke();
+      x.fillStyle = "#f2f2f2"; x.font = "500 38px " + FAM;
+      x.fillText("قد أتمّ دراسة مادة", W / 2, 722);
+      x.fillStyle = GOLD; x.font = "800 56px " + FAM;
+      x.fillText(String(req.subject || ""), W / 2, 790);
+      x.fillStyle = "#e6e2d8"; x.font = "400 31px " + FAM;
+      x.fillText("باجتهاد ومثابرة، وأظهر التزامًا واضحًا في المذاكرة والمراجعة.", W / 2, 862);
+      x.fillText("نتمنى له دوام التوفيق والنجاح في خطواته القادمة.", W / 2, 908);
+      var cx = 228, cy = H - 178, sr = 84;
+      x.strokeStyle = GOLD; x.lineWidth = 4;
+      x.beginPath(); x.arc(cx, cy, sr, 0, Math.PI * 2); x.stroke();
+      x.lineWidth = 3; x.beginPath(); x.arc(cx, cy, sr - 12, 0, Math.PI * 2); x.stroke();
+      x.fillStyle = GOLD; x.font = "700 27px " + FAM;
+      x.fillText("ختم", cx, cy - 6);
+      x.fillText("المنصة", cx, cy + 34);
+      x.textAlign = "right"; x.direction = "rtl";
+      x.fillStyle = "#ffffff"; x.font = "700 32px " + FAM;
+      x.fillText(fmtDate(String(req.decided_at || req.created_at || "").slice(0, 10)), W - 128, H - 158);
+      x.fillStyle = GOLD; x.font = "700 25px " + FAM;
+      x.fillText("شهادة صادرة من منصة رفيق البكالوريا", W - 128, H - 112);
+      finish();
+    }
+    var img = new Image();
+    img.onload = function () { draw(img); };
+    img.onerror = function () { draw(null); };
+    img.src = "icons/icon-512.png";
   }
 
   /* ---------- واجهة الطالب ---------- */
