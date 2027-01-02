@@ -8145,7 +8145,7 @@ function buildCache(docs) {
     } else if (d.type === "card") {
       out.cards.push({
         id: d.id, subject: d.subject || "", front: d.front || "", back: d.back || "",
-        kind: d.kind || "", tracks: d.tracks || []
+        kind: d.kind || "", unit: d.unit == null ? "" : String(d.unit), tracks: d.tracks || []
       });
     } else if (d.type === "review") {
       if (d.questions instanceof Array && d.questions.length) {
@@ -11010,7 +11010,12 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     return true;
   }
 
-  /* ---------- 1) قسم كروت المراجعة: خانه لكل درس ---------- */
+  /* ---------- 1) قسم كروت المراجعة: بوكس لكل مادة وجواه خانه لكل درس ---------- */
+  function cardUnitRank(c) {
+    var u = c && c.unit != null ? String(c.unit).trim() : "";
+    var m = u.match(/^(\d+(?:\.\d+)?)$/);
+    return m ? [0, parseFloat(m[1]), ""] : [1, 0, u];
+  }
   function paintCardsPage() {
     var root = document.getElementById("cards-root");
     if (!root) return;
@@ -11018,16 +11023,38 @@ a[href="#lectures"],a[href="#lecture"]{display:none!important}
     var g = grouped();
     var subs = Object.keys(g);
     if (!subs.length) return;
-    var h = '<p class="rule">كل كارت تابع لدرسه — اختار الدرس تشوف كروته.</p><div class="sum-grid">';
+    var SUBORDER = Object.keys(SUBN);
+    subs.sort(function (a, b) {
+      var ia = SUBORDER.indexOf(a), ib = SUBORDER.indexOf(b);
+      if (ia === -1) ia = SUBORDER.length;
+      if (ib === -1) ib = SUBORDER.length;
+      if (ia !== ib) return ia - ib;
+      return a < b ? -1 : a > b ? 1 : 0;
+    });
+    var h = '<p class="rule">كل مادة لوحدها، وكل كارت باسم درسه — دوس على الدرس تشوف كروته.</p>';
     subs.forEach(function (s) {
-      Object.keys(g[s]).forEach(function (les) {
+      var lessons = Object.keys(g[s]);
+      lessons.sort(function (a, b) {
+        var ka = cardUnitRank(g[s][a][0]), kb = cardUnitRank(g[s][b][0]);
+        if (ka[0] !== kb[0]) return ka[0] - kb[0];
+        if (ka[1] !== kb[1]) return ka[1] - kb[1];
+        if (ka[2] !== kb[2]) return ka[2] < kb[2] ? -1 : 1;
+        return 0;
+      });
+      var total = 0;
+      lessons.forEach(function (les) { total += g[s][les].length; });
+      h += '<div style="margin:26px 0 10px;border-bottom:1px solid rgba(212,175,55,.35);padding-bottom:8px">' +
+        '<h2 style="margin:0;font-size:20px;color:#e8c15a">' + esc(SUBN[s] || s) + '</h2>' +
+        '<span class="small" style="display:block;margin-top:4px;opacity:.75">' + lessons.length + ' درس · ' + total + ' كارت</span></div>' +
+        '<div class="sum-grid">';
+      lessons.forEach(function (les) {
         h += '<button type="button" class="sum-card" data-rbc-open="' + esc(s + "\u0001" + les) + '">' +
           '<span class="sum-name" dir="auto">' + esc(les) + '</span>' +
           '<span class="sum-count">اتحل ' + progGet(s, les).length + ' من ' + g[s][les].length + ' كارت · ' + esc(SUBN[s] || s) + '</span>' +
           '</button>';
       });
+      h += "</div>";
     });
-    h += "</div>";
     root.innerHTML = h;
     root.querySelectorAll("[data-rbc-open]").forEach(function (b) {
       b.addEventListener("click", function () {
